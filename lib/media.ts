@@ -72,7 +72,6 @@ export function getCharacterVideoPaths(internalName: string, fileName: string): 
 type ItemImageHints = {
   category?: string;
   type?: string;
-  subtype?: string;
 };
 
 function getItemImageBases(fileName: string, hints?: ItemImageHints): string[] {
@@ -80,12 +79,10 @@ function getItemImageBases(fileName: string, hints?: ItemImageHints): string[] {
   const candidateDirectories: string[] = [];
   const normalizedCategory = hints?.category?.trim().toLowerCase();
   const normalizedType = hints?.type?.trim().toLowerCase();
-  const normalizedSubtype = hints?.subtype?.trim().toLowerCase();
 
   if (
     normalizedCategory === "gesture"
-    || normalizedType === "gesture"
-    || normalizedSubtype === "gestureitem"
+    || normalizedType === "gestureitem"
   ) {
     candidateDirectories.push("actions");
   }
@@ -107,10 +104,9 @@ function getItemImageBases(fileName: string, hints?: ItemImageHints): string[] {
   }
 
   if (
-    normalizedCategory === "fish"
-    || normalizedType === "fishing"
-    || normalizedSubtype === "fish"
-    || normalizedSubtype === "fishingitem"
+    normalizedCategory === "fishing"
+    || normalizedType === "fish"
+    || normalizedType === "fishingitem"
     || baseName === "T_Coin_Other_Fishing"
     || baseName.startsWith("T_Fish_")
     || baseName.startsWith("T_FishingRod_")

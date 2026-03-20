@@ -8,8 +8,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_Main_Lv1',
 		description: '99.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 	},
 	{
 		id: 100,
@@ -18,8 +17,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_Main_Lv2',
 		description: '100.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 	},
 	{
 		id: 101,
@@ -28,8 +26,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_Main_Lv3',
 		description: '101.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -60,8 +57,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_Other_Mod',
 		description: '102.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -88,8 +84,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Rouge_Token_02',
 		description: '203.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 	},
 	{
 		id: 210,
@@ -98,8 +93,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_Other_Fishing',
 		description: '210.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 		source: [
 			{
 				text: 'sources.entries.access.text_soldfish',
@@ -114,8 +108,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Resource_Abyss_Coin',
 		description: '214.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 	},
 	{
 		id: 215,
@@ -124,8 +117,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Rouge_ShopToken',
 		description: '215.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 		source: [
 			{
 				text: 'sources.entries.access.text_rouge',
@@ -140,8 +132,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_WeeklyDungeon',
 		description: '216.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 	},
 	{
 		id: 218,
@@ -150,8 +141,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Resource_Raid_Coin01',
 		description: '218.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 		source: [
 			{
 				text: 'sources.entries.access.text_raid_reward',
@@ -165,8 +155,7 @@ export const CURRENCY: Item[] = [
 		rarity: 5,
 		icon: 'T_Activity_Autochess_Coin01',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 	}, */
 	/* {
 		id: 220,
@@ -175,8 +164,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Resource_Raid_Coin01',
 		description: '220.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'Coin',
+		type: 'Coin',
 		source: [
 			{
 				text: 'sources.entries.access.text_raid_reward',
@@ -184,15 +172,14 @@ export const CURRENCY: Item[] = [
 			},
 		],
 	}, */
-	{
+	/* {
 		id: 2015,
 		name: '2015.name',
 		rarity: 5,
 		icon: 'T_Coin_Fame01',
 		description: '2015.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'ReputationExp',
+		type: 'ReputationExp',
 		source: [
 			{
 				text: 'sources.entries.access.text_reputationtask',
@@ -212,8 +199,7 @@ export const CURRENCY: Item[] = [
 		icon: 'T_Coin_Fame02',
 		description: '2016.description',
 		category: 'Currency',
-		type: 'Currency',
-		subtype: 'ReputationExp',
+		type: 'ReputationExp',
 		source: [
 			{
 				text: 'sources.entries.access.text_reputationtask',
@@ -225,5 +211,5 @@ export const CURRENCY: Item[] = [
 			rawValue: 1,
 			value: 1,
 		},
-	}
+	} */
 ];

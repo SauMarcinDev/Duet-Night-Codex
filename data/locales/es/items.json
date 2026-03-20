@@ -12,7 +12,6 @@
     "labels": {
         "category": "Categoría",
         "type": "Tipo",
-        "subtype": "Subtipo",
         "source": "Fuente",
         "effect": "Efecto"
     },

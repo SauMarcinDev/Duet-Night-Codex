@@ -12,7 +12,6 @@
     "labels": {
         "category": "카테고리",
         "type": "유형",
-        "subtype": "하위 유형",
         "source": "출처",
         "effect": "효과"
     },

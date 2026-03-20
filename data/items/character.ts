@@ -7,9 +7,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_PolarityStyle',
 		description: '201.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'Polarization',
+		category: 'Character',
+		type: 'Polarization',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -30,9 +29,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_Resource_Char_Exp02',
 		description: '2011.description',
-		category: 'Consumable',
-		type: 'Character',
-		subtype: 'CharExp',
+		category: 'Character',
+		type: 'CharExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -55,9 +53,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_Resource_Char_Exp03',
 		description: '2012.description',
-		category: 'Consumable',
-		type: 'Character',
-		subtype: 'CharExp',
+		category: 'Character',
+		type: 'CharExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -80,9 +77,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_Resource_Char_Exp04',
 		description: '2013.description',
-		category: 'Consumable',
-		type: 'Character',
-		subtype: 'CharExp',
+		category: 'Character',
+		type: 'CharExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -113,9 +109,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_Char_Exp05',
 		description: '2014.description',
-		category: 'Consumable',
-		type: 'Character',
-		subtype: 'CharExp',
+		category: 'Character',
+		type: 'CharExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -138,9 +133,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Wind02',
 		description: '10001.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -158,9 +152,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Wind03',
 		description: '10002.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -186,9 +179,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Wind04',
 		description: '10003.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -214,9 +206,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Wind05',
 		description: '10004.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -234,9 +225,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Fire02',
 		description: '10005.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -254,9 +244,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Fire03',
 		description: '10006.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -282,9 +271,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Fire04',
 		description: '10007.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -310,9 +298,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Fire05',
 		description: '10008.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -330,9 +317,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Water02',
 		description: '10009.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -350,9 +336,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Water03',
 		description: '10010.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -378,9 +363,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Water04',
 		description: '10011.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -406,9 +390,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Water05',
 		description: '10012.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -426,9 +409,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Thunder02',
 		description: '10013.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -446,9 +428,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Thunder03',
 		description: '10014.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -474,9 +455,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Thunder04',
 		description: '10015.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -502,9 +482,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Thunder05',
 		description: '10016.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -522,9 +501,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Light02',
 		description: '10017.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -542,9 +520,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Light03',
 		description: '10018.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -570,9 +547,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Light04',
 		description: '10019.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -598,9 +574,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Light05',
 		description: '10020.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -618,9 +593,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Dark02',
 		description: '10021.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -638,9 +612,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Dark03',
 		description: '10022.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -666,9 +639,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Dark04',
 		description: '10023.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -694,9 +666,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Dark05',
 		description: '10024.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -714,9 +685,8 @@ export const CHARACTER: Item[] = [
 		rarity: 5,
 		icon: 'T_BreakRes_Golden',
 		description: '10100.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -734,9 +704,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_Skill01',
 		description: '10101.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.hardboss',
@@ -750,9 +719,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_Skill02',
 		description: '10102.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.hardboss',
@@ -766,9 +734,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_Skill03',
 		description: '10103.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.hardboss',
@@ -782,9 +749,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_Skill04',
 		description: '10104.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.hardboss',
@@ -798,9 +764,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Zhanshi01',
 		description: '10200.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -822,9 +787,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Zhanshi02',
 		description: '10201.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -850,9 +814,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Zhanshi03',
 		description: '10202.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -878,9 +841,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Fashi01',
 		description: '10203.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -902,9 +864,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Fashi02',
 		description: '10204.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -930,9 +891,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Fashi03',
 		description: '10205.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -958,9 +918,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Fuzhu01',
 		description: '10206.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -982,9 +941,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Fuzhu02',
 		description: '10207.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -1010,9 +968,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Fuzhu03',
 		description: '10208.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -1038,9 +995,8 @@ export const CHARACTER: Item[] = [
 		rarity: 2,
 		icon: 'T_BreakRes_Sheshou01',
 		description: '10209.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -1062,9 +1018,8 @@ export const CHARACTER: Item[] = [
 		rarity: 3,
 		icon: 'T_BreakRes_Sheshou02',
 		description: '10210.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -1090,9 +1045,8 @@ export const CHARACTER: Item[] = [
 		rarity: 4,
 		icon: 'T_BreakRes_Sheshou03',
 		description: '10211.description',
-		category: 'Material',
-		type: 'Character',
-		subtype: 'EducationCharacter',
+		category: 'Character',
+		type: 'EducationCharacter',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',

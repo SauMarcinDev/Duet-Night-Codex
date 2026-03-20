@@ -7,9 +7,8 @@ export const SKILL: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_Forge_Product04',
 		description: '20030.description',
-		category: 'Material',
-		type: 'Skill',
-		subtype: 'EducationSkill',
+		category: 'Skill',
+		type: 'EducationSkill',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -23,9 +22,8 @@ export const SKILL: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_Forge_Product05',
 		description: '20031.description',
-		category: 'Material',
-		type: 'Skill',
-		subtype: 'EducationSkill',
+		category: 'Skill',
+		type: 'EducationSkill',
 		source: [
 			{
 				text: 'sources.entries.access.forging',

@@ -7,9 +7,8 @@ export const PET: Item[] = [
 		rarity: 3,
 		icon: 'T_Resource_PetFood02',
 		description: '3002.description',
-		category: 'Material',
-		type: 'Pet',
-		subtype: 'PetFood',
+		category: 'Pet',
+		type: 'PetFood',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -27,9 +26,8 @@ export const PET: Item[] = [
 		rarity: 4,
 		icon: 'T_Resource_PetFood03',
 		description: '3003.description',
-		category: 'Material',
-		type: 'Pet',
-		subtype: 'PetFood',
+		category: 'Pet',
+		type: 'PetFood',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -47,9 +45,8 @@ export const PET: Item[] = [
 		rarity: 3,
 		icon: 'T_Resource_PetExp01',
 		description: '3004.description',
-		category: 'Consumable',
-		type: 'Pet',
-		subtype: 'PetExp',
+		category: 'Pet',
+		type: 'PetExp',
 		source: [
 			{
 				text: 'sources.entries.access.text_dailygoal',
@@ -68,9 +65,8 @@ export const PET: Item[] = [
 		rarity: 4,
 		icon: 'T_Resource_PetExp02',
 		description: '3005.description',
-		category: 'Consumable',
-		type: 'Pet',
-		subtype: 'PetExp',
+		category: 'Pet',
+		type: 'PetExp',
 		effect: {
 			kind: 'AddPetExpItem',
 			rawValue: 300,
@@ -83,9 +79,8 @@ export const PET: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_PetExp03',
 		description: '3006.description',
-		category: 'Consumable',
-		type: 'Pet',
-		subtype: 'PetExp',
+		category: 'Pet',
+		type: 'PetExp',
 		effect: {
 			kind: 'AddPetExpItem',
 			rawValue: 1000,
@@ -98,9 +93,8 @@ export const PET: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_PetBreak',
 		description: '3007.description',
-		category: 'Material',
-		type: 'Pet',
-		subtype: 'PetBreak',
+		category: 'Pet',
+		type: 'PetBreak',
 		source: [
 			{
 				text: 'sources.entries.access.shop_abyss',
@@ -114,9 +108,8 @@ export const PET: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_PetFood04',
 		description: '3008.description',
-		category: 'Material',
-		type: 'Pet',
-		subtype: 'PetFood',
+		category: 'Pet',
+		type: 'PetFood',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',

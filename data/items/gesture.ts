@@ -8,8 +8,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Kaorou',
 		description: '41001.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.text_event',
@@ -24,8 +23,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Zhixiang',
 		description: '41002.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -40,8 +38,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Saozhou',
 		description: '41003.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.text_levelreward',
@@ -56,8 +53,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Caocong',
 		description: '41004.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.text_levelreward',
@@ -72,8 +68,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Zhixiang',
 		description: '41005.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -88,8 +83,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Zhixiang',
 		description: '41006.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -104,8 +98,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_MeleeWeapon',
 		description: '41007.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -120,8 +113,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_RangeWeapon',
 		description: '41008.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -136,8 +128,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Idle',
 		description: '41009.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 	},
 	{
 		id: 41010,
@@ -146,8 +137,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_BiteBox',
 		description: '41010.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.text_levelreward',
@@ -162,8 +152,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Bed',
 		description: '41011.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 	},
 	{
 		id: 41012,
@@ -172,8 +161,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_ViolinDarkIndigo',
 		description: '41012.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -188,8 +176,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Angling',
 		description: '41013.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -204,8 +191,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_CarBlack',
 		description: '41014.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -225,8 +211,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_ViolinCaramel',
 		description: '41015.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -241,8 +226,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Violin',
 		description: '41016.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -257,8 +241,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_CarPink',
 		description: '41017.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -278,8 +261,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Car',
 		description: '41018.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -299,8 +281,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Bubblegun',
 		description: '41019.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -315,8 +296,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Beach',
 		description: '41020.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -336,8 +316,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_BeachPink',
 		description: '41021.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -357,8 +336,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_BeachBlue',
 		description: '41022.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -378,8 +356,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Show',
 		description: '41023.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -394,8 +371,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Hello',
 		description: '41024.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -410,8 +386,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Nice',
 		description: '41025.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -426,8 +401,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_NoNoNo',
 		description: '41026.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -442,8 +416,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_WellDone',
 		description: '41027.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -458,8 +431,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_SkillGomoku',
 		description: '41028.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -474,8 +446,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_PunchLeft',
 		description: '41029.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -490,8 +461,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_PunchRight',
 		description: '41030.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -506,8 +476,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_06',
 		description: '41031.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -522,8 +491,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_DragonThrone_Golden',
 		description: '41032.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -543,8 +511,7 @@ export const GESTURE: Item[] = [
 			icon: 'T_Resource_Gesture_Electronscreen',
 			description: '41033.description',
 			category: 'Gesture',
-			type: 'Gesture',
-			subtype: 'GestureItem',
+			type: 'GestureItem',
 			source: [
 				{
 					text: 'sources.entries.access.shop_main',
@@ -559,8 +526,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_PeachBlossom',
 		description: '41034.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -575,8 +541,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Ginkgo',
 		description: '41035.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -591,8 +556,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_Youya',
 		description: '41036.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -607,8 +571,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_0401',
 		description: '41037.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -623,8 +586,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_0403',
 		description: '41038.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -639,8 +601,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_0402',
 		description: '41039.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -655,8 +616,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_DragonThrone_Grey',
 		description: '41040.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -676,8 +636,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_DragonThrone_Purple',
 		description: '41041.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -697,8 +656,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_0501',
 		description: '41042.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -713,8 +671,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_0502',
 		description: '41043.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -729,8 +686,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_0503',
 		description: '41044.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -745,8 +701,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_03',
 		description: '41045.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -761,8 +716,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_02',
 		description: '41046.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -777,8 +731,7 @@ export const GESTURE: Item[] = [
 		icon: 'T_Resource_Gesture_01',
 		description: '41047.description',
 		category: 'Gesture',
-		type: 'Gesture',
-		subtype: 'GestureItem',
+		type: 'GestureItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',

@@ -125,9 +125,8 @@ export function getFilterGroups(kind: ArchiveKind, entries: ArchiveListEntry[]):
 
   if (kind === "items") {
     groups.push(
-      { key: "type", label: "Type" },
-      { key: "subtype", label: "Subtype" },
       { key: "category", label: "Category" },
+      { key: "type", label: "Type" },
       { key: "rarity", label: "Rarity" }
     );
   }
@@ -336,13 +335,12 @@ function toListEntry(kind: ArchiveKind, entity: ArchiveEntity): ArchiveListEntry
     dataId: String(item.id),
     kind,
     title: typeof item.name === "string" ? item.name : String(item.id),
-    subtitle: item.subtype ? `${item.type ?? item.category} / ${item.subtype}` : (item.type ?? item.category),
+    subtitle: item.type ? `${item.category} / ${item.type}` : item.category,
     icon: item.icon,
     rarity: item.rarity,
     tags: {
       category: item.category,
       type: item.type,
-      subtype: item.subtype,
       rarity: `${item.rarity} Star`,
     },
   };

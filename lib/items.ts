@@ -99,7 +99,7 @@ export function getLocalizedItemEffect(
 
 export function getLocalizedItemLabel(
   dictionary: Record<string, unknown> | undefined,
-  label: "category" | "type" | "subtype" | "source" | "effect",
+  label: "category" | "type" | "source" | "effect",
   fallback: string
 ): string {
   return getNestedTranslation(dictionary ?? {}, `labels.${label}`, fallback) || fallback;

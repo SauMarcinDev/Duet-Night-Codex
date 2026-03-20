@@ -7,9 +7,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_PolarityAura',
 		description: '202.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponPolarization',
+		category: 'Weapon',
+		type: 'WeaponPolarization',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -30,9 +29,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_GeneralWeaponCard',
 		description: '1006.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponRecast',
+		category: 'Weapon',
+		type: 'WeaponRecast',
 		effect: {
 			kind: 'WeaponCardLevelUp',
 		},
@@ -43,9 +41,8 @@ export const WEAPON: Item[] = [
 		rarity: 2,
 		icon: 'T_Resource_Weapon_Exp02',
 		description: '2007.description',
-		category: 'Consumable',
-		type: 'Weapon',
-		subtype: 'WeaponExp',
+		category: 'Weapon',
+		type: 'WeaponExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -68,9 +65,8 @@ export const WEAPON: Item[] = [
 		rarity: 3,
 		icon: 'T_Resource_Weapon_Exp03',
 		description: '2008.description',
-		category: 'Consumable',
-		type: 'Weapon',
-		subtype: 'WeaponExp',
+		category: 'Weapon',
+		type: 'WeaponExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -93,9 +89,8 @@ export const WEAPON: Item[] = [
 		rarity: 4,
 		icon: 'T_Resource_Weapon_Exp04',
 		description: '2009.description',
-		category: 'Consumable',
-		type: 'Weapon',
-		subtype: 'WeaponExp',
+		category: 'Weapon',
+		type: 'WeaponExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -126,9 +121,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Resource_Weapon_Exp05',
 		description: '2010.description',
-		category: 'Consumable',
-		type: 'Weapon',
-		subtype: 'WeaponExp',
+		category: 'Weapon',
+		type: 'WeaponExp',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -151,9 +145,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12001.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -167,9 +160,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12002.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -183,9 +175,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12003.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -199,9 +190,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12004.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -215,9 +205,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12005.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -231,9 +220,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12006.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -247,9 +235,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12007.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -263,9 +250,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12008.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -279,9 +265,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12009.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -295,9 +280,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12010.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -311,9 +295,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12011.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -327,9 +310,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12012.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -343,9 +325,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12013.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -359,9 +340,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12014.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -375,9 +355,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12015.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -391,9 +370,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12016.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -407,9 +385,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12017.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -423,9 +400,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12018.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -439,9 +415,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12019.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -455,9 +430,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12020.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -471,9 +445,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12021.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -487,9 +460,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12022.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -503,9 +475,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12023.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -519,9 +490,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12024.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -535,9 +505,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12025.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -551,9 +520,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12026.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -567,9 +535,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12027.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -583,9 +550,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12028.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -599,9 +565,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12029.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -615,9 +580,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12030.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -631,9 +595,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12031.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -647,9 +610,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12032.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -663,9 +625,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12033.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -679,9 +640,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12034.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -695,9 +655,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12035.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -711,9 +670,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12036.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -727,9 +685,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12037.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -743,9 +700,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12038.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -759,9 +715,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12039.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -775,9 +730,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12040.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -791,9 +745,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12041.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -807,9 +760,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12042.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -823,9 +775,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12043.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -839,9 +790,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12044.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -855,9 +805,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12045.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -871,9 +820,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12046.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -887,9 +835,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12047.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -903,9 +850,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12048.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -919,9 +865,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12049.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -935,9 +880,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12050.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -951,9 +895,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12051.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -967,9 +910,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12052.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -983,9 +925,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12053.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -999,9 +940,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12054.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1015,9 +955,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12055.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1031,9 +970,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12056.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1047,9 +985,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12057.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1063,9 +1000,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12058.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1079,9 +1015,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12059.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1095,9 +1030,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12060.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1111,9 +1045,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12061.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1127,9 +1060,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12062.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1143,9 +1075,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12063.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1159,9 +1090,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12064.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1175,9 +1105,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12065.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1191,9 +1120,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12066.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1207,9 +1135,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12067.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1223,9 +1150,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12068.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1239,9 +1165,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12069.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1255,9 +1180,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12070.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1271,9 +1195,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12071.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1287,9 +1210,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12072.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1303,9 +1225,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12073.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1319,9 +1240,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12074.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1335,9 +1255,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12075.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1351,9 +1270,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12076.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1367,9 +1285,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12077.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1383,9 +1300,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12078.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1399,9 +1315,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12079.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1415,9 +1330,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12080.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1431,9 +1345,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12081.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1447,9 +1360,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12082.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1463,9 +1375,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12083.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1479,9 +1390,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12084.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1495,9 +1405,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12085.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1511,9 +1420,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12086.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1527,9 +1435,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12087.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1543,9 +1450,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12088.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1559,9 +1465,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12089.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1575,9 +1480,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12090.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1591,9 +1495,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12091.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1607,9 +1510,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12092.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1623,9 +1525,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12093.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1639,9 +1540,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12094.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1655,9 +1555,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12095.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1671,9 +1570,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12096.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1687,9 +1585,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12097.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1703,9 +1600,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12098.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1719,9 +1615,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12099.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1735,9 +1630,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12100.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1751,9 +1645,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12101.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1767,9 +1660,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12102.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1783,9 +1675,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12103.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1799,9 +1690,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12104.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1815,9 +1705,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12105.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1831,9 +1720,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12106.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1847,9 +1735,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12107.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1863,9 +1750,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12108.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1879,9 +1765,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12109.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1895,9 +1780,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12110.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1911,9 +1795,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12111.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1927,9 +1810,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12112.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1943,9 +1825,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12113.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1959,9 +1840,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12114.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1975,9 +1855,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12115.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1991,9 +1870,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12116.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2007,9 +1885,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12117.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2023,9 +1900,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part03',
 		description: '12118.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2039,9 +1915,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12119.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2055,9 +1930,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12120.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2071,9 +1945,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12121.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2087,9 +1960,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12122.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2103,9 +1975,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12123.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2119,9 +1990,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12124.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2135,9 +2005,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12125.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2151,9 +2020,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12126.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2167,9 +2035,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12127.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2183,9 +2050,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12128.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2199,9 +2065,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12129.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2215,9 +2080,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12130.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2231,9 +2095,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12131.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2247,9 +2110,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12132.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2263,9 +2125,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12133.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2279,9 +2140,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12134.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2295,9 +2155,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12135.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2311,9 +2170,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12136.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2327,9 +2185,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12137.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2343,9 +2200,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part01',
 		description: '12138.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2359,9 +2215,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12139.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2375,9 +2230,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Melee_Weapon_Part02',
 		description: '12140.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2391,9 +2245,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part02',
 		description: '12141.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2407,9 +2260,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part03',
 		description: '12142.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2423,9 +2275,8 @@ export const WEAPON: Item[] = [
 		rarity: 5,
 		icon: 'T_Range_Weapon_Part01',
 		description: '12143.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2439,9 +2290,8 @@ export const WEAPON: Item[] = [
 		rarity: 4,
 		icon: 'T_Range_Weapon_Part02',
 		description: '3000013.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2455,9 +2305,8 @@ export const WEAPON: Item[] = [
 		rarity: 4,
 		icon: 'T_Range_Weapon_Part03',
 		description: '3000014.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2471,9 +2320,8 @@ export const WEAPON: Item[] = [
 		rarity: 4,
 		icon: 'T_Range_Weapon_Part01',
 		description: '3000015.description',
-		category: 'Material',
-		type: 'Weapon',
-		subtype: 'WeaponMaterial',
+		category: 'Weapon',
+		type: 'WeaponMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',

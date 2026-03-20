@@ -7,9 +7,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_FishingRod_East02',
 		description: '3015.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -23,9 +22,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_Sea_Normal_1',
 		description: '5011010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -39,9 +37,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_Sea_Normal_1_1',
 		description: '5011011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -55,9 +52,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_Sea_Normal_2',
 		description: '5011020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -71,9 +67,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_Sea_Normal_2_1',
 		description: '5011021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -87,9 +82,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_Normal_3',
 		description: '5011030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -103,9 +97,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_Normal_3_1',
 		description: '5011031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -119,9 +112,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_Normal_1',
 		description: '5012010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -135,9 +127,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_Normal_1_1',
 		description: '5012011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -151,9 +142,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_FreshWater_Normal_2',
 		description: '5012020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -167,9 +157,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_FreshWater_Normal_2_1',
 		description: '5012021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -183,9 +172,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_FreshWater_Normal_3',
 		description: '5012030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -199,9 +187,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_FreshWater_Normal_3_1',
 		description: '5012031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -215,9 +202,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_Normal_1',
 		description: '5013010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -231,9 +217,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_Normal_1_1',
 		description: '5013011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -247,9 +232,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_DirtyWater_Normal_2',
 		description: '5013020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -263,9 +247,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_DirtyWater_Normal_2_1',
 		description: '5013021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -279,9 +262,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_DirtyWater_Normal_3',
 		description: '5013030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -295,9 +277,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_Fish_DirtyWater_Normal_3_1',
 		description: '5013031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -311,9 +292,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_Village_1',
 		description: '5021010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -327,9 +307,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_Village_1_1',
 		description: '5021011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -343,9 +322,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_Village_2',
 		description: '5021020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -359,9 +337,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_Village_2_1',
 		description: '5021021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -375,9 +352,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_Village_4',
 		description: '5021030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -391,9 +367,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_Village_4_1',
 		description: '5021031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -407,9 +382,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_Village_3',
 		description: '5021040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -423,9 +397,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_Village_3_1',
 		description: '5021041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -439,9 +412,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_Sea_Village_5',
 		description: '5021050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -455,9 +427,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_Sea_Village_5_1',
 		description: '5021051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -471,9 +442,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_1',
 		description: '5022010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -487,9 +457,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_1_1',
 		description: '5022011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -503,9 +472,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_2',
 		description: '5022020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -519,9 +487,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_2_1',
 		description: '5022021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -535,9 +502,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_4',
 		description: '5022030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -551,9 +517,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_4_1',
 		description: '5022031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -567,9 +532,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_3',
 		description: '5022040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -583,9 +547,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_3_1',
 		description: '5022041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -599,9 +562,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_Sea_East_5',
 		description: '5022050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -615,9 +577,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_Sea_East_5_1',
 		description: '5022051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -631,9 +592,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_IceLake_3',
 		description: '5023010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -647,9 +607,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_IceLake_3_1',
 		description: '5023011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -663,9 +622,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_IceLake_2',
 		description: '5023020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -679,9 +637,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_IceLake_2_1',
 		description: '5023021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -695,9 +652,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_IceLake_4',
 		description: '5023030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -711,9 +667,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_IceLake_4_1',
 		description: '5023031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -727,9 +682,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_IceLake_1',
 		description: '5023040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -743,9 +697,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_IceLake_1_1',
 		description: '5023041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -759,9 +712,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_FreshWater_IceLake_5',
 		description: '5023050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -775,9 +727,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_FreshWater_IceLake_5_1',
 		description: '5023051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -791,9 +742,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_1',
 		description: '5024010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -807,9 +757,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_1_1',
 		description: '5024011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -823,9 +772,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_2',
 		description: '5024020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -839,9 +787,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_2_1',
 		description: '5024021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -855,9 +802,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_4',
 		description: '5024030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -871,9 +817,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_4_1',
 		description: '5024031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -887,9 +832,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_3',
 		description: '5024040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -903,9 +847,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_3_1',
 		description: '5024041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -919,9 +862,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_FreshWater_East_5',
 		description: '5024050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -935,9 +877,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_FreshWater_East_5_1',
 		description: '5024051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -951,9 +892,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_Sew_1',
 		description: '5025010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -967,9 +907,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_Sew_1_1',
 		description: '5025011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -983,9 +922,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_Sew_2',
 		description: '5025020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -999,9 +937,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_Sew_2_1',
 		description: '5025021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1015,9 +952,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_Sew_4',
 		description: '5025030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1031,9 +967,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_Sew_4_1',
 		description: '5025031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1047,9 +982,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_Sew_3',
 		description: '5025040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1063,9 +997,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_Sew_3_1',
 		description: '5025041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1079,9 +1012,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_DirtyWater_Sew_5',
 		description: '5025050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1095,9 +1027,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_DirtyWater_Sew_5_1',
 		description: '5025051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1111,9 +1042,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_6',
 		description: '5026010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1127,9 +1057,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_6_1',
 		description: '5026011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1143,9 +1072,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_7',
 		description: '5026020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1159,9 +1087,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_Sea_East_7_1',
 		description: '5026021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1175,9 +1102,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_8',
 		description: '5026030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1191,9 +1117,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_8_1',
 		description: '5026031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1207,9 +1132,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_9',
 		description: '5026040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1223,9 +1147,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_Sea_East_9_1',
 		description: '5026041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1239,9 +1162,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_Sea_East_10',
 		description: '5026050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1255,9 +1177,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_Sea_East_10_1',
 		description: '5026051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1271,9 +1192,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_6',
 		description: '5027010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1287,9 +1207,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_6_1',
 		description: '5027011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1303,9 +1222,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_7',
 		description: '5027020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1319,9 +1237,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_FreshWater_East_7_1',
 		description: '5027021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1335,9 +1252,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_8',
 		description: '5027030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1351,9 +1267,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_8_1',
 		description: '5027031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1367,9 +1282,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_9',
 		description: '5027040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1383,9 +1297,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_FreshWater_East_9_1',
 		description: '5027041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1399,9 +1312,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_FreshWater_East_10',
 		description: '5027050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1415,9 +1327,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_FreshWater_East_10_1',
 		description: '5027051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1431,9 +1342,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_East_1',
 		description: '5028010.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1447,9 +1357,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_East_1_1',
 		description: '5028011.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1463,9 +1372,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_East_2',
 		description: '5028020.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1479,9 +1387,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_Fish_DirtyWater_East_2_1',
 		description: '5028021.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1495,9 +1402,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_East_3',
 		description: '5028030.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1511,9 +1417,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_East_3_1',
 		description: '5028031.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1527,9 +1432,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_East_4',
 		description: '5028040.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1543,9 +1447,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_Fish_DirtyWater_East_4_1',
 		description: '5028041.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1559,9 +1462,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_DirtyWater_East_5',
 		description: '5028050.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1575,9 +1477,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_Fish_DirtyWater_East_5_1',
 		description: '5028051.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'Fish',
+		category: 'Fishing',
+		type: 'Fish',
 		source: [
 			{
 				text: 'sources.entries.access.text_fish',
@@ -1591,9 +1492,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_FishingRod_Normal_1',
 		description: '5110100.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1607,9 +1507,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_FishingRod_Normal_2',
 		description: '5110200.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1623,9 +1522,8 @@ export const FISHING: Item[] = [
 		rarity: 4,
 		icon: 'T_FishingRod_Normal_3',
 		description: '5110300.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1639,9 +1537,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_FishingRod_Normal_4',
 		description: '5110400.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1655,9 +1552,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_FishingRod_Normal_5',
 		description: '5110500.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1671,9 +1567,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_FishingRod_East01',
 		description: '5110601.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1687,9 +1582,8 @@ export const FISHING: Item[] = [
 		rarity: 5,
 		icon: 'T_FishingRod_East03',
 		description: '5110602.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1703,9 +1597,8 @@ export const FISHING: Item[] = [
 		rarity: 2,
 		icon: 'T_FishingLure_Normal',
 		description: '5210100.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1719,9 +1612,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_FishingLure_Special_3',
 		description: '5210200.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1735,9 +1627,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_FishingLure_Special_1',
 		description: '5210300.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',
@@ -1751,9 +1642,8 @@ export const FISHING: Item[] = [
 		rarity: 3,
 		icon: 'T_FishingLure_Special_2',
 		description: '5210400.description',
-		category: 'Fish',
-		type: 'Fishing',
-		subtype: 'FishingItem',
+		category: 'Fishing',
+		type: 'FishingItem',
 		source: [
 			{
 				text: 'sources.entries.access.shop_fishing',

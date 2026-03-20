@@ -322,7 +322,10 @@ function getArchiveEntrySubtitle(
   }
 
   if (kind === "items") {
-    return getLocalizedItemCategory(dictionary, entry.subtitle);
+    const category = typeof entry.tags.category === "string" ? entry.tags.category : "";
+    const type = typeof entry.tags.type === "string" ? entry.tags.type : "";
+    const localizedCategory = category ? getLocalizedItemCategory(dictionary, category) : "";
+    return [localizedCategory, type].filter(Boolean).join(" / ");
   }
 
   if (kind !== "weapons") return entry.subtitle;
@@ -408,7 +411,6 @@ export function resolveEntryImageBases(kind: ArchiveKind, entry: ArchiveListEntr
   return getGenericEntityImageBases("items", entry.icon, {
     category: typeof entry.tags.category === "string" ? entry.tags.category : undefined,
     type: typeof entry.tags.type === "string" ? entry.tags.type : undefined,
-    subtype: typeof entry.tags.subtype === "string" ? entry.tags.subtype : undefined,
   });
 }
 

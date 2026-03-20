@@ -8,8 +8,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Prologue',
 		description: '20602.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20603,
@@ -18,8 +17,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Prologue',
 		description: '20603.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20604,
@@ -28,8 +26,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Prologue',
 		description: '20604.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20605,
@@ -38,8 +35,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Prologue',
 		description: '20605.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20608,
@@ -48,8 +44,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20608.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20609,
@@ -58,8 +53,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20609.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20610,
@@ -68,8 +62,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20610.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20611,
@@ -78,8 +71,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20611.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20612,
@@ -88,8 +80,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20612.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20613,
@@ -98,8 +89,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20613.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20614,
@@ -108,8 +98,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20614.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20615,
@@ -118,8 +107,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20615.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20616,
@@ -128,8 +116,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20616.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20617,
@@ -138,8 +125,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_Chapter01',
 		description: '20617.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20620,
@@ -148,8 +134,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_EXChapter01',
 		description: '20620.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20621,
@@ -158,8 +143,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_EXChapter01',
 		description: '20621.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20622,
@@ -168,8 +152,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_EXChapter01',
 		description: '20622.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20630,
@@ -178,8 +161,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_East',
 		description: '20630.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20631,
@@ -188,8 +170,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_East',
 		description: '20631.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20632,
@@ -198,8 +179,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_East',
 		description: '20632.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20633,
@@ -208,8 +188,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_East',
 		description: '20633.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 20634,
@@ -218,8 +197,7 @@ export const READ: Item[] = [
 		icon: 'T_TreasureMap_East',
 		description: '20634.description',
 		category: 'Read',
-		type: 'Read',
-		subtype: 'TreasureMap',
+		type: 'TreasureMap',
 	},
 	{
 		id: 2000001,
@@ -229,7 +207,6 @@ export const READ: Item[] = [
 		description: '2000001.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000002,
@@ -239,7 +216,6 @@ export const READ: Item[] = [
 		description: '2000002.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000003,
@@ -249,7 +225,6 @@ export const READ: Item[] = [
 		description: '2000003.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000004,
@@ -259,7 +234,6 @@ export const READ: Item[] = [
 		description: '2000004.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000005,
@@ -269,7 +243,6 @@ export const READ: Item[] = [
 		description: '2000005.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000006,
@@ -279,7 +252,6 @@ export const READ: Item[] = [
 		description: '2000006.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000007,
@@ -289,7 +261,6 @@ export const READ: Item[] = [
 		description: '2000007.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000008,
@@ -299,7 +270,6 @@ export const READ: Item[] = [
 		description: '2000008.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000009,
@@ -309,7 +279,6 @@ export const READ: Item[] = [
 		description: '2000009.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000010,
@@ -319,7 +288,6 @@ export const READ: Item[] = [
 		description: '2000010.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000011,
@@ -329,7 +297,6 @@ export const READ: Item[] = [
 		description: '2000011.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000012,
@@ -339,7 +306,6 @@ export const READ: Item[] = [
 		description: '2000012.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000013,
@@ -349,7 +315,6 @@ export const READ: Item[] = [
 		description: '2000013.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000014,
@@ -359,7 +324,6 @@ export const READ: Item[] = [
 		description: '2000014.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000015,
@@ -369,7 +333,6 @@ export const READ: Item[] = [
 		description: '2000015.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000016,
@@ -379,7 +342,6 @@ export const READ: Item[] = [
 		description: '2000016.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000017,
@@ -389,7 +351,6 @@ export const READ: Item[] = [
 		description: '2000017.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000018,
@@ -399,7 +360,6 @@ export const READ: Item[] = [
 		description: '2000018.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000019,
@@ -409,7 +369,6 @@ export const READ: Item[] = [
 		description: '2000019.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000020,
@@ -419,7 +378,6 @@ export const READ: Item[] = [
 		description: '2000020.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000021,
@@ -429,7 +387,6 @@ export const READ: Item[] = [
 		description: '2000021.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000022,
@@ -439,7 +396,6 @@ export const READ: Item[] = [
 		description: '2000022.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000023,
@@ -449,7 +405,6 @@ export const READ: Item[] = [
 		description: '2000023.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000024,
@@ -459,7 +414,6 @@ export const READ: Item[] = [
 		description: '2000024.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000025,
@@ -469,7 +423,6 @@ export const READ: Item[] = [
 		description: '2000025.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000026,
@@ -479,7 +432,6 @@ export const READ: Item[] = [
 		description: '2000026.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000027,
@@ -489,7 +441,6 @@ export const READ: Item[] = [
 		description: '2000027.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000028,
@@ -499,7 +450,6 @@ export const READ: Item[] = [
 		description: '2000028.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000029,
@@ -509,7 +459,6 @@ export const READ: Item[] = [
 		description: '2000029.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000030,
@@ -519,7 +468,6 @@ export const READ: Item[] = [
 		description: '2000030.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000031,
@@ -529,7 +477,6 @@ export const READ: Item[] = [
 		description: '2000031.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000032,
@@ -539,7 +486,6 @@ export const READ: Item[] = [
 		description: '2000032.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000033,
@@ -549,7 +495,6 @@ export const READ: Item[] = [
 		description: '2000033.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000034,
@@ -559,7 +504,6 @@ export const READ: Item[] = [
 		description: '2000034.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000035,
@@ -569,7 +513,6 @@ export const READ: Item[] = [
 		description: '2000035.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000036,
@@ -579,7 +522,6 @@ export const READ: Item[] = [
 		description: '2000036.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000037,
@@ -589,7 +531,6 @@ export const READ: Item[] = [
 		description: '2000037.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000038,
@@ -599,7 +540,6 @@ export const READ: Item[] = [
 		description: '2000038.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000039,
@@ -609,7 +549,6 @@ export const READ: Item[] = [
 		description: '2000039.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000040,
@@ -619,7 +558,6 @@ export const READ: Item[] = [
 		description: '2000040.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000041,
@@ -629,7 +567,6 @@ export const READ: Item[] = [
 		description: '2000041.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000042,
@@ -639,7 +576,6 @@ export const READ: Item[] = [
 		description: '2000042.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000043,
@@ -649,7 +585,6 @@ export const READ: Item[] = [
 		description: '2000043.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000044,
@@ -659,7 +594,6 @@ export const READ: Item[] = [
 		description: '2000044.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000045,
@@ -669,7 +603,6 @@ export const READ: Item[] = [
 		description: '2000045.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000046,
@@ -679,7 +612,6 @@ export const READ: Item[] = [
 		description: '2000046.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000047,
@@ -689,7 +621,6 @@ export const READ: Item[] = [
 		description: '2000047.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000048,
@@ -699,7 +630,6 @@ export const READ: Item[] = [
 		description: '2000048.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000049,
@@ -709,7 +639,6 @@ export const READ: Item[] = [
 		description: '2000049.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000050,
@@ -719,7 +648,6 @@ export const READ: Item[] = [
 		description: '2000050.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000051,
@@ -729,7 +657,6 @@ export const READ: Item[] = [
 		description: '2000051.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000052,
@@ -739,7 +666,6 @@ export const READ: Item[] = [
 		description: '2000052.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000053,
@@ -749,7 +675,6 @@ export const READ: Item[] = [
 		description: '2000053.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000054,
@@ -759,7 +684,6 @@ export const READ: Item[] = [
 		description: '2000054.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000055,
@@ -769,7 +693,6 @@ export const READ: Item[] = [
 		description: '2000055.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000056,
@@ -779,7 +702,6 @@ export const READ: Item[] = [
 		description: '2000056.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000057,
@@ -789,7 +711,6 @@ export const READ: Item[] = [
 		description: '2000057.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000058,
@@ -799,7 +720,6 @@ export const READ: Item[] = [
 		description: '2000058.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000059,
@@ -809,7 +729,6 @@ export const READ: Item[] = [
 		description: '2000059.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000060,
@@ -819,7 +738,6 @@ export const READ: Item[] = [
 		description: '2000060.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000061,
@@ -829,7 +747,6 @@ export const READ: Item[] = [
 		description: '2000061.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000062,
@@ -839,7 +756,6 @@ export const READ: Item[] = [
 		description: '2000062.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000063,
@@ -849,7 +765,6 @@ export const READ: Item[] = [
 		description: '2000063.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000064,
@@ -859,7 +774,6 @@ export const READ: Item[] = [
 		description: '2000064.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000065,
@@ -869,7 +783,6 @@ export const READ: Item[] = [
 		description: '2000065.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000066,
@@ -879,7 +792,6 @@ export const READ: Item[] = [
 		description: '2000066.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000067,
@@ -889,7 +801,6 @@ export const READ: Item[] = [
 		description: '2000067.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000068,
@@ -899,7 +810,6 @@ export const READ: Item[] = [
 		description: '2000068.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000069,
@@ -909,7 +819,6 @@ export const READ: Item[] = [
 		description: '2000069.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000070,
@@ -919,7 +828,6 @@ export const READ: Item[] = [
 		description: '2000070.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000071,
@@ -929,7 +837,6 @@ export const READ: Item[] = [
 		description: '2000071.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000072,
@@ -939,7 +846,6 @@ export const READ: Item[] = [
 		description: '2000072.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000073,
@@ -949,7 +855,6 @@ export const READ: Item[] = [
 		description: '2000073.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000074,
@@ -959,7 +864,6 @@ export const READ: Item[] = [
 		description: '2000074.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000075,
@@ -969,7 +873,6 @@ export const READ: Item[] = [
 		description: '2000075.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000076,
@@ -979,7 +882,6 @@ export const READ: Item[] = [
 		description: '2000076.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000077,
@@ -989,7 +891,6 @@ export const READ: Item[] = [
 		description: '2000077.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000078,
@@ -999,7 +900,6 @@ export const READ: Item[] = [
 		description: '2000078.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000079,
@@ -1009,7 +909,6 @@ export const READ: Item[] = [
 		description: '2000079.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000080,
@@ -1019,7 +918,6 @@ export const READ: Item[] = [
 		description: '2000080.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000081,
@@ -1029,7 +927,6 @@ export const READ: Item[] = [
 		description: '2000081.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000082,
@@ -1039,7 +936,6 @@ export const READ: Item[] = [
 		description: '2000082.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000083,
@@ -1049,7 +945,6 @@ export const READ: Item[] = [
 		description: '2000083.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000084,
@@ -1059,7 +954,6 @@ export const READ: Item[] = [
 		description: '2000084.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000085,
@@ -1069,7 +963,6 @@ export const READ: Item[] = [
 		description: '2000085.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000086,
@@ -1079,7 +972,6 @@ export const READ: Item[] = [
 		description: '2000086.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000087,
@@ -1089,7 +981,6 @@ export const READ: Item[] = [
 		description: '2000087.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000088,
@@ -1099,7 +990,6 @@ export const READ: Item[] = [
 		description: '2000088.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000089,
@@ -1109,7 +999,6 @@ export const READ: Item[] = [
 		description: '2000089.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000090,
@@ -1119,7 +1008,6 @@ export const READ: Item[] = [
 		description: '2000090.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000091,
@@ -1129,7 +1017,6 @@ export const READ: Item[] = [
 		description: '2000091.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000092,
@@ -1139,7 +1026,6 @@ export const READ: Item[] = [
 		description: '2000092.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000093,
@@ -1149,7 +1035,6 @@ export const READ: Item[] = [
 		description: '2000093.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000094,
@@ -1159,7 +1044,6 @@ export const READ: Item[] = [
 		description: '2000094.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000095,
@@ -1169,7 +1053,6 @@ export const READ: Item[] = [
 		description: '2000095.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000096,
@@ -1179,7 +1062,6 @@ export const READ: Item[] = [
 		description: '2000096.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000097,
@@ -1189,7 +1071,6 @@ export const READ: Item[] = [
 		description: '2000097.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	},
 	{
 		id: 2000098,
@@ -1199,6 +1080,5 @@ export const READ: Item[] = [
 		description: '2000098.description',
 		category: 'Read',
 		type: 'Read',
-		subtype: 'Read',
 	}
 ];

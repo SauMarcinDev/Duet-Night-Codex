@@ -8,8 +8,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Coin_Other_Jingli',
 		description: '103.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'ActionPoint',
+		type: 'ActionPoint',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -29,8 +28,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_ActionPoint_ActionPointRecoveryM',
 		description: '204.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'ActionPoint',
+		type: 'ActionPoint',
 		effect: {
 			kind: 'AddActionPoint',
 			rawValue: 60,
@@ -44,8 +42,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket01',
 		description: '206.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'Consume',
+		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.text_dailygoal',
@@ -70,8 +67,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket02',
 		description: '207.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'Consume',
+		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -96,8 +92,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket03',
 		description: '208.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'Consume',
+		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -122,8 +117,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket04',
 		description: '209.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'Consume',
+		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -148,8 +142,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Raid_Ticket',
 		description: '217.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'Consume',
+		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.text_raid_dungeonreward',
@@ -164,8 +157,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Hp_Full',
 		description: '40001.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -185,8 +177,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Drop_Mp',
 		description: '40002.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -206,8 +197,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Drop_Ammo',
 		description: '40003.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -227,8 +217,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Hp_Full',
 		description: '40011.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -248,8 +237,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Drop_Mp',
 		description: '40012.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -269,8 +257,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Drop_Ammo',
 		description: '40013.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -289,8 +276,7 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Icon_CentralSquare_Equip01',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		effect: {
 			kind: 'UseBattleProp',
 			rawValue: 42001,
@@ -304,8 +290,7 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Icon_CentralSquare_Equip',
 		description: '42002.description',
 		category: 'Consumable',
-		type: 'Consumable',
-		subtype: 'BattleItem',
+		type: 'BattleItem',
 		effect: {
 			kind: 'UseBattleProp',
 			rawValue: 42002,
@@ -318,9 +303,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 5,
 		icon: 'T_OptPack_Weapon01',
 		description: '110001.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectWeapon',
 			rawValue: 1001,
@@ -333,9 +317,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 5,
 		icon: 'T_OptPack_Weapon01',
 		description: '110002.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectCharAccessory',
 			rawValue: 5201,
@@ -348,9 +331,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 5,
 		icon: 'T_Pack_Christmas',
 		description: '110006.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectGeneralSkin',
 			rawValue: 5001,
@@ -363,9 +345,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 5,
 		icon: 'T_Pack_Common02',
 		description: '110012.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectGeneralSkin',
 			rawValue: 5003,
@@ -378,9 +359,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Rouge_Drop_Interim4',
 		description: '110013.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectResource',
 			rawValue: 4002,
@@ -393,9 +373,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Pack_WeaponUserChoose',
 		description: '110014.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectResource',
 			rawValue: 4003,
@@ -408,9 +387,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 5,
 		icon: 'T_Pack_JKSkin',
 		description: '110015.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectGeneralSkin',
 			rawValue: 5004,
@@ -423,9 +401,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 5,
 		icon: 'T_Pack_SnowmanSkin',
 		description: '110016.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'SelectionBox',
+		category: 'Consumable',
+		type: 'SelectionBox',
 		effect: {
 			kind: 'SelectGeneralSkin',
 			rawValue: 5005,
@@ -438,9 +415,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Impression_Star',
 		description: '3000001.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000002,
@@ -448,9 +424,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 3,
 		icon: 'T_Impression_Star',
 		description: '3000002.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000003,
@@ -458,9 +433,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 3,
 		icon: 'T_Impression_Star',
 		description: '3000003.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000004,
@@ -468,9 +442,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 3,
 		icon: 'T_Impression_Star',
 		description: '3000004.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000005,
@@ -478,9 +451,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Guide_Ex01_AidKit',
 		description: '3000005.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000006,
@@ -488,9 +460,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Photo_Group01',
 		description: '3000006.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000007,
@@ -498,9 +469,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Photo_Group02',
 		description: '3000007.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000008,
@@ -508,9 +478,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Quest_Chapter01_Flower_2',
 		description: '3000008.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000009,
@@ -518,9 +487,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Impression_Star',
 		description: '3000009.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000010,
@@ -528,9 +496,8 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Impression_Star',
 		description: '3000010.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	},
 	{
 		id: 3000011,
@@ -538,8 +505,7 @@ export const CONSUMABLE: Item[] = [
 		rarity: 4,
 		icon: 'T_Impression_Star',
 		description: '3000011.description',
-		category: 'Special',
-		type: 'Consumable',
-		subtype: 'QuestItem',
+		category: 'Consumable',
+		type: 'QuestItem',
 	}
 ];

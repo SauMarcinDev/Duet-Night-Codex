@@ -75,7 +75,7 @@ export default async function ArchiveEntityDetailPage({
       ) : null}
       {kind === "weapons" ? <WeaponDetailClient weapon={entity as Weapon} dictionary={dictionary} /> : null}
       {kind === "geniemons" ? <GeniemonDetail entity={entity as Geniemon} dictionary={dictionary} initialVariantId={variant} /> : null}
-      {kind === "wedges" ? <WedgeDetail entity={entity as DemonWedge} dictionary={dictionary} /> : null}
+      {kind === "wedges" ? <WedgeDetail key={`wedge-${entity.id}`} entity={entity as DemonWedge} dictionary={dictionary} /> : null}
       {kind === "items" ? <ItemDetail entity={entity as Item} dictionary={dictionary} /> : null}
     </div>
   );

@@ -8,8 +8,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_CoinCBT2',
 		description: '105.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_achievement',
@@ -24,8 +23,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Gacha_Coin01',
 		description: '110.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_gacha',
@@ -40,8 +38,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Gacha_Coin02',
 		description: '111.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_gacha',
@@ -55,9 +52,8 @@ export const MATERIAL: Item[] = [
 		rarity: 1,
 		icon: 'T_Rouge_TalentToken_01',
 		description: '205.description',
-		category: 'Special',
-		type: 'Material',
-		subtype: 'RareItem',
+		category: 'Material',
+		type: 'RareItem',
 		source: [
 			{
 				text: 'sources.entries.access.text_rouge',
@@ -72,8 +68,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_Random_Box_Part_01',
 		description: '211.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_dailygoal',
@@ -99,9 +94,8 @@ export const MATERIAL: Item[] = [
 		rarity: 4,
 		icon: 'T_Fame_0101',
 		description: '301.description',
-		category: 'Special',
-		type: 'Material',
-		subtype: 'RareItem',
+		category: 'Material',
+		type: 'RareItem',
 	},
 	{
 		id: 302,
@@ -109,9 +103,8 @@ export const MATERIAL: Item[] = [
 		rarity: 4,
 		icon: 'T_Fame_0201',
 		description: '302.description',
-		category: 'Special',
-		type: 'Material',
-		subtype: 'RareItem',
+		category: 'Material',
+		type: 'RareItem',
 	},
 	{
 		id: 1001,
@@ -120,8 +113,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_GachaTicket_01',
 		description: '1001.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -136,8 +128,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Jiasu',
 		description: '1002.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -152,8 +143,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_GachaTicket_02',
 		description: '1003.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -168,8 +158,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_GachaTicket_03',
 		description: '1004.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.shop_pack',
@@ -183,9 +172,8 @@ export const MATERIAL: Item[] = [
 		rarity: 4,
 		icon: 'T_Icon_ModRandomPurple',
 		description: '1007.description',
-		category: 'Special',
-		type: 'Material',
-		subtype: 'RareItem',
+		category: 'Material',
+		type: 'RareItem',
 	},
 	{
 		id: 1008,
@@ -193,9 +181,8 @@ export const MATERIAL: Item[] = [
 		rarity: 3,
 		icon: 'T_Icon_ModRandomBlue',
 		description: '1008.description',
-		category: 'Special',
-		type: 'Material',
-		subtype: 'RareItem',
+		category: 'Material',
+		type: 'RareItem',
 	},
 	{
 		id: 3001,
@@ -204,8 +191,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Impression_Resouce_01',
 		description: '3001.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Impression',
+		type: 'Impression',
 		source: [
 			{
 				text: 'sources.entries.access.text_task',
@@ -224,8 +210,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resourece_GeneralModLevelUpItem',
 		description: '3016.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Mod',
+		type: 'Mod',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -241,7 +226,6 @@ export const MATERIAL: Item[] = [
 		description: '19000.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -257,7 +241,6 @@ export const MATERIAL: Item[] = [
 		description: '19001.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -273,7 +256,6 @@ export const MATERIAL: Item[] = [
 		description: '19002.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -289,7 +271,6 @@ export const MATERIAL: Item[] = [
 		description: '19003.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -305,7 +286,6 @@ export const MATERIAL: Item[] = [
 		description: '19004.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -321,7 +301,6 @@ export const MATERIAL: Item[] = [
 		description: '19005.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -337,7 +316,6 @@ export const MATERIAL: Item[] = [
 		description: '19006.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -353,7 +331,6 @@ export const MATERIAL: Item[] = [
 		description: '19007.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -369,7 +346,6 @@ export const MATERIAL: Item[] = [
 		description: '19008.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.impressionshop',
@@ -385,7 +361,6 @@ export const MATERIAL: Item[] = [
 		description: '20001.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -409,7 +384,6 @@ export const MATERIAL: Item[] = [
 		description: '20002.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -433,7 +407,6 @@ export const MATERIAL: Item[] = [
 		description: '20003.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -457,7 +430,6 @@ export const MATERIAL: Item[] = [
 		description: '20004.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -481,7 +453,6 @@ export const MATERIAL: Item[] = [
 		description: '20005.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -505,7 +476,6 @@ export const MATERIAL: Item[] = [
 		description: '20006.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -529,7 +499,6 @@ export const MATERIAL: Item[] = [
 		description: '20007.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -552,8 +521,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Ganran02',
 		description: '20008.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -569,7 +537,6 @@ export const MATERIAL: Item[] = [
 		description: '20009.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -593,7 +560,6 @@ export const MATERIAL: Item[] = [
 		description: '20010.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -617,7 +583,6 @@ export const MATERIAL: Item[] = [
 		description: '20011.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -641,7 +606,6 @@ export const MATERIAL: Item[] = [
 		description: '20012.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -665,7 +629,6 @@ export const MATERIAL: Item[] = [
 		description: '20013.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -685,7 +648,6 @@ export const MATERIAL: Item[] = [
 		description: '20014.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -709,7 +671,6 @@ export const MATERIAL: Item[] = [
 		description: '20015.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -733,7 +694,6 @@ export const MATERIAL: Item[] = [
 		description: '20016.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -757,7 +717,6 @@ export const MATERIAL: Item[] = [
 		description: '20017.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -781,7 +740,6 @@ export const MATERIAL: Item[] = [
 		description: '20018.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -805,7 +763,6 @@ export const MATERIAL: Item[] = [
 		description: '20019.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -829,7 +786,6 @@ export const MATERIAL: Item[] = [
 		description: '20020.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -853,7 +809,6 @@ export const MATERIAL: Item[] = [
 		description: '20021.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -869,7 +824,6 @@ export const MATERIAL: Item[] = [
 		description: '20022.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -892,8 +846,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_High03',
 		description: '20023.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -909,7 +862,6 @@ export const MATERIAL: Item[] = [
 		description: '20024.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -925,7 +877,6 @@ export const MATERIAL: Item[] = [
 		description: '20025.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -949,7 +900,6 @@ export const MATERIAL: Item[] = [
 		description: '20026.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -972,8 +922,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_Product01',
 		description: '20027.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -988,8 +937,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_Product02',
 		description: '20028.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -1004,8 +952,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_Product03',
 		description: '20029.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -1020,8 +967,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_Product06',
 		description: '20032.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -1036,8 +982,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Drop_Key01',
 		description: '20500.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20501,
@@ -1046,8 +991,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Drop_Key01',
 		description: '20501.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20512,
@@ -1056,8 +1000,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim1',
 		description: '20512.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20513,
@@ -1066,8 +1009,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim2',
 		description: '20513.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20514,
@@ -1076,8 +1018,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim3',
 		description: '20514.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20515,
@@ -1086,8 +1027,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim4',
 		description: '20515.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20516,
@@ -1096,8 +1036,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim5',
 		description: '20516.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20517,
@@ -1106,8 +1045,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim6',
 		description: '20517.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 20518,
@@ -1116,8 +1054,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Rouge_Drop_Interim7',
 		description: '20518.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 29001,
@@ -1126,8 +1063,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_ExploreBadge_Beibao_Prologue',
 		description: '29001.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 29002,
@@ -1136,8 +1072,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_ExploreBadge_Beibao_Chapter01',
 		description: '29002.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 29003,
@@ -1146,8 +1081,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_ExploreBadge_Beibao_EXChapter01',
 		description: '29003.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 29004,
@@ -1156,8 +1090,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_ExploreBadge_Beibao_East',
 		description: '29004.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 29005,
@@ -1166,8 +1099,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_CrystalDust',
 		description: '29005.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 30001,
@@ -1177,7 +1109,6 @@ export const MATERIAL: Item[] = [
 		description: '30001.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.text_hardmonster',
@@ -1193,7 +1124,6 @@ export const MATERIAL: Item[] = [
 		description: '30002.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.text_hardmonster',
@@ -1208,8 +1138,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_01',
 		description: '30101.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1224,8 +1153,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_02',
 		description: '30102.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1240,8 +1168,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_03',
 		description: '30103.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1256,8 +1183,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_04',
 		description: '30104.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1272,8 +1198,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_05',
 		description: '30105.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1288,8 +1213,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_06',
 		description: '30106.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1304,8 +1228,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_07',
 		description: '30107.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1320,8 +1243,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_08',
 		description: '30108.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1336,8 +1258,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_09',
 		description: '30109.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1352,8 +1273,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_10',
 		description: '30110.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1368,8 +1288,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_11',
 		description: '30111.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1384,8 +1303,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_12',
 		description: '30112.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1400,8 +1318,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_15',
 		description: '30113.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1416,8 +1333,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_15_01',
 		description: '30114.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1432,8 +1348,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_14',
 		description: '30115.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1448,8 +1363,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_14_01',
 		description: '30116.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1464,8 +1378,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_13',
 		description: '30117.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1480,8 +1393,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_16',
 		description: '30118.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1496,8 +1408,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Dye_17',
 		description: '30119.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'Dyeing',
+		type: 'Dyeing',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -1512,8 +1423,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Mounts_Gesture_0401',
 		description: '49996.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'MountItem',
+		type: 'MountItem',
 	},
 	{
 		id: 49997,
@@ -1522,8 +1432,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Mounts_Gesture_0301',
 		description: '49997.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'MountItem',
+		type: 'MountItem',
 	},
 	{
 		id: 49998,
@@ -1532,8 +1441,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Mounts_Gesture_0101',
 		description: '49998.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'MountItem',
+		type: 'MountItem',
 	},
 	{
 		id: 49999,
@@ -1542,8 +1450,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Mounts_Gesture_0201',
 		description: '49999.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'MountItem',
+		type: 'MountItem',
 	},
 	{
 		id: 1001101,
@@ -1552,8 +1459,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Heitao',
 		description: '1001101.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1572,8 +1478,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Tuosi',
 		description: '1001103.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1592,8 +1497,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Baonu',
 		description: '1001501.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1612,8 +1516,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Nifu',
 		description: '1001502.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1632,8 +1535,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Kezhou',
 		description: '1001503.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1652,8 +1554,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Root_Star5',
 		description: '1001504.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1672,8 +1573,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Protagonist',
 		description: '1001601.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1692,8 +1592,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Feina',
 		description: '1001801.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1712,8 +1611,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Shuimu',
 		description: '1002101.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1732,8 +1630,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Root_Star5',
 		description: '1002102.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1752,8 +1649,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Zhangyu',
 		description: '1002301.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1772,8 +1668,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Baiheng',
 		description: '1002401.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1792,8 +1687,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Linen',
 		description: '1003101.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1812,8 +1706,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Xier',
 		description: '1003102.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1832,8 +1725,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Yeer',
 		description: '1003103.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1852,8 +1744,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Haier',
 		description: '1003201.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1872,8 +1763,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Kami',
 		description: '1003202.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1892,8 +1782,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Maer',
 		description: '1003301.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1912,8 +1801,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Lise',
 		description: '1004101.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1932,8 +1820,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Zhiliu',
 		description: '1004102.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1952,8 +1839,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Yuming',
 		description: '1004201.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1972,8 +1858,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Landi',
 		description: '1004202.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -1992,8 +1877,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Xibi',
 		description: '1004301.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2012,8 +1896,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Songlu',
 		description: '1005101.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2032,8 +1915,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Aote',
 		description: '1005102.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2052,8 +1934,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Saiqi',
 		description: '1005301.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2072,8 +1953,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_CharPiece_Dafu',
 		description: '1005401.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.walnut',
@@ -2092,8 +1972,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_Product03',
 		description: '3000012.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 	},
 	{
 		id: 3000016,
@@ -2102,8 +1981,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Resource_Forge_High03',
 		description: '3000016.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'DraftConsume',
+		type: 'DraftConsume',
 		source: [
 			{
 				text: 'sources.entries.access.forging',
@@ -2119,7 +1997,6 @@ export const MATERIAL: Item[] = [
 		description: '3000017.description',
 		category: 'Material',
 		type: 'Material',
-		subtype: 'Material',
 		source: [
 			{
 				text: 'sources.entries.access.dungeon',
@@ -2142,8 +2019,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Butterfly01',
 		description: '4010001.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue01',
@@ -2162,8 +2038,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Butterfly02',
 		description: '4010002.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue03',
@@ -2186,8 +2061,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Spring',
 		description: '4010003.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue02',
@@ -2202,8 +2076,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Mushroom',
 		description: '4010004.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_sew',
@@ -2218,8 +2091,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Marrow',
 		description: '4010005.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake02',
@@ -2238,8 +2110,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Grass02',
 		description: '4010006.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue03',
@@ -2258,8 +2129,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Shell',
 		description: '4010007.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue01',
@@ -2274,8 +2144,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Grass01',
 		description: '4010008.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake03',
@@ -2290,8 +2159,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Battery',
 		description: '4010009.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_ex01',
@@ -2306,8 +2174,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Blueflower',
 		description: '4010010.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake02',
@@ -2330,8 +2197,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Redflower',
 		description: '4010011.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake01',
@@ -2350,8 +2216,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Egg',
 		description: '4010012.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue01',
@@ -2370,8 +2235,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Mushroom02',
 		description: '4010013.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_sew',
@@ -2390,8 +2254,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_05',
 		description: '4010014.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east04',
@@ -2418,8 +2281,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_02',
 		description: '4010015.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east03',
@@ -2434,8 +2296,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_04',
 		description: '4010016.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east07',
@@ -2454,8 +2315,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_01',
 		description: '4010017.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east05',
@@ -2470,8 +2330,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Skink',
 		description: '4010018.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east02',
@@ -2486,8 +2345,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_RainFrog',
 		description: '4010019.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east04',
@@ -2514,8 +2372,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Butterfly03',
 		description: '4010020.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east03',
@@ -2530,8 +2387,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Nut01',
 		description: '4020001.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue01',
@@ -2546,8 +2402,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Nut02',
 		description: '4020002.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_prologue01',
@@ -2562,8 +2417,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Stone01',
 		description: '4020003.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake04',
@@ -2582,8 +2436,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Stone02',
 		description: '4020004.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake04',
@@ -2602,8 +2455,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_Stomach',
 		description: '4020005.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_icelake03',
@@ -2618,8 +2470,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Pickup_03',
 		description: '4020006.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 		source: [
 			{
 				text: 'sources.entries.access.text_collecting_east02',
@@ -2634,8 +2485,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_TheaterOnline_06',
 		description: '4030001.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 4030002,
@@ -2644,8 +2494,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_TheaterOnline_04',
 		description: '4030002.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 4030003,
@@ -2654,8 +2503,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_TheaterOnline_03',
 		description: '4030003.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 4030004,
@@ -2664,8 +2512,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_TheaterOnline_01',
 		description: '4030004.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 4030005,
@@ -2674,8 +2521,7 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_TheaterOnline_05',
 		description: '4030005.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	},
 	{
 		id: 4030006,
@@ -2684,7 +2530,6 @@ export const MATERIAL: Item[] = [
 		icon: 'T_Icon_TheaterOnline_02',
 		description: '4030006.description',
 		category: 'Material',
-		type: 'Material',
-		subtype: 'GenericMaterial',
+		type: 'GenericMaterial',
 	}
 ];

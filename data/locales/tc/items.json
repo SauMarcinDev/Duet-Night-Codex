@@ -12,7 +12,6 @@
     "labels": {
         "category": "類別",
         "type": "類型",
-        "subtype": "子類型",
         "source": "來源",
         "effect": "效果"
     },

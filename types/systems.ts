@@ -225,14 +225,56 @@ export type Geniemon = ActiveGeniemon | InactiveGeniemon;
 
 // #region ----------------------------- Items -----------------------------
 export type ItemCategory =
-	| "Currency"
-	| "Material"
-	| "Consumable"
-	| "Read"
-	| "Fish"
-	| "Music"
-	| "Gesture"
-	| "Special";
+		| "Character"
+		| "Consumable"
+		| "Currency"
+		| "Fishing"
+		| "Gesture"
+		| "Material"
+		| "Music"
+		| "Pet"
+		| "Phantom"
+		| "Read"
+		| "Skill"
+		| "Weapon"
+		| (string & {});
+
+export type ItemType =
+		| "ActionPoint"
+		| "BattleItem"
+		| "CharExp"
+		| "Coin"
+		| "Consume"
+		| "DraftConsume"
+		| "Dyeing"
+		| "EducationCharacter"
+		| "EducationSkill"
+		| "Fish"
+		| "FishingItem"
+		| "GenericMaterial"
+		| "GestureItem"
+		| "Impression"
+		| "Material"
+		| "Mod"
+		| "MountItem"
+		| "Music"
+		| "PetBreak"
+		| "PetExp"
+		| "PetFood"
+		| "PhantomItem"
+		| "PhantomItem_Empty"
+		| "Polarization"
+		| "QuestItem"
+		| "RareItem"
+		| "Read"
+		| "ReputationExp"
+		| "SelectionBox"
+		| "TreasureMap"
+		| "WeaponExp"
+		| "WeaponMaterial"
+		| "WeaponPolarization"
+		| "WeaponRecast"
+		| (string & {});
 
 export type ItemSourceKind =
 	| "dungeon"
@@ -287,8 +329,7 @@ export interface Item {
 	icon: string;
 	description?: string | TranslationKey;
 	category: ItemCategory;
-	type?: string;
-	subtype?: string;
+	type?: ItemType;
 	source?: ItemSourceEntry[];
 	effect?: ItemEffect;
 }

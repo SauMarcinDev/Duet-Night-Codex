@@ -468,9 +468,6 @@ export function WedgeDetail({
     "sources.labels.blueprintSources",
     "Blueprint Sources"
   ) ?? "Blueprint Sources";
-  const localizedSuitabilityElements = (entity.suitability.elements ?? []).map((element) =>
-    getLocalizedElementName(dictionary, element)
-  );
   const localizedTrackType = getLocalizedWedgeTrackName(dictionary, entity.trackType, useTrackShapeAsName);
   const trackAssetKey = getWedgeTrackAssetKey(entity.trackType);
   const polarityMap = useMemo(() => {
@@ -524,9 +521,6 @@ export function WedgeDetail({
     }, effectTemplate) ?? effectTemplate)
     : null;
 
-  useEffect(() => {
-    setLevel(0);
-  }, [entity]);
 
   // ── Track-based accent color theming ────────────────────────────────
   const trackAccent = useMemo(() => {
@@ -839,14 +833,13 @@ export function ItemDetail({
   entity: Item;
   dictionary?: Record<string, unknown>;
 }) {
-  const { showInternalIds, useTrackShapeAsName } = useCodexSettings();
+  const { showInternalIds } = useCodexSettings();
   const displayName = getLocalizedItemName(dictionary, entity);
   const description = getLocalizedItemDescription(dictionary, entity);
   const sourceLines = getLocalizedItemSources(dictionary, entity);
   const effectText = getLocalizedItemEffect(dictionary, entity.effect);
   const categoryLabel = getLocalizedItemLabel(dictionary, "category", "Category");
   const typeLabel = getLocalizedItemLabel(dictionary, "type", "Type");
-  const subtypeLabel = getLocalizedItemLabel(dictionary, "subtype", "Subtype");
   const sourceLabel = getLocalizedItemLabel(dictionary, "source", "Source");
   const effectLabel = getLocalizedItemLabel(dictionary, "effect", "Effect");
   const localizedCategory = getLocalizedItemCategory(dictionary, entity.category);
@@ -870,7 +863,6 @@ export function ItemDetail({
               bases={getGenericEntityImageBases("items", entity.icon, {
                 category: entity.category,
                 type: entity.type,
-                subtype: entity.subtype,
               })}
               alt={displayName}
               className="h-full w-full object-contain"
@@ -880,9 +872,6 @@ export function ItemDetail({
           <p className="mt-3 text-sm text-[var(--text-muted)]">{categoryLabel}: {localizedCategory}</p>
           {entity.type ? (
             <p className="text-sm text-[var(--text-muted)]">{typeLabel}: {entity.type}</p>
-          ) : null}
-          {entity.subtype ? (
-            <p className="text-sm text-[var(--text-muted)]">{subtypeLabel}: {entity.subtype}</p>
           ) : null}
           <p className="text-sm text-[var(--accent-gold)]">Rarity: {entity.rarity} Star</p>
           {effectText ? (

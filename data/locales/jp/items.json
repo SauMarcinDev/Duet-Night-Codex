@@ -12,7 +12,6 @@
     "labels": {
         "category": "カテゴリ",
         "type": "タイプ",
-        "subtype": "サブタイプ",
         "source": "入手先",
         "effect": "効果"
     },

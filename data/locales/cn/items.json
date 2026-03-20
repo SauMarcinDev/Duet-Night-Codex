@@ -12,7 +12,6 @@
     "labels": {
         "category": "类别",
         "type": "类型",
-        "subtype": "子类型",
         "source": "来源",
         "effect": "效果"
     },
