@@ -1,0 +1,50 @@
+{
+    "name": "L’Étranger",
+    "subtitle": "Le Traqueur",
+    "skills": {
+        "5102": {
+            "Skill01Buff": "Durée de [Furtivité]",
+            "Skill02Buff": "Durée de [Chasse inlassable]",
+            "Skill02BuffAdd": "Durée prolongée de [Chasse inlassable] par [Éclat de croc]",
+            "Skill02BuffAddMax": "Limite de prolongation de [Chasse inlassable]",
+            "Skill02Hp": "PV perdus par [Éclat de croc] rappelé",
+            "Skill03Dmg": "Dégâts d’[Éclat de croc]",
+            "Skill03DmgUp": "Augmentation des dégâts subis de l’Étranger via [Tranche-gorge]",
+            "Skill03DmgUpTime": "Durée de [Tranche-gorge]",
+            "term_Skill01": "Furtivité",
+            "term_Skill02": "Chasse inlassable",
+            "term_Skill03": "Éclat de croc",
+            "term_exp_Skill01": "En état [Furtivité], l’Étranger ne peut pas être détecté par les ennemis et ne sort pas de [Furtivité] lorsqu’il subit des dégâts.\nIl quitte [Furtivité] uniquement lorsqu’il attaque ou utilise [Assaut du prédateur].",
+            "term_exp_Skill02": "Pendant [Chasse inlassable], l’Étranger ne peut pas être interrompu lorsqu’il subit des dégâts et bénéficie d’une augmentation de la Vitesse d’attaque d’arme ainsi que d’une augmentation de Ténacité.\nIl ne peut pas être soigné : tout soin reçu est converti en Ultra-bouclier d’une valeur équivalente.",
+            "term_exp_Skill03": "Lorsqu’il est généré, l’[Éclat de croc] vole vers sa cible, inflige des Dégâts Anémo aux ennemis traversés et applique [Tranche-gorge], augmentant les dégâts que l’Étranger leur inflige. Après un court temps de vol, il chute au sol et y reste.\nJusqu’à 10 [Éclats de croc] peuvent exister simultanément."
+        },
+        "510201": {
+            "name": "Traque silencieuse",
+            "description": "Entre en état [Furtivité] et quitte l’état [Chasse inlassable].\nQuitter volontairement [Furtivité], ou utiliser de nouveau [Traque silencieuse] durant [Furtivité], génère 2 [Éclats de croc] qui attaquent des ennemis aléatoires à proximité."
+        },
+        "510202": {
+            "name": "Assaut du prédateur",
+            "description": "Rappelle tous les [Éclats de croc] et entre en état [Chasse inlassable].\nPour chaque [Éclat de croc] rappelé, l’Étranger :\n– perd un certain montant de PV,\n– convertit ces PV perdus en Ultra-bouclier,\n– prolonge la durée de [Chasse inlassable].\nLes PV perdus par cet effet ne peuvent jamais réduire ses PV en dessous de 1."
+        },
+        "510203": {
+            "name": "Croc pour croc",
+            "description": "Lorsque l’Étranger subit des dégâts, il génère 1 [Éclat de croc] qui attaque l’ennemi à l’origine des dégâts. Cet effet ne peut se produire qu’une fois par seconde."
+        },
+        "510204": {
+            "name": "Instinct vorace",
+            "description": "Lorsque l’Étranger n’est pas en [Chasse inlassable], infliger des dégâts avec une arme de mêlée a une chance de générer 1 [Éclat de croc]. Cet effet ne peut se produire qu’une fois par seconde."
+        }
+    },
+    "introns": {
+        "iLvl1": "Quitter l’état [Furtivité] augmente le Taux CRIT d’arme de {0} pendant {1} s.",
+        "iLvl2": "Lorsqu’un [Éclat de croc] est généré via [Croc pour croc] ou [Instinct vorace], il y a {0} de chances d’en générer un supplémentaire.",
+        "iLvl3": "[Traque silencieuse] niveau +2 ; [Éclat de croc] niveau +1.",
+        "iLvl4": "En [Furtivité], la Vitesse de déplacement augmente de {0}.",
+        "iLvl5": "[Assaut du prédateur] niveau +2 ; [Éclat de croc] niveau +1.",
+        "iLvl6": "En état [Chasse inlassable], l’Étranger gagne +{0} Dégâts Anémo supplémentaires."
+    },
+    "profile": {
+        "allegiance": "Vagabonds de la Nuit",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

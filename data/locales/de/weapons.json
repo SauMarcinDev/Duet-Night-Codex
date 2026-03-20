@@ -1,0 +1,490 @@
+{
+    "10101": {
+        "name": "Bernsteinglanz-Klinge",
+        "description": "Die Waffe, die Berenica trägt. Eine Klinge mit goldenen Verzierungen. Die Klinge besteht aus einem seltenen schwarzen Metall. Dies ist eindeutig keine Waffe eines der Dorfbewohner der Purgatorio-Insel.\n ",
+        "skill": {
+            "description": "Figur-ANG +<H>{0}</>."
+        }
+    },
+    "10102": {
+        "name": "Fessel des Einzelwolfs",
+        "description": "Mögen ausgelassene Festlichkeiten deine Einsamkeit lindern.",
+        "skill": {
+            "description": "Auslöserate +<H>{0}</>. Wenn ein Hydro-Figur mit dieser Waffe einen Bonuseffekt auslöst, erhalten alle anderen Verbündeten +<H>{1}</> ANG für <H>{2}</> Sek."
+        }
+    },
+    "10103": {
+        "name": "Nachhall der Erinnerung",
+        "description": "Ein Schwert von unbekannter Herkunft. Ein Schwert, das bereits seit Urzeiten existiert. Vielleicht wird es eines Tages zum Schlüssel für die Verbindung zwischen Vergangenheit und Gegenwart.",
+        "skill": {
+            "description": "Angriffsreichweite +<H>{0}</>. Wird mit dieser Waffe ein KRIT gelandet, besteht eine Chance von <H>{1}</>, <H>{2}</> Punkte Geist wiederherzustellen. Kann einmal alle <H>{3}</> Sek. ausgelöst werden."
+        }
+    },
+    "10104": {
+        "name": "Taktik des Weisen",
+        "description": "Die beste Verteidigung ist ein starker Angriff – aber vergiss nicht die Bedeutung von ausreichender Erholung.",
+        "skill": {
+            "description": "VTD +<H>{0}</>. Wird mit dieser Waffe ein SCH verursacht, wird ein Bonuseffekt ausgelöst, mit einer Chance von <H>{1}</>, den Schild des Ziels um <H>{2}</> der VTD des Anwenders zu reduzieren."
+        }
+    },
+    "10105": {
+        "name": "Wandernde Rose",
+        "description": "Ich werde eine Reise jenseits des Sandes antreten, genau wie du.",
+        "skill": {
+            "description": "Angriffs-GES +<H>{0}</>. Wird mit dieser Waffe ein geladener Angriff ausgeführt, besteht eine Chance von <H>{1}</>, die Abk. der Resonanz-Unterstützung um <H>{2}</> Sek. zu verkürzen."
+        }
+    },
+    "10198": {
+        "name": "Ritterschwert",
+        "description": "Ein Schwert, veredelt mit den neuesten Technologien zur Oberflächenbehandlung – beliebt bei Rittern, die für ihre Loyalität und Disziplin bekannt sind."
+    },
+    "10199": {
+        "name": "Metallschwert",
+        "description": "Ein gewöhnliches Schwert. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "10201": {
+        "name": "Kuss der Sirene",
+        "description": "Küss mich! Knutsch mich! Bevor der morgige Tag anbricht, bevor junge Herzen altern und bevor der Tod uns scheidet.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>. Beim Treffen eines Gegners mit dieser Waffe im Standardangriff wird die Angriffs-GES um <H>{1}</> für <H>{2}</> Sek. erhöht (bis zu <H>{3}</>-mal stapelbar). Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "10202": {
+        "name": "Frühlingsjade-Hellebarde",
+        "description": "Eine Stangenwaffe, die die Sternenweber aus ihrer Heimat mitgebracht haben – Huaxu. Form und Farbe der Klinge sind von einer besonderen Pflanze in Huaxu inspiriert, die man Weide nennt. In Huaxu symbolisiert diese Pflanze normalerweise die „Heimat“. Die Sternenweber sind zwar gerade damit beschäftigt, jeden Zentimeter von Atlasia mit Sternenhimmeln zu überziehen, aber irgendwann werden sie in ihre grüne Heimat mit den üppigen Weiden zurückkehren.",
+        "skill": {
+            "description": "Angriffs-GES +<H>{0}</>. Verursacht +<H>{1}</> SCH bei Zielen, die mit Bonuseffekten belegt sind."
+        }
+    },
+    "10203": {
+        "name": "Widerschuppen der Sünde",
+        "description": "Die Jahre vergehen, und die Erdenbewohner werden immer durchschnittlicher.",
+        "skill": {
+            "description": "Fähigkeits-SCH +<H>{0}</>. Wenn ein Elektro-Figur mit dieser Waffe einen Sturzangriff ausführt, wird Fähigkeits-SCH um <H>{1}</> für <H>{2}</> Sek. erhöht (bis zu <H>3</>-mal stapelbar)."
+        }
+    },
+    "10204": {
+        "name": "Elpides im Überfluss",
+        "description": "Einst vergrub ich einen Samen in der gefrorenen Erde und hoffte auf einen Erntemond, der vielleicht niemals kommen würde.",
+        "skill": {
+            "description": "Entschlossenheit +<H>{0}</>. Nachdem eine Anemo-Figur ihren Ultimate eingesetzt hat, erhält sie den [Segen der Tausend Winde]: Erhöht die Entschlossenheit um <H>{1}</> und die Angriffs-GES um <H>{2}</> für <H>{3}</> Sek. Jede Instanz von Fähigkeits-SCH oder Schaden durch Fernkampfwaffen verlängert die Dauer um <H>{4}</> Sek."
+        }
+    },
+    "10205": {
+        "name": "Strahlende Erlösung",
+        "description": "Eine Sense, die vom Ritterorden der Heiligen Iris der Elysischen Kirche geführt wird. „Heilige Erhebung!“ Geheiligt sei das Licht der göttlichen Barmherzigkeit, das die andauernde Narretei der Unweisen zerschmettert."
+    },
+    "10206": {
+        "name": "Schwundgespenst",
+        "description": "Verfall ist das Ende des Lebens; akzeptiere ihn, und du wirst in einen ewigen und friedlichen Hafen segeln.",
+        "skill": {
+            "description": "Fähigkeits-SCH +<H>{0}</>."
+        }
+    },
+    "10207": {
+        "name": "Azurnes Reich",
+        "description": "Die Wut des Ozeans einfangend, bringt sein azurblauer Kristall die Gnadenbitte des Feindes zum Verstummen, bevor sie die Ruhe dieses Reiches stören kann. Die Gnadengesuche des Feindes sind dissonante Klänge, die erstickt werden müssen, bevor sie aus der Partitur dieses Reiches entweichen können."
+    },
+    "10208": {
+        "name": "Friedenstaube",
+        "description": "Eine Taube, die schwor, die Würde zu verteidigen, und jede Feder für den Frieden opfert.",
+        "skill": {
+            "description": "KRIT-Rate +<H>{0}</>. Bei Schaden durch normale Angriffe mit dieser Waffe besteht eine Chance von <H>{1}</>, das Magazin der Fernkampfwaffe nachzuladen."
+        }
+    },
+    "10209": {
+        "name": "Obsidian-Herzensstecher",
+        "description": "Die blutgetränkte Klinge sticht direkt ins Herz. Ehe die sengende Lava sich verfestigt, bleibt ein kurzer Moment, den man zur Flucht nutzen kann."
+    },
+    "10298": {
+        "name": "Wächterlanze",
+        "description": "Eine Lanze, die mit den neuesten Verfahren der Oberflächenbehandlung veredelt wurde – beliebt bei unerschütterlichen Wachen, die standhaft ihre Stellung halten."
+    },
+    "10299": {
+        "name": "Metalllanze",
+        "description": "Eine gewöhnliche Lanze. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn sie zerbricht."
+    },
+    "10301": {
+        "name": "Strafinferno",
+        "description": "Brenn, brenn, brenn! Dieses läuternde Feuer wird alles Böse auf der Welt verzehren.",
+        "skill": {
+            "description": "Max. LP +<H>{0}</>. Wenn ein Pyro-Figur SCH erleidet, wird die Fähigkeitsdauer um <H>{1}</> für <H>{2}</> Sek. verlönert (bis zu <H>{3}</>-mal stapelbar)."
+        }
+    },
+    "10302": {
+        "name": "Eisenschmied",
+        "description": "Nur unvergleichliche Stärke kann eiserne Gesetze schmieden.",
+        "skill": {
+            "description": "KRIT-Rate +<H>{0}</>. Wird mit dieser Waffe ein SCH verursacht, wird ein Bonuseffekt ausgelöst, mit eine Chance von <H>{1}</>, die Kombostufe auf das Maximum zu erhöhen."
+        }
+    },
+    "10303": {
+        "name": "Glutdurst",
+        "description": "Eine makellose Klinge, die mit einem lautlosen Schrei durch die Luft schneidet – immer darauf wartend, mit Blut befleckt zu werden.",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>."
+        }
+    },
+    "10304": {
+        "name": "Ewiger Abschied",
+        "description": "Durchtrenne die Echos längst vergangener Äonen; lass an ihrer Stelle den Frieden der Zeitalter aufsteigen.",
+        "skill": {
+            "description": "Moral +<H>{0}</>. Wenn ein Elektro-Figur den Ultimate einsetzt, wird der Fähigkeits-SCH um <H>{1}</> für <H>{2}</> Sek. erhöht (bis zu <H>{3}</>-mal stapelbar)."
+        }
+    },
+    "10398": {
+        "name": "Knappe Großschwert",
+        "description": "Ein Großschwert, das mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei stillen Gefolgsleuten, die ihren Dienst ohne ein Hinterfragen verrichten."
+    },
+    "10399": {
+        "name": "Metall-Großschwert",
+        "description": "Gewöhnliches Großschwert. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "10401": {
+        "name": "Heimlose Reißzähne",
+        "description": "Ein einsamer Wolfshund hat nur seine Zähne. Vor ihm liegt das Labyrinth des Schicksals, unter ihm der verbrannte Boden seiner Heimat.",
+        "skill": {
+            "description": "Angriffs-GES +<H>{0}</>. Wird mit dieser Waffe ein SCH verursacht, wird ein Bonuseffekt ausgelöst – wenn die LP des Trägers unter 25 % liegen, besteht eine Chance von <H>{1}</>, <H>{2}</> der max. LP wiederherzustellen."
+        }
+    },
+    "10402": {
+        "name": "Goldene Vergangenheit",
+        "description": "Als die dunkle Flut heranrollte, reckte der Träger diese goldenen Klingen als Opfergabe empor – ein letztes Gebet an einen stillen Gott, der keine Antwort gab.",
+        "skill": {
+            "description": "KRIT-SCH +<H>{0}</>. Gleitangriffe mit dieser Waffe erhalten +<H>{1}</> KRIT-Rate."
+        }
+    },
+    "10403": {
+        "name": "Tiefenloser Haiblick",
+        "description": "Im Moment bist du das Raubtier – in der Tiefe lauernd, auf den Angriff wartend.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>."
+        }
+    },
+    "10498": {
+        "name": "Assassinen-Doppelklingen",
+        "description": "Zwei Klingen, die mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurden – beliebt bei namenlosen Attentätern, die in ihrem Kielwasser nur Stille nach sich ziehen."
+    },
+    "10499": {
+        "name": "Metall-Doppelklingen",
+        "description": "Ein Katana, das mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei Leuten, die ihren Weg lieber alleine beschreiten."
+    },
+    "10501": {
+        "name": "Unsterbliche Oneiros",
+        "description": "Ein alter Traum mit Blick auf die Zukunft.",
+        "skill": {
+            "description": "Max. LP +<H>{0}</>. Wenn diese Waffe bei einem Treffer einen Bonuseffekt auslöst, werden die max. LP um <H>{1}</> für <H>{2}</> Sek. erhöht (bis zu <H>{3}</>-mal stapelbar)."
+        }
+    },
+    "10502": {
+        "name": "Friedvoller Gnadenfall",
+        "description": "Der Himmel gewährt allem, was wächst, seine Gnade; der Regen spendet Barmherzigkeit, wo das Leben noch fließt.",
+        "skill": {
+            "description": "Fähigkeits-SCH +<H>{0}</>. Wenn ein Hydro-Figur mit dieser Waffe einen KRIT-SCH verursacht, erhöht sich der Fähigkeits-SCH für Verbündete um <H>{1}</> für <H>{2}</> Sek."
+        }
+    },
+    "10503": {
+        "name": "Fesselpeitsche",
+        "description": "Es sind nicht nur Gefühle, die das menschliche Herz fesseln. Diese sich windende Peitschenklinge ist fesselnder als Worte und schneidet tiefer als Vertrauen.",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>."
+        }
+    },
+    "10504": {
+        "name": "Smaragdriffe",
+        "description": "Ausgetrocknete Korallen liegen verstreut am stillen Ufer – Fragmente, in denen sich die zerbrochenen Träume des Meeres wiegen.",
+        "skill": {
+            "description": "Auslöserate +<H>{0}</>. Geladene Angriffe mit dieser Waffe gewähren +<H>{1}</> Angriffs-GES für <H>{2}</> Sek. Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "10598": {
+        "name": "Henkerspeitschenschwert",
+        "description": "Eine Peitschenklinge, die mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei denen, die sich am Gemetzel ergötzen."
+    },
+    "10599": {
+        "name": "Metall-Peitschenklinge",
+        "description": "Eine gewöhnliche Peitschenklinge. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "10601": {
+        "name": "Momiji Itteki",
+        "description": "Eine einzigartig geformte Klinge aus der bekannten Tragödie Momiji: Eine Chronik der Rebellion. Ihr blutrot gefärbter Griff soll das Blut eines Königs in sich tragen – erschlagen von genau der Hand, die ihn zu beschützen geschworen hatte.",
+        "skill": {
+            "description": "KRIT-SCH +<H>{0}</>. Wenn mit dieser Waffe Schaden verursacht wird, erhöht sich der verursachte SCH um <H>{1}</>, zusätzlich um <H>{1}</> pro Kombostufe."
+        }
+    },
+    "10602": {
+        "name": "Verwelkenschatten",
+        "description": "In den Augen des Sterbenden sinkt ein einzelnes purpurrotes Blütenblatt herab – schwerelos, lautlos und endgültig.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>."
+        }
+    },
+    "10603": {
+        "name": "Heilige Gunst",
+        "description": "Eingraviert in den Griff in verwitterter Schrift: „Gelobt sei die Elysische Kirche.“ Möge die heilige Gnade der Großen Neun auf den unglückseligen Boden von Yashnia herniedersinken.",
+        "skill": {
+            "description": "Figur-ANG +<H>{0}</>. Geladene Angriffe mit dieser Waffe gewähren +<H>{1}</> KRIT-SCH für <H>{2}</> Sek. Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "10698": {
+        "name": "Einzelgänger-Katana",
+        "description": "Ein Katana, das mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei Leuten, die ihren Weg lieber alleine beschreiten."
+    },
+    "10699": {
+        "name": "Metall-Katana",
+        "description": "Ein gewöhnliches Katana. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "20101": {
+        "name": "Entropische Singularität",
+        "description": "Durch die Kugel der Wahrheit enthüllt sich die Realität.",
+        "skill": {
+            "description": "Auslöserate +<H>{0}</>. Jeder Schuss mit dieser Waffe hat eine Chance (basierend auf der Waffen-Auslöserate), ein zusätzliches Geschoss ohne Munitionskosten abzufeuern, das Flächenschaden in Höhe von <H>{1}</> seines ANG verursacht."
+        }
+    },
+    "20102": {
+        "name": "Schinder",
+        "description": "Ein Trugschluss, herausgerissen aus dem Strudel des Todes – eine Wahrheit, die nie hätte sein dürfen.",
+        "skill": {
+            "description": "Figur-ANG +<H>{0}</>."
+        }
+    },
+    "20103": {
+        "name": "Heiliges Dekret",
+        "description": "Das Grollen göttlicher Orakel soll durch die Schädel aller Ketzer hallen.",
+        "skill": {
+            "description": "Mehrfachschussrate +<H>{0}</>. Wenn diese Waffe bei einem Treffer einen Bonuseffekt auslöst, erhöht sich der Nahkampfwaffen-SCH um <H>{1}</> für {2} Sek."
+        }
+    },
+    "20198": {
+        "name": "Hirtenpistole",
+        "description": "Eine Pistole, die mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei allen, die gerne unter freiem Himmel reisen."
+    },
+    "20199": {
+        "name": "Metallpistole",
+        "description": "Eine gewöhnliche Pistole. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "20201": {
+        "name": "Überwucherung",
+        "description": "In den sich windenden Ebenen des Todes zieht jeder Fehler den nächsten nach sich – und dann noch einen.",
+        "skill": {
+            "description": "Fähigkeits-SCH +<H>{0}</>."
+        }
+    },
+    "20203": {
+        "name": "Blaustrom-Impuls",
+        "description": "Die endlose Weite des Ozeans pulsiert unaufhörlich im Rhythmus des Lebens – üppig, überschwänglich und unerschütterlich.",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>. Wenn die Geschosse Gegner oder die Umgebung treffen, prallen sie einmal ab. Wird mit dieser Waffe Schaden verursacht, erhöht sich der Doppelpistolen-SCH um <H>{1}</> für <H>{2}</> Sek."
+        }
+    },
+    "20205": {
+        "name": "Heiliger Chor",
+        "description": "Das Grollen göttlicher Orakel soll durch die Schädel aller Ketzer hallen.",
+        "skill": {
+            "description": "KRIT-Rate +<H>{0}</>. Wird mit dieser Waffe ein KRIT-SCH verursacht, wird Mehrfachschussrate um <H>{1}</> für <H>{2}</> Sek. erhöht (bis zu <H>{3}</>-mal stapelbar). Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "20296": {
+        "name": "Hirten-Doppelpistolen",
+        "description": "Doppelpistolen, die mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurden – beliebt bei allen, die gerne unter freiem Himmel reisen."
+    },
+    "20298": {
+        "name": "Metall-Doppelpistolen",
+        "description": "Gewöhnliche Doppelpistolen. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "20301": {
+        "name": "Stellares Endurteil",
+        "description": "Die Bußfertigen sollen nicht länger zu den Sternen aufblicken – der Himmel schenkt ihnen kein Gehör, und die Sterne gewähren ihnen keine Absolution.",
+        "skill": {
+            "description": "Explosionsbereich +<H>{0}</>. Wenn die Geschosse explodieren, teilen sie sich in 6 Zusätzliche Geschosse auf, die wiederum explodieren und Schaden verursachen. Beim Besiegen eines Ziels mit dieser Waffe gewährt 1 Stapelung von KRIT-SCH +<H>{1}</> für <H>{2}</> Sek., bis zu <H>{3}</>-mal stapelbar. Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "20302": {
+        "name": "Feuerwaffenfest",
+        "description": "Abenddämmerung, rote Tanzschuhe und Tau auf Rosen; ein Luftzug streift die Schläfen, das entrüstete Kreischen schneller Schüsse und der Geruch von Schießpulver ... Alle bezeugen ein Fest der Projektile.",
+        "skill": {
+            "description": "Mehrfachschussrate +<H>{0}</>. Wenn ein Pyro-Figur ein Ausweichen ausführt, wird 1 Stapelung gewährt, die den Fähigkeits-SCH und den Fernkampfwaffe-SCH um <H>{1}</> für <H>{2}</> Sek. erhöht, bis zu <H>{3}</>-mal stapelbar."
+        }
+    },
+    "20303": {
+        "name": "Desintegration",
+        "description": "Die wahrhaftigste Rückkehr zur Natur besteht darin, zu Asche zu zerfallen und in der wartenden Erde zu versinken.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>."
+        }
+    },
+    "20304": {
+        "name": "Guixu-Ratsche",
+        "description": "Bronze härtet den stählernen Rahmen; inmitten von Dornen, eine Seele, geschmiedet für den Anspruch auf Heldentum.",
+        "skill": {
+            "description": "KRIT-SCH +<H>{0}</>. Wenn die Geschosse auf Gegner oder die Umgebung treffen, teilen sie sich in 2 weitere Geschosse auf, die ihre Flugbahn fortsetzen. Nach dem Wechsel zu dieser Waffe erhöht sich die Mehrfachschussrate um <H>{1}</>, und anschließend sinkt sie wieder im Laufe der Zeit. Dieser Effekt kann nur einmal alle 10 Sek. ausgelöst werden und wird beim Wechsel zu einer anderen Waffe deaktiviert."
+        }
+    },
+    "20305": {
+        "name": "Silberweißes Edikt",
+        "description": "Hellfire reitet auf eintausend silbernen Geschossen, die auf den Boden herabregnen, das Edikt der Götter in die Herzen aller Ketzer einätzend.",
+        "skill": {
+            "description": "Angriffs-GES +<H>{0}</>. Wenn diese Waffe bei einem Treffer einen Bonuseffekt auslöst, werden Angriffs-GES um <H>{1}</> für <H>{2}</> Sek. erhöht (bis zu <H>{3}</>-mal stapelbar). Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "20398": {
+        "name": "Helepolis-Granatwerfer",
+        "description": "Ein Granatwerfer, der mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei furchtlosen Belagerungsbrechern."
+    },
+    "20399": {
+        "name": "Metall-Granatwerfer",
+        "description": "Ein Granatwerfer, gefertigt unter Verwendung der neuesten Schmelz- und Vergoldungstechniken. Dieses Modell ist eine klare Empfehlung von Schmiedemeistern. Die perfekte Balance zwischen Qualität und Erschwinglichkeit macht es zu einer beliebten Wahl bei Reisenden in ganz Atlasia."
+    },
+    "20401": {
+        "name": "Schreisalve",
+        "description": "Erst wenn der letzte Schrei verklungen ist ... kann wieder Ruhe in die Welt einkehren.",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>."
+        }
+    },
+    "20402": {
+        "name": "Stiller Sämann",
+        "description": "Stecke Blumensamen in den Körper, damit die Zerstörung von innen heraus erblühen kann.",
+        "skill": {
+            "description": "KRIT-Rate +<H>{0}</>. Das abgefeuerte Geschoss haftet sich an das Ziel und explodiert nach 3 Sek. Geschosse, die an derselben Position hängen, stapeln sich und erhöhen den SCH und die Reichweite der nachfolgenden Explosion. Wenn sich 1/2/3 Geschosse stapeln, wird <H>{1}</>/<H>{2}</>/<H>{3}</> des ursprünglichen SCH verursacht."
+        }
+    },
+    "20403": {
+        "name": "Tag des heiligen Urteils",
+        "description": "Eine Feuerwaffe, die vom Ritterorden der Heiligen Iris der Elysischen Kirche eingesetzt wird. Heilige Erhebung! Wir geloben, die Botschaft der Großen Neun in ganz Atlasia zu verbreiten.",
+        "skill": {
+            "description": "KRIT-SCH +<H>{0}</>. Abgefeuerte Projektile folgen dem Fadenkreuz. Wird mit dieser Waffe Schaden verursacht, erhöht sich der SCH mit der Entfernung des Ziels, bis zu einer maximalen Erhöhung von <H>{1}</>."
+        }
+    },
+    "20405": {
+        "name": "Sprengkunst",
+        "description": "– Hmm? Das Ende von Atlasia? So sei es. Es gibt schlimmere Schicksale, als in Flammen und Feuerwerk unterzugehen.",
+        "skill": {
+            "description": "Figur-ANG +<H>{0}</>. Aufladen feuert eine spezielle Kugel ab, die sich langsam bewegt, nach einer kurzen Verzögerung explodiert und Flächenschaden verursacht. Trifft eine durch Tippen abgefeuerte Kugel eine spezielle Kugel, wird diese sofort zur Explosion gebracht. Wenn ein Umbro-Figur seinen Ultimate einsetzt, wird Fähigkeitseffizienz um <H>{1}</> für <H>{2}</> Sek. erhöht."
+        }
+    },
+    "20498": {
+        "name": "Jäger-Schrotflinte",
+        "description": "Eine Schrotflinte, die mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei erfahrenen Jägern in der Wildnis."
+    },
+    "20499": {
+        "name": "Metall-Schrotflinte",
+        "description": "Eine gewöhnliche Schrotflinte. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "20501": {
+        "name": "Knochenbrecher",
+        "description": "Wenn Kugeln durch Fleisch pflügen und die Seele versengen, wie lange können Güte, Integrität und Tapferkeit bestehen?",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>."
+        }
+    },
+    "20502": {
+        "name": "Verbannter Donnerdrache",
+        "description": "Eine Waffe, die vom „Raben“ der Verlassenen benutzt wird. Vernimm den Zorn der Verbannten! Die Totenglocke des Imperiums läutet!",
+        "skill": {
+            "description": "Auslöserate +<H>{0}</>. Feuert einen Strahlangriff ab, der vom Ziel abprallt und bis zu 4 Gegner innerhalb der Reichweite trifft. Wenn ein Elektro-Figur Bonuseffekte mit dieser Waffe auslöst, wird der Waffen-SCH des Trägers um <H>{1}</> für <H>{2}</> Sek. erhöht."
+        }
+    },
+    "20503": {
+        "name": "Läuterungsflamme",
+        "description": "Ein Flammenwerfer, die vom Ritterorden der Heiligen Iris der Elysischen Kirche eingesetzt wird. Heilige Erhebung! Möge das heilige Feuer uns umhüllen. In deinem Namen schwören wir, alles Böse zu verbrennen.",
+        "skill": {
+            "description": "Auslöserate +<H>{0}</>. Wenn diese Waffe bei einem Treffer einen Bonuseffekt auslöst, besteht eine Chance von <H>{1}</>, 1 Geschoss nachzuladen."
+        }
+    },
+    "20504": {
+        "name": "Hymne der Morgendämmerung",
+        "description": "Ein Maschinengewehr, das vom Ritterorden der Heiligen Iris der Elysischen Kirche geführt wird. „Heilige Erhebung!“ Sollten wir nur den ersten Schimmer der Morgendämmerung erblicken, auch wenn unser Weg mit Dornen übersät ist, werden wir ihn als süße Wohltat begrüßen.",
+        "skill": {
+            "description": "Mehrfachschussrate +<H>{0}</>. Wenn mit dieser Waffe Schaden verursacht wird, erhöht sich der verursachte SCH mit sinkendem restlichen Munitionsprozentsatz, bis zu einer maximalen Erhöhung von <H>{1}</>, mit der vollen Wirkung, wenn die Munitionsanzahl unter <H>{2}</> liegt."
+        }
+    },
+    "20506": {
+        "name": "Wolkenhauch Entfaltung",
+        "description": "Durch die sich teilenden Wolken nimmt ein gemalter Flug seine Form an, wo sich Pfauen auf Seide treffen, um sich gegenseitig mit ihrer Anmut zu umwerben.",
+        "skill": {
+            "description": "Angriffs-GES +<H>{0}</>. Wenn ein Angriff mit dieser Waffe kritisch trifft, wird die Angriffs-GES dieser Figur um <H>{1}</> für <H>{2}</> Sek. erhöht, bis zu <H>{3}</>-mal stapelbar. Der Effekt wird beim Waffenwechsel deaktiviert."
+        }
+    },
+    "20507": {
+        "name": "Versunkene Serenade",
+        "description": "Der junge Seemann, immer zu sehr damit beschäftigt, den Mast vor dem Sturm zu sichern, nahm die versteckten Liebesbotschaften unter den Wellen niemals wahr – nicht ahnend, dass jedes Lied der Meerjungfrau eine nur für ihn bestimmte Serenade war.",
+        "skill": {
+            "description": "KRIT-SCH +<H>{0}</>. Geschosse, die die Umgebung treffen oder eine bestimmte Strecke zurücklegen, kehren zum Standort des Trägers zurück und erhöhen die Munitionsanzahl um 1. Für jede zusätzlich erhaltene Munition erhöht sich der von dieser Waffe verursachte SCH um <H>{1}</>, bis zu einer maximalen Erhöhung von <H>{2}</>."
+        }
+    },
+    "20509": {
+        "name": "Traumweber-Feder",
+        "description": "Aus einer schneebedeckten Feder flocht ich einen schmalen Käfig und schloss die wilde Welt darin ein.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>. Wenn ein Lumino-Figur einen Bonus-SCH verursacht, besteht eine Chance von <H>{1}</>, ANG der Verbündeten um <H>{2}</> für <H>{3}</> Sek. zu erhöhen (bis zu <H>{4}</>-mal stapelbar)."
+        }
+    },
+    "20510": {
+        "name": "Vergängliches Licht",
+        "description": "Mein Schwert wirbelte den silbernen Mond auf, sich widerspiegelnd in einem Strom von Träumen; in der Stille der Zeit, ein weiterer Herbst verblasste unter seinem silbernen Schimmer.",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>. Geschosse, die die Umgebung treffen oder eine bestimmte Strecke zurücklegen, kehren zum Standort des Trägers zurück und erhöhen die Munitionsanzahl um 1. Wenn ein Lumino-Figur einen Bonuseffekt auslöst, wird den ANG um <H>{1}</> für <H>{2}</> Sek. erhöht, bis zu <H>{3}</>-mal stapelbar. Der Einsatz eines Ultimates aktualisiert die Dauer aller Stapelungen auf <H>{2}</> Sek."
+        }
+    },
+    "20598": {
+        "name": "Pionier-Sturmgewehr",
+        "description": "Ein Sturmgewehr, mit den neuesten Verfahren zur Oberflächenbehandlung veredelt – beliebt bei den hartgesottenen Pionieren, die an vorderster Front kämpfen."
+    },
+    "20599": {
+        "name": "Metall-Sturmgewehr",
+        "description": "Ein Maschinengewehr, gefertigt unter Verwendung der neuesten Schmelz- und Vergoldungstechniken. Dieses Modell ist eine klare Empfehlung von Schmiedemeistern. Die perfekte Balance zwischen Qualität und Erschwinglichkeit macht es zu einer beliebten Wahl bei Reisenden in ganz Atlasia."
+    },
+    "20601": {
+        "name": "Sengendes Sandflüstern",
+        "description": "Du, eine einsame Seele, stehst inmitten der lodernden Flamme und wirst doch bereitwillig zu einem Sandkorn, das vom Wind der Veränderung hinweggefegt wird. So beginnt deine Wiedergeburt, und die Wiedererlangung deines Schicksals.",
+        "skill": {
+            "description": "Angriffs-GES +<H>{0}</>. Jeder von einem einzelnen Pfeil getroffene Gegner erhöht den SCH des Pfeils um <H>{1}</>, bis zu einer maximalen Erhöhung von <H>{2}</>."
+        }
+    },
+    "20602": {
+        "name": "Bogenlicht-Apokalypsen",
+        "description": "Die Bogensehne summt, ein Zeichen dafür, dass die Feinde in Reichweite sind. Bleib ruhig, mein Freund – dein Gegner hat nicht den Hauch einer Chance.",
+        "skill": {
+            "description": "Fähigkeitsdauer +<H>{0}</>. Wenn mit dieser Waffe ein KRIT-Treffer verursacht wird, erhalten andere Verbündeten für <H>{1}</> Sekunden zufälling eines der Folgenden: +<H>{2}</> ANG, +<H>{3}</> VTD, +<H>{4}</> Fähigkeits-SCH oder +<H>{5}</> Fähigkeitsdauer."
+        }
+    },
+    "20603": {
+        "name": "Embla-Infloreszenz",
+        "description": "Keine lebende Seele weiß, was jenseits des Nebelmeeres liegt. Vielleicht wagt es in diesem urzeitlichen Chaos noch eine einzige unsichtbare Blume, ihre Blüte zu entfalten.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>. Beim Aufladen visiert die Waffe nach und nach Gegner in der Nähe an. Verschießt die zielsuchende Pfeile beim Loslassen auf alle anvisierten Ziele. Wenn ein Lumino-Figur SCH durch Fähigkeiten verursacht, wird Fähigkeits-SCH um <H>{1}</> für <H>{2}</> Sek. erhöht."
+        }
+    },
+    "20604": {
+        "name": "Seelenreißer",
+        "description": "Ein Klang von Leben und Tod, ein seelenzerfetzendes Klagelied.",
+        "skill": {
+            "description": "Fähigkeitsreichweite +<H>{0}</>."
+        }
+    },
+    "20698": {
+        "name": "Späher-Langbogen",
+        "description": "Ein Bogen, der mit den neuesten Verfahren zur Oberflächenbehandlung veredelt wurde – beliebt bei lautlosen Spähern, die unbemerkt zuschlagen."
+    },
+    "20699": {
+        "name": "Metall-Langbogen",
+        "description": "Ein gewöhnlicher Bogen. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht."
+    },
+    "110101": {
+        "name": "Ymir",
+        "description": "„Null“. Der Ursprung. Der Anfang von allem."
+    },
+    "150101": {
+        "name": "Samael",
+        "description": "„Die Göttin wandte sich erneut an den siebten Heiligen: ‚Mit diesem Schwert schmiede ich diesen Pakt mit dir und deinen Nachkommen. Wer unerschütterliche Entschlossenheit zeigt, soll meinen Segen empfangen, und damit den Schutz dieses Schwertes.‘“"
+    },
+    "310101": {
+        "name": "Hansel und Gretel",
+        "description": "„Was siehst du überhaupt in mir? Ich habe dir nichts zu verkaufen. Ich hatte von Anfang an nichts.“ „Nein, Lynn. Das hast du. Was ich will, ist dein ‚Traum‘.“"
+    },
+    "530101": {
+        "name": "Icarus",
+        "description": "Fliege. Fliege ... Selbst mit falschen Flügeln, wie winzige Blumensamen, die auf sanften Winden reiten, fliege über die Zinnen, rase über die gefrorene Erde, erhebe mich in der langen Nacht und schwebe hinauf zu diesem sengenden Tageslicht, hin zu dieser warmen Sonne.“"
+    }
+}

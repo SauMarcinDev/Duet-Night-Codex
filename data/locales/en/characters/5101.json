@@ -1,0 +1,54 @@
+{
+    "name": "Truffle and Filbert",
+    "subtitle": "Chop-Chop, Commissaries!",
+    "skills": {
+        "5101": {
+            "AtkDamage1": "Filbert 1-Hit DMG",
+            "AtkDamage2": "Filbert 2-Hit DMG",
+            "DecreasePerScd": "[Passion For Work] Decrease per second",
+            "FallAtkDamage": "Filbert Plunge DMG",
+            "GoalDamage": "Endpoint DMG",
+            "GoalDamageRadius": "Endpoint DMG Radius",
+            "IncreasePerHit": "[Passion For Work] Recovery",
+            "SpCostDot": "Sanity Cost per Second",
+            "section_skill01_01": "Trotters Trot-Trot",
+            "section_skill01_02": "Trotters Charge-Charge",
+            "term_Skill01": "Trotters Charge-Charge",
+            "term_Skill02_Value": "Passion For Work",
+            "term_exp_Skill01": "Hold for a sustained charge, continuously consuming Sanity and dealing Anemo Damage to enemies in the path. Upon hitting any obstacle, Filbert stops charging, dealing AoE Anemo Damage at the endpoint.",
+            "term_exp_Skill02_Value": "[Passion For Work] loses 5 point per second, and restores 1 when dealing damage upon knocking into a target. During [Trotters Charge-Charge], [Passion For Work] will not lose. When all [Passion For Work] points drop to 0, Truffle dismounts and unleashes [Trotters Trot-Trot] once."
+        },
+        "510101": {
+            "name": "Trotters Trot-Trot",
+            "description": "Commands [Filbert] to charge forwards, dealing Anemo Damage to enemies in the path. Upon hitting any obstacles, triggers Anemo AoE Damage at the endpoint. While this skill is active, heals Truffle and allies, and increases their damage.\nWhen Truffle rides on [Filbert], this skill is replaced with [Trotters Charge-Charge]."
+        },
+        "510102": {
+            "name": "Tummy Full, Hands Full",
+            "description": "Truffle rides on [Filbert] and gains 100 points of [Passion For Work] and a Movement Speed boost, dealing Anemo Damage to enemies in the path when moving.\nWhen riding on [Filbert], Truffle is unable to use any weapon but can command [Filbert] to attack. When this skill is used again, Truffle dismounts and unleashes [Trotters Trot-Trot] once."
+        },
+        "510103": {
+            "name": "Chop-Chop, Commissaries!",
+            "description": "Gains 1 stack of [Heavyweight] for every second Truffle keeps moving, up to 10 stacks.\n[Heavyweight]: Increases Damage Dealt and decreases Damage Taken."
+        },
+        "510104": {
+            "name": "Combat Supply",
+            "description": "When dealing Skill DMG, there is a chance to drop 1 [Ammo Supply Chest]."
+        },
+        "510191": {
+            "name": "Peep & Peck",
+            "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Resolve for self and allies if 2 or more characters on the team share the same element."
+        }
+    },
+    "introns": {
+        "iLvl1": "Decreases the losing speed of [Passion For Work] by 50%.",
+        "iLvl2": "When using a skill, applies an Attack boost equivalent to {0} of Truffle's Max HP to her teammates for {1}s, with a maximum boost of {2}.",
+        "iLvl3": "[Trotters Trot-Trot] Level +2; [Chop-Chop, Commissaries!] Level +1.",
+        "iLvl4": "Increases the stack cap of [Heavyweight] to 20. When Truffle starts mounting [Filbert], gains 20 stacks of [Heavyweight].",
+        "iLvl5": "[Tummy Full, Hands Full] Level +2; [Chop-Chop, Commissaries!] Level +1.",
+        "iLvl6": "After picking up [Activated Sal Volatile], [Tranquilizer Dewdrop], or [Ammo Supply Chest], Truffle gains 1 stack that increases her Skill Intensity by {0} for {1}s, up to {2} stacks."
+    },
+    "profile": {
+        "allegiance": "The Elysian Church",
+        "birthplace": "The Elysian Church"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "name": "Lynn",
+    "subtitle": "Gâchette Ardente",
+    "skills": {
+        "3101": {
+            "LastTime": "Durée de [Tir suppressif]",
+            "WildFireCountMax": "Limite de [Plaie lacérée]",
+            "WildFireDamage": "Dégâts de [Lacération]",
+            "WildFireTime": "Durée de [Lacération]",
+            "term_Debuff": "Lacération",
+            "term_exp_Debuff": "Lorsque la cible subit des DGT d’arme à distance de la part de [Lynn], le compteur de [Plaie lacérée] augmente de 1.\nLorsque la durée de l’effet expire, la cible subit des Dégâts Pyro équivalent à :\n[Compteur de Plaie lacérée] × Dégâts de base de [Lacération]."
+        },
+        "310101": {
+            "name": "Floraison fatale",
+            "description": "Inflige des Dégâts Pyro aux ennemis en face d’elle et applique [Lacération]."
+        },
+        "310102": {
+            "name": "Ballet explosif",
+            "description": "Lynn substitue son arme à distance par [Hansel et Gretel]. Dans cet état, elle peut tirer et utiliser ses compétences, mais ne peut se déplacer qu’à l’aide de [Floraison fatale].\nChaque tir inflige des dégâts aux ennemis en face d’elle. Pendant la rafale, elle gagne 1 cumul augmentant sa Vitesse d’attaque toutes les 0,2 s, jusqu’à 35 cumuls.\nTant qu’elle manie [Hansel et Gretel], elle ne peut pas être interrompue par les dégâts et consomme continuellement de la Lucidité.\nLorsque sa Lucidité atteint 0 ou si la compétence est réactivée, [Hansel et Gretel] sont rengainés."
+        },
+        "310103": {
+            "name": "Rafale tactique",
+            "description": "Lorsque Lynn ne tire pas, elle gagne 1 cumul de [Préchargement] par seconde, jusqu’à 6 cumuls.\nLorsqu’elle commence à tirer, elle consomme tous ses cumuls de [Préchargement] pour obtenir [Tir suppressif] pendant un certain temps.\n[Tir suppressif] : augmente les dégâts en fonction du nombre de cumuls consommés.\nLynn ne peut pas gagner de [Préchargement] pendant [Tir suppressif]."
+        },
+        "310104": {
+            "name": "Impitoyable",
+            "description": "Lorsque le compteur de [Plaie lacérée] atteint sa limite, [Lacération] est immédiatement dissipée et inflige ses dégâts."
+        }
+    },
+    "introns": {
+        "iLvl1": "En entrant en combat, accorde 6 cumuls de [Préchargement].\nAugmente aussi la Vigueur de {0} pendant {1} s.",
+        "iLvl2": "Pendant [Ballet explosif], réduit les dégâts subis de {0} et réduit l’intervalle d’obtention des cumuls de Vitesse d’attaque à 0,06 s.",
+        "iLvl3": "[Floraison fatale] niveau +2 ; [Rafale tactique] niveau +1.",
+        "iLvl4": "Augmente les dégâts infligés aux cibles dont le pourcentage de PV est inférieur à {0} de {1}.",
+        "iLvl5": "[Ballet explosif] niveau +2 ; [Rafale tactique] niveau +1.",
+        "iLvl6": "Pendant [Ballet explosif], lorsque [Hansel et Gretel] déclenchent un Effet supplémentaire, la cible est affectée par [Lacération] pendant {0} s."
+    },
+    "profile": {
+        "allegiance": "XIIIᵉ Légion",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

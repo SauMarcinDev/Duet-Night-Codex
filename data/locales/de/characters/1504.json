@@ -1,0 +1,44 @@
+{
+    "name": "Su Yi",
+    "subtitle": "Junger Drachen",
+    "skills": {
+        "1504": {
+            "_Skill01_SecondSpChangeScd01": "Pro Sekunde während Gleitflug verbrauchte [Kunstwerker-Energie]",
+            "_Skill01_SecondSpChangeScd02": "Pro Sekunde beim Aufsteigen verbrauchte [Kunstwerker-Energie]",
+            "term_ExtraPassive_01": "Kunstwerker-Schild",
+            "term_Passive_01": "Überhitzung",
+            "term_Skill02_01": "Kunstwerker-Vorrat",
+            "term_Skill02_02": "Kunstwerker-Großschwert",
+            "term_Skill02_03": "Kunstwerker-Geschütz",
+            "term_exp_ExtraPassive_01": "Wird bei Nah- oder Fernkampfangriffen automatisch aktiviert. Wenn Su Yi SCH erleidet, absorbiert der Schild diese Schadensinstanz. Der Schild zerbricht, nachdem er SCH in Höhe eines bestimmten Prozentsatzes von Su Yis max. LP absorbiert hat.",
+            "term_exp_Passive_01": "Jeder verbrauchte Überhitzung-Stapelung stellt Geist wieder her und erhöht den SCH der anschließenden Arsenal-Explosion.",
+            "term_exp_Skill02_01": "Stellt dem [Kunstwerker-Arsenal] zusätzliche Munition bereit und erhöht die Angriffs-GES. Wird beim Zurückziehen des Arsenals entfernt.",
+            "term_exp_Skill02_02": "Standardangriffe mit dem [Kunstwerker-Großschwert] verbrauchen 5 Patronen des [Kunstwerker-Arsenals] und verursachen entlang des Wegs Lumino-SCH.",
+            "term_exp_Skill02_03": "Feuert mit dem [Kunstwerker-Geschütz] eine Kunstwerker-Granate nach vorn, die beim Aufprall explodiert und Lumino-Flächenschaden verursacht.\n Ist der Dämonenkeil [Kunstwerker-Umkonfiguration] ausgerüstet, wird stattdessen eine Zündgranate abgefeuert, die sich auf zufällige Gegner zubewegt und entlang ihres Wegs alle 0,5 Sek. Lumino-Flächenschaden verursacht."
+        },
+        "150401": {
+            "name": "Gleitflug",
+            "description": "Tritt in den Zustand [Gleitflug] ein, erhält Hochgeschwindigkeitsflug und verursacht entlang der Flugbahn Lumino-SCH an Gegnern. Dieser Zustand verbraucht kontinuierlich [Kunstwerker-Energie] und endet, wenn die Energie 0 erreicht oder wenn die Fähigkeit erneut eingesetzt wird."
+        },
+        "150402": {
+            "name": "Kunstwerker-Bewaffnung",
+            "description": "Verbraucht den gesamten Geist, um das [Kunstwerker-Arsenal] zu beschwören. Für eine bestimmte Menge verbrauchtes Geists wird 1 Stapelung [Kunstwerker-Vorrat] gewährt, bis zu 10 Stapelungen. Su Yis Nahkampfwaffe wird zum [Kunstwerker-Großschwert], und die Fernkampfwaffe wird zum [Kunstwerker-Geschütz].\n Während das Arsenal aktiv ist, ist Su Yi immun gegen Trefferstarre. Durch erneutes Einsetzen der Fähigkeit wird das Arsenal zurückgezogen."
+        },
+        "150403": {
+            "name": "Kunstwerker-Kinetik",
+            "description": "Jedes vom [Kunstwerker-Arsenal] abgefeuerte Projektil gewährt 1 Stapelung [Überhitzung], bis zu 400 Stapelungen. Beim Zurückziehen des Arsenals werden alle Überhitzung-Stapelungen verbraucht. Wenn mindestens 200 Stapelungen verbraucht werden, schießt das Arsenal nach vorne und explodiert beim Aufprall, wobei es Lumino-Flächenschaden verursacht."
+        },
+        "150404": {
+            "name": "Offensive–Defensive-Synthese",
+            "description": "Erzeugt einen [Kunstwerker-Schild], wenn das [Kunstwerker-Arsenal] beschworen wird."
+        }
+    },
+    "introns": {
+        "iLvl1": "Wenn das [Kunstwerker-Großschwert] oder das [Kunstwerker-Geschütz] SCH verursacht, wird am Zielort zusätzlich eine Instanz von Lumino-AoE-SCH ausgelöst. Dieser Effekt kann alle 0,5 Sek. einmal ausgelöst werden.",
+        "iLvl2": "[Kunstwerker-Vorrat] erhöht zusätzlich den Fähigkeits-SCH.",
+        "iLvl3": "Stufe von [Gleitflug] +2, Stufe von [Kunstwerker-Kinetik] +1.",
+        "iLvl4": "Jedes vom [Kunstwerker-Arsenal] abgefeuerte Projektil stellt dem [Kunstwerker-Schild] LP wieder her. Solange der Schild aktiv ist, wird erlittenen Schaden reduziert.",
+        "iLvl5": "Stufe von [Kunstwerker-Bewaffnung] +2, Stufe von [Kunstwerker-Kinetik] +1.",
+        "iLvl6": "Für 10 Sekunden nach Einsatz des Ultimates stellt jedes abgefeuerte Geschoss des [Kunstwerker-Arsenals] 1 Geschoss wieder her, und die Obergrenze der Überhitzung wird auf 600 erhöht."
+    }
+}

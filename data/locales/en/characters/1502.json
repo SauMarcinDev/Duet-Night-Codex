@@ -1,0 +1,56 @@
+{
+    "name": "Lady Nifle",
+    "subtitle": "Ferrywoman of the Misty Sea",
+    "skills": {
+        "1502": {
+            "Skill01Buff1": "ATK Reduced",
+            "Skill01Buff2": "Movement Speed Decrease",
+            "Skill01BuffTime1": "ATK Decrease Duration",
+            "Skill01BuffTime2": "Movement Speed Decrease Duration",
+            "Skill01Damage1": "Damage",
+            "Skill01Damage2": "Damage",
+            "Skill01Radius1": "Damage Radius",
+            "Skill01Radius2": "Damage Radius",
+            "Skill02BuffTime": "[Funeral Rite] Duration",
+            "Skill02Damage": "Enhanced [Solar Eclipse]\nDMG Boost Percentage",
+            "Skill02Radius1": "Enhanced [Solar Eclipse]\nDMG Radius",
+            "Skill02Radius2": "Enhanced [Lunar Hunt] DMG Radius",
+            "Skill02Rate": "[Funeral Rite] Skill Range\nConversion Percentage",
+            "Skill03MaxRate": "Effect Trigger Probability Cap",
+            "Skill03Rate": "Effect Trigger Probability",
+            "Skill04Rate": "Effect Trigger Probability",
+            "section_skill01_01": "Lunar Hunt",
+            "section_skill01_02": "Solar Eclipse",
+            "term_Skill01": "Solar Eclipse",
+            "term_exp_Skill01": "Creates 1 [Solar Eclipse] and replaces this skill with [Lunar Hunt]. \n[Solar Eclipse]: Deals Lumino Damage to all enemies in range upon creation and reduces their ATK."
+        },
+        "150202": {
+            "name": "Misty Sea Requiem",
+            "description": "Enters [Funeral Rite] status. Upon entry, if the user's Skill Range exceeds 100%, the excess is converted into Skill Intensity at a fixed ratio, and Skill Range is reduced to 100% for the duration.\nWhile under [Funeral Rite], gains Trigger Probability Increase for ranged weapons; [Lunar Hunt] and [Solar Eclipse] cost no Sanity; [Lunar Hunt] pulls enemies toward its centre; [Solar Eclipse] deals increased damage.\n[Funeral Rite] ends after a set duration or after casting a total of 6 [Lunar Hunt] and/or [Solar Eclipse]."
+        },
+        "150203": {
+            "name": "Interwoven Cries",
+            "description": "Based on the user's Trigger Probability for ranged weapons, casting [Lunar Hunt] has a chance to also spawn [Solar Eclipse] at the same location, which in turn may spawn another [Lunar Hunt]. [Solar Eclipse] and [Lunar Hunt] instances generated this way are not enhanced by [Misty Sea Requiem]."
+        },
+        "150204": {
+            "name": "Nightfall",
+            "description": "[Lunar Hunt] can trigger Umbro bonus effects. [Solar Eclipse] can trigger Lumino bonus effects."
+        },
+        "150211": {
+            "name": "Lunar Hunt",
+            "description": "Creates 1 [Lunar Hunt] and replaces this skill with [Solar Eclipse]. \n [Lunar Hunt]: Deals Umbro Damage to all enemies within range upon spawn and reduces their Movement Speed."
+        }
+    },
+    "introns": {
+        "iLvl1": "Increases [Interwoven Cries] Effect Trigger Probability by {0} and its max Trigger Probability to {1}.",
+        "iLvl2": "When [Lunar Hunt] deals damage, [Solar Eclipse] gains +{0} damage against the target for 3s. When [Solar Eclipse] deals damage, [Lunar Hunt] gains +{0} damage against the target for 3s.",
+        "iLvl3": "[Lunar Hunt] Level +2, [Interwoven Cries] Level +1.",
+        "iLvl4": "Increases Lady Nifle's Healing Received by {0} and Sanity Recovery by {1}.",
+        "iLvl5": "[Misty Sea Requiem] Level +2; [Interwoven Cries] Level +1.",
+        "iLvl6": "When dealing damage using a ranged weapon, there's a {0} chance to summon either [Lunar Hunt] or [Solar Eclipse] at the target's location. This effect can only be triggered once every second."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "The Elysian Church"
+    }
+}

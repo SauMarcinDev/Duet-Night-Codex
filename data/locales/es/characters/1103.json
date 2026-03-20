@@ -1,0 +1,73 @@
+{
+    "name": "Phantasio",
+    "subtitle": "Cantor Anónimo",
+    "skills": {
+        "1103": {
+            "ComboDamage1": "[Garra Furiosa] Daño de 1.º golpe",
+            "ComboDamage2": "[Garra Furiosa] Daño de 2.º golpe",
+            "ComboDamage3": "[Garra Furiosa] Daño de 3.º golpe",
+            "ComboDamage4": "[Garra Furiosa] Daño de 4.º golpe",
+            "DamageRadius": "[Garra Furiosa] Radio de Daño",
+            "ExSpToAtk": "Aumento de ATQ adicional",
+            "FallAttackDamage": "[Garra Furiosa] Daño Descendente",
+            "LimitOff": "Límite de aumento de ATQ adicional",
+            "MarkRate": "Bono de daño por acumulación de [Adagio]",
+            "MarkRestore1": "[Fermata] Recuperación de Cordura",
+            "MarkRestore2": "[Inmersión] Otorgada por [Fermata]",
+            "MarkSustain": "Duración de [Adagio]",
+            "MaxAtk": "Límite de aumento de ATQ",
+            "RayDamage": "[Aullido Lamentable] Daño de Rayo",
+            "RayLength": "[Aullido Lamentable] Longitud del Rayo",
+            "Restore": "[Inmersión] Otorgada por [Dúo]",
+            "Skill01Damage": "Daño",
+            "Skill01Msp1": "[Inmersión] Otorgada por [Recitativo]",
+            "Skill01Msp2": "[Inmersión] Otorgada por [Aria]",
+            "Skill01SkillRange": "[Presto] Aumento de Rango de Habilidad",
+            "Skill01SpCost": "Costo de Cordura",
+            "Skill01Sustain": "Duración de [Presto]",
+            "Skill02Msp": "[Inmersión] Otorgada por [Furia Bestial] por segundo",
+            "SpToAtk": "Aumento de ATQ",
+            "SspCost": "Consumo de Inmersión (por segundo)",
+            "section_skill01_01": "Recitativo",
+            "section_skill01_02": "Aria",
+            "section_skill03_01": "En el Escenario",
+            "section_skill03_02": "Furia Bestial: Devoción",
+            "term_Combo": "Dúo",
+            "term_Finish": "Fermata",
+            "term_HyperForm": "Furia Bestial: Devoción",
+            "term_Skill01": "Aria",
+            "term_exp_Combo": "Otorga cierta cantidad de [Inmersión]. Este efecto puede activarse como máximo una vez cada 0,1 s.",
+            "term_exp_Finish": "Aumenta el daño según las acumulaciones de [Adagio] del objetivo y luego las elimina todas. Si el objetivo tiene 10 acumulaciones, restaura Cordura y otorga [Inmersión]. Se activa como máximo una vez por ataque.",
+            "term_exp_HyperForm": "En [Furia Bestial: Devoción], consume [Inmersión] continuamente en lugar de Cordura para mantener el estado, aumenta la Velocidad de Habilidad y potencia el ATQ según la Cordura Máx. del usuario.\nMientras está activo [Furia Bestial: Devoción], no se obtiene [Inmersión] por mantener [Furia Bestial].",
+            "term_exp_Skill01": "Se lanza hacia adelante, inflige Daño Umbro a los enemigos en su camino y obtiene [Presto]. [Presto]: Aumento de Rango de Habilidad; no sufre Aturdimiento al recibir daño."
+        },
+        "110301": {
+            "name": "Recitativo",
+            "description": "Inflige Daño Umbro a los enemigos frontales y aplica 5 acumulaciones de [Adagio], hasta un máximo de 10. Al añadir acumulaciones, la duración restante se restablece.\nEn estado [Furia Bestial], esta habilidad se reemplaza por [Aria]."
+        },
+        "110302": {
+            "name": "Telón Arriba",
+            "description": "Entra en estado [Furia Bestial] y consume Cordura continuamente; cuando la Cordura llega a 0, finaliza el estado.\nNo se pueden usar armas durante el estado [Furia Bestial].\nEl Ataque cuerpo a cuerpo se reemplaza por [Garra Furiosa], que realiza hasta cuatro golpes consecutivos para infligir Daño Umbro. En el aire, realiza un Ataque Descendente que inflige Daño Umbro en el área.\nEl Ataque a distancia se reemplaza por [Aullido Lamentable], que dispara un rayo de energía para infligir Daño Umbro.\nCuando el 3.º golpe de [Garra Furiosa] o [Aullido Lamentable] inflige daño, se activa [Dúo]; cuando el 4.º golpe de [Garra Furiosa] o el Ataque Descendente inflige daño, se activa [Fermata]."
+        },
+        "110303": {
+            "name": "En el Escenario",
+            "description": "En estado [Furia Bestial], aumenta el ATQ según la Cordura Máx. de Phantasio.\nPhantasio obtiene [Inmersión] al usar habilidades; el límite de [Inmersión] es igual a su Cordura Máx. Usar [Recitativo] o [Aria] otorga cierta cantidad de [Inmersión]; en [Furia Bestial], obtiene [Inmersión] cada segundo.\nCuando la [Inmersión] alcanza su máximo en [Furia Bestial], Phantasio entra en [Furia Bestial: Devoción]."
+        },
+        "110304": {
+            "name": "Concierto",
+            "description": "Cuando el 3.º golpe de [Garra Furiosa] o [Aullido Lamentable] inflige daño, hay probabilidad de aplicar 1 acumulación de [Adagio] al objetivo."
+        }
+    },
+    "introns": {
+        "iLvl1": "La [Inmersión] obtenida con [Dúo] aumenta a {0} de la Cordura Máx.",
+        "iLvl2": "Al usar el 3.º golpe de [Garra Furiosa] o [Aullido Lamentable], reduce el daño recibido en {0} y la probabilidad de aplicar [Adagio] mediante [Concierto] pasa al 100%.",
+        "iLvl3": "[Recitativo] nivel +2, [En el Escenario] nivel +1.",
+        "iLvl4": "Cuando el 4.º golpe de [Garra Furiosa] o un Ataque Descendente inflige daño, si el objetivo tiene 10 acumulaciones de [Adagio], el daño aumenta en {0}.",
+        "iLvl5": "[Telón Arriba] nivel +2, [En el Escenario] nivel +1.",
+        "iLvl6": "[Presto] otorga además Moral +{0}. Al activarse la ganancia de [Inmersión] de [Dúo], la duración de [Presto] se extiende 0,2 s."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

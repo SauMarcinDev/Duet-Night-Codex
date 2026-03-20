@@ -1,0 +1,332 @@
+{
+    "401": {
+        "name": "Purpínube",
+        "description": "A menudo visto cerca de ruinas, campos de batalla o cementerios, este Geniemon se alimenta de los restos de los difuntos. Sus dos cuernos, al igual que sus hábitos funerarios, le han valido la reputación de presagio funesto.",
+        "skill": "Inflige daño Umbro equivalente al {0} del ATQ del personaje principal a los enemigos dentro del alcance y aplica aleatoriamente 1 efecto extra de atributo durante {1} s.",
+        "passive": "El personaje principal y sus Compañeros de combate obtienen: ATQ Umbro +{0}, PV Máx. +{1}."
+    },
+    "402": {
+        "name": "Gotita",
+        "description": "Geniemon acuático flotando en el aire. Su cuerpo translúcido, encogido sobre sí mismo, se funde tan bien con la luz que apenas se distingue. Solo con la lluvia despierta y se estira, desplegándose en el cielo como una flor de cristal.",
+        "skill": "Aumenta el ATQ propio y de sus aliados en {0} durante {1} s.",
+        "passive": "El personaje principal y sus Compañeros de combate obtienen: ATQ Hydro +{0}, PV Máx. +{1}."
+    },
+    "403": {
+        "name": "Chispollo",
+        "description": "Geniemon cuyo más de la mitad del cuerpo está compuesto por glándulas térmicas. Basta con que abra ligeramente la boca para que emerja una ola ardiente, capaz de incendiar el propio aire.",
+        "skill": "Restaura {0} de Cordura para sí mismo y sus aliados.",
+        "passive": "El personaje principal y sus Compañeros de combate obtienen: ATQ Pyro +{0}, PV Máx. +{1}."
+    },
+    "404": {
+        "name": "Cubolto",
+        "description": "Geniemon de las mesetas, famoso por su pelaje de conductividad excepcional. Durante mucho tiempo perseguido por los humanos, se volvió cauteloso: ante la mínima presencia, se enrolla en bola y desciende las pendientes a la velocidad del rayo.",
+        "skill": "Otorga {0} puntos de Escudo Ultra a sí mismo y a sus aliados, y aplica aleatoriamente uno de los siguientes efectos durante {1} s: ATQ +{2}, DEF +{3}, Daño de Habilidad +{4} o Duración de Habilidad +{5}.",
+        "passive": "El personaje principal y sus Compañeros de combate obtienen: ATQ Electro +{0}, PV Máx. +{1}."
+    },
+    "405": {
+        "name": "Champichito",
+        "description": "Geniemon parásito que se instala en los hongos, tomando poco a poco el control de su organismo. El sonido de “puf puf” que emite se debe al viento que pasa por el espacio hueco entre su cuerpo y la cáscara de su huésped.",
+        "skill": "Cura a sí mismo y a sus aliados por {0} de los PV Máx. del personaje principal.",
+        "passive": "El personaje principal y sus Compañeros de combate obtienen: ATQ Anemo +{0}, PV Máx. +{1}."
+    },
+    "406": {
+        "name": "Lumi",
+        "description": "Geniemon vivo, travieso y codicioso, apasionado por todo lo que brilla. Si tienes la suerte de ver uno… comprueba enseguida si tus joyas siguen en su lugar.",
+        "skill": "Inflige Daño Lumino igual a {0} del ATQ del personaje principal a los enemigos dentro del alcance y reduce su Daño Infligido en {1} durante {2} s.",
+        "passive": "El personaje principal y sus Compañeros de combate obtienen: ATQ Lumino +{0}, PV Máx. +{1}."
+    },
+    "407": {
+        "name": "Salutín",
+        "description": "Geniemon carroñero y hogareño. Colecciona compulsivamente todo lo que puede amontonar: parte sirve de alimento, el resto para forrar su nido interior.",
+        "skill": "Inflige daño equivalente a {0} del ATQ del personaje principal a los enemigos cercanos. Detecta 1 Geniemon y 1 cofre en un radio de 100 m y marca su posición durante 30 s.",
+        "passive": "Rango de Recogida Automática +{0} m, EXP obtenida de enemigos derrotados +{1} y {2} de probabilidad de obtener botín adicional."
+    },
+    "408": {
+        "name": "Perlita",
+        "description": "Geniemon de agilidad notable. Sus largas orejas, lejos de obstaculizar sus movimientos, le dan una silueta esbelta y perfectamente aerodinámica.",
+        "skill": "Otorga a sí mismo y a sus aliados -{0} de Daño Recibido durante {1} s.",
+        "passive": "Velocidad de Salto +{0}, velocidad de Salto Espiral +{1}, Fricción Deslizante -{2}."
+    },
+    "409": {
+        "name": "Sr. Buenas Noches",
+        "description": "Geniemon perezoso pero de longevidad legendaria. Se estima que pasa más del 98% de su vida durmiendo. Tal vez ese sea el secreto de su longevidad.",
+        "skill": "Cura continuamente a sí mismo y a sus aliados, restaurando {0} de sus PV Máx. por segundo durante {1} s.",
+        "passive": "ATQ +{0}, PV Máx. +{1}, DEF +{2}."
+    },
+    "411": {
+        "name": "Calaluz",
+        "description": "Este Geniemon acecha viejos castillos, ruinas y todo edificio abandonado. A lo lejos, no es más que un resplandor flotando en la sombra: una pequeña llama espectral suspendida en el aire.",
+        "skill": "Inflige Daño Umbro igual a {0} del ATQ del personaje principal a los enemigos dentro del alcance y reduce su DEF en {1} durante {2} s.",
+        "passive": "Aumenta el ATQ Umbro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por Cuñas Demoníacas con el prefijo [Fénix] en {1}."
+    },
+    "412": {
+        "name": "Coneglace",
+        "description": "Tan flexible como un flan y adorable a más no poder, este Geniemon — apodado Coneglace — causó sensación en todo el continente. Hasta que un erudito de Aethyrie reveló que sus dos pequeños “ojitos” negros… no eran ojos, sino parte de su sistema interno. Digamos que desde entonces ha perdido algo de popularidad.",
+        "skill": "Aumenta el ATQ de todas las [Invocaciones] aliadas en {0} durante {1} s.",
+        "passive": "Aumenta el ATQ Hydro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por Cuñas Demoníacas con el prefijo [Fénix] en {1}."
+    },
+    "413": {
+        "name": "Pyrocola",
+        "description": "Totalmente envuelto en llamas, este Geniemon nacido de tierras ardientes desprende permanentemente un delicado aroma a carne asada… Un olor que anuncia su presencia mucho antes de que lo veas.",
+        "skill": "Genera 1 [Sal volátil activada], 1 [Gota de tranquilizante] y 1 [Caja de suministros de munición]. Aumenta la Duración de Habilidad para sí mismo y sus aliados en {0} durante {1} s.",
+        "passive": "Aumenta el ATQ Pyro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por Cuñas Demoníacas con el prefijo [Fénix] en {1}."
+    },
+    "414": {
+        "name": "Gatichispa",
+        "description": "Constantemente cargado de electricidad estática, este pobre Geniemon suele ser rechazado por los suyos. Nadie conoce realmente su apariencia; lo único visible son dos ojos tristes que sobresalen tímidamente de un diminuto coche de juguete.",
+        "skill": "Otorga a sí mismo y a sus aliados {0} punto de Escudo Ultra y restaura {1} de Cordura.",
+        "passive": "Aumenta el ATQ Electro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por Cuñas Demoníacas con el prefijo [Fénix] en {1}."
+    },
+    "415": {
+        "name": "Hierbín",
+        "description": "Veloz y diminuto, este Geniemon no puede permanecer quieto. Se deja llevar por los vientos, agarrado a una semilla de Hierbín, persiguiendo la ilusión obstinada de un viaje cuya última destino… no existe.",
+        "skill": "Cura a sí mismo y a sus aliados por {0} de los PV Máx. del personaje principal y otorga DEF +{1} durante {2} s.",
+        "passive": "Aumenta el ATQ Anemo para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por Cuñas Demoníacas con el prefijo [Fénix] en {1}."
+    },
+    "416": {
+        "name": "Bolabeja",
+        "description": "Tan brillante como una estrella en llamas, este Geniemon sirve a veces de guía o antorcha para viajeros agotados. Pero cuidado: sus destellos luminosos, regulares y cegadores, nunca deben fijarse durante demasiado tiempo.",
+        "skill": "Inflige Daño Lumino igual a {0} del ATQ del personaje principal a los enemigos dentro del alcance y aumenta el Daño de Habilidad que reciben en {1} durante {2} s.",
+        "passive": "Aumenta el ATQ Lumino para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por Cuñas Demoníacas con el prefijo [Fénix] en {1}."
+    },
+    "421": {
+        "name": "Umbrelf",
+        "description": "Un Geniemon de rareza legendaria, cuyo cuerpo brilla con el lustre de la obsidiana. Durante mucho tiempo, se creyó que solo existía en las baladas de los bardos y en los sueños de los juglares.",
+        "skill": "Inflige Daño Umbro igual a {0} del ATQ del personaje principal a los enemigos cercanos y aumenta la Moral propia y de aliados en {1} durante {2} s.",
+        "passive": "Aumenta el ATQ Umbro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por las Cuñas Demoníacas Umbro con los prefijos [Grifo], [Typhon] y [Pactista] en {1}."
+    },
+    "422": {
+        "name": "Hydrelf",
+        "description": "Un Geniemon de rareza legendaria, cuyo cuerpo brilla con el lustre de la iolita. Durante mucho tiempo, se creyó que solo existía en las baladas de los bardos y en los sueños de los juglares.",
+        "skill": "Por cada [Invocación] del personaje principal, aumenta el daño infligido propio y de sus aliados en {0} durante {1} s, hasta {2}.",
+        "passive": "Aumenta el ATQ Hydro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por las Cuñas Demoníacas Hydro con los prefijos [Grifo], [Typhon] y [Pactista] en {1}."
+    },
+    "423": {
+        "name": "Pyrelf",
+        "description": "Un Geniemon de rareza legendaria, cuyo cuerpo brilla con el lustre de la cornalina. Durante mucho tiempo, se creyó que solo existía en las baladas de los bardos y en los sueños de los juglares.",
+        "skill": "Inflige Daño Pyro igual a {0} del ATQ del personaje principal a los enemigos cercanos y aumenta el [multidisparo] propio y de aliados en {1} durante {2} s.",
+        "passive": "Aumenta el ATQ Pyro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por las Cuñas Demoníacas Pyro con los prefijos [Grifo], [Typhon] y [Pactista] en {1}."
+    },
+    "424": {
+        "name": "Electrelf",
+        "description": "Un Geniemon de rareza legendaria, cuyo cuerpo brilla con el lustre de la amatista. Durante mucho tiempo, se creyó que solo existía en las baladas de los bardos y en los sueños de los juglares.",
+        "skill": "Restaura {0} de Cordura a sí mismo y a sus aliados, y aumenta su Daño de Habilidad en {1} durante {2} s.",
+        "passive": "Aumenta el ATQ Electro para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por las Cuñas Demoníacas Electro con los prefijos [Grifo], [Typhon] y [Pactista] en {1}."
+    },
+    "425": {
+        "name": "Anemelf",
+        "description": "Un Geniemon de rareza legendaria, cuyo cuerpo brilla con el lustre de la esmeralda. Durante mucho tiempo, se creyó que solo existía en las baladas de los bardos y en los sueños de los juglares.",
+        "skill": "Aumenta [Tenacidad] en {0} para sí mismo y sus aliados durante {1} s. Si los PV del personaje principal bajan del 25%, restaura al instante {2} PV.",
+        "passive": "Aumenta el ATQ Anemo para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por las Cuñas Demoníacas Anemo con los prefijos [Grifo], [Typhon] y [Pactista] en {1}."
+    },
+    "426": {
+        "name": "Luminelf",
+        "description": "Un Geniemon de rareza legendaria, cuyo cuerpo brilla con el lustre del ópalo. Durante mucho tiempo, se creyó que solo existía en las baladas de los bardos y en los sueños de los juglares.",
+        "skill": "Inflige Daño Lumino igual a {0} del ATQ del personaje principal a los enemigos cercanos y otorga Daño Adicional Lumino +{1} a sí mismo y a sus aliados durante {2} s.",
+        "passive": "Aumenta el ATQ Lumino para el personaje principal y los Compañeros de combate en {0}, y las estadísticas proporcionadas por las Cuñas Demoníacas Lumino con los prefijos [Grifo], [Typhon] y [Pactista] en {1}."
+    },
+    "491": {
+        "name": "Dron curativo",
+        "description": "Este Geniemon ha optado por adoptar la apariencia de un Dron curativo. Los principios del mimetismo de los Geniemon siguen siendo desconocidos, pero este se ha adaptado perfectamente a las condiciones de la Academia Aeolipile, desarrollando las características más propicias para su supervivencia.",
+        "skill": "Cura al usuario y a un aliado seleccionado por {0} de los PV Máx. del personaje principal."
+    },
+    "492": {
+        "name": "Dron magnético",
+        "description": "Este Geniemon ha optado por adoptar la apariencia de un Dron magnético. Los principios del mimetismo de los Geniemon siguen siendo desconocidos, pero este se ha adaptado perfectamente a las condiciones de la Academia Aeolipile, desarrollando las características más propicias para su supervivencia.",
+        "skill": "Inflige daño equivalente a {0} del ATQ del personaje principal a los enemigos cercanos."
+    },
+    "493": {
+        "name": "Gelito",
+        "description": "Este Geniemon excavador se desliza entre las grietas del suelo. Se alimenta de la descomposición, enriqueciendo el suelo al devolver nutrientes a la tierra.",
+        "skill": "Otorga Escudo Ultra a sí mismo y a sus aliados igual al {0} de su Escudo Máx."
+    },
+    "4011": {
+        "name": "Purpínube milagrosa"
+    },
+    "4012": {
+        "name": "Purpínube ardiente"
+    },
+    "4013": {
+        "name": "Purpínube brillante"
+    },
+    "4021": {
+        "name": "Gotita milagrosa"
+    },
+    "4022": {
+        "name": "Gotita ardiente"
+    },
+    "4023": {
+        "name": "Gotita brillante"
+    },
+    "4031": {
+        "name": "Chispollo milagroso"
+    },
+    "4032": {
+        "name": "Chispollo ardiente"
+    },
+    "4033": {
+        "name": "Chispollo brillante"
+    },
+    "4041": {
+        "name": "Cubolto milagroso"
+    },
+    "4042": {
+        "name": "Cubolto ardiente"
+    },
+    "4043": {
+        "name": "Cubolto brillante"
+    },
+    "4051": {
+        "name": "Champichito milagroso"
+    },
+    "4052": {
+        "name": "Champichito ardiente"
+    },
+    "4053": {
+        "name": "Champichito brillante"
+    },
+    "4061": {
+        "name": "Lumi milagroso"
+    },
+    "4062": {
+        "name": "Lumi ardiente"
+    },
+    "4063": {
+        "name": "Lumi brillante"
+    },
+    "4071": {
+        "name": "Salutín milagroso"
+    },
+    "4072": {
+        "name": "Salutín ardiente"
+    },
+    "4073": {
+        "name": "Salutín brillante"
+    },
+    "4081": {
+        "name": "Perlita milagrosa"
+    },
+    "4082": {
+        "name": "Perlita ardiente"
+    },
+    "4083": {
+        "name": "Perlita brillante"
+    },
+    "4091": {
+        "name": "Sr. Buenas Noches milagroso"
+    },
+    "4092": {
+        "name": "Sr. Buenas Noches ardiente"
+    },
+    "4093": {
+        "name": "Sr. Buenas Noches brillante"
+    },
+    "4111": {
+        "name": "Calaluz milagrosa"
+    },
+    "4112": {
+        "name": "Calaluz ardiente"
+    },
+    "4113": {
+        "name": "Calaluz brillante"
+    },
+    "4121": {
+        "name": "Coneglace milagroso"
+    },
+    "4122": {
+        "name": "Coneglace ardiente"
+    },
+    "4123": {
+        "name": "Coneglace brillante"
+    },
+    "4131": {
+        "name": "Pyrocola milagrosa"
+    },
+    "4132": {
+        "name": "Pyrocola ardiente"
+    },
+    "4133": {
+        "name": "Pyrocola brillante"
+    },
+    "4141": {
+        "name": "Gatichispa milagrosa"
+    },
+    "4142": {
+        "name": "Gatichispa ardiente"
+    },
+    "4143": {
+        "name": "Gatichispa brillante"
+    },
+    "4151": {
+        "name": "Hierbín milagroso"
+    },
+    "4152": {
+        "name": "Hierbín ardiente"
+    },
+    "4153": {
+        "name": "Hierbín brillante"
+    },
+    "4161": {
+        "name": "Bolabeja milagrosa"
+    },
+    "4162": {
+        "name": "Bolabeja ardiente"
+    },
+    "4163": {
+        "name": "Bolabeja brillante"
+    },
+    "4211": {
+        "name": "Umbrelf"
+    },
+    "4221": {
+        "name": "Hydrelf"
+    },
+    "4231": {
+        "name": "Pyrelf"
+    },
+    "4241": {
+        "name": "Electrelf"
+    },
+    "4251": {
+        "name": "Anemelf"
+    },
+    "4261": {
+        "name": "Luminelf"
+    },
+    "4911": {
+        "name": "Dron curativo milagroso"
+    },
+    "4912": {
+        "name": "Dron curativo ardiente"
+    },
+    "4913": {
+        "name": "Dron curativo onírico"
+    },
+    "4921": {
+        "name": "Dron magnético milagroso"
+    },
+    "4922": {
+        "name": "Dron magnético ardiente"
+    },
+    "4923": {
+        "name": "Dron magnético onírico"
+    },
+    "4931": {
+        "name": "Gelito milagroso"
+    },
+    "4932": {
+        "name": "Gelito ardiente"
+    },
+    "4933": {
+        "name": "Gelito onírico"
+    },
+    "4941": {
+        "name": "Gelito resplandeciente"
+    },
+    "4942": {
+        "name": "Gelito resplandeciente: Sereno"
+    },
+    "4943": {
+        "name": "Gelito resplandeciente: Hábil"
+    }
+}

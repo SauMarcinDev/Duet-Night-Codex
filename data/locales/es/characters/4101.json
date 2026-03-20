@@ -1,0 +1,49 @@
+{
+    "name": "Rhythm",
+    "subtitle": "Buscador de Faro",
+    "skills": {
+        "4101": {
+            "Passive_Per": "Porcentaje de Conversión",
+            "Skill02AddSpeed": "Aumento de Velocidad de Movimiento",
+            "Skill02_BuffLastTime": "Duración de [Carga Eléctrica]",
+            "Skill02_Damage01": "Daño Dirigido",
+            "Skill02_Damage02": "Daño de [Carga Eléctrica]",
+            "Skill02_Radius01": "Radio de Efecto",
+            "Skill02_Radius02": "Radio de Efecto de [Carga Positiva]",
+            "section_skill02_01": "Oleada Eléctrica",
+            "section_skill02_02": "Carga Eléctrica",
+            "term_Skill02_01": "Oleada Eléctrica",
+            "term_Skill02_02": "Carga Eléctrica",
+            "term_exp_Skill02_01": "Aumenta la Velocidad de Movimiento propia y de sus aliados. Cada segundo, inflige Daño Electro a un enemigo aleatorio dentro del alcance y alterna entre [Carga Positiva] y [Carga Negativa]. Prioriza a los enemigos sin [Carga Eléctrica].",
+            "term_exp_Skill02_02": "El objetivo con [Carga Positiva] selecciona 1 objetivo aleatorio con [Carga Negativa] dentro del alcance cada 3 s; ambos son atraídos hacia el punto medio entre sus posiciones y reciben Daño Electro. Si no hay objetivos con [Carga Negativa] cerca, selecciona un objetivo aleatorio; ambos reciben Daño Electro.\nCuando un objetivo con [Carga Eléctrica] recibe el mismo tipo de carga de nuevo, la duración de la [Carga Eléctrica] se actualiza; no se le puede aplicar el tipo opuesto de [Carga Eléctrica]."
+        },
+        "410101": {
+            "name": "Irrupción Rápida",
+            "description": "Salta hacia adelante y causa Daño Electro a los enemigos en su camino; cuando la [Energía Eléctrica] no sea inferior a 30, consume 30 puntos para aumentar la Velocidad de Salto y el daño de [Irrupción Rápida], y otorga un efecto que aumenta el daño infligido por Rhythm."
+        },
+        "410102": {
+            "name": "Vórtice Eléctrico",
+            "description": "Inflige Daño Electro a los enemigos dentro del alcance y entra en el estado [Oleada Eléctrica], durante el cual consume continuamente Cordura. El estado [Oleada Eléctrica] finaliza cuando la Cordura baja a 0 o al volver a usar la habilidad."
+        },
+        "410103": {
+            "name": "Preservación Táctica",
+            "description": "Al consumir Cordura, convierte un porcentaje de la Cordura consumida en [Energía Eléctrica]. El límite superior de [Energía Eléctrica] es igual a la Cordura Máx."
+        },
+        "410104": {
+            "name": "Ansiedad por Apagado",
+            "description": "Al consumir [Energía Eléctrica], convierte el 50% de la [Energía Eléctrica] consumida en Cordura."
+        }
+    },
+    "introns": {
+        "iLvl1": "El daño de [Carga Eléctrica] se convierte en daño de área en un radio de 3 metros.",
+        "iLvl2": "Cuando un enemigo con [Carga Eléctrica] es derrotado, su [Carga Eléctrica] se transfiere a otro objetivo en un radio de 20 metros según el tiempo restante.",
+        "iLvl3": "[Irrupción Rápida] nivel +2, [Preservación Táctica] nivel +1.",
+        "iLvl4": "Al inicio de la batalla, obtiene [Energía Eléctrica] igual a {0} de su Cordura Máx.",
+        "iLvl5": "[Vórtice Eléctrico] nivel +2, [Preservación Táctica] nivel +1.",
+        "iLvl6": "El número de enemigos a los que [Oleada Eléctrica] inflige daño por segundo aumenta a 2."
+    },
+    "profile": {
+        "allegiance": "La 6.ª Legión",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Faction": {
+        "Diguo": "Imperio Hyperboreano",
+        "Dongguo": "Huaxu",
+        "Haiguo": "Republica de Luca",
+        "Jiaohui": "Iglesia Elysiana",
+        "None": "Sin afiliacion",
+        "Yehang": "Los Noctoviajeros"
+    },
+    "tracks": {
+        "assault": "Asalto",
+        "assaultAlt": "Llama",
+        "sustain": "Supervivencia",
+        "sustainAlt": "Luna",
+        "ability": "Habilidad",
+        "abilityAlt": "Diamante",
+        "specialisation": "Especializacion",
+        "specialisationAlt": "Circulo"
+    },
+    "wedgeModTypes": {
+        "sword": "Espada",
+        "greatsword": "Mandoble",
+        "polearm": "Lanza",
+        "dualBlades": "Espadas dobles",
+        "katana": "Katana"
+    },
+    "weaponTypes": {
+        "sword": "Espada",
+        "claymore": "Espadón",
+        "dualblade": "Hojas Dobles",
+        "katana": "Katana",
+        "polearm": "Arma de Asta",
+        "swordwhip": "Espada Látigo",
+        "crossbow": "Pistolas Dobles",
+        "pistol": "Pistola",
+        "machinegun": "Rifle de Asalto",
+        "bow": "Arco",
+        "shotgun": "Escopeta",
+        "cannon": "Lanzagranadas"
+    }
+}

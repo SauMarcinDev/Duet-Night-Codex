@@ -1,0 +1,1072 @@
+{
+    "_meta": {
+        "generalDescription": "Eine mysteriöse Komponente, die von der Alchademie hergestellt wurde. Sie kann die Kampffähigkeiten von Daimonen erheblich verbessern.",
+        "nameOrder": "suffix-last",
+        "separator": " "
+    },
+    "_types": {
+        "MOD_Type_Name_Phoenix01": {
+            "prefix": "des Phönix"
+        },
+        "MOD_Type_Name_Pan01": {
+            "prefix": "von Pan"
+        },
+        "MOD_Type_Name_Siren01": {
+            "prefix": "von Siren"
+        },
+        "MOD_Type_Name_Sphinx01": {
+            "prefix": "von Sphinx"
+        },
+        "MOD_Type_Name_Griffin01": {
+            "prefix": "von Greif"
+        },
+        "MOD_Type_Name_Typhon01": {
+            "prefix": "von Typhon"
+        },
+        "MOD_Type_Name_FeatheredSnake01": {
+            "prefix": "von Kukulkan"
+        },
+        "MOD_Type_Name_Mephisto01": {
+            "prefix": "des Paktierers"
+        },
+        "MOD_Type_Name_Jormungand01": {
+            "prefix": "von Jörmungandr"
+        },
+        "MOD_Type_Name_Anubis01": {
+            "prefix": "des Richters"
+        },
+        "MOD_Type_Name_Bahamut01": {
+            "prefix": "von Bahamut"
+        },
+        "MOD_Type_Name_Ifrit01": {
+            "prefix": "von Ifrit"
+        },
+        "MOD_Type_Name_Summanus01": {
+            "prefix": "von Summanus"
+        },
+        "MOD_Type_Name_Hastur01": {
+            "prefix": "von Hastur"
+        },
+        "MOD_Type_Name_Yatagarasu01": {
+            "prefix": "von Helios"
+        },
+        "MOD_Type_Name_Cerberus01": {
+            "prefix": "von Zerberus"
+        },
+        "MOD_Type_Name_Cerberus02": {
+            "prefix": "von unheimlichem Zerberus"
+        },
+        "MOD_Type_Name_Fenrir01": {
+            "prefix": "von Fenrir"
+        },
+        "MOD_Type_Name_Lilith01": {
+            "prefix": "von Lilith"
+        },
+        "MOD_Type_Name_Lilith02": {
+            "prefix": "von unheimlichem Lilith"
+        },
+        "MOD_Type_Name_Fafnir01": {
+            "prefix": "von Fafnir"
+        },
+        "MOD_Type_Name_Changeling01": {
+            "prefix": "des Wechselwesens"
+        },
+        "MOD_Type_Name_Suyi01": {
+            "prefix": "Su Yis Komponente"
+        }
+    },
+    "1001": {
+        "name": "Feuerglut"
+    },
+    "1002": {
+        "name": "Nirwana"
+    },
+    "1003": {
+        "name": "Segen"
+    },
+    "1004": {
+        "name": "Flügel"
+    },
+    "1005": {
+        "name": "Feuerglut · Flügel"
+    },
+    "1006": {
+        "name": "Nirwana ·Segen"
+    },
+    "1007": {
+        "name": "Standhaftigkeit"
+    },
+    "1008": {
+        "name": "Feuerglut · Nirwana"
+    },
+    "1009": {
+        "name": "Feuerglut · Segen"
+    },
+    "1010": {
+        "name": "Feuerglut · Standhaftigkeit"
+    },
+    "1011": {
+        "name": "Nirwana · Flügel"
+    },
+    "1012": {
+        "name": "Nirwana · Standhaftigkeit"
+    },
+    "1013": {
+        "name": "Segen · Flügel"
+    },
+    "1014": {
+        "name": "Segen · Standhaftigkeit"
+    },
+    "1015": {
+        "name": "Flügel · Standhaftigkeit"
+    },
+    "1201": {
+        "name": "Willenskraft"
+    },
+    "1202": {
+        "name": "Inspiration"
+    },
+    "1203": {
+        "name": "Spektrum"
+    },
+    "1204": {
+        "name": "Ewigkeit"
+    },
+    "1211": {
+        "name": "Willenskraft · Augenblick"
+    },
+    "1212": {
+        "name": "Willenskraft · Meditation"
+    },
+    "1213": {
+        "name": "Ewigkeit · Selbstbeherrschung"
+    },
+    "1214": {
+        "name": "Spektrum · Omen"
+    },
+    "1215": {
+        "name": "Inspiration · Vergehen"
+    },
+    "1216": {
+        "name": "Inspiration · Scherben"
+    },
+    "1217": {
+        "name": "Flügel · Vergehen"
+    },
+    "1218": {
+        "name": "Flügel · Scherben"
+    },
+    "1301": {
+        "name": "Flügel · Inspiration"
+    },
+    "1311": {
+        "name": "Ansturm",
+        "description": "Der erlittene SCH wird um {0} reduziert. Beim Besiegen eines Gegners wird der ANG um {1} für {2} s erhöht, bis zu {3}-mal stapelbar. Die Dauer des Effekts wird bei jeder neuen Stapelung aktualisiert."
+    },
+    "1312": {
+        "name": "Furchtlosigkeit",
+        "description": "Erhöht die Fähigkeits-SCH zu Kampfbeginn in Missionen oder Nocturne-Echos für {1} s um {0}."
+    },
+    "1313": {
+        "name": "Duell",
+        "description": "Erhöht den verursachten SCH um {0}, wenn sich weniger als 2 Gegner im Umkreis von 20 m befinden."
+    },
+    "1314": {
+        "name": "Gefangenschaft",
+        "description": "Erhöht den verursachten SCH pro Gegner im Umkreis von 20 m um {0}, bis zu {1}."
+    },
+    "1315": {
+        "name": "Aufschwung",
+        "description": "Erhöht den verursachten SCH um {0} beim Angriff auf Gegner mit vollständig geschwächter Kampfhaltung."
+    },
+    "1316": {
+        "name": "Unaufhörlichkeit",
+        "description": "Erhöht den ANG bei jeder Wiederbelebung in Missionen oder Nocturne-Echos um {0}, bis zu {1}."
+    },
+    "1321": {
+        "name": "Nichtigkeit · Flächenbrand"
+    },
+    "1322": {
+        "name": "Riesenwelle · Flächenbrand"
+    },
+    "1323": {
+        "name": "Inferno · Flächenbrand"
+    },
+    "1324": {
+        "name": "Donner · Flächenbrand"
+    },
+    "1325": {
+        "name": "Eissturm · Flächenbrand"
+    },
+    "1326": {
+        "name": "Himmelslicht · Flächenbrand"
+    },
+    "1331": {
+        "name": "Nichtigkeit · Mitternachtssonne"
+    },
+    "1332": {
+        "name": "Riesenwelle · Mitternachtssonne"
+    },
+    "1333": {
+        "name": "Inferno · Mitternachtssonne"
+    },
+    "1334": {
+        "name": "Donner · Mitternachtssonne"
+    },
+    "1335": {
+        "name": "Eissturm · Mitternachtssonne"
+    },
+    "1336": {
+        "name": "Himmelslicht · Mitternachtssonne"
+    },
+    "1400": {
+        "name": "Höhepunkt",
+        "description": "Moral: Je höher der LP-Prozentsatz, desto höher der verursachte SCH, bis zu {0}."
+    },
+    "1401": {
+        "name": "Höhepunkt · Moral"
+    },
+    "1402": {
+        "name": "Höhepunkt · Entschlossenheit"
+    },
+    "1403": {
+        "name": "Höhepunkt · Nachjagd",
+        "description": "Der Fähigkeits-SCH wird um {0} reduziert. Waffenangriffe verursachen zusätzlich {1} Schaden desselben Elementtyps."
+    },
+    "1404": {
+        "name": "Höhepunkt · Gelassenheit",
+        "description": "Stellt alle 3 s zusätzlich {0} Punkte Geist für dich und deine Teammitglieder wieder her."
+    },
+    "1405": {
+        "name": "Höhepunkt · Erhebung",
+        "description": "Erhöht den von dir und deinem Teammitglied verursachten SCH um {0}."
+    },
+    "1410": {
+        "description": "Entschlossenheit: Je niedriger der LP-Prozentsatz, desto höher der verursachte SCH, bis zu {0}."
+    },
+    "1420": {
+        "description": "Der Fähigkeits-SCH wird um {0} reduziert. Waffenangriffe verursachen zusätzlich {1} Schaden desselben Elementtyps."
+    },
+    "1430": {
+        "description": "Stellt alle 3 s zusätzlich {0} Punkte Geist für dich und deine Teammitglieder wieder her."
+    },
+    "1440": {
+        "description": "Erhöht den von dir und deinem Teammitglied verursachten SCH um {0}."
+    },
+    "1502": {
+        "name": "Wirbelklinge",
+        "description": "Beim Ausführen eines Spiralsprungs wird Anemo-SCH in Höhe von {0} des ANG an nahe Gegner verursacht."
+    },
+    "1512": {
+        "name": "Hüpfer",
+        "description": "Nach dem Besiegen eines Gegners in der Luft wird die Anzahl der Luftsprünge zurückgesetzt, bis zu {0}-mal."
+    },
+    "1513": {
+        "name": "Stoßwelle",
+        "description": "Beim Landen aus großer Höhe wird an nahe Gegner Erschütterung-SCH in Höhe von {0} des ANG verursacht."
+    },
+    "1521": {
+        "name": "Erholung"
+    },
+    "1522": {
+        "name": "Unterbrechung",
+        "description": "Verringert den erlittenen SCH um {0}, solange sich die Figur in der Luft befindet."
+    },
+    "1523": {
+        "name": "Unbeugsamkeit",
+        "description": "Überlebt tödlichen SCH und setzt die eigenen LP auf 1. Dieser Effekt kann höchstens einmal alle {0} Sek. ausgelöst werden."
+    },
+    "1524": {
+        "name": "Wachsamkeit",
+        "description": "Beim Erleiden von SCH besteht eine Chance von {0}, den erlittenen SCH um {1} zu verringern."
+    },
+    "1525": {
+        "name": "Rettung",
+        "description": "Beim Einsatz des Ultimates stellt Verbündeten im Umkreis von 10 Metern LP in Höhe von {0} der max. LP wieder her. Dieser Effekt kann höchstens einmal alle {1} Sek. ausgelöst werden."
+    },
+    "1526": {
+        "name": "Unerschütterlichkeit",
+        "description": "Gewährt Immunität gegen Trefferstarre, jedoch wird der verursachte SCH um {0} verringert (unabhängig von anderen Dämonenkeilen)."
+    },
+    "1531": {
+        "name": "Ausweichschritt"
+    },
+    "1532": {
+        "name": "Entzündung",
+        "description": "Fügt beim Ausweichen Gegnern in der Nähe der Startposition Pyro-SCH in Höhe von {0} des ANG zu."
+    },
+    "1541": {
+        "name": "Kohäsion"
+    },
+    "1601": {
+        "description": "Erhöht die von Dämonenkeilen mit den Präfixen [Sphinx], [Siren], [Greif], [Typhon], [Paktierer] und [Richter] gewährten Attribute um 20 %."
+    },
+    "1602": {
+        "description": "Erhöht die von Dämonenkeilen mit den Präfixen [Sphinx], [Siren], [Greif], [Typhon], [Paktierer] und [Bahamut] gewährten Attribute um 20 %."
+    },
+    "1603": {
+        "description": "Erhöht die von Dämonenkeilen mit den Präfixen [Sphinx], [Siren], [Greif], [Typhon], [Paktierer] und [Ifrit] gewährten Attribute um 20 %."
+    },
+    "1604": {
+        "description": "Erhöht die von Dämonenkeilen mit den Präfixen [Sphinx], [Siren], [Greif], [Typhon], [Paktierer] und [Summanus] gewährten Attribute um 20 %."
+    },
+    "1605": {
+        "description": "Erhöht die von Dämonenkeilen mit den Präfixen [Sphinx], [Siren], [Greif], [Typhon], [Paktierer] und [Hastur] gewährten Attribute um 20 %."
+    },
+    "1606": {
+        "description": "Erhöht die von Dämonenkeilen mit den Präfixen [Sphinx], [Siren], [Greif], [Typhon], [Paktierer] und [Helios] gewährten Attribute um 20 %."
+    },
+    "1700": {
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1710": {
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1711": {
+        "name": "Ausbrennen",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1712": {
+        "name": "Feuerglut · Moral",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1713": {
+        "name": "Feuerglut · Spektrum",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1714": {
+        "name": "Standhaftigkeit · Inspiration",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1715": {
+        "name": "Ewigkeit",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1716": {
+        "name": "Moral",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1720": {
+        "description": "When at least 4 Demon Wedges aligned with Track <Polarity>{0}</> are equipped, weapon attacks deal an additional {1} damage of the weapon's element."
+    },
+    "1721": {
+        "name": "Feuerglut · Nirwana",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1722": {
+        "name": "Feuerglut · Spektrum",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1723": {
+        "name": "Feuerglut · Inspiration",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1724": {
+        "name": "Flügel · Willenskraft",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1725": {
+        "name": "Moral",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1726": {
+        "name": "Willenskraft",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1731": {
+        "name": "Feuerglut · Standhaftigkeit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1732": {
+        "name": "Feuerglut · Ewigkeit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1733": {
+        "name": "Feuerglut · Inspiration",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1734": {
+        "name": "Nirwana · Spektrum",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1735": {
+        "name": "Willenskraft",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1736": {
+        "name": "Spektrum",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1741": {
+        "name": "Feuerglut · Nirwana",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1742": {
+        "name": "Feuerglut · Moral",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1743": {
+        "name": "Feuerglut · Willenskraft",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1744": {
+        "name": "Standhaftigkeit · Ewigkeit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1745": {
+        "name": "Spektrum",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1746": {
+        "name": "Willenskraft",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1751": {
+        "name": "Feuerglut · Standhaftigkeit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1752": {
+        "name": "Feuerglut · Entschlossenheit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1753": {
+        "name": "Feuerglut · Willenskraft",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1754": {
+        "name": "Flügel · Ewigkeit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1755": {
+        "name": "Entschlossenheit",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1756": {
+        "name": "Ewigkeit",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1761": {
+        "name": "Ausbrennen",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1762": {
+        "name": "Feuerglut · Entschlossenheit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1763": {
+        "name": "Feuerglut · Ewigkeit",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1764": {
+        "name": "Nirwana · Willenskraft",
+        "description": "Nach der Verstärkung auf +{0} kann dieser Dämonenkeil mehrfach gleichzeitig ausgerüstet werden."
+    },
+    "1765": {
+        "name": "Moral",
+        "description": "Tritt nur in Kraft, wenn mindestens 4 Dämonenkeile der Spur {0} ausgerüstet sind."
+    },
+    "1766": {
+        "name": "Ewigkeit",
+        "description": "When at least 4 Demon Wedges aligned with Track <Polarity>{0}</> are equipped, weapon attacks deal an additional {1} damage of the weapon's element."
+    },
+    "1801": {
+        "name": "Glanz-Schwert",
+        "description": "Erhöht den verursachten SCH um {0} für jedes von dir oder deinem Kampfbegleiter ausgerüstete Schwert, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1802": {
+        "name": "Glanz-Stangenwaffe",
+        "description": "Erhöht den verursachten SCH um {0} für jede von dir oder deinem Kampfbegleiter ausgerüstete Stangenwaffe, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1803": {
+        "name": "Glanz-Großschwert",
+        "description": "Erhöht den verursachten SCH um {0} für jedes von dir oder deinem Kampfbegleiter ausgerüstete Großschwert, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1804": {
+        "name": "Glanz-Doppelklingen",
+        "description": "Erhöht den verursachten SCH um {0} für jede von dir oder deinem Kampfbegleiter ausgerüsteten Doppelklingen, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1805": {
+        "name": "Glanz-Peitschenklinge",
+        "description": "Erhöht den verursachten SCH um {0} für jede von dir oder deinem Kampfbegleiter ausgerüstete Peitschenklinge, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1806": {
+        "name": "Glanz-Katana",
+        "description": "Erhöht den verursachten SCH um {0} für jedes von dir oder deinem Kampfbegleiter ausgerüstete Katana, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1807": {
+        "name": "Glanz-Pistole",
+        "description": "Erhöht den verursachten SCH um {0} für jede von dir oder deinem Kampfbegleiter ausgerüstete Pistole, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1808": {
+        "name": "Glanz-Doppelpistolen",
+        "description": "Erhöht den verursachten SCH um {0} für jede von dir oder deinem Kampfbegleiter ausgerüsteten Doppelpistolen, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1809": {
+        "name": "Glanz-Granatwerfer",
+        "description": "Erhöht den verursachten SCH um {0} für jeden von dir oder deinem Kampfbegleiter ausgerüsteten Granatwerfer, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1810": {
+        "name": "Glanz-Schrotflinte",
+        "description": "Erhöht den verursachten SCH um {0} für jede von dir oder deinem Kampfbegleiter ausgerüstete Schrotflinte, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1811": {
+        "name": "Glanz-Sturmgewehr",
+        "description": "Erhöht den verursachten SCH um {0} für jedes von dir oder deinem Kampfbegleiter ausgerüstete Sturmgewehr, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1812": {
+        "name": "Glanz-Bogen",
+        "description": "Erhöht den verursachten SCH um {0} für jeden von dir oder deinem Kampfbegleiter ausgerüsteten Bogen, bis zu {1} (als Kampfbegleiter wirkungslos)."
+    },
+    "1911": {
+        "name": "Trugopfer",
+        "description": "Wenn eine Umbro-Figur Geist verbraucht, wird die KRIT-Rate der Waffen um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "1921": {
+        "name": "Nebelschleier",
+        "description": "Die Angriffs-GES der beschworenen Objekte von Hydro-Figuren wird um {0} der Angriffs-GES der Nahkampfwaffe der Figur sowie die Fähigkeitsreichweite um {1} der Fähigkeitsreichweite der Figur erhöht."
+    },
+    "1922": {
+        "name": "Frostwoge",
+        "description": "Bei Einsatz der Fähigkeiten einer Hydro-Figur erhöht sich der ANG der Figur und ihrer Verbündeten für {0} Sek. um {1} des eigenen ANG (max. 275)."
+    },
+    "1931": {
+        "name": "Verschlingendes Wildfeuer",
+        "description": "Wenn eine Pyro-Figur SCH verursacht, wird der ANG um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "1941": {
+        "name": "Verwüstender Donner",
+        "description": "Beim Einsatz der Fähigkeiten einer Elektro-Figur wird ihrer Fähigkeits-SCH um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "1951": {
+        "name": "Flüsternde Brise",
+        "description": "Beim Einsatz der Fertigkeit einer Anemo-Figur wird ihrer Fähigkeits-SCH um {1} für {0} Sek. erhöht."
+    },
+    "1952": {
+        "name": "Turbulenter Luftwirbel",
+        "description": "Wenn die Fernkampfwaffe einer Anemo-Figur einen Bonuseffekt auslöst, wird die Entschlossenheit dieser Figur und ihrer Verbündeten um {1} für {0} Sek. erhöht."
+    },
+    "1961": {
+        "name": "Prismatisches Neon",
+        "description": "Erleiden Gegner in der Nähe einer Lumino-Figur Waffen-SCH, wird die KRIT-Rate um {0} erhöht; gegen Ziele mit negativen Bonuseffekten zusätzlich um {1}."
+    },
+    "1962": {
+        "name": "Lichter & Schimmer",
+        "description": "Erhöht den ANG der Lumino-Figur um {0} ihrer aktuellen Fähigkeitsdauer, bis zu {1}."
+    },
+    "2001": {
+        "name": "Offensive"
+    },
+    "2002": {
+        "name": "Fokus"
+    },
+    "2003": {
+        "name": "Zorn"
+    },
+    "2004": {
+        "name": "Schnelligkeit"
+    },
+    "2005": {
+        "name": "Grenzbereich"
+    },
+    "2006": {
+        "name": "Fessel"
+    },
+    "2007": {
+        "name": "Offensive · Fokus"
+    },
+    "2008": {
+        "name": "Zorn · Fessel"
+    },
+    "2009": {
+        "name": "Trammel·Impetus"
+    },
+    "2101": {
+        "name": "Schneide"
+    },
+    "2102": {
+        "name": "Durchdringung"
+    },
+    "2103": {
+        "name": "Zermalmer"
+    },
+    "2111": {
+        "name": "Schneide · Fessel"
+    },
+    "2112": {
+        "name": "Durchdringung · Fessel"
+    },
+    "2113": {
+        "name": "Zermalmer · Fessel"
+    },
+    "2201": {
+        "name": "Kontinuität"
+    },
+    "2202": {
+        "name": "Glück",
+        "description": "Beim Erhalten eines Kombopunkts durch Angriffe besteht eine Chance von {0}, einen zusätzlichen Kombopunkt zu erhalten."
+    },
+    "2203": {
+        "name": "Kontinuität · Fessel"
+    },
+    "2301": {
+        "name": "Hingabe",
+        "description": "Erhöht die KRIT-Rate um {0} pro Kombostufe."
+    },
+    "2302": {
+        "name": "Schicksal",
+        "description": "Erhöht die Auslöserate um {0} pro Kombostufe."
+    },
+    "2311": {
+        "name": "Grausamkeit",
+        "description": "Nach dem Besiegen eines Gegners wird die Angriffs-GES um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "2312": {
+        "name": "Eifer",
+        "description": "Nach dem Besiegen eines Gegners wird die Bewegungs-GES um {1} für {0} Sek. erhöht."
+    },
+    "2321": {
+        "name": "Achtsamkeit",
+        "description": "Nach Auslösen des Bonuseffekts „Erschütterung“ wird der KRIT-SCH um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "2322": {
+        "name": "Patrouille",
+        "description": "Nach Auslösen eines Bonuseffekts wird die Angriffsreichweite um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "2401": {
+        "name": "Sturzschlag"
+    },
+    "2403": {
+        "name": "Blitz"
+    },
+    "2411": {
+        "name": "Blitz-Sturzschlag"
+    },
+    "2412": {
+        "name": "Blitz-Ladung"
+    },
+    "2413": {
+        "name": "Blitzschlag"
+    },
+    "2421": {
+        "name": "Nachbild",
+        "description": "Beim Verursachen des SCH durch Gleitangriff besteht eine Chance von {0}, zusätzlich 1 Kombopunkt zu erhalten."
+    },
+    "2501": {
+        "name": "Filthoidsjagd",
+        "description": "Erhöht den SCH gegen Filthoiden um {0}."
+    },
+    "2502": {
+        "name": "Legionenjagd",
+        "description": "Erhöht den SCH gegen Soldaten des Hyperboreischen Imperiums um {0}."
+    },
+    "2503": {
+        "name": "Jagd des Göttlichen Herolds",
+        "description": "Erhöht den SCH gegen Mitglieder der Elysischen Kirche um {0}."
+    },
+    "2504": {
+        "name": "Jagd der Verlassenen",
+        "description": "Erhöht den SCH gegen Mitglieder der Verlassenen um {0}."
+    },
+    "2511": {
+        "name": "Durchbohrung"
+    },
+    "2512": {
+        "name": "Zerschneidung"
+    },
+    "3001": {
+        "name": "Offensive"
+    },
+    "3002": {
+        "name": "Fokus"
+    },
+    "3003": {
+        "name": "Zorn"
+    },
+    "3004": {
+        "name": "Schnelligkeit"
+    },
+    "3005": {
+        "name": "Schattenbild"
+    },
+    "3006": {
+        "name": "Fessel"
+    },
+    "3007": {
+        "name": "Offensive · Fokus"
+    },
+    "3008": {
+        "name": "Zorn · Fessel"
+    },
+    "3009": {
+        "name": "Focus·Coercion"
+    },
+    "3010": {
+        "name": "Rage·Converge"
+    },
+    "3011": {
+        "name": "Foldover·Dexterity"
+    },
+    "3012": {
+        "name": "Celerity·Quiver"
+    },
+    "3013": {
+        "name": "Arrow·Abundance"
+    },
+    "3101": {
+        "name": "Schneide"
+    },
+    "3102": {
+        "name": "Durchdringung"
+    },
+    "3103": {
+        "name": "Zermalmer"
+    },
+    "3111": {
+        "name": "Schneide · Fessel"
+    },
+    "3112": {
+        "name": "Durchdringung · Fessel"
+    },
+    "3113": {
+        "name": "Zermalmer · Fessel"
+    },
+    "3123": {
+        "name": "Zermalmer · Köcher"
+    },
+    "3201": {
+        "name": "Köcher"
+    },
+    "3202": {
+        "name": "Pfeil"
+    },
+    "3203": {
+        "name": "Geschicklichkeit"
+    },
+    "3204": {
+        "name": "Ernte"
+    },
+    "3301": {
+        "name": "Bewaffnung",
+        "description": "Nach dem Nachladen wird die Angriffs-GES um {0} für {1} Sek. erhöht."
+    },
+    "3311": {
+        "name": "Nachwirkende Macht",
+        "description": "Nach dem Besiegen eines Gegners löst sich an der Zielposition eine Explosion aus, die Gegner im Umkreis von {1} Metern mit {0} des SCH deiner Fernkampfwaffe trifft."
+    },
+    "3312": {
+        "name": "Fervor",
+        "description": "After defeating an enemy, the character gains Movement Speed +{0}, Slide Speed +{1}, and Helix Leap Speed +{2} for {3}s."
+    },
+    "3321": {
+        "name": "Tyrannei",
+        "description": "Beim Auslösen eines KRIT-Schadens wird die Auslöserate um {0} für {1} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "3322": {
+        "name": "Niedergang",
+        "description": "Beim Auslösen eines KRIT-Schadens bestehet eine Chance von {0}, das Ziel zu entwaffnen."
+    },
+    "3331": {
+        "name": "Jagd",
+        "description": "Nach Auslösen eines Bonuseffekts wird die Mehrfachschussrate um {1} für {0} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "3332": {
+        "name": "Sorglosigkeit",
+        "description": "Nach Auslösen eines Bonuseffekts besteht eine Chance von {0}, 1 Kugel zurückzugewinnen."
+    },
+    "3341": {
+        "name": "Sparsamkeit",
+        "description": "Beim Verursachen des SCH erhöht sich der SCH proportional zum Prozentsatz der verbleibenden Projektile. Je höher der Prozentsatz, desto größer der Bonus, bis zu {0}."
+    },
+    "3342": {
+        "name": "Reversal",
+        "description": "For every {0} instances of Ranged Weapon DMG dealt with any weapon, the character gains Melee Weapon DMG +{1} for {2}s."
+    },
+    "3343": {
+        "name": "Decay",
+        "description": "Dealing Ranged Weapon DMG while at or above 35% HP with any weapon causes the character to lose 10% HP. Triggers once every {0}s."
+    },
+    "3401": {
+        "name": "Wutexplosion",
+        "description": "Erhöht den SCH explosiver Projektile um {0}."
+    },
+    "3402": {
+        "name": "Wutstrahl",
+        "description": "Erhöht den SCH der Strahlen um {0}."
+    },
+    "3403": {
+        "name": "Fokussierung"
+    },
+    "3404": {
+        "name": "Beschleunigung"
+    },
+    "3405": {
+        "name": "Abbremsung"
+    },
+    "3411": {
+        "name": "Drohung"
+    },
+    "3501": {
+        "name": "Filthoidsjagd",
+        "description": "Erhöht den SCH gegen Filthoiden um {0}."
+    },
+    "3502": {
+        "name": "Legionenjagd",
+        "description": "Erhöht den SCH gegen Soldaten des Hyperboreischen Imperiums um {0}."
+    },
+    "3503": {
+        "name": "Jagd des Göttlichen Herolds",
+        "description": "Erhöht den SCH gegen Mitglieder der Elysischen Kirche um {0}."
+    },
+    "3504": {
+        "name": "Jagd der Verlassenen",
+        "description": "Erhöht den SCH gegen Mitglieder der Verlassenen um {0}."
+    },
+    "3511": {
+        "name": "Durchbohrung"
+    },
+    "3512": {
+        "name": "Zerschneidung"
+    },
+    "3601": {
+        "name": "Fokus · Masse"
+    },
+    "3602": {
+        "name": "Schnelligkeit · Gerissenheit"
+    },
+    "3603": {
+        "name": "Köcher · Bewaffnung"
+    },
+    "3604": {
+        "name": "Pfeilhagel",
+        "description": "Verringert den verursachten SCH um {0} (unabhängig von anderen Modifikatoren)."
+    },
+    "3701": {
+        "name": "Soul Siphon",
+        "description": "Defeating an enemy at or below the character's level restores {0} Sanity."
+    },
+    "3702": {
+        "name": "Flux",
+        "description": "When dealing damage to an enemy at or below the character's level, final damage is randomly set between 1% and {0} of its original value."
+    },
+    "3703": {
+        "name": "Curse",
+        "description": "When dealing damage to an enemy at or below the character's level, there is a {0} chance to turn it into a stationary oil barrel. The next time it takes damage, it is defeated instantly and deals Smash Damage equal to {1} of the character's ATK to enemies within 10 m."
+    },
+    "4201": {
+        "name": "Impact·Threshold"
+    },
+    "4202": {
+        "name": "Dropshot·Swift Dropshot"
+    },
+    "4203": {
+        "name": "Blitz·Flash Strike"
+    },
+    "4204": {
+        "name": "Respite",
+        "description": "Charged Attacks have a {0} chance to restore {1} Sanity. This effect can only be triggered once every {2}s max."
+    },
+    "4205": {
+        "name": "Fervor",
+        "description": "If a Normal Attack does not crit, the next Normal Attack gains +{0} CRIT Chance, stacking up to +{1}. The effect is removed when a Normal Attack crits."
+    },
+    "6111": {
+        "name": "Nachjagd",
+        "description": "Erhöht den Umbro-SCH um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6112": {
+        "name": "Flügel · Inspiration · Nachjagd",
+        "description": "Erhöht den Umbro-SCH um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6113": {
+        "name": "Fokus",
+        "description": "Erhöht die KRIT-Rate von sich selbst und Verbündeten um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6114": {
+        "name": "Flügel · Inspiration · Fokus",
+        "description": "Erhöht die KRIT-Rate von sich selbst und Verbündeten um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6121": {
+        "name": "Feuerglut",
+        "description": "Erhöht den ANG um {1}, wenn die Fähigkeitsreichweite ≥ {0} beträgt."
+    },
+    "6122": {
+        "name": "Flügel · Inspiration · Feuerglut",
+        "description": "Erhöht den ANG um {1}, wenn die Fähigkeitsreichweite ≥ {0} beträgt."
+    },
+    "6123": {
+        "name": "Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH von sich selbst und Verbündeten um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6124": {
+        "name": "Flügel · Inspiration · Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH von sich selbst und Verbündeten um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6131": {
+        "name": "Feuerglut",
+        "description": "Erhöht den ANG um {1}, wenn die Fähigkeitsreichweite ≥ {0} beträgt."
+    },
+    "6132": {
+        "name": "Flügel · Inspiration · Feuerglut",
+        "description": "Erhöht den ANG um {1}, wenn die Fähigkeitsreichweite ≥ {0} beträgt."
+    },
+    "6133": {
+        "name": "Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH von sich selbst und Verbündeten um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6134": {
+        "name": "Flügel · Inspiration · Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH von sich selbst und Verbündeten um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6141": {
+        "name": "Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6142": {
+        "name": "Flügel · Inspiration · Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6143": {
+        "name": "Entschlossenheit",
+        "description": "Erhöht die Entschlossenheit von sich selbst und Verbündeten um {1}, wenn max. Geist ≥ {0} beträgt."
+    },
+    "6144": {
+        "name": "Flügel · Inspiration · Entschlossenheit",
+        "description": "Erhöht die Entschlossenheit von sich selbst und Verbündeten um {1}, wenn max. Geist ≥ {0} beträgt."
+    },
+    "6151": {
+        "name": "Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6152": {
+        "name": "Flügel · Inspiration · Willenskraft",
+        "description": "Erhöht Fähigkeits-SCH um {1}, wenn die Fähigkeitseffizienz ≥ {0} beträgt."
+    },
+    "6153": {
+        "name": "Entschlossenheit",
+        "description": "Erhöht die Entschlossenheit von sich selbst und Verbündeten um {1}, wenn max. Geist ≥ {0} beträgt."
+    },
+    "6154": {
+        "name": "Flügel · Inspiration · Entschlossenheit",
+        "description": "Erhöht die Entschlossenheit von sich selbst und Verbündeten um {1}, wenn max. Geist ≥ {0} beträgt."
+    },
+    "6161": {
+        "name": "Nachjagd",
+        "description": "Erhöht den Lumino-SCH um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6162": {
+        "name": "Flügel · Inspiration · Nachjagd",
+        "description": "Erhöht den Lumino-SCH um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6163": {
+        "name": "Fokus",
+        "description": "Erhöht die KRIT-Rate von sich selbst und Verbündeten um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "6164": {
+        "name": "Flügel · Inspiration · Fokus",
+        "description": "Erhöht die KRIT-Rate von sich selbst und Verbündeten um {1}, wenn die Fähigkeitsdauer ≥ {0} beträgt."
+    },
+    "31321": {
+        "name": "Nichtigkeit · Willenskraft"
+    },
+    "31322": {
+        "name": "Riesenwelle · Willenskraft"
+    },
+    "31323": {
+        "name": "Inferno · Willenskraft"
+    },
+    "31324": {
+        "name": "Donner · Willenskraft"
+    },
+    "31325": {
+        "name": "Eissturm · Willenskraft"
+    },
+    "31326": {
+        "name": "Himmelslicht · Willenskraft"
+    },
+    "101001": {
+        "name": "Flimmernde Illusion",
+        "description": "Verändert die Standardangriffe des Schwerts. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "101002": {
+        "name": "Spaltendes Klingenfeld",
+        "description": "Verändert das geladene Angriff des Schwerts. Im Vergleich zum originalen Angriffsmodus wird der Gesamtstärke um 100 % erhöht."
+    },
+    "101003": {
+        "name": "Swordshadow Bloom",
+        "description": "Verändert den geladenen Angriff des Schwerts. Der geladene Angriff wirft eine Blitzklinge, die nach kurzer Verzögerung in einem großen Bereich explodiert. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "102001": {
+        "name": "Durchdringende Salve",
+        "description": "Verändert den geladenen Angriff der Stangenwaffe. Der geladene Angriff wirft 5 Stangenwaffen nach vorne und trifft alle Gegner auf dem Weg. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "102002": {
+        "name": "Schockwellen-Echo",
+        "description": "Verändert die Standardangriffe der Stangenwaffe. Beschwört Phantomspeere, die das Ziel treffen. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "102003": {
+        "name": "Befehlsstoß",
+        "description": "Verändert die Standardangriffe der Stangenwaffe. Beschwört Phantomspeere, die das Ziel treffen. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "102004": {
+        "name": "Durchdringender Aufstieg",
+        "description": "Verändert den geladenen Angriff der Stangenwaffe. Der geladene Angriff stürmt vorwärts und trifft alle Gegner auf dem Weg. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "103001": {
+        "name": "Klinge ohne Schärfe",
+        "description": "Verändert die Standardangriffe des Großschwerts. Der letzte Angriff des Standardangriffs erzeugt 3 Schwertwellen, die alle Gegner auf dem Weg treffen. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "103002": {
+        "name": "Wilder Ansturm",
+        "description": "Verändert den geladenen Angriff des Großschwerts. Während des Aufladens kann sich die Figur bewegen und unterwegs kontrollierbare Gegner erfassen (bis zu 4). Durch Verbrauch von Kombopunkten kann die Bewegungsdauer verlängert werden. Beim Loslassen der Angriffstaste oder nach Ablauf der Dauer wird ein großflächiger Angriff ausgelöst. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "103003": {
+        "description": "Verändert die Standardangriffe der Stangenwaffe. Beschwört Phantomspeere, die das Ziel treffen. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht.Erhöhen"
+    },
+    "104001": {
+        "name": "In voller Blüte",
+        "description": "Verändert den Gleitangriff der Doppelklingen. Die Figur stürmt nach vorn und trifft alle Gegner auf dem Weg. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "104002": {
+        "name": "Klingentrick",
+        "description": "Verändert die Standardangriffe der Doppelklingen. Die Klingen werden kombiniert und für einen rotierenden Angriff eingesetzt. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "104003": {
+        "name": "Erntetanz",
+        "description": "Verändert den geladenen Angriff der Doppelklingen. Die Klingen werden kombiniert und nach vorne geworfen, wodurch Gegner entlang der Flugbahn getroffen werden. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "106001": {
+        "name": "Halbmond-Sichel",
+        "description": "Verändert den geladenen Angriff des Katanas. Nach einem Treffer springt die Figur in die Luft und führt einen herabstürzenden Schlag aus, der mehreren Gegnern in der Umgebung mehrfachen Schaden zufügt. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "150401": {
+        "name": "Su Yis Drohne: Zünderkanone",
+        "description": "Verändert den geladenen Angriff des Katanas. Nach einem Treffer springt die Figur in die Luft und führt einen herabstürzenden Schlag aus, der mehreren Gegnern in der Umgebung mehrfachen Schaden zufügt. Im Vergleich zum originalen Angriffsmodus wird die Gesamtstärke um 100 % erhöht."
+    },
+    "150402": {
+        "name": "Su Yis Drohne: Großschwert"
+    },
+    "150403": {
+        "name": "Su Yis Geschützturm: Schildprojektor"
+    },
+    "150404": {
+        "name": "Su Yis Geschützturm: Schwebekanone"
+    },
+    "150405": {
+        "name": "Su Yis Mobilitätsmodul: Energiekapazitätserweiterung"
+    },
+    "150406": {
+        "name": "Su Yis Mobilitätsmodul: Energieregenerationserweiterung"
+    },
+    "202003": {
+        "name": "Commanding Thrust",
+        "description": "Upgrades the Polearm Normal Attack to summon phantom spears that strike the target. Deals {0} more damage than the standard attack."
+    },
+    "203001": {
+        "name": "Edgeless Blade",
+        "description": "Upgrades the Greatsword Normal Attack to unleash 3 Swordwaves on the final hit, cleaving through enemies in its path. Deals {0} more damage than the standard attack."
+    },
+    "204001": {
+        "name": "In Full Bloom",
+        "description": "Upgrades the Dual Blades Sliding Attack into a lethal dash, slashing through all enemies in its path. Deals {0} more damage than the standard attack."
+    }
+}

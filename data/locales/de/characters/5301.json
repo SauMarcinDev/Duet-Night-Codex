@@ -1,0 +1,53 @@
+{
+    "name": "Psyche",
+    "subtitle": "Tagtraum des Kokons",
+    "skills": {
+        "5301": {
+            "ExtraConvertRate": "Umwandlungsrate des Ultra-Schilds",
+            "ExtraHpConsume": "LP-Verlust pro Sekunde",
+            "Skill01Damage": "SCH des [Ätherischen Pulvers]",
+            "Skill01Damage2": "SCH des [Pulverstigmas]",
+            "Skill01Range": "Effektradius des [Trugbilds]",
+            "Skill01SpCost": "Geisteskosten",
+            "Skill01Sustain": "Dauer des [Pulverstigmas]",
+            "SummonedDamage": "SCH des [Trugbilds]",
+            "SummonedSlow": "Reduzierung der Bewegungs-GES durch [Trugbild]",
+            "section_skill01_01": "Chrysalis-Traumgewebe",
+            "section_skill01_02": "Phototaxis",
+            "term_Skill01": "Phototaxis",
+            "term_Skill01Mark": "Pulverstigma",
+            "term_Summon": "Trugbild",
+            "term_exp_Skill01": "Stürmt vorwärts in die Luft und entfesselt 16 [Ätherische Pulver]. Die [Ätherischen Pulver] richten sich automatisch auf 1 Gegner aus, verursachen Anemo-SCH und belegen ihn mit 1 Stapelung [Pulverstigma], bis zu 12 Stapelungen.",
+            "term_exp_Skill01Mark": "Wenn ein mit [Pulverstigma] belegtes Ziel einen Fernkampfwaffen-SCH durch [Psyche] erleidet, wird 1 Stapelung [Pulverstigma] verbraucht, um Anemo-SCH zu verursachen.",
+            "term_exp_Summon": "Nach dem Erzeugen verlangsamt das Trugbild kontinuierlich die Gegner in der Nähe. Nach 5 Sekunden verursacht es Anemo-SCH an Gegnern in der Nähe und verschwindet. Wenn ein neues [Trugbild] erzeugt wird, verursacht das bereits vorhandene [Trugbild] sofort Anemo-SCH und verschwindet."
+        },
+        "530101": {
+            "name": "Chrysalis-Traumgewebe",
+            "description": "Erschafft 1 [Trugbild] und flitzt dann nach vorne. Diese Fähigkeit kann jederzeit eingesetzt werden, ohne dass Psyche ihre aktuelle Aktion unterbrechen muss. Im Zustand [Schlüpfen] wird diese Fähigkeit durch [Phototaxis] ersetzt."
+        },
+        "530102": {
+            "name": "Fluoreszierende Eklosion",
+            "description": "Tritt in den zustand [Schlüpfen] ein und erhält die Fähigkeit zu fliegen. Im Zustand [Schlüpfen] kann Psyche nur Fähigkeiten einsetzen und schießen. Der Zustand [Schlüpfen] verbraucht kontinuierlich Geist, und wenn Geist auf 0 sinkt oder diese Fähigkeit erneut eingesetzt wird, endet der Zustand [Schlüpfen].\n Wenn der LP-Prozentsatz von Psyche über 15 % liegt, verbraucht der Zustand [Schlüpfen] LP statt Geist. Die verbrauchten LP werden zu einem gewissen Prozentsatz in Ultra-Schild umgewandelt."
+        },
+        "530103": {
+            "name": "Bernsteinlicht",
+            "description": "Wird KRIT-SCH verursacht, erhält Psyche zufällig einen der folgenden Buffs: Erhlöhung des ANG, Erhlöhung des Fähigkeits-SCH oder Erhlöhung der Entschlossenheit.\n Erhöht Psyches SCH für jeden Buff, den sie erhält, bis zu 12 Buffs."
+        },
+        "530104": {
+            "name": "Vergänglich wie Tau",
+            "description": "Wenn Psyches LP-Prozentsatz beim Einsatz von [Fluoreszierende Eklosion] nicht unter 75 % liegt, wird [Vergänglich wie Tau] erhalten. [Vergänglich wie Tau]: Wenn der Effekt von Moral oder Entschlossenheit ausgelöst wird, wird der LP-Prozentsatz von Psyche als 1 % angesehen. Dieser Effekt kann nur einmal alle 120 Sek. ausgelöst werden."
+        }
+    },
+    "introns": {
+        "iLvl1": "Der Einsatz von [Chrysalis-Traumgewebe] oder [Phototaxis] stellt {0} der Psyches max. LP wieder her und erhöht Psyches SCH um {1} für {2} Sek.",
+        "iLvl2": "Im Zustand [Schlüpfen] werden alle {0} Sekunden 16 Partikel [Ätherisches Pulver] abgefeuert. Wenn [Ätherisches Pulver] oder [Pulverstigma] SCH verursacht, besteht eine Chance von {1}, am Standort des Ziels ein [Trugbild] zu erzeugen.",
+        "iLvl3": "Stufe von [Chrysalis-Traumgewebe] +2; Stufe von [Bernsteinlicht] +1.",
+        "iLvl4": "Im Zustand [Schlüpfen] erhält Psyche [Eklosion]. [Eklosion]: Immun gegen Trefferstarre, reduziert den erlittenen SCH um {0} und erhöht den Sammelradius um 15.",
+        "iLvl5": "Stufe von [Fluoreszierende Eklosion] +2; Stufe von [Bernsteinlicht] +1.",
+        "iLvl6": "Im Zustand [Schlüpfen] erhöhen sich Psyches Durchschlag um {0}."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

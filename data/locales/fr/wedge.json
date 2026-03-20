@@ -1,0 +1,1072 @@
+{
+    "_meta": {
+        "generalDescription": "Composant mystérieux conçu par l’Académie d’Alchimie, capable d’augmenter considérablement les capacités de combat des Daimons.",
+        "nameOrder": "suffix-last",
+        "separator": " "
+    },
+    "_types": {
+        "MOD_Type_Name_Phoenix01": {
+            "prefix": "du Phénix"
+        },
+        "MOD_Type_Name_Pan01": {
+            "prefix": "du Faune"
+        },
+        "MOD_Type_Name_Siren01": {
+            "prefix": "de la Sirène"
+        },
+        "MOD_Type_Name_Sphinx01": {
+            "prefix": "du Sphinx"
+        },
+        "MOD_Type_Name_Griffin01": {
+            "prefix": "du Griffon"
+        },
+        "MOD_Type_Name_Typhon01": {
+            "prefix": "du Typhon"
+        },
+        "MOD_Type_Name_FeatheredSnake01": {
+            "prefix": "de Quetzalcoatl"
+        },
+        "MOD_Type_Name_Mephisto01": {
+            "prefix": "du Pactisant"
+        },
+        "MOD_Type_Name_Jormungand01": {
+            "prefix": "de Jörmungand"
+        },
+        "MOD_Type_Name_Anubis01": {
+            "prefix": "de l’Arbitre"
+        },
+        "MOD_Type_Name_Bahamut01": {
+            "prefix": "de Bahamut"
+        },
+        "MOD_Type_Name_Ifrit01": {
+            "prefix": "d’Ifrit"
+        },
+        "MOD_Type_Name_Summanus01": {
+            "prefix": "de Summanus"
+        },
+        "MOD_Type_Name_Hastur01": {
+            "prefix": "d’Hastur"
+        },
+        "MOD_Type_Name_Yatagarasu01": {
+            "prefix": "d’Hélios"
+        },
+        "MOD_Type_Name_Cerberus01": {
+            "prefix": "du Cerbère"
+        },
+        "MOD_Type_Name_Cerberus02": {
+            "prefix": "du Cerbère occulte"
+        },
+        "MOD_Type_Name_Fenrir01": {
+            "prefix": "de Fenrir"
+        },
+        "MOD_Type_Name_Lilith01": {
+            "prefix": "de Lilith"
+        },
+        "MOD_Type_Name_Lilith02": {
+            "prefix": "de Lilith occulte"
+        },
+        "MOD_Type_Name_Fafnir01": {
+            "prefix": "de Fáfnir"
+        },
+        "MOD_Type_Name_Changeling01": {
+            "prefix": "du Métamorphe"
+        },
+        "MOD_Type_Name_Suyi01": {
+            "prefix": "Composant de Su Yi"
+        }
+    },
+    "1001": {
+        "name": "Ardeur"
+    },
+    "1002": {
+        "name": "Nirvana"
+    },
+    "1003": {
+        "name": "Bénédiction"
+    },
+    "1004": {
+        "name": "Ailes"
+    },
+    "1005": {
+        "name": "Ardeur · Ailes"
+    },
+    "1006": {
+        "name": "Nirvana · Bénédiction"
+    },
+    "1007": {
+        "name": "Dévotion"
+    },
+    "1008": {
+        "name": "Ardeur · Nirvana"
+    },
+    "1009": {
+        "name": "Ardeur · Bénédiction"
+    },
+    "1010": {
+        "name": "Ardeur · Dévotion"
+    },
+    "1011": {
+        "name": "Nirvana · Ailes"
+    },
+    "1012": {
+        "name": "Nirvana · Dévotion"
+    },
+    "1013": {
+        "name": "Bénédiction · Ailes"
+    },
+    "1014": {
+        "name": "Bénédiction · Dévotion"
+    },
+    "1015": {
+        "name": "Ailes · Dévotion"
+    },
+    "1201": {
+        "name": "Décision"
+    },
+    "1202": {
+        "name": "Inspiration"
+    },
+    "1203": {
+        "name": "Pouvoir"
+    },
+    "1204": {
+        "name": "Éternité"
+    },
+    "1211": {
+        "name": "Décision · Éphémère"
+    },
+    "1212": {
+        "name": "Décision · Méditation"
+    },
+    "1213": {
+        "name": "Éternité · Abnégation"
+    },
+    "1214": {
+        "name": "Pouvoir · Présage"
+    },
+    "1215": {
+        "name": "Inspiration · Évanescence"
+    },
+    "1216": {
+        "name": "Inspiration · Éclats"
+    },
+    "1217": {
+        "name": "Ailes · Évanescence"
+    },
+    "1218": {
+        "name": "Ailes · Éclats"
+    },
+    "1301": {
+        "name": "Ailes · Inspiration"
+    },
+    "1311": {
+        "name": "Assaut",
+        "description": "Réduit les dégâts subis de {0}. Vaincre un ennemi octroie 1 cumul augmentant l’ATQ de {1} pendant {2} s, jusqu’à {3} cumuls. L’obtention d’un cumul actualise la durée."
+    },
+    "1312": {
+        "name": "Témérité",
+        "description": "Lors des missions ou des Échos nocturnes, augmente la Puissance de compétence de {0} pendant {1} s au début du combat."
+    },
+    "1313": {
+        "name": "Duel",
+        "description": "Lorsque 2 ennemis ou moins se trouvent dans un rayon de 20 m, les dégâts infligés augmentent de {0}."
+    },
+    "1314": {
+        "name": "Embuscade",
+        "description": "Augmente les dégâts infligés de {0} pour chaque ennemi dans un rayon de 20 m, jusqu’à un maximum de {1}."
+    },
+    "1315": {
+        "name": "Afflux",
+        "description": "Lorsqu’un ennemi avec une posture brisée subit des dégâts, l’effet augmentant les dégâts reçus en posture brisée est renforcé de {0}."
+    },
+    "1316": {
+        "name": "Perpétuel",
+        "description": "Lors des missions ou des Échos nocturnes, chaque réanimation augmente l’ATQ de {0}, jusqu’à {1}."
+    },
+    "1321": {
+        "name": "Néant · Conflagration"
+    },
+    "1322": {
+        "name": "Marébrise · Conflagration"
+    },
+    "1323": {
+        "name": "Enfer · Conflagration"
+    },
+    "1324": {
+        "name": "Tonnerre · Conflagration"
+    },
+    "1325": {
+        "name": "Rafale · Conflagration"
+    },
+    "1326": {
+        "name": "Aurore · Conflagration"
+    },
+    "1331": {
+        "name": "Néant · Soleil de minuit"
+    },
+    "1332": {
+        "name": "Marébrise · Soleil de minuit"
+    },
+    "1333": {
+        "name": "Enfer · Soleil de minuit"
+    },
+    "1334": {
+        "name": "Tonnerre · Soleil de minuit"
+    },
+    "1335": {
+        "name": "Rafale · Soleil de minuit"
+    },
+    "1336": {
+        "name": "Aurore · Soleil de minuit"
+    },
+    "1400": {
+        "name": "Apogée",
+        "description": "Vigueur : plus vos PV sont élevés, plus les dégâts infligés augmentent, jusqu’à un maximum de {0}."
+    },
+    "1401": {
+        "name": "Apogée · Vigueur"
+    },
+    "1402": {
+        "name": "Apogée · Ténacité"
+    },
+    "1403": {
+        "name": "Apogée · Poursuite",
+        "description": "Réduit les Dégâts de compétence de {0} et, lors des attaques avec une arme, inflige {1} de Dégâts supplémentaires du même attribut."
+    },
+    "1404": {
+        "name": "Apogée · Sérénité",
+        "description": "Restaure {0} de Lucidité supplémentaire toutes les 3 s pour vous et vos alliés."
+    },
+    "1405": {
+        "name": "Apogée · Exaltation",
+        "description": "Augmente les dégâts que vous et vos alliés infligez de {0}."
+    },
+    "1410": {
+        "description": "Ténacité : plus vos PV sont faibles, plus les dégâts infligés augmentent, jusqu’à un maximum de {0}."
+    },
+    "1420": {
+        "description": "Réduit les Dégâts de compétence de {0} et, lors des attaques avec une arme, inflige {1} de Dégâts supplémentaires du même attribut."
+    },
+    "1430": {
+        "description": "Restaure {0} de Lucidité supplémentaire toutes les 3 s pour vous et vos alliés."
+    },
+    "1440": {
+        "description": "Augmente les dégâts que vous et vos alliés infligez de {0}."
+    },
+    "1502": {
+        "name": "Vrille",
+        "description": "Lors d’un Bond Cyclonique, inflige {0} de Dégâts Anémo basés sur l’ATQ aux ennemis proches."
+    },
+    "1512": {
+        "name": "Essor",
+        "description": "Après avoir vaincu un ennemi en plein vol, réinitialise le nombre de sauts aériens (jusqu’à {0} fois)."
+    },
+    "1513": {
+        "name": "Tumulte",
+        "description": "À l’atterrissage après une chute, inflige {0} de Dégâts contondants basés sur l’ATQ aux ennemis proches."
+    },
+    "1521": {
+        "name": "Guérison"
+    },
+    "1522": {
+        "name": "Rupture",
+        "description": "En plein vol, réduit les dégâts subis de {0}."
+    },
+    "1523": {
+        "name": "Inflexible",
+        "description": "En cas de dégâts fatals, le personnage survit et reste à 1 PV. Cet effet peut se déclencher au maximum une fois toutes les {0} s."
+    },
+    "1524": {
+        "name": "Vigilance",
+        "description": "Lorsqu’il subit des dégâts, a {0} de chance de réduire ces dégâts de {1}."
+    },
+    "1525": {
+        "name": "Soutien",
+        "description": "Lors de l’utilisation d’une compétence ultime, soigne le personnage et les coéquipiers dans un rayon de 10 m à hauteur de {0} des PV max de la cible. Cet effet peut se déclencher au maximum une fois toutes les {1} s."
+    },
+    "1526": {
+        "name": "Roc",
+        "description": "Confère l’immunité aux interruptions, mais réduit les dégâts infligés de {0} (indépendamment des autres modificateurs)."
+    },
+    "1531": {
+        "name": "Esquive"
+    },
+    "1532": {
+        "name": "Ignition",
+        "description": "Lors d’une esquive, inflige {0} de Dégâts Pyro basés sur l’ATQ aux ennemis proches du point de départ."
+    },
+    "1541": {
+        "name": "Cohésion"
+    },
+    "1601": {
+        "description": "Augmente de 20 % les statistiques des Sceaux démoniaques portant les préfixes [Sphinx], [Sirène], [Griffon], [Typhon], [Pactisant] et [Arbitre]."
+    },
+    "1602": {
+        "description": "Augmente de 20 % les statistiques des Sceaux démoniaques portant les préfixes [Sphinx], [Sirène], [Griffon], [Typhon], [Pactisant] et [Bahamut]."
+    },
+    "1603": {
+        "description": "Augmente de 20 % les statistiques des Sceaux démoniaques portant les préfixes [Sphinx], [Sirène], [Griffon], [Typhon], [Pactisant] et [Ifrit]."
+    },
+    "1604": {
+        "description": "Augmente de 20 % les statistiques des Sceaux démoniaques portant les préfixes [Sphinx], [Sirène], [Griffon], [Typhon], [Pactisant] et [Summanus]."
+    },
+    "1605": {
+        "description": "Augmente de 20 % les statistiques des Sceaux démoniaques portant les préfixes [Sphinx], [Sirène], [Griffon], [Typhon], [Pactisant] et [Hastur]."
+    },
+    "1606": {
+        "description": "Augmente de 20 % les statistiques des Sceaux démoniaques portant les préfixes [Sphinx], [Sirène], [Griffon], [Typhon], [Pactisant] et [Hélios]."
+    },
+    "1700": {
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1710": {
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1711": {
+        "name": "Embrasement",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1712": {
+        "name": "Ardeur · Vigueur",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1713": {
+        "name": "Ardeur · Pouvoir",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1714": {
+        "name": "Dévotion · Inspiration",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1715": {
+        "name": "Éternité",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1716": {
+        "name": "Vigueur",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1720": {
+        "description": "Lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés, les attaques à l’arme infligent {1} de dégâts supplémentaires du même attribut."
+    },
+    "1721": {
+        "name": "Ardeur · Nirvana",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1722": {
+        "name": "Ardeur · Pouvoir",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1723": {
+        "name": "Ardeur · Inspiration",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1724": {
+        "name": "Ailes · Décision",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1725": {
+        "name": "Vigueur",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1726": {
+        "name": "Décision",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1731": {
+        "name": "Ardeur · Dévotion",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1732": {
+        "name": "Ardeur · Éternité",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1733": {
+        "name": "Ardeur · Inspiration",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1734": {
+        "name": "Nirvana · Pouvoir",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1735": {
+        "name": "Décision",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1736": {
+        "name": "Pouvoir",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1741": {
+        "name": "Ardeur · Nirvana",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1742": {
+        "name": "Ardeur · Vigueur",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1743": {
+        "name": "Ardeur · Décision",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1744": {
+        "name": "Dévotion · Éternité",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1745": {
+        "name": "Pouvoir",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1746": {
+        "name": "Décision",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1751": {
+        "name": "Ardeur · Dévotion",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1752": {
+        "name": "Ardeur · Ténacité",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1753": {
+        "name": "Ardeur · Décision",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1754": {
+        "name": "Ailes · Éternité",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1755": {
+        "name": "Ténacité",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1756": {
+        "name": "Éternité",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1761": {
+        "name": "Embrasement",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1762": {
+        "name": "Ardeur · Ténacité",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1763": {
+        "name": "Ardeur · Éternité",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1764": {
+        "name": "Nirvana · Décision",
+        "description": "Une fois amélioré jusqu’à +{0}, ce Sceau démoniaque peut être équipé en plusieurs exemplaires simultanément."
+    },
+    "1765": {
+        "name": "Vigueur",
+        "description": "L’effet élémentaire s’active uniquement lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés."
+    },
+    "1766": {
+        "name": "Poursuite",
+        "description": "Lorsque au moins 4 Sceaux démoniaques d’affinité <Polarity>{0}</> sont équipés, les attaques à l’arme infligent {1} de dégâts supplémentaires du même attribut."
+    },
+    "1801": {
+        "name": "Épée affûtée",
+        "description": "Pour chaque Épée équipée par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1802": {
+        "name": "Arme d’hast affûtée",
+        "description": "Pour chaque Arme d’hast équipée par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1803": {
+        "name": "Espadon affûté",
+        "description": "Pour chaque Espadon équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1804": {
+        "name": "Doubles lames affûtées",
+        "description": "Pour chaque Doubles lames équipées par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1805": {
+        "name": "Épée-fouet affûtée",
+        "description": "Pour chaque Épée-fouet équipée par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1806": {
+        "name": "Katana affûté",
+        "description": "Pour chaque Katana équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1807": {
+        "name": "Pistolet affûté",
+        "description": "Pour chaque Pistolet équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1808": {
+        "name": "Doubles pistolets affûtés",
+        "description": "Pour chaque Doubles pistolets équipés par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1809": {
+        "name": "Lance-grenades affûté",
+        "description": "Pour chaque Lance-grenades équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1810": {
+        "name": "Fusil à pompe affûté",
+        "description": "Pour chaque Fusil à pompe équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1811": {
+        "name": "Fusil d’assaut affûté",
+        "description": "Pour chaque Fusil d’assaut équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1812": {
+        "name": "Arc affûté",
+        "description": "Pour chaque Arc équipé par vous ou votre Partenaire de combat, augmente vos dégâts infligés de {0}, jusqu’à {1}. (Sans effet si équipé par un Partenaire de combat.)"
+    },
+    "1911": {
+        "name": "Sacrifice illusoire",
+        "description": "Lorsque qu’un personnage Umbro consomme de la Lucidité, il obtient 1 cumul augmentant le Taux CRIT de son arme de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "1921": {
+        "name": "Voile brumeux",
+        "description": "Les invocations des personnages Hydro obtiennent une Vitesse d’attaque égale à {0} de la Vitesse d’attaque de l’arme de mêlée du personnage, ainsi qu’une Portée de compétence égale à {1} de sa Portée de compétence."
+    },
+    "1922": {
+        "name": "Torrent glacé",
+        "description": "Lorsqu’un personnage Hydro déclenche une compétence, lui-même et ses alliés proches obtiennent un bonus d’ATQ équivalant à {1} de son ATQ (jusqu’à 275), pendant {0} s."
+    },
+    "1931": {
+        "name": "Brasier dévorant",
+        "description": "Lorsqu’un personnage Pyro inflige des dégâts, obtient 1 cumul augmentant l’ATQ de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "1941": {
+        "name": "Foudre destructrice",
+        "description": "Lorsque qu’un personnage Électro utilise une compétence, il obtient 1 cumul augmentant les Dégâts de compétence de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "1951": {
+        "name": "Souffle du zéphir",
+        "description": "Lorsque qu’un personnage Anémo utilise une compétence de combat, il obtient un bonus de Puissance de compétence de {1} pendant {0} s."
+    },
+    "1952": {
+        "name": "Cyclone déchaîné",
+        "description": "Lorsqu’une arme à distance d’un personnage Anémo déclenche un Effet supplémentaire, confère à soi-même et aux alliés +{1} de Ténacité pendant {0} s."
+    },
+    "1961": {
+        "name": "Prisme spectral",
+        "description": "Lorsque des ennemis proches d’un personnage Lumino subissent des DGT d’arme, leur Taux CRIT augmente de {0}. Le bonus est accru de +{1} contre les cibles affectées par un malus."
+    },
+    "1962": {
+        "name": "Lueurs jumelles",
+        "description": "Les personnages Lumino obtiennent une augmentation d’ATQ équivalente à [leur Durée de compétence × {0}], jusqu’à un maximum de {1}."
+    },
+    "2001": {
+        "name": "Fulgurance"
+    },
+    "2002": {
+        "name": "Concentration"
+    },
+    "2003": {
+        "name": "Fureur"
+    },
+    "2004": {
+        "name": "Célérité"
+    },
+    "2005": {
+        "name": "Limite"
+    },
+    "2006": {
+        "name": "Entrave"
+    },
+    "2007": {
+        "name": "Fulgurance · Concentration"
+    },
+    "2008": {
+        "name": "Fureur · Entrave"
+    },
+    "2009": {
+        "name": "Entrave · Fulgurance"
+    },
+    "2101": {
+        "name": "Tranchant"
+    },
+    "2102": {
+        "name": "Pénétration"
+    },
+    "2103": {
+        "name": "Écrasement"
+    },
+    "2111": {
+        "name": "Tranchant · Entrave"
+    },
+    "2112": {
+        "name": "Pénétration · Entrave"
+    },
+    "2113": {
+        "name": "Écrasement · Entrave"
+    },
+    "2201": {
+        "name": "Cycle"
+    },
+    "2202": {
+        "name": "Fortune",
+        "description": "Lors de l’obtention de points de Combo via une attaque, a {0} de chance d’obtenir 1 point de Combo supplémentaire."
+    },
+    "2203": {
+        "name": "Cycle · Entrave"
+    },
+    "2301": {
+        "name": "Engagement",
+        "description": "Augmente le Taux CRIT de {0} pour chaque niveau de Combo."
+    },
+    "2302": {
+        "name": "Destin",
+        "description": "Augmente la Chance de déclenchement de {0} pour chaque niveau de Combo."
+    },
+    "2311": {
+        "name": "Brutalité",
+        "description": "Vaincre un ennemi octroie 1 cumul augmentant la Vitesse d’attaque de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "2312": {
+        "name": "Ferveur",
+        "description": "Après avoir vaincu un ennemi, augmente la Vitesse de déplacement de {1} pendant {0} s."
+    },
+    "2321": {
+        "name": "Vigilance",
+        "description": "Lors du déclenchement de l’Effet supplémentaire : Contondant, obtient 1 cumul augmentant les DGT CRIT de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "2322": {
+        "name": "Veilleur",
+        "description": "Lors du déclenchement d’un Effet supplémentaire, obtient 1 cumul augmentant la Portée d’attaque de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "2401": {
+        "name": "Impact"
+    },
+    "2403": {
+        "name": "Éclair"
+    },
+    "2411": {
+        "name": "Impact rapide"
+    },
+    "2412": {
+        "name": "Élan rapide"
+    },
+    "2413": {
+        "name": "Frappe-lumière"
+    },
+    "2421": {
+        "name": "Rémanence",
+        "description": "Lorsqu’une Attaque de glissade inflige des dégâts, a {0} de chance d’obtenir 1 point de Combo supplémentaire."
+    },
+    "2501": {
+        "name": "Chasse aux Souillés",
+        "description": "Augmente les dégâts infligés aux Souillés de {0}."
+    },
+    "2502": {
+        "name": "Chasse à la Légion",
+        "description": "Augmente les dégâts infligés aux soldats de l’Empire Hyperboréen de {0}."
+    },
+    "2503": {
+        "name": "Chasse aux Émissaires Célestes",
+        "description": "Augmente les dégâts infligés aux membres de l’Église Élyséenne de {0}."
+    },
+    "2504": {
+        "name": "Chasse aux Déchus",
+        "description": "Augmente les dégâts infligés aux Déchus de {0}."
+    },
+    "2511": {
+        "name": "Perforation"
+    },
+    "2512": {
+        "name": "Fracture"
+    },
+    "3001": {
+        "name": "Fulgurance"
+    },
+    "3002": {
+        "name": "Concentration"
+    },
+    "3003": {
+        "name": "Fureur"
+    },
+    "3004": {
+        "name": "Célérité"
+    },
+    "3005": {
+        "name": "Échombre"
+    },
+    "3006": {
+        "name": "Entrave"
+    },
+    "3007": {
+        "name": "Fulgurance · Concentration"
+    },
+    "3008": {
+        "name": "Fureur · Entrave"
+    },
+    "3009": {
+        "name": "Concentration · Intimidation"
+    },
+    "3010": {
+        "name": "Fureur · Focalisation"
+    },
+    "3011": {
+        "name": "Échombre · Dextérité"
+    },
+    "3012": {
+        "name": "Célérité · Carquois"
+    },
+    "3013": {
+        "name": "Flèche · Abondance"
+    },
+    "3101": {
+        "name": "Tranchant"
+    },
+    "3102": {
+        "name": "Pénétration"
+    },
+    "3103": {
+        "name": "Écrasement"
+    },
+    "3111": {
+        "name": "Tranchant · Entrave"
+    },
+    "3112": {
+        "name": "Pénétration · Entrave"
+    },
+    "3113": {
+        "name": "Écrasement · Entrave"
+    },
+    "3123": {
+        "name": "Écrasement · Carquois"
+    },
+    "3201": {
+        "name": "Carquois"
+    },
+    "3202": {
+        "name": "Flèche"
+    },
+    "3203": {
+        "name": "Dextérité"
+    },
+    "3204": {
+        "name": "Abondance"
+    },
+    "3301": {
+        "name": "Préparation",
+        "description": "Après un rechargement, augmente la Vitesse d’attaque de {0} pendant {1} s."
+    },
+    "3311": {
+        "name": "Force persistante",
+        "description": "Déclenche une explosion à l’emplacement de la cible après avoir vaincu un ennemi, infligeant des dégâts équivalents à {0} des dégâts d’arme à distance aux ennemis dans un rayon de {1} m."
+    },
+    "3312": {
+        "name": "Ferveur",
+        "description": "Après avoir vaincu un ennemi, augmente la Vitesse de déplacement de {0}, la Vitesse de glissade de {1} et la Vitesse de bond cyclonique de {2} pendant {3} s."
+    },
+    "3321": {
+        "name": "Tyrannie",
+        "description": "Lors d’un coup critique, obtient 1 cumul augmentant la Chance de déclenchement de {0} pendant {1} s, jusqu’à {2} cumuls."
+    },
+    "3322": {
+        "name": "Déclin",
+        "description": "Lors d’un coup critique, a {0} de chance de désarmer la cible."
+    },
+    "3331": {
+        "name": "Traque",
+        "description": "Lors du déclenchement d’un Effet supplémentaire, obtient 1 cumul augmentant le Tir multiple de {1} pendant {0} s, jusqu’à {2} cumuls."
+    },
+    "3332": {
+        "name": "Quiétude",
+        "description": "Lors du déclenchement d’un Effet supplémentaire, a {0} de chance de recharger 1 munition."
+    },
+    "3341": {
+        "name": "Austérité",
+        "description": "Augmente les dégâts en fonction du pourcentage de munitions restantes : plus ce pourcentage est élevé, plus le bonus est important, jusqu’à {0}."
+    },
+    "3342": {
+        "name": "Renversement",
+        "description": "Toutes les {0} instances de DGT d’arme à distance infligées avec n’importe quelle arme confèrent +{1} de DGT d’arme de mêlée pendant {2} s."
+    },
+    "3343": {
+        "name": "Déchéance",
+        "description": "Infliger des DGT d’arme à distance avec n’importe quelle arme fait perdre 10 % de PV lorsque les PV sont à 35 % ou plus. Effet limité à une fois toutes les {0} s."
+    },
+    "3401": {
+        "name": "Explosion furieuse",
+        "description": "Augmente les dégâts des projectiles explosifs de {0}."
+    },
+    "3402": {
+        "name": "Rayon furieux",
+        "description": "Augmente les dégâts des rayons de {0}."
+    },
+    "3403": {
+        "name": "Focalisation"
+    },
+    "3404": {
+        "name": "Accélération"
+    },
+    "3405": {
+        "name": "Ralentissement"
+    },
+    "3411": {
+        "name": "Intimidation"
+    },
+    "3501": {
+        "name": "Chasse aux Souillés",
+        "description": "Augmente les dégâts infligés aux Souillés de {0}."
+    },
+    "3502": {
+        "name": "Chasse à la Légion",
+        "description": "Augmente les dégâts infligés aux soldats de l’Empire Hyperboréen de {0}."
+    },
+    "3503": {
+        "name": "Chasse aux Émissaires Célestes",
+        "description": "Augmente les dégâts infligés aux membres de l’Église Élyséenne de {0}."
+    },
+    "3504": {
+        "name": "Chasse aux Déchus",
+        "description": "Augmente les dégâts infligés aux Déchus de {0}."
+    },
+    "3511": {
+        "name": "Perforation"
+    },
+    "3512": {
+        "name": "Fracture"
+    },
+    "3601": {
+        "name": "Concentration · Fardeau"
+    },
+    "3602": {
+        "name": "Célérité · Ruse"
+    },
+    "3603": {
+        "name": "Carquois · Préparation"
+    },
+    "3604": {
+        "name": "Pluie de flèches",
+        "description": "Réduit les dégâts infligés de {0} (indépendamment des autres modificateurs)."
+    },
+    "3701": {
+        "name": "Siphon d’âme",
+        "description": "Vaincre un ennemi d’un niveau inférieur ou égal au vôtre restaure {0} de Lucidité."
+    },
+    "3702": {
+        "name": "Mutation",
+        "description": "Infliger des dégâts à un ennemi d’un niveau inférieur ou égal au vôtre fait fluctuer les dégâts finaux entre 1 % et {0} de leur valeur initiale."
+    },
+    "3703": {
+        "name": "Malédiction",
+        "description": "Infliger des dégâts à un ennemi d’un niveau inférieur ou égal au vôtre a {0} de chances de le transformer en baril inerte. Lorsqu’il subit à nouveau des dégâts, il est immédiatement vaincu et inflige des Dégâts contondants équivalents à {1} de l’ATQ du personnage aux ennemis dans un rayon de 10 m."
+    },
+    "4201": {
+        "name": "Frappe brutale · Limite"
+    },
+    "4202": {
+        "name": "Impact · Impact rapide"
+    },
+    "4203": {
+        "name": "Éclair · Frappe-lumière"
+    },
+    "4204": {
+        "name": "Répit",
+        "description": "Les attaques chargées ont {0} de chances de restaurer {1} de Lucidité. Cet effet ne peut se déclencher qu’une fois toutes les {2} s."
+    },
+    "4205": {
+        "name": "Ferveur",
+        "description": "Lorsque les dégâts d’une attaque normale ne déclenchent pas de coup critique, la prochaine attaque normale gagne +{0} de Taux CRIT, cumulable jusqu’à +{1}. L’effet est supprimé dès qu’une attaque normale inflige un coup critique."
+    },
+    "6111": {
+        "name": "Poursuite",
+        "description": "Lorsque la Durée de compétence est ≥ {0}, confère +{1} de Dégâts Umbro supplémentaires."
+    },
+    "6112": {
+        "name": "Ailes · Inspiration · Poursuite",
+        "description": "Lorsque la Durée de compétence est ≥ {0}, confère +{1} de Dégâts Umbro supplémentaires."
+    },
+    "6113": {
+        "name": "Concentration",
+        "description": "Lorsque la Durée de compétence est ≥ {0}, votre Taux CRIT et celui de vos alliés augmentent de {1}."
+    },
+    "6114": {
+        "name": "Ailes · Inspiration · Concentration",
+        "description": "Lorsque la Durée de compétence est ≥ {0}, votre Taux CRIT et celui de vos alliés augmentent de {1}."
+    },
+    "6121": {
+        "name": "Ardeur",
+        "description": "Lorsque la Portée de compétence est ≥ {0}, votre ATQ augmente de {1}."
+    },
+    "6122": {
+        "name": "Ailes · Inspiration · Ardeur",
+        "description": "Lorsque la Portée de compétence est ≥ {0}, votre ATQ augmente de {1}."
+    },
+    "6123": {
+        "name": "Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence et celle de vos alliés augmentent de {1}."
+    },
+    "6124": {
+        "name": "Ailes · Inspiration · Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence et celle de vos alliés augmentent de {1}."
+    },
+    "6131": {
+        "name": "Ardeur",
+        "description": "Lorsque la Portée de compétence est ≥ {0}, votre ATQ augmente de {1}."
+    },
+    "6132": {
+        "name": "Ailes · Inspiration · Ardeur",
+        "description": "Lorsque la Portée de compétence est ≥ {0}, votre ATQ augmente de {1}."
+    },
+    "6133": {
+        "name": "Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence et celle de vos alliés augmentent de {1}."
+    },
+    "6134": {
+        "name": "Ailes · Inspiration · Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence et celle de vos alliés augmentent de {1}."
+    },
+    "6141": {
+        "name": "Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence augmente de {1}."
+    },
+    "6142": {
+        "name": "Ailes · Inspiration · Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence augmente de {1}."
+    },
+    "6143": {
+        "name": "Vigueur",
+        "description": "Lorsque la Lucidité max est ≥ {0}, votre Vigueur et celle de vos alliés augmentent de {1}."
+    },
+    "6144": {
+        "name": "Ailes · Inspiration · Vigueur",
+        "description": "Lorsque la Lucidité max est ≥ {0}, votre Vigueur et celle de vos alliés augmentent de {1}."
+    },
+    "6151": {
+        "name": "Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence augmente de {1}."
+    },
+    "6152": {
+        "name": "Ailes · Inspiration · Décision",
+        "description": "Lorsque l’Efficacité de compétence est ≥ {0}, votre Puissance de compétence augmente de {1}."
+    },
+    "6153": {
+        "name": "Ténacité",
+        "description": "Lorsque la Lucidité max est ≥ {0}, votre Ténacité et celle de vos alliés augmentent de {1}."
+    },
+    "6154": {
+        "name": "Ailes · Inspiration · Ténacité",
+        "description": "Lorsque la Lucidité max est ≥ {0}, votre Ténacité et celle de vos alliés augmentent de {1}."
+    },
+    "6161": {
+        "name": "Vigueur",
+        "description": "Lorsque la Portée de compétence est ≥ {0}, votre Vigueur augmente de {1}."
+    },
+    "6162": {
+        "name": "Ailes · Inspiration · Vigueur",
+        "description": "Lorsque la Portée de compétence est ≥ {0}, votre Vigueur augmente de {1}."
+    },
+    "6163": {
+        "name": "Concentration",
+        "description": "Lorsque la Durée de compétence est ≥ {0}, votre Taux CRIT et celui de vos alliés augmentent de {1}."
+    },
+    "6164": {
+        "name": "Ailes · Inspiration · Concentration",
+        "description": "Lorsque la Durée de compétence est ≥ {0}, votre Taux CRIT et celui de vos alliés augmentent de {1}."
+    },
+    "31321": {
+        "name": "Néant · Décision"
+    },
+    "31322": {
+        "name": "Marébrise · Décision"
+    },
+    "31323": {
+        "name": "Enfer · Décision"
+    },
+    "31324": {
+        "name": "Tonnerre · Décision"
+    },
+    "31325": {
+        "name": "Rafale · Décision"
+    },
+    "31326": {
+        "name": "Aurore · Décision"
+    },
+    "101001": {
+        "name": "Tourbillon illusoire",
+        "description": "Modifie l’Attaque normale de l’Épée : inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "101002": {
+        "name": "Domaine de fission",
+        "description": "Modifie l’Attaque chargée de l’Épée : inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "101003": {
+        "name": "Floraison d’ombrelames",
+        "description": "Modifie l’Attaque chargée de l’Épée : l’attaque chargée invoque des Ombrelames qui explosent à l’impact contre un obstacle ou lors de leur dissipation, infligeant d’importants Dégâts de zone. Inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "102001": {
+        "name": "Cascade perforante",
+        "description": "Modifie l’Attaque chargée de l’Arme d’hast : vous projetez 5 armes vers l’avant, touchant tous les ennemis sur votre trajectoire. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "102002": {
+        "name": "Onde retentissante",
+        "description": "Modifie l’Attaque plongeante de l’Arme d’hast : l’impact génère une onde de choc de plus grande portée. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "102003": {
+        "name": "Percée dominante",
+        "description": "Modifie l’Attaque normale de l’Arme d’hast : invoque des lances spectrales pour attaquer. Inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "102004": {
+        "name": "Résonance transperçante",
+        "description": "Modifie l’Attaque chargée de l’Arme d’hast : déclenche une ruée vers l’avant, infligeant des dégâts aux ennemis sur la trajectoire. Inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "103001": {
+        "name": "Âme tranchante",
+        "description": "Modifie l’Attaque normale de l’Espadon : la dernière frappe libère trois lames d’énergie qui frappent les ennemis sur leur trajectoire. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "103002": {
+        "name": "Charge sauvage",
+        "description": "Modifie l’Attaque chargée de l’Espadon : vous pouvez vous déplacer pendant la charge et agripper jusqu’à 4 ennemis contrôlables sur votre trajectoire. Dépenser des points de Combo prolonge la durée de déplacement. À la fin de la charge ou lors du relâchement, déclenche une large attaque de zone. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "103003": {
+        "description": "Modifie l’Attaque normale de l’Espadon : invoque des engrenages tournoyants qui assènent une volée de coups. Inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "104001": {
+        "name": "Floraison incisive",
+        "description": "Modifie l’Attaque de glissade des Doubles lames : vous foncez en avant, infligeant des dégâts à tous les ennemis sur votre trajectoire. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "104002": {
+        "name": "Acrobaties des lames",
+        "description": "Modifie l’Attaque normale des Doubles lames : assemble les deux lames pour effectuer une attaque tournoyante. Inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "104003": {
+        "name": "Valse des lames faucheuses",
+        "description": "Modifie l’Attaque chargée des Doubles lames : assemble les lames puis les projette vers l’avant, blessant les ennemis sur leur trajectoire. Inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "106001": {
+        "name": "Tempête lunaire",
+        "description": "Modifie l’Attaque chargée du Katana : après avoir touché un ennemi, vous bondissez puis effectuez une attaque plongeante infligeant plusieurs coups aux ennemis proches. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "150401": {
+        "name": "Drone de Su Yi : Canon détonateur",
+        "description": "Modifie l’Attaque chargée du Katana : après avoir touché un ennemi, vous bondissez puis effectuez une attaque plongeante infligeant plusieurs coups aux ennemis proches. Les dégâts sont augmentés de 100 % par rapport à l’attaque de base."
+    },
+    "150402": {
+        "name": "Drone de Su Yi : Espadon"
+    },
+    "150403": {
+        "name": "Tourelle de Su Yi : Projecteur de bouclier"
+    },
+    "150404": {
+        "name": "Tourelle de Su Yi : Canon lévitant"
+    },
+    "150405": {
+        "name": "Module de mobilité de Su Yi : Amplificateur de capacité énergétique"
+    },
+    "150406": {
+        "name": "Module de mobilité de Su Yi : Amplificateur de régénération d’énergie"
+    },
+    "202003": {
+        "name": "Percée dominante",
+        "description": "Modifie l’Attaque normale de l’Arme d’hast : invoque des lances spectrales pour attaquer. Inflige {0} de dégâts supplémentaires par rapport à l’attaque de base."
+    },
+    "203001": {
+        "name": "Âme tranchante",
+        "description": "Modifie l’Attaque normale de l’Espadon : la dernière frappe libère trois ondes tranchantes qui frappent les ennemis sur leur trajectoire. Les dégâts sont augmentés de {0} par rapport à l’attaque de base."
+    },
+    "204001": {
+        "name": "Floraison incisive",
+        "description": "Modifie l’Attaque de glissade des Doubles lames : vous foncez en avant, infligeant des dégâts à tous les ennemis sur votre trajectoire. Les dégâts sont augmentés de {0} par rapport à l’attaque de base."
+    }
+}

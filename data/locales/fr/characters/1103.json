@@ -1,0 +1,73 @@
+{
+    "name": "Phantasio",
+    "subtitle": "La Voix Oubliée",
+    "skills": {
+        "1103": {
+            "ComboDamage1": "Dégâts du 1ᵉʳ coup de [Griffes sauvages]",
+            "ComboDamage2": "Dégâts du 2ᵉ coup de [Griffes sauvages]",
+            "ComboDamage3": "Dégâts du 3ᵉ coup de [Griffes sauvages]",
+            "ComboDamage4": "Dégâts du 4ᵉ coup de [Griffes sauvages]",
+            "DamageRadius": "Rayon des dégâts de [Griffes sauvages]",
+            "ExSpToAtk": "Bonus d’ATQ supplémentaire",
+            "FallAttackDamage": "Dégâts d’attaque plongeante de [Griffes sauvages]",
+            "LimitOff": "Limite du bonus d’ATQ supplémentaire",
+            "MarkRate": "Bonus de dégâts par cumul d’[Adagio]",
+            "MarkRestore1": "Régénération de Lucidité via [Fermata]",
+            "MarkRestore2": "[Fusion] obtenue via [Fermata]",
+            "MarkSustain": "Durée d’[Adagio]",
+            "MaxAtk": "Limite du bonus d’ATQ",
+            "RayDamage": "Dégâts du rayon d’énergie de [Hurlement funèbre]",
+            "RayLength": "Longueur du rayon d’énergie de [Hurlement funèbre]",
+            "Restore": "[Fusion] obtenue via [Duo]",
+            "Skill01Damage": "Dégâts",
+            "Skill01Msp1": "[Fusion] obtenue via [Recitativo]",
+            "Skill01Msp2": "[Fusion] obtenue via [Aria]",
+            "Skill01SkillRange": "Augmentation de la Portée de compétence de [Presto]",
+            "Skill01SpCost": "Coût en Lucidité",
+            "Skill01Sustain": "Durée de [Presto]",
+            "Skill02Msp": "[Fusion] obtenue par seconde en [Fureur bestiale]",
+            "SpToAtk": "Bonus d’ATQ",
+            "SspCost": "Consommation de Fusion par seconde",
+            "section_skill01_01": "Recitativo",
+            "section_skill01_02": "Aria",
+            "section_skill03_01": "Sous les projecteurs",
+            "section_skill03_02": "Fureur bestiale : Dévotion",
+            "term_Combo": "Duo",
+            "term_Finish": "Fermata",
+            "term_HyperForm": "Fureur bestiale : Dévotion",
+            "term_Skill01": "Aria",
+            "term_exp_Combo": "Accorde une certaine quantité de [Fusion]. Ne peut se déclencher qu’une fois toutes les 0,1 s.",
+            "term_exp_Finish": "Augmente les Dégâts en fonction du nombre de cumuls d’[Adagio] sur la cible, puis les retire.\nSi la cible possède 10 cumuls, restaure de la Lucidité et confère de la [Fusion].\nDéclenchement limité à une fois par attaque.",
+            "term_exp_HyperForm": "Pendant l’état [Fureur bestiale : Dévotion], consomme continuellement la [Fusion] au lieu de la Lucidité pour maintenir la forme bestiale.\nAugmente la Vitesse de compétence et l’ATQ proportionnellement à la Lucidité max du personnage.\nTant que cet état est actif, empêche la régénération de [Fusion] normalement obtenue en maintenant la forme bestiale.",
+            "term_exp_Skill01": "Bondit vers l’avant, inflige des Dégâts Umbro aux ennemis sur sa trajectoire et confère [Presto].\n[Presto] : augmente la Portée de compétence et confère l’immunité aux interruptions."
+        },
+        "110301": {
+            "name": "Recitativo",
+            "description": "Inflige des Dégâts Umbro aux ennemis devant lui et applique 5 cumuls d’[Adagio], jusqu’à un maximum de 10. Gagner un cumul rafraîchit la durée.\nEn état [Fureur bestiale], cette compétence est remplacée par [Aria]."
+        },
+        "110302": {
+            "name": "Lever de rideau",
+            "description": "Entre en état [Fureur bestiale], consommant continuellement de la Lucidité. Lorsque la Lucidité atteint 0, l’état prend fin. Les armes ne peuvent pas être utilisées dans cet état.\nAttaque de mêlée remplacée par [Griffes sauvages], qui enchaîne jusqu’à 4 coups infligeant des Dégâts Umbro. En l’air, déclenche une Attaque plongeante infligeant des Dégâts Umbro en zone.\nAttaque à distance remplacée par [Hurlement funèbre], tirant un rayon d’énergie infligeant des Dégâts Umbro.\n— Le 3ᵉ coup de [Griffes sauvages] et [Hurlement funèbre] déclenche [Duo].\n— Le 4ᵉ coup de [Griffes sauvages] et l’Attaque plongeante déclenchent [Fermata]."
+        },
+        "110303": {
+            "name": "Sous les projecteurs",
+            "description": "En état [Fureur bestiale], augmente l’Attaque selon la Lucidité max de Phantasio.\nPhantasio gagne de la [Fusion] en utilisant des compétences, jusqu’à un maximum égal à sa Lucidité max.\n— Utiliser [Recitativo] ou [Aria] accorde de la [Fusion].\n— En état [Fureur bestiale], il en gagne aussi automatiquement chaque seconde.\nLorsque la [Fusion] atteint son maximum, il entre en [Fureur bestiale : Dévotion]."
+        },
+        "110304": {
+            "name": "Concerto",
+            "description": "Le 3ᵉ coup de [Griffes sauvages] et [Hurlement funèbre] a une chance d’appliquer 1 cumul d’[Adagio]."
+        }
+    },
+    "introns": {
+        "iLvl1": "La [Fusion] obtenue via [Duo] augmente jusqu’à {0} de la Lucidité max.",
+        "iLvl2": "Pendant l’utilisation du 3ᵉ coup de [Griffes sauvages] et de [Hurlement funèbre], réduit les Dégâts subis de {0} et porte la probabilité d’appliquer [Adagio] via [Concerto] à 100 %.",
+        "iLvl3": "[Recitativo] niveau +2 ; [Sous les projecteurs] niveau +1.",
+        "iLvl4": "Lorsque le 4e coup de [Griffes sauvages] ou une Attaque plongeante inflige des dégâts, ceux-ci sont augmentés de {0} si la cible possède 10 cumuls de [Adagio].",
+        "iLvl5": "[Lever de rideau] niveau +2 ; [Sous les projecteurs] niveau +1.",
+        "iLvl6": "[Presto] confère un bonus supplémentaire de +{0} en Vigueur. Lorsque l’effet de [Duo] génère de la [Fusion], la durée de [Presto] est prolongée de 0,2 s."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

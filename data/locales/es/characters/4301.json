@@ -1,0 +1,59 @@
+{
+    "name": "Sibylle",
+    "subtitle": "La Grajilla",
+    "skills": {
+        "4301": {
+            "Skill01Damage": "Daño de [Conquistador Divino]",
+            "Skill01DamageSp": "Daño de [Castigo de Legión]",
+            "Skill01Radius": "Radio de Daño de [Conquistador Divino]",
+            "Skill01RadiusSp": "Radio del Campo de [Castigo de Legión]",
+            "Skill01SecondEnergy": "Costo de [Poder del Trueno]",
+            "Skill02DamageRate": "Tasa de Transferencia de Daño",
+            "Skill02ExploreDamage": "Daño",
+            "Skill02ExploreRange": "Radio de Daño",
+            "Skill02LastTime": "Duración",
+            "Skill02LinkDamage": "Daño por Enlace",
+            "Skill02LinkDamageSp": "Daño por Enlace Mejorado",
+            "Skill02Radius": "Radio de Efecto",
+            "Skill02SecondEnergy": "Costo de [Poder del Trueno]",
+            "Skill03EnergyAdd": "Obtención de [Poder del Trueno]",
+            "Skill04Rate": "Probabilidad de Efecto",
+            "section_skill02_01": "Invocación: Orbe Trueno de Caótico",
+            "section_skill02_02": "Tormenta Devastadora",
+            "term_Skill01": "Castigo de Legión",
+            "term_Skill02": "Invocación: Orbe Trueno de Caótico",
+            "term_Skill02Damage": "Tormenta Devastadora",
+            "term_exp_Skill01": "Tras 1.5 segundos de generarse, consume ciertos puntos de [Poder del Trueno] cada 0.4 s para infligir Daño Electro a 1 enemigo aleatorio dentro del rango del campo, con una duración de hasta 10 s. Cuando [Poder del Trueno] se agota a 0, el campo de [Castigo de Legión] se disipa. Pueden existir un máximo de 3 campos de [Castigo de Legión] a la vez.",
+            "term_exp_Skill02": "Hereda un cierto porcentaje de los PV Máx. de Sibylle, tiene 0 DEF y es tratada como una unidad enemiga.\nTras ser invocada, [Orbe Trueno de Caótico] activa [Tormenta Devastadora] una vez cada 3 s.\nTras ser invocada, [Orbe Trueno de Caótico] se vincula a los 5 enemigos más lejanos dentro de su rango y vincula a 1 enemigo adicional por segundo, hasta un total de 10 enemigos vinculados simultáneamente. [Orbe Trueno de Caótico] inflige Daño Electro a los objetivos vinculados una vez por segundo.\nCuando [Orbe Trueno de Caótico] recibe daño, un cierto porcentaje del daño se transfiere a los objetivos vinculados.",
+            "term_exp_Skill02Damage": "Inflige Daño Electro a los enemigos cercanos."
+        },
+        "430101": {
+            "name": "Conquistador Divino",
+            "description": "Inflige Daño Electro a los enemigos dentro del rango frontal y crea un campo de [Castigo de Legión] en las ubicaciones de daño."
+        },
+        "430102": {
+            "name": "Invocador de Tormentas",
+            "description": "Invoca [Orbe Trueno de Caótico]. Puede existir un máximo de 1 al mismo tiempo.\nConsume [Poder del Trueno] para invocar un [Orbe Trueno de Caótico] mejorado. El intervalo para que el [Orbe Trueno de Caótico] mejorado active [Tormenta Devastadora] se reduce a 2 s y su daño por enlace aumenta."
+        },
+        "430103": {
+            "name": "Poder del Trueno",
+            "description": "Cuando el daño infligido activa un Efecto Adicional, Sibylle obtiene ciertos puntos de [Poder del Trueno], hasta un máximo de 300 puntos. [Conquistador Divino] e [Invocador de Tormentas] pueden potenciarse consumiendo puntos de [Poder del Trueno]."
+        },
+        "430104": {
+            "name": "Maestro de las Nubes de Tormenta",
+            "description": "El daño infligido por [Conquistador Divino] y [Castigo de Legión] tiene una probabilidad de activar un Efecto Adicional, basándose en la Probabilidad de Activación del Arma de cuerpo a cuerpo de Sibylle."
+        }
+    },
+    "introns": {
+        "iLvl1": "Al recibir daño de [Conquistador Divino] y [Castigo de Legión], la proporción de transferencia de daño de [Orbe Trueno de Caótico] aumenta en {0}.",
+        "iLvl2": "Aumenta el límite de puntos de [Poder del Trueno] a 600. Cada punto de [Poder del Trueno] aumenta el daño de [Castigo de Legión] en {0}. Cada punto de [Poder del Trueno] aumenta la proporción de transferencia de daño de [Orbe Trueno de Caótico] en {1}.",
+        "iLvl3": "[Conquistador Divino] nivel +2; [Poder del Trueno] nivel +1.",
+        "iLvl4": "Cuando [Castigo de Legión] inflige daño, hay una probabilidad de activación de {0} de activar su efecto una vez más.",
+        "iLvl5": "[Invocador de Tormentas] nivel +2; [Poder del Trueno] nivel +1.",
+        "iLvl6": "Cuando un enemigo se vincula a la [Orbe Trueno de Caótico] por primera vez, [Sibylle] inflige una instancia adicional de daño de [Castigo de Legión] al 500% del valor base, activando automáticamente el Efecto Adicional Electro."
+    },
+    "profile": {
+        "allegiance": "La 13.ª Legión",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

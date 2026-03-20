@@ -1,0 +1,169 @@
+{
+  "menus": {
+    "playground": "Database Dev Playground",
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "stats": {
+    "atk": "ATK",
+    "hp": "HP",
+    "sanity": "Sanity",
+    "def": "DEF (Static)",
+    "shield": "Shield (Static)",
+    "vol": "Tolerance Limit (Vol)"
+  },
+  "labels": {
+    "loading": "Loading Dictionaries...",
+    "skillLvl": "Skill Level {level} / {max}",
+    "charLvl": "Char Lvl {level} / {max}",
+    "multiplier": "Multiplier: x{value}",
+    "expNext": "EXP for NEXT level:",
+    "levelingChar": "Leveling: Character ({name})",
+    "source": "思绪片段来源"
+  },
+  "profile": {
+    "allegiance": "势力",
+    "birthplace": "出生地",
+    "birthday": "生日",
+    "characterInfo": "角色介绍",
+    "gender": "性别",
+    "genderOptions": {
+      "female": "女",
+      "male": "男"
+    },
+    "preferredMelee": "偏好近战武器",
+    "preferredRanged": "偏好远程武器",
+    "traits": "特质",
+    "characterRoles": "角色定位"
+  },
+  "archive": {
+    "filters": {
+      "modType": "武器类型",
+      "suitabilityType": "适用对象",
+      "suitabilityElements": "适用元素",
+      "element": "元素",
+      "role": "角色定位",
+      "playStyle": "定位",
+      "preferredMelee": "近战偏好",
+      "preferredRanged": "远程偏好",
+      "weaponKind": "武器类型",
+      "category": "类别",
+      "meleeType": "近战",
+      "rangedType": "远程",
+      "attackType": "攻击类型",
+      "trackType": "轨道类型",
+      "wedgeCategory": "类别",
+      "rarity": "稀有度"
+    },
+    "actions": {
+      "clearFilters": "清除筛选"
+    },
+    "help": {
+      "filterHint": "单击加入 · 双击排除 · 第三次点击或右键重置"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "角色",
+    "melee": "近战",
+    "ranged": "远程",
+    "meleeConsonance": "近战共鸣",
+    "rangedConsonance": "远程共鸣"
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "Consonance": {
+      "name": "共鸣",
+      "description": "擅长激活或强化共鸣武器之间的协同效果。"
+    },
+    "Summon": {
+      "name": "召唤",
+      "description": "召唤实体或构造体协助战斗。"
+    },
+    "CrowdControl": {
+      "name": "控制",
+      "description": "限制敌人的行动或打断其动作。"
+    },
+    "Healing": {
+      "name": "治疗",
+      "description": "擅长为自己或队友恢复生命值。"
+    },
+    "Shielding": {
+      "name": "护盾",
+      "description": "生成护盾以吸收受到的伤害。"
+    },
+    "SanityRecovery": {
+      "name": "理智恢复",
+      "description": "提升理智恢复能力以延长持续作战时间。"
+    },
+    "HPScale": {
+      "name": "生命倍率",
+      "description": "战斗表现主要受最大生命值影响。"
+    },
+    "DEFScale": {
+      "name": "防御倍率",
+      "description": "战斗表现主要受防御力影响。"
+    },
+    "SanityScale": {
+      "name": "理智倍率",
+      "description": "战斗表现主要受最大理智影响。"
+    },
+    "DPS": {
+      "name": "输出"
+    },
+    "Support": {
+      "name": "辅助"
+    },
+    "SkillDMG": {
+      "name": "技能输出"
+    },
+    "WeaponDMG": {
+      "name": "武器输出"
+    }
+  },
+  "playStyles": {
+    "MainChar": "站场",
+    "CombatPartner": "协战",
+    "Any": "泛用"
+  },
+  "elements": {
+    "Pyro": "火属性",
+    "Hydro": "水属性",
+    "Anemo": "风属性",
+    "Electro": "雷属性",
+    "Lumino": "光属性",
+    "Umbro": "暗属性",
+    "Non": "中立"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "活力魔灵",
+      "Inactive": "失活魔灵"
+    },
+    "labels": {
+      "location": "出没地",
+      "rarity": "稀有度",
+      "ascensionLevel": "觉醒阶段",
+      "activeSkill": "主动技能",
+      "passiveSkill": "被动技能",
+      "traits": "特质"
+    },
+    "locations": {
+      "Everywhere": "全地区"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+    "name": "Sibylle",
+    "subtitle": "La Corneille",
+    "skills": {
+        "4301": {
+            "Skill01Damage": "Dégâts d’[Usurpation divine]",
+            "Skill01DamageSp": "Dégâts de [Châtiment de la Légion]",
+            "Skill01Radius": "Rayon des dégâts d’[Usurpation divine]",
+            "Skill01RadiusSp": "Rayon de la zone de [Châtiment de la Légion]",
+            "Skill01SecondEnergy": "Coût de [Puissance foudroyante]",
+            "Skill02DamageRate": "Taux de transfert des dégâts",
+            "Skill02ExploreDamage": "Dégâts",
+            "Skill02ExploreRange": "Rayon de dégâts",
+            "Skill02LastTime": "Durée",
+            "Skill02LinkDamage": "Dégâts de liaison",
+            "Skill02LinkDamageSp": "Dégâts de liaison renforcés",
+            "Skill02Radius": "Rayon d’effet",
+            "Skill02SecondEnergy": "Coût de [Puissance foudroyante]",
+            "Skill03EnergyAdd": "Points de [Puissance foudroyante] obtenus",
+            "Skill04Rate": "Taux de conversion de la Chance de déclenchement",
+            "section_skill02_01": "Invocation : Orbe chaotique",
+            "section_skill02_02": "Tempête destructrice",
+            "term_Skill01": "Châtiment de la Légion",
+            "term_Skill02": "Invocation : Orbe chaotique",
+            "term_Skill02Damage": "Tempête destructrice",
+            "term_exp_Skill01": "Après 1,5 s, consomme de la [Puissance foudroyante] toutes les 0,4 s pour frapper un ennemi aléatoire dans la zone, infligeant des Dégâts Électro. Dure jusqu’à 10 s. Lorsque la [Puissance foudroyante] est épuisée, le champ [Châtiment de la Légion] disparaît. Jusqu’à 3 champs peuvent coexister.",
+            "term_exp_Skill02": "Hérite d’un pourcentage des PV max de Sibylle, possède 0 DÉF et est considéré comme une unité ennemie.\n[Invocation : Orbe du tonnerre chaotique] déclenche une [Tempête dévastatrice] toutes les 3 s.\nÀ son invocation, lie jusqu’à 5 ennemis les plus éloignés dans sa portée, ajoutant un lien supplémentaire chaque seconde, jusqu’à 10 cibles maximum.\nInflige des Dégâts Électro à chaque cible liée toutes les secondes.\nLorsqu’il subit des dégâts, une partie de ces dégâts est transférée aux cibles liées.",
+            "term_exp_Skill02Damage": "Inflige des Dégâts Électro aux ennemis proches."
+        },
+        "430101": {
+            "name": "Usurpation divine",
+            "description": "Inflige des Dégâts Électro aux ennemis devant elle et crée une zone de [Châtiment de la Légion]."
+        },
+        "430102": {
+            "name": "Appel de la tempête",
+            "description": "Invoque un [Orbe chaotique]. Un seul peut exister à la fois.\nSi [Puissance foudroyante] est consommée, invoque un Orbe chaotique renforcé :\n– L’intervalle de [Tempête destructrice] passe à 2 s.\n– Les Dégâts de liaison sont augmentés."
+        },
+        "430103": {
+            "name": "Puissance foudroyante",
+            "description": "Lorsque Sibylle déclenche un Effet supplémentaire, elle gagne des points de [Puissance foudroyante], jusqu’à un maximum de 300.\n[Usurpation divine] et [Appel de la tempête] peuvent être renforcés en consommant ces points."
+        },
+        "430104": {
+            "name": "Souveraine de l’orage",
+            "description": "Les dégâts d’[Usurpation divine] et [Châtiment de la Légion] peuvent déclencher un Effet supplémentaire : Électro, basé sur la Chance de déclenchement de son arme de mêlée."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lorsque [Orbe chaotique] subit les dégâts d’[Usurpation divine] ou [Châtiment de la Légion], son taux de transfert de dégâts augmente de {0}.",
+        "iLvl2": "Limite de point de [Puissance foudroyante] augmenté à 600. Chaque point augmente les Dégâts de [Châtiment de la Légion] de {0}. Chaque point augmente le taux de transfert de dégâts de l’[Orbe chaotique] de {1}.",
+        "iLvl3": "[Usurpation divine] niveau +2 ; [Puissance foudroyante] niveau +1.",
+        "iLvl4": "À chaque fois que [Châtiment de la Légion] inflige des dégâts, a {0} de chance de déclencher l’effet une fois supplémentaire.",
+        "iLvl5": "[Appel de la tempête] niveau +2 ; [Puissance foudroyante] niveau +1.",
+        "iLvl6": "Lorsqu’un ennemi est lié pour la première fois à [Invocation : Orbe chaotique], [Sibylle] lui inflige une instance supplémentaire de dégâts de [Châtiment de la Légion] à 500 % de la valeur de base, déclenchant automatiquement l’Effet supplémentaire Électro."
+    },
+    "profile": {
+        "allegiance": "XIIIᵉ Légion",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

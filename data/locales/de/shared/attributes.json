@@ -1,0 +1,239 @@
+{
+    "ATK": {
+        "name": "ANG"
+    },
+    "ATK_Dark": {
+        "name": "Umbro-ANG",
+        "description": "Beim Auslösen eines Bonuseffekts wird dem Ziel ein 6 Sekunden anhaltender Umbro-DoT zugefügt und die Wiederherstellungs-GES der Kampfhaltung des Ziels verringert, bis zu 6-mal stapelbar."
+    },
+    "ATK_Fire": {
+        "name": "Pyro-ANG",
+        "description": "Beim Auslösen eines Bonuseffekts wird dem Ziel ein 6 Sekunden anhaltender Pyro-DoT zugefügt, bis zu 6-mal stapelbar."
+    },
+    "ATK_Light": {
+        "name": "Lumino-ANG",
+        "description": "Beim Auslösen eines Bonuseffekts wird dem Ziel ein 6 Sekunden anhaltender Lumino-DoT zugefügt, bis zu 6-mal stapelbar, und die verbleibende Dauer aller Bonuseffekte wird zurückgesetzt."
+    },
+    "ATK_Slash": {
+        "name": "Hieb-ANG",
+        "description": "Beim Auslösen des Bonuseffekts: Hieb wird der durch diesen Hieb verursachte Schaden an Schilden auf das 2-Fache erhöht."
+    },
+    "ATK_Smash": {
+        "name": "Erschütterungs-ANG",
+        "description": "Beim Auslösen des Bonuseffekts: Erschütterung wird die Kampfhaltungsreduktion dieses Treffers auf das 2-Fache erhöht."
+    },
+    "ATK_Spike": {
+        "name": "Durchdringungs-ANG",
+        "description": "Beim Auslösen des Bonuseffekts: Durchdringung wird der durch diese Durchdringung verursachte Schaden an LP auf das 1,5-Fache erhöht."
+    },
+    "ATK_Thunder": {
+        "name": "Elektro-ANG",
+        "description": "Beim Auslösen eines Bonuseffekts wird dem Ziel ein 6 Sekunden anhaltender Elektro-DoT zugefügt, bis zu 6-mal stapelbar."
+    },
+    "ATK_Water": {
+        "name": "Hydro-ANG",
+        "description": "Beim Auslösen eines Bonuseffekts wird dem Ziel ein 6 Sekunden anhaltender Hydro-DoT zugefügt, bis zu 6-mal stapelbar."
+    },
+    "ATK_Wind": {
+        "name": "Anemo-ANG",
+        "description": "Beim Auslösen eines Bonuseffekts wird dem Ziel ein 6 Sekunden anhaltender Anemo-DoT zugefügt, bis zu 6-mal stapelbar."
+    },
+    "AtkUp": {
+        "name": "Erhöhung des ANG"
+    },
+    "AttackRange": {
+        "name": "Angriffsreichweite"
+    },
+    "AtkRangeUp": {
+        "name": "Angriffsreichweite"
+    },
+    "AttackRange_Bullet": {
+        "name": "Projektil-Explosionsradius"
+    },
+    "AttackSpeed": {
+        "name": "Angriffs-GES"
+    },
+    "AtkSpeedUp": {
+        "name": "Angriffs-GES"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "Sturzangriff-GES"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "GES des geladenen Angriffs"
+    },
+    "AttackSpeed_Reload": {
+        "name": "Nachlade-GES"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "Gleitangriff-GES"
+    },
+    "BulletConver": {
+        "name": "Munitions-Umwandlungsrate",
+        "description": "Die Umwandlungsrate der aus der [Munitionskiste] erhaltenen Munition in die Munition dieser Waffe."
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "Spiralsprung-GES"
+    },
+    "BulletMax": {
+        "name": "Max. Munition"
+    },
+    "BulletSpeed": {
+        "name": "Projektil-GES"
+    },
+    "CRD": {
+        "name": "KRIT-SCH"
+    },
+    "CrdUp": {
+        "name": "KRIT-SCH"
+    },
+    "CRI": {
+        "name": "KRIT-Rate",
+        "description": "Überschreitet die KRIT-Rate 100 %, erhöht sich die KRIT-Stufe und verursacht höheren KRIT-SCH."
+    },
+    "CriUp": {
+        "name": "KRIT-Rate",
+        "description": "Überschreitet die KRIT-Rate 100 %, erhöht sich die KRIT-Stufe und verursacht höheren KRIT-SCH."
+    },
+    "ComboHoldTime": {
+        "name": "Kombodauer"
+    },
+    "DEF": {
+        "name": "VTD"
+    },
+    "DropDistance": {
+        "name": "Sammelradius"
+    },
+    "ES": {
+        "name": "Schild"
+    },
+    "MaxEs": {
+        "name": "Schild"
+    },
+    "EnmityValue": {
+        "name": "Entschlossenheit",
+        "description": "Je niedriger der eigene LP-Prozentsatz, desto höher der verursachte Schaden."
+    },
+    "ExcelWeaponTag": {
+        "name": "Waffenbeherrschung",
+        "description": "Beim Ausrüsten einer passenden Waffe wird der ANG dieser Waffe um 20 % erhöht."
+    },
+    "FallAttackRate": {
+        "name": "Sturzangriff-SCH"
+    },
+    "Hp": {
+        "name": "LP"
+    },
+    "JumpVelocityModifier": {
+        "name": "Sprung-GES"
+    },
+    "LevelLimit": {
+        "name": "Stufe-Obergrenze"
+    },
+    "MagazineCapacity": {
+        "name": "Magazinkapazität"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "Ausweichversuche"
+    },
+    "MaxComboCount": {
+        "name": "Max. Kombo"
+    },
+    "MaxHp": {
+        "name": "Max. LP"
+    },
+    "MaxSp": {
+        "name": "Max. Geist"
+    },
+    "ModSlotNum": {
+        "name": "Dämonenkeil-Platz"
+    },
+    "ModVolume": {
+        "name": "Dämonenkeil-Toleranz"
+    },
+    "MultiShoot": {
+        "name": "Mehrfachschussrate",
+        "description": "Die Wahrscheinlichkeit, beim Schießen 1 zusätzliches Projektil abzufeuern, ohne Munition zu verbrauchen. Über 100 % besteht die Wahrscheinlichkeit, mehrere zusätzliche Projektile auf einmal abzufeuern."
+    },
+    "MultiShootUpLayer": {
+        "name": "Mehrfachschussrate",
+        "description": "Die Wahrscheinlichkeit, beim Schießen 1 zusätzliches Projektil abzufeuern, ohne Munition zu verbrauchen. Über 100 % besteht die Wahrscheinlichkeit, mehrere zusätzliche Projektile auf einmal abzufeuern."
+    },
+    "MultiShootModifierRate": {
+        "name": "Mehrfachschussrate der Waffen"
+    },
+    "OnceDamagedPercent": {
+        "name": "Maximaler Schaden pro Treffer (% der max. LP)"
+    },
+    "RayLength": {
+        "name": "Strahlenlänge"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "Die Wahrscheinlichkeit, beim Nachladen keine Munition zu verbrauchen"
+    },
+    "SkillEfficiency": {
+        "name": "Fähigkeitseffizienz",
+        "description": "Beeinflusst die Geistkosten der Fähigkeiten."
+    },
+    "DamagedRate": {
+        "name": "Erlittener SCH"
+    },
+    "HitMontageRate": {
+        "name": "Erholungs-GES nach erlittenem Treffer"
+    },
+    "SkillIntensity": {
+        "name": "Fähigkeits-SCH",
+        "description": "Beeinflusst einen Teil des Fähigkeits-SCH sowie die Stärke positiver und negativer Effekte."
+    },
+    "SkillRange": {
+        "name": "Fähigkeitsreichweite",
+        "description": "Beeinflusst den Wirkungsbereich einiger Fähigkeitseffekte."
+    },
+    "SkillRangeUp": {
+        "name": "Fähigkeitsreichweite",
+        "description": "Beeinflusst den Wirkungsbereich einiger Fähigkeitseffekte."
+    },
+    "SkillSustain": {
+        "name": "Fähigkeitsdauer",
+        "description": "Beeinflusst die Dauer einiger Fähigkeitseffekte."
+    },
+    "SlideAttackRate": {
+        "name": "Gleitangriff-SCH"
+    },
+    "SlideFrictionModifier": {
+        "name": "Gleitreibung"
+    },
+    "Sp": {
+        "name": "Anfangsgeist"
+    },
+    "SpRecoverValue": {
+        "name": "Natürliche Wiederherstellungs-GES des Geists"
+    },
+    "StrongValue": {
+        "name": "Moral",
+        "description": "Je höher der eigene LP-Prozentsatz, desto höher der verursachte Schaden."
+    },
+    "TriggerEsRate": {
+        "name": "Schaden am Schild bei Auslösung des Bonuseffekts: Hieb"
+    },
+    "TriggerHpRate": {
+        "name": "Schaden an LP bei Auslösung des Bonuseffekts: Durchdringung"
+    },
+    "TriggerProbModifierValue": {
+        "name": "Waffen-Auslöserate"
+    },
+    "TriggerProbability": {
+        "name": "Auslöserate",
+        "description": "Die Wahrscheinlichkeit, bei einem einzelnen Treffer Bonuseffekte auszulösen. Wird sie ausgelöst, treten alle zu diesem Treffer gehörenden Bonuseffekte gleichzeitig in Kraft."
+    },
+    "TriggerProb": {
+        "name": "Auslöserate",
+        "description": "Die Wahrscheinlichkeit, bei einem einzelnen Treffer Bonuseffekte auszulösen. Wird sie ausgelöst, treten alle zu diesem Treffer gehörenden Bonuseffekte gleichzeitig in Kraft."
+    },
+    "WeaponCRIModifierRate": {
+        "name": "KRIT-Rate der Waffen"
+    },
+    "ToleranceCap": {
+        "name": "Toleranzlimit"
+    }
+}

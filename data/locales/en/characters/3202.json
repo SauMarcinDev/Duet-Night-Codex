@@ -1,0 +1,46 @@
+{
+    "name": "Camilla",
+    "skills": {
+        "3202": {
+            "Passive01Damage01": "[Laceration] Detonation Damage",
+            "Skill01Buff01": "Skill Speed Bonus per [Inebriation] Stack",
+            "Skill01Buff02": "+[Spinblade] Launch Speed per [Inebriation] Stack",
+            "Skill01CostSp01": "[Burgundy Flurry] Sanity Cost per Strike",
+            "Skill02Damage01": "[Spinblade] Damage",
+            "Skill02Distance": "[Spinblade] Launch Distance",
+            "Skill02LastTime": "[Spinblade] Duration",
+            "Skill02Radius": "[Spinblade] Targeting Range",
+            "Skill02Speed": "[Spinblade] Launch Speed",
+            "term_Passive01": "Laceration",
+            "term_Skill01": "Inebriation",
+            "term_Skill02": "Spinblade",
+            "term_exp_Passive01": "All Weapon and Skill DMG (excluding [Spinblades] and [Laceration]) detonates 1 stack of [Laceration], dealing additional Pyro damage. Max 30 detonations per second.",
+            "term_exp_Skill01": "Gains Skill Speed. [Spinblades] duration is paused. Gains immunity to Hitstun. All [Inebriation] stacks are removed when [Burgundy Flurry] ends.",
+            "term_exp_Skill02": "When orbiting around the character, [Spinblades] deal damage to enemies once every 2s.\nWhen launched, it travels back after reaching a certain distance. If struck by [Burgundy Flurry] while returning, it is relaunched toward a random enemy within range. Each launch refreshes its speed based on [Inebriation] stacks, dealing damage 1 time along the path both on its way out and back. A maximum of 8 [Spinblades] can exist at once."
+        },
+        "320201": {
+            "name": "Burgundy Flurry",
+            "description": "Launches all [Spinblades], dealing Pyro DMG to enemies in front and granting 1 stack of [Inebriation] to the user. Tap repeatedly or hold the normal skill or melee attack button to unleash a flurry of attacks."
+        },
+        "320202": {
+            "name": "Claret Waltz",
+            "description": "Summon 8 [Spinblades] that orbit around you."
+        },
+        "320203": {
+            "name": "Blood Upon Wine",
+            "description": "Damage from [Spinblades] inflicts 1 stack of [Laceration], stacking up to 20 times."
+        },
+        "320204": {
+            "name": "Blood Beneath Wine",
+            "description": "Detonating [Laceration] grants the triggering character 1 [Tipsy Mark]. Restores Sanity once every 20 Marks gained."
+        }
+    },
+    "introns": {
+        "iLvl1": "Damage from [Spinblades] has a {0} chance to inflict 1 additional stack of [Laceration].",
+        "iLvl2": "When orbited by [Spinblades], reduces Damage Taken by {0} and increases Damage Dealt by {1}.",
+        "iLvl3": "[Burgundy Flurry] Level +2, [Claret Waltz] Level +1.",
+        "iLvl4": "Damage from [Laceration] detonation is increased by {0}, [Spinblade] Launch Speed is increased by {1}.",
+        "iLvl5": "[Claret Waltz] Level +2, [Burgundy Flurry] Level +1.",
+        "iLvl6": "All Weapon and Skill DMG (excluding [Spinblades] and [Laceration]) detonates 2 stacks of [Laceration]."
+    }
+}

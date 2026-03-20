@@ -1,0 +1,37 @@
+{
+    "name": "{nickname}",
+    "subtitle": "{nickname}",
+    "skills": {
+        "1601": {
+            "Skill01Damage": "Schwertwellen-SCH",
+            "Skill01Width": "Schwertwellen-Breite",
+            "section_skill02_01": "Weißglut",
+            "term_Skill02": "Weißglut",
+            "term_exp_Skill02": "Erhöht den Waffen-SCH."
+        },
+        "160101": {
+            "name": "Morgendämmerung jenseits der Nacht",
+            "description": "Entfesselt 2 Schwertwellen, die Lumino-SCH bei getroffenen Gegnern verursachen und garantiert Lumino-Bonuseffekte auslösen."
+        },
+        "160102": {
+            "name": "Leuchtblitz",
+            "description": "Verursacht Lumino-SCH an Gegnern in der Nähe und gewährt sich selbst und Verbündeten sowohl Ultra-Schilde als auch [Weißglut]."
+        },
+        "160103": {
+            "name": "Streuung",
+            "description": "Wenn ein Lumino-Bonuseffekt ausgelöst wird, wird ein zusätzlicher Lumino-Flächenschaden am Standort des Ziels verursacht. Dieser Effekt kann alle 0,5 Sek. einmal ausgelöst werden."
+        },
+        "160104": {
+            "name": "Strahlende Anmut",
+            "description": "Beim Einsatz von [Leuchtblitz] wird die Auslöserate für sich selbst und Verbündete erhöht."
+        }
+    },
+    "introns": {
+        "iLvl1": "Mit [Weißglut] wird der SCH der Schwertwellen von [Morgendämmerung jenseits der Nacht] um {0} erhöht.",
+        "iLvl2": "Beim Einsatz von [Leuchtblitz] wrd ein [Prisma]-Feld mit einem Radius von 10 m erzeugt, das {0} Sek. anhält. Verringert kontinuierlich die Bewegungs-GES der Gegner im Feld um {1}.",
+        "iLvl3": "Stufe von [Morgendämmerung jenseits der Nacht] +2, Stufe von [Streuung] +1.",
+        "iLvl4": "Beim Einsatz einer Fähigkeit wird die Angriffs-GES um {0} für {1} Sek. erhöht, bis zu {2}-mal stapelbar.",
+        "iLvl5": "Stufe von [Leuchtblitz] +2, Stufe von [Streuung] +1.",
+        "iLvl6": "[Weißglut] gewährt zusätzlich +{0} KRIT-Rate."
+    }
+}

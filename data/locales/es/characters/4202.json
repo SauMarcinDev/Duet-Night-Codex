@@ -1,0 +1,47 @@
+{
+    "name": "Randy",
+    "subtitle": "Holgazán Astuto",
+    "skills": {
+        "4202": {
+            "Skill01DebuffDmg": "Daño Periódico",
+            "Skill01DebuffRate": "Reducción de ATQ",
+            "Skill02EsConvertRate": "Otorga Escudo Ultra",
+            "Skill02EsDamage": "Daño",
+            "Skill02Sustain": "Duración de [Escudo Especial]",
+            "section_skill01_01": "Rencor por Sobrecarga de Trabajo",
+            "section_skill02_01": "Impacto",
+            "term_Skill01": "Barrera",
+            "term_Skill01Buff": "Rencor por Sobrecarga de Trabajo",
+            "term_exp_Skill01": "[Barrera] bloquea proyectiles frontales y absorbe su daño. Expira al absorber daño equivalente al 100% de los PV Máx. de Randy.",
+            "term_exp_Skill01Buff": "Disminuye el ATQ e inflige Daño Electro una vez cada 2 s."
+        },
+        "420201": {
+            "name": "Desidia Legítima",
+            "description": "Despliega una [Barrera] frente a Randy e inflige Daño Electro a los enemigos cercanos.\nDurante el despliegue, consume Cordura con el tiempo; Randy no puede moverse ni usar armas y es inmune al Aturdimiento por golpe al recibir daño. Aplica continuamente [Rencor por Sobrecarga de Trabajo] a los enemigos cercanos.\nAl usar esta habilidad de nuevo, la [Barrera] se retira."
+        },
+        "420202": {
+            "name": "Regalo Especial",
+            "description": "Lanza 1 [Escudo Especial] hacia adelante. Cuando [Escudo Especial] se detiene, activa [Impacto] 1 vez. Mientras está activo en el campo de batalla, [Escudo Especial] activa [Impacto] cada 3 s durante la duración.\n[Impacto] inflige daño solo a los escudos, según la DEF de Randy, y otorga un Escudo Ultra, según la DEF de Randy, a Randy y sus aliados. A los objetivos con 0 escudo, [Impacto] los paraliza."
+        },
+        "420203": {
+            "name": "Escudo Compartido",
+            "description": "Cuando Randy otorga con éxito un Escudo Ultra a un compañero, aplica una acumulación que aumenta su DEF según la DEF de Randy, hasta un máximo de 10 acumulaciones."
+        },
+        "420204": {
+            "name": "Merecido Descanso",
+            "description": "Una vez que [Barrera] absorbe daño equivalente al 70% de los PV Máx. de Randy, consume Cordura para reiniciar [Barrera] e inflige una vez el mismo daño de despliegue de barrera que [Desidia Legítima]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Cuando [Barrera] bloquea un proyectil y absorbe su daño, inflige 1 acumulación de [Rencor por Sobrecarga de Trabajo] a la fuente de daño durante 3 s. Solo de esta manera se puede acumular [Rencor por Sobrecarga de Trabajo], hasta un máximo de 2 acumulaciones.",
+        "iLvl2": "Cada nivel de Randy aumenta su límite de Escudo Ultra en {0} puntos.",
+        "iLvl3": "[Desidia Legítima] nivel +2; [Escudo Compartido] nivel +1.",
+        "iLvl4": "El objetivo alcanzado por [Impacto] recibe inmediatamente 1 vez el daño de [Rencor por Sobrecarga de Trabajo] infligido al objetivo.",
+        "iLvl5": "[Regalo Especial] nivel +2; [Escudo Compartido] nivel +1.",
+        "iLvl6": "Cuando [Impacto] impacta a un objetivo, también inflige Daño Electro adicional igual a {0} veces los [puntos de Escudo + puntos de Escudo Ultra] de Randy."
+    },
+    "profile": {
+        "allegiance": "La 13.ª Legión",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

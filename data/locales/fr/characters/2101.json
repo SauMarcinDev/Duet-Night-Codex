@@ -1,0 +1,44 @@
+{
+    "name": "Rebecca",
+    "subtitle": "Méduse Sentimentale",
+    "skills": {
+        "2101": {
+            "DotDamage": "Dégâts de [Venin de l’amour]",
+            "DotRadius": "Rayon de propagation de [Venin de l’amour]",
+            "DotSustain": "Durée de [Venin de l’amour]",
+            "Skill02": "Bonus de dégâts par cumul de [Venin de l’amour]",
+            "term_Dot": "Venin de l’amour",
+            "term_Summon": "Invocation : Aurelia",
+            "term_exp_Dot": "Inflige des Dégâts Hydro toutes les 2 s. Lorsqu’un ennemi affecté par [Venin de l’amour] est vaincu, il transmet ses cumuls restants et leur durée aux ennemis proches.",
+            "term_exp_Summon": "Hérite de 100 % des statistiques de Rebecca et attaque continuellement les ennemis proches, infligeant des Dégâts Hydro."
+        },
+        "210101": {
+            "name": "Caresse d’Aurelia",
+            "description": "Invoque 1 [Aurelia]. Jusqu’à 3 peuvent être présentes simultanément."
+        },
+        "210102": {
+            "name": "Rosée de Lada",
+            "description": "Inflige des Dégâts Hydro aux ennemis proches. Les dégâts augmentent en fonction du nombre de cumuls de [Venin de l’amour] présents sur les cibles."
+        },
+        "210103": {
+            "name": "Jugement du cœur",
+            "description": "Lorsqu’elle inflige des dégâts avec une arme de mêlée ou qu’une [Aurelia] attaque, Rebecca applique 1 cumul de [Venin de l’amour], jusqu’à 6 cumuls."
+        },
+        "210104": {
+            "name": "Amour toxique",
+            "description": "Les Attaques normales avec une arme de mêlée ont une chance de déclencher immédiatement les dégâts de [Venin de l’amour] appliqués à la cible.\nLes attaques de [Rosée de Lada] déclenchent toujours cet effet."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lorsqu’un Effet supplémentaire est déclenché, applique 1 cumul additionnel de [Venin de l’amour].",
+        "iLvl2": "Le nombre maximal d’[Aurelia] passe à 5, et le plafond de cumuls de [Venin de l’amour] passe à 8.",
+        "iLvl3": "[Caresse d’Aurelia] niveau +2 ; [Épreuve d’Amour Pur] niveau +1.",
+        "iLvl4": "Réduit les dégâts subis de la part des ennemis affectés par [Venin de l’amour] de {0}.",
+        "iLvl5": "[Rosée de Lada] niveau +2 ; [Jugement du cœur] niveau +1.",
+        "iLvl6": "Lorsque Rebecca vainc une cible affectée par [Venin de l’amour], elle gagne 1 cumul conférant +{0} d’Attaque pendant {1} s, jusqu’à {2} cumuls.\nL’obtention d’un nouveau cumul réinitialise la durée restante."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "République de Luca"
+    }
+}

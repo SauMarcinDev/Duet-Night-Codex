@@ -1,0 +1,54 @@
+{
+    "name": "Truffle y Filbert",
+    "subtitle": "¡A por todas, Comisarias!",
+    "skills": {
+        "5101": {
+            "AtkDamage1": "Daño de 1.º golpe de Filbert",
+            "AtkDamage2": "Daño de 2.º golpe de Filbert",
+            "DecreasePerScd": "Disminución de [Pasión por el Trabajo] por segundo",
+            "FallAtkDamage": "Daño del Ataque de Descenso de Filbert",
+            "GoalDamage": "Daño de Punto Final",
+            "GoalDamageRadius": "Radio del Daño de Punto Final",
+            "IncreasePerHit": "Restauración de [Pasión por el Trabajo] tras infligir daño",
+            "SpCostDot": "Costo de Cordura por segundo",
+            "section_skill01_01": "Trotadores Trota-Trota",
+            "section_skill01_02": "Trotadores Carga-Carga",
+            "term_Skill01": "Trotadores Carga-Carga",
+            "term_Skill02_Value": "Pasión por el Trabajo",
+            "term_exp_Skill01": "Mantén pulsada la habilidad para consumir Cordura continuamente mientras montas a [Filbert] en una carga continua, lo que inflige Daño Anemo a los enemigos en el camino. La carga se detiene al chocar con un obstáculo e inflige Daño Anemo en área.",
+            "term_exp_Skill02_Value": "[Pasión por el Trabajo] disminuye 5 puntos por segundo y restaura 1 al infligir daño por impacto. Durante [Trotadores Carga-Carga], [Pasión por el Trabajo] no disminuirá. Cuando [Pasión por el Trabajo] llega a 0, desmonta y libera [Trotadores Trota-Trota] una vez."
+        },
+        "510101": {
+            "name": "Trotadores Trota-Trota",
+            "description": "Ordena que [Filbert] cargue hacia adelante e inflige Daño Anemo a los enemigos en su camino. Al golpear un obstáculo, provoca daño en área Anemo. Al usar esta habilidad, cura a Truffle y a los aliados, y aumenta su daño infligido.\nCuando Truffle monta a [Filbert], esta habilidad se reemplaza por [Trotadores Carga-Carga]."
+        },
+        "510102": {
+            "name": "Barriga llena, manos llenas",
+            "description": "Truffle cabalga sobre [Filbert] y obtiene 100 puntos de [Pasión por el Trabajo]. Al cabalgar, aumenta su Velocidad de Movimiento e inflige Daño Anemo a los enemigos en su camino al moverse.\nMientras cabalga, no puede usar armas, pero puede ordenarle a [Filbert] que ejecute ataques. Al usar esta habilidad de nuevo, Truffle desmonta y libera [Trotadores Trota-Trota] una vez."
+        },
+        "510103": {
+            "name": "¡A por todas, Comisarias!",
+            "description": "Obtiene 1 acumulación de [Peso Pesado] por cada segundo que se mantiene en movimiento, hasta un máximo de 10 acumulaciones. [Peso Pesado]: aumenta el daño infligido y reduce el daño recibido."
+        },
+        "510104": {
+            "name": "Suministros de Combate",
+            "description": "Al infligir daño de habilidad, existe la posibilidad de generar 1 [Caja de suministros de munición]."
+        },
+        "510191": {
+            "name": "Picotear y Encontrar",
+            "description": "<H>[Disponible solo al desplegarse como Compañero de combate]</>\nAumenta Tenacidad propio y de los aliados cuando hay 2 o más personajes con el mismo atributo en el equipo."
+        }
+    },
+    "introns": {
+        "iLvl1": "Reduce la velocidad de disminución de [Pasión por el Trabajo] un 50%.",
+        "iLvl2": "Al usar una habilidad, aplica un aumento de ATQ a los compañeros durante {0} s, equivalente a {1} de los PV Máx. de [Truffle], con un aumento máximo de {2}.",
+        "iLvl3": "[Trotadores Trota-Trota] nivel +2; [¡A por todas, Comisarias!] nivel +1.",
+        "iLvl4": "Aumenta el límite de acumulaciones de [Peso Pesado] a 20. Al comenzar a montar A [Filbert], obtiene 20 acumulaciones de [Peso Pesado].",
+        "iLvl5": "[Barriga llena, manos llenas] nivel +2; [¡A por todas, Comisarias!] nivel +1.",
+        "iLvl6": "Tras recoger [Sal volátil activada], [Gota de tranquilizante] o [Caja de suministros de munición], obtiene 1 acumulación que aumenta el daño de habilidad en {0}, hasta un máximo de {1} acumulaciones, durante {2} s."
+    },
+    "profile": {
+        "allegiance": "Iglesia Elysiana",
+        "birthplace": "Iglesia Elysiana"
+    }
+}

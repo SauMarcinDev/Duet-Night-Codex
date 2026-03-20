@@ -1,0 +1,39 @@
+{
+    "name": "Tabethe",
+    "subtitle": "Trucos Acuosos",
+    "skills": {
+        "2301": {
+            "Rate": "Aumento de daño de [Invocación: Tentáculos]",
+            "term_Summon": "Invocación: Tentáculos",
+            "term_exp_Summon": "Hereda el 100% de las estadísticas de Tabethe, infligiendo continuamente Daño Hydro a los enemigos cercanos y capturando hasta 2 enemigos para inmovilizarlos."
+        },
+        "230101": {
+            "name": "¡Truco Especial!",
+            "description": "Ordena a todas las [Invocaciones: Tentáculos] atacar una vez y aumenta el daño infligido de ese ataque. Otorga a sí mismo y a sus aliados un bono de Daño de Habilidad."
+        },
+        "230102": {
+            "name": "¡Paliza por la Justicia!",
+            "description": "Invoca 9 [Tentáculos] alrededor de Tabethe."
+        },
+        "230103": {
+            "name": "¡Que empiece el Espectáculo!",
+            "description": "Al infligir Daño CRIT con un arma a distancia, hay probabilidad de invocar 1 [Tentáculo] cerca del objetivo. Este efecto solo puede ocurrir una vez por segundo. Un máximo de 18 [Tentáculos] pueden estar presentes simultáneamente."
+        },
+        "230104": {
+            "name": "¡Tentáculos a raudales!",
+            "description": "Al invocar [Tentáculos], Tabethe obtiene 1 acumulación de Prob. CRIT, hasta 10 acumulaciones."
+        }
+    },
+    "introns": {
+        "iLvl1": "Aumenta el número de [Tentáculos] invocados por [¡Paliza por la Justicia!] a 12 y el número máximo de [Tentáculos] que pueden existir al mismo tiempo a 24.",
+        "iLvl2": "Cuando [Tentáculos] inflige daño, Tabethe tiene {0} de probabilidad de recargar 1 proyectil. Este efecto solo puede activarse una vez cada segundo..",
+        "iLvl3": "[¡Truco Especial!] nivel +2; [¡Que empiece el Espectáculo!] nivel +1.",
+        "iLvl4": "Por cada [Tentáculo] en el campo, la Prob. CRIT de Tabethe aumenta en {0}.",
+        "iLvl5": "[¡Paliza por la Justicia!] nivel +2; [¡Que empiece el Espectáculo!] nivel +1.",
+        "iLvl6": "Los enemigos capturados por el [Tentáculo] reciben Daño de Hydro equivalente a {0} del ATQ del [Tentáculo] una vez cada 2 s."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "República de Luca"
+    }
+}

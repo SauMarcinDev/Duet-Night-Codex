@@ -1,0 +1,39 @@
+{
+    "name": "Tabethe",
+    "subtitle": "Trublion Abyssal",
+    "skills": {
+        "2301": {
+            "Rate": "Bonus de dégâts de [Invocation : Tentacules]",
+            "term_Summon": "Invocation : Tentacules",
+            "term_exp_Summon": "Héritent de 100 % des statistiques de Tabethe. Attaquent continuellement les ennemis proches, infligent des Dégâts Hydro et peuvent saisir jusqu’à 2 cibles pour les immobiliser."
+        },
+        "230101": {
+            "name": "Coup de maître !",
+            "description": "Ordonne à toutes les [Invocations : Tentacules] d’attaquer une fois, augmentant les dégâts infligés par cette attaque.\nConfère également à vous-même et à vos alliés un bonus de Dégâts de compétence."
+        },
+        "230102": {
+            "name": "Justice tentaculaire !",
+            "description": "Invoque 9 [Tentacules] autour de Tabethe."
+        },
+        "230103": {
+            "name": "Pan ! Encore un !",
+            "description": "Lorsqu’une arme à distance inflige un DGT CRIT, Tabethe a une chance d’invoquer 1 [Tentacule] près de la cible. Cet effet ne peut se produire qu’une fois par seconde. Un maximum de 18 [Tentacules] peuvent être présents simultanément."
+        },
+        "230104": {
+            "name": "Y’en a d’autres !",
+            "description": "Lorsqu’un [Tentacule] est invoqué, Tabethe gagne 1 cumul augmentant son Taux CRIT, jusqu’à 10 cumuls."
+        }
+    },
+    "introns": {
+        "iLvl1": "[Justice tentaculaire !] invoque désormais 12 [Tentacules], et le nombre maximal pouvant être présents simultanément passe à 24.",
+        "iLvl2": "Lorsqu’un [Tentacule] inflige des dégâts, il y a {0} de chance de restaurer 1 munition pour Tabethe. Cet effet peut se déclencher une fois par seconde.",
+        "iLvl3": "[Coup de maître !] niveau +2 ; [Pan ! Encore un !] niveau +1.",
+        "iLvl4": "Pour chaque [Tentacule] présent sur le champ de bataille, le Taux CRIT de Tabethe augmente de {0}.",
+        "iLvl5": "[Justice tentaculaire !] niveau +2 ; [Pan ! Encore un !] niveau +1.",
+        "iLvl6": "Les ennemis saisis par un [Tentacule] subissent des Dégâts Hydro équivalents à {0} de l’ATQ du [Tentacule] toutes les 2 s."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "République de Luca"
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "name": "{nickname}",
+    "skills": {
+        "1601": {
+            "Skill01Damage": "Daño de onda de espada",
+            "Skill01Width": "Ancho de onda de espada",
+            "section_skill02_01": "Incandescencia",
+            "term_Skill02": "Incandescencia",
+            "term_exp_Skill02": "Aumenta el Daño de Arma."
+        },
+        "160101": {
+            "name": "Aurora y Crepúsculo",
+            "description": "Libera 2 ondas de espada que infligen Daño Lumino y garantizando la activación de los efectos extra Lumino."
+        },
+        "160102": {
+            "name": "Llamarada",
+            "description": "Inflige Daño Lumino a los enemigos cercanos, otorga Escudo Ultra a sí mismo y aliados, y aplica [Incandescencia]."
+        },
+        "160103": {
+            "name": "Difusión",
+            "description": "Al activar un efecto extra Lumino, inflige daño de área Lumino adicional en la posición del objetivo. Este efecto solo puede ocurrir una vez cada 0,5 s."
+        },
+        "160104": {
+            "name": "Gracia Radiante",
+            "description": "Al usar [Llamarada], aumenta la Probabilidad de Activación propia y de aliados."
+        }
+    },
+    "introns": {
+        "iLvl1": "Con [Incandescencia], las ondas de espada de [Aurora y Crepúsculo] infligen {0} más de daño.",
+        "iLvl2": "Al usar [Llamarada], crea un campo [Prisma] de 10 m de radio que dura {0} s. Los enemigos dentro del campo sufren una reducción continua de Velocidad de Movimiento de {1}.",
+        "iLvl3": "[Aurora y Crepúsculo] nivel +2, [Difusión] nivel +1.",
+        "iLvl4": "Al usar una Habilidad de combate, obtienes Velocidad de Ataque +{0} durante {1} s, hasta {2} acumulaciones.",
+        "iLvl5": "[Llamarada] nivel +2, [Difusión] nivel +1.",
+        "iLvl6": "[Incandescencia] también otorga Prob. CRIT +{0}."
+    }
+}

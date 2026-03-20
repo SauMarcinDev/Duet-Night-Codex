@@ -1,0 +1,47 @@
+{
+    "name": "Randy",
+    "subtitle": "Lässiger Faulenzer",
+    "skills": {
+        "4202": {
+            "Skill01DebuffDmg": "DoT",
+            "Skill01DebuffRate": "Reduzierung des ANG",
+            "Skill02EsConvertRate": "Gewährt Ultra-Schild",
+            "Skill02EsDamage": "SCH",
+            "Skill02Sustain": "Dauer des [Gemeinsamen Schilds]",
+            "section_skill01_01": "Überlastungsgroll",
+            "section_skill02_01": "Aufprall",
+            "term_Skill01": "Barriere",
+            "term_Skill01Buff": "Überlastungsgroll",
+            "term_exp_Skill01": "[Barriere] blockt Frontalangriffe ab und absorbiert deren Schaden. Sie verschwindet, sobald sie Schaden in Höhe von 100 % der Randys max. LP absorbiert hat.",
+            "term_exp_Skill01Buff": "Reduziert den ANG und verursacht Elektro-SCH einmal alle 2 Sek."
+        },
+        "420201": {
+            "name": "Legitimes Faulenzen",
+            "description": "Errichtet eine [Barriere] vor sich und fügt Gegnern in der Nähe Elektro-SCH zu.\n [Barriere] verbraucht im Laufe der Zeit Geist. Währenddessen kann sich Randy weder bewegen noch eine Waffe benutzen und ist immun gegen Trefferstarre. Gegner in der Nähe werden durch [Barriere] mit [Überlastungsgroll] belegt.\n Wenn diese Fähigkeit erneut eingesetzt wird, wird die [Barriere] aufgehoben."
+        },
+        "420202": {
+            "name": "Spezialgeschenk",
+            "description": "Wirft 1 [Schild nach Maß] nach vorne. Wenn er zum Stillstand kommt, wird einmal [Aufprall] ausgelöst. Solange [Schild nach Maß] auf dem Schlachtfeld aktiv ist, wird alle 3 Sekunden [Aufprall] erneut ausgelöst.\n „[Aufprall] verursacht nur bei Schilden Schaden, basierend auf Randys VTD, und gewährt Randy und seinen Verbündeten einen Ultra-Schild, der ebenfalls auf Randys VTD basiert. Ziele mit einem Schildwert von 0 werden beim [Aufprall] gelähmt."
+        },
+        "420203": {
+            "name": "Gemeinsamer Schild",
+            "description": "Wenn Randy einem Teammitglied erfolgreich einen Ultra-Schild gewährt, wird seine VTD basierend auf Randys VTD erhöht, bis zu 10-mal stapelbar."
+        },
+        "420204": {
+            "name": "Wohlverdiente Pause",
+            "description": "Sobald [Barriere] Schaden in Höhe von 70 % von Randys maximalen LP absorbiert hat, wird Geist verbraucht, um die [Barriere] zu erneuern, und es wird einmal der Barriere-Schaden von [Legitimes Faulenzen] ausgelöst."
+        }
+    },
+    "introns": {
+        "iLvl1": "Wenn [Barriere] den Schaden von Geschossen absorbiert, wird der Angreifer 3 Sekunden lang mit 1 Stapelung [Überlastungsgroll] belegt. Auf diese Weise kann [Überlastungsgroll] bis zu 2-mal gestapelt werden.",
+        "iLvl2": "Jede von Randys Stufen erhöht seine Ultra-Schild-Obergrenze um {0} Punkte.",
+        "iLvl3": "Stufe von [Legitimes Faulenzen] +2; Stufe von [Gemeinsamer Schild] +1.",
+        "iLvl4": "Wenn ein Ziel vom Effekt [Aufprall] getroffen wird, erleidet es einmal den Schaden von [Überlastungsgroll].",
+        "iLvl5": "Stufe von [Spezialgeschenk] +2; Stufe von [Gemeinsamer Schild] +1.",
+        "iLvl6": "Wenn [Aufprall] ein Ziel trifft, wird zusätzlich Elektro-SCH in Höhe von {0} von Randys [Schild-Punkte + Ultra-Schil-Punkte] verursacht."
+    },
+    "profile": {
+        "allegiance": "Die 13. Legion",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

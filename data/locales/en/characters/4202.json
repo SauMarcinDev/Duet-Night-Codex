@@ -1,0 +1,47 @@
+{
+    "name": "Randy",
+    "subtitle": "Savvy Slacker",
+    "skills": {
+        "4202": {
+            "Skill01DebuffDmg": "Periodic Damage",
+            "Skill01DebuffRate": "ATK Reduced",
+            "Skill02EsConvertRate": "Grants Ultra Shield",
+            "Skill02EsDamage": "Damage",
+            "Skill02Sustain": "[Bespoke Shield] Duration",
+            "section_skill01_01": "Overwork Grudge",
+            "section_skill02_01": "Impact",
+            "term_Skill01": "Barrier",
+            "term_Skill01Buff": "Overwork Grudge",
+            "term_exp_Skill01": "[Barrier] blocks frontal projectiles and absorbs their damage, and expires once it has absorbed damage equivalent to 100% of Randy's Max HP.",
+            "term_exp_Skill01Buff": "Decreases ATK, and deals Electro Damage once every 2s."
+        },
+        "420201": {
+            "name": "Legitimate Slackness",
+            "description": "Deploys a [Barrier] in front of Randy and deals Electro Damage to nearby enemies.\n[Barrier] consumes Sanity over time, during which Randy cannot move or use any weapon and is immune to Hitstun when taking damage. [Barrier] inflicts [Overwork Grudge] on nearby enemies.\nWhen this skill is used again, the [Barrier] is retracted."
+        },
+        "420202": {
+            "name": "Special Gift",
+            "description": "Throws 1 [Bespoke Shield] forward, triggering [Impact] once when it halts. While active on the battlefield, [Bespoke Shield] triggers [Impact] every 3s.\n[Impact] deals damage only to Shields, based on Randy's DEF, and grants an Ultra Shield based on Randy's DEF to Randy and allies. For targets with 0 Shield, [Impact] paralyses them."
+        },
+        "420203": {
+            "name": "Shared Shield",
+            "description": "When Randy successfully grants an Ultra Shield to a teammate, applies 1 stack that increases their DEF based on Randy's DEF to them, up to 10 stacks."
+        },
+        "420204": {
+            "name": "Well-Deserved Break",
+            "description": "Once [Barrier] has absorbed damage equivalent to 70% of Randy's Max HP, consumes Sanity to reset the [Barrier] and deals the same barrier deployment damage of [Legitimate Slackness] 1 time."
+        }
+    },
+    "introns": {
+        "iLvl1": "When [Barrier] absorbs damage from projectiles, inflicts 1 stack of [Overwork Grudge] on the attacker for 3s, up to 2 stacks. [Overwork Grudge] is only stackable in this way.",
+        "iLvl2": "Each Randy's level increases his Ultra Shield cap by {0} points.",
+        "iLvl3": "[Legitimate Slackness] Level +2; [Shared Shield] Level +1.",
+        "iLvl4": "Target hit by [Impact] immediately takes the damage of [Overwork Grudge] inflicted on the target 1 time.",
+        "iLvl5": "[Special Gift] Level +2; [Shared Shield] Level +1.",
+        "iLvl6": "When [Impact] hits a target, it also deals additional Electro DMG equal to {0} of Randy's [Shield points + Ultra Shield points]."
+    },
+    "profile": {
+        "allegiance": "The 13th Legion",
+        "birthplace": "Hyperborean Empire"
+    }
+}

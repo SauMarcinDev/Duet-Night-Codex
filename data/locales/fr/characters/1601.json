@@ -1,0 +1,36 @@
+{
+    "name": "{nickname}",
+    "skills": {
+        "1601": {
+            "Skill01Damage": "Dégâts de l’onde tranchante",
+            "Skill01Width": "Largeur de l’onde tranchante",
+            "section_skill02_01": "Incandescence",
+            "term_Skill02": "Incandescence",
+            "term_exp_Skill02": "Augmente les DGT d’arme."
+        },
+        "160101": {
+            "name": "Aurore et Crépuscule",
+            "description": "Libère 2 ondes tranchantes infligeant des Dégâts Lumino et déclenchant toujours l’Effet supplémentaire : Lumino."
+        },
+        "160102": {
+            "name": "Flamboiement",
+            "description": "Inflige des Dégâts Lumino aux ennemis proches, confère un Ultra-bouclier au personnage et aux alliés, et applique [Incandescence]."
+        },
+        "160103": {
+            "name": "Diffusion",
+            "description": "Lorsqu’un Effet supplémentaire : Lumino est déclenché, inflige des Dégâts Lumino de zone à l’emplacement de la cible. Cet effet ne peut se produire qu’une fois toutes les 0,5 s."
+        },
+        "160104": {
+            "name": "Grâce rayonnante",
+            "description": "Utiliser [Flamboiement] augmente la Chance de déclenchement du personnage et des alliés."
+        }
+    },
+    "introns": {
+        "iLvl1": "Sous [Incandescence], les ondes tranchantes d’[Aurore et Crépuscule] infligent +{0} dégâts.",
+        "iLvl2": "Lors de l’utilisation de [Flamboiement], crée une zone [Prisme] de 10 m de rayon durant {0} s. Les ennemis présents dans la zone voient leur Vitesse de déplacement réduite de {1} en continu.",
+        "iLvl3": "[Aurore et Crépuscule] niveau +2 ; [Diffusion] niveau +1.",
+        "iLvl4": "L’utilisation d’une compétence confère +{0} % de Vitesse d’attaque pendant {1} s, jusqu’à {2} cumuls.",
+        "iLvl5": "[Flamboiement] niveau +2 ; [Diffusion] niveau +1.",
+        "iLvl6": "[Incandescence] confère également +{0} % de Taux CRIT."
+    }
+}

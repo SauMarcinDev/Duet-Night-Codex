@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Zona de Pruebas de Desarrollo",
+    "home": "Inicio",
+    "settings": "Ajustes"
+  },
+  "stats": {
+    "atk": "ATQ",
+    "hp": "PV",
+    "sanity": "Cordura",
+    "def": "DEF (Fija)",
+    "shield": "Escudo (Fijo)",
+    "vol": "Límite de Tolerancia (Vol)"
+  },
+  "labels": {
+    "loading": "Cargando Diccionarios...",
+    "skillLvl": "Nivel de Habilidad {level} / {max}",
+    "charLvl": "Nvl Pers {level} / {max}",
+    "multiplier": "Multiplicador: x{value}",
+    "expNext": "EXP para PRÓXIMO nivel:",
+    "levelingChar": "Subiendo de Nivel: Personaje ({name})",
+    "source": "Fuentes"
+  },
+  "profile": {
+    "allegiance": "Alianza",
+    "birthplace": "Lugar de nacimiento",
+    "birthday": "Cumpleaños:",
+    "characterInfo": "Info. del personaje",
+    "gender": "Género:",
+    "genderOptions": {
+      "female": "Femenino",
+      "male": "Masculino"
+    },
+    "preferredMelee": "Arma cuerpo a cuerpo preferida",
+    "preferredRanged": "Arma a distancia preferida",
+    "traits": "Rasgos",
+    "characterRoles": "Roles del personaje"
+  },
+  "archive": {
+    "filters": {
+      "modType": "Tipo de arma",
+      "suitabilityType": "Compatibilidad",
+      "suitabilityElements": "Elementos compatibles",
+      "role": "Rol",
+      "element": "Elemento",
+      "playStyle": "Estilo de juego",
+      "preferredMelee": "Mele pref.",
+      "preferredRanged": "Rango pref.",
+      "weaponKind": "Tipo de arma",
+      "category": "Categoria",
+      "meleeType": "Mele",
+      "rangedType": "A distancia",
+      "attackType": "Tipo de ataque",
+      "trackType": "Tipo de track",
+      "wedgeCategory": "Categoria",
+      "rarity": "Rareza"
+    },
+    "actions": {
+      "clearFilters": "Limpiar filtros"
+    },
+    "help": {
+      "filterHint": "Un clic incluye · dos clics excluyen · tercer clic o clic derecho reinicia"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "Personaje",
+    "melee": "Mele",
+    "ranged": "Rango",
+    "meleeConsonance": "Mele Consonancia",
+    "rangedConsonance": "Rango Consonancia"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "Aventurero",
+      "description": "Experto en combate"
+    },
+    "impressionBenefit": {
+      "name": "Impresión: Beneficio",
+      "description": "Prioriza la ganancia y la eficiencia de los resultados."
+    },
+    "impressionChaos": {
+      "name": "Impresión: Caos",
+      "description": "Valora la espontaneidad y la libertad personal por encima del orden."
+    },
+    "gleaner": {
+      "name": "Segador",
+      "description": "Experto en la recolección de recursos"
+    },
+    "impressionEmpathy": {
+      "name": "Impresión: Empatía",
+      "description": "Profundamente sensible y emocionalmente perceptivo."
+    },
+    "piscator": {
+      "name": "Pescador",
+      "description": "Experto en pesca"
+    },
+    "fortuneFavour": {
+      "name": "Favorito de la Fortuna",
+      "description": "Favorecido por la suerte: más probabilidades de recibir ganancias inesperadas."
+    },
+    "geologist": {
+      "name": "Geólogo",
+      "description": "Experto en minería"
+    },
+    "impressionMorality": {
+      "name": "Impresión: Moralidad",
+      "description": "Defiende la justicia y la integridad."
+    },
+    "tamer": {
+      "name": "Entrenador",
+      "description": "Experto en entrenar Geniemons"
+    },
+    "keenInsight": {
+      "name": "Sentido agudo",
+      "description": "Atento al detalle, aumentando las posibilidades de éxito."
+    },
+    "astuteMind": {
+      "name": "Oportunista",
+      "description": "Se adapta rápidamente y puede obtener recompensas adicionales."
+    },
+    "impressionWisdom": {
+      "name": "Impresión: Sabiduría",
+      "description": "De ingenio rápido o con grandes conocimientos en campos específicos."
+    },
+    "raptAttention": {
+      "name": "Atención cautiva",
+      "description": "Maneja tareas con mayor eficiencia, reduciendo el tiempo de finalización."
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "DPS",
+      "description": "Se especializa en infligir alto daño."
+    },
+    "Support": {
+      "name": "Apoyo",
+      "description": "Proporciona diversos efectos de apoyo."
+    },
+    "SkillDMG": {
+      "name": "Daño de Habilidad",
+      "description": "Daños principalmente provenientes de las habilidades."
+    },
+    "WeaponDMG": {
+      "name": "Daño de Arma",
+      "description": "Daños principalmente provenientes de los ataques de arma."
+    },
+    "Consonance": {
+      "name": "Consonancia",
+      "description": "Destaca al activar o potenciar sinergias de armas de consonancia."
+    },
+    "Summon": {
+      "name": "Invocacion",
+      "description": "Invoca entidades o construcciones para asistir en combate."
+    },
+    "CrowdControl": {
+      "name": "Control de masas",
+      "description": "Restringe a los enemigos o interrumpe sus acciones."
+    },
+    "Healing": {
+      "name": "Curacion",
+      "description": "Se especializa en restaurar HP a si mismo o a sus aliados."
+    },
+    "Shielding": {
+      "name": "Escudos",
+      "description": "Crea escudos protectores para absorber dano entrante."
+    },
+    "SanityRecovery": {
+      "name": "Recuperacion de Cordura",
+      "description": "Mejora la recuperacion de Cordura para mantener el ritmo de combate."
+    },
+    "HPScale": {
+      "name": "Escalado de HP",
+      "description": "Su rendimiento en combate escala principalmente con el HP Max."
+    },
+    "DEFScale": {
+      "name": "Escalado de DEF",
+      "description": "Su rendimiento en combate escala principalmente con la DEF."
+    },
+    "SanityScale": {
+      "name": "Escalado de Cordura",
+      "description": "Su rendimiento en combate escala principalmente con la Cordura Max."
+    }
+  },
+  "playStyles": {
+    "MainChar": "Personaje principal",
+    "CombatPartner": "Companero de combate",
+    "Any": "Versatil"
+  },
+  "elements": {
+    "Pyro": "Pyro",
+    "Hydro": "Hydro",
+    "Anemo": "Anemo",
+    "Electro": "Electro",
+    "Lumino": "Lumino",
+    "Umbro": "Umbro",
+    "Non": "No Elemental"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "Geniemon activo",
+      "Inactive": "Geniemon inactivo"
+    },
+    "labels": {
+      "location": "Ubicacion",
+      "rarity": "Rareza",
+      "ascensionLevel": "Nivel de ascension",
+      "activeSkill": "Habilidad Activa",
+      "passiveSkill": "Habilidad Pasiva",
+      "traits": "Rasgos"
+    },
+    "locations": {
+      "Everywhere": "En todas partes"
+    }
+  }
+}

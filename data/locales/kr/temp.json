@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "몰입형 연극",
+        "Abyss_1": "클래식 레퍼토리",
+        "Abyss_2": "불후 레퍼토리",
+        "Abyss_3": "인기 레퍼토리",
+        "Abyss_A": "용자의 여정",
+        "Abyss_B": "용자의 귀로"
+    },
+    "ActiveGeniemon": "활성 마령",
+    "Allegiance": "세력",
+    "BirthDay": "생일",
+    "BirthPlace": "출생지",
+    "CharacterInfo": "캐릭터 소개",
+    "Gender": {
+        "name": "성별",
+        "Female": "여",
+        "Male": "남"
+    },
+    "InactiveGeniemon": "비활성 마령",
+    "RedemptionCode": "교환 코드 사용",
+    "Source": "아이디어 조각 출처"
+}

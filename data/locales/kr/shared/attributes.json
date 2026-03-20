@@ -1,0 +1,242 @@
+{
+    "ATK": {
+        "name": "공격"
+    },
+    "ATK_Dark": {
+        "name": "어둠 속성 공격",
+        "description": "추가 효과 발동 시 대상에게 6초 동안 지속되는 어둠 속성 지속 대미지를 부여한다. 또한 대상의 전투 태세 회복 속도가 감소한다. 최대 6단계 중첩."
+    },
+    "ATK_Fire": {
+        "name": "불 속성 공격",
+        "description": "추가 효과 발동 시 대상에게 6초 동안 지속되는 불 속성 지속 대미지를 부여한다. 최대 6단계 중첩."
+    },
+    "ATK_Light": {
+        "name": "빛 속성 공격",
+        "description": "추가 효과 발동 시 대상에게 6초 동안 지속되는 빛 속성 지속 대미지를 부여한다. 최대 6단계 중첩. 또한 모든 속성의 추가 효과 상태의 남은 시간이 리셋된다."
+    },
+    "ATK_Slash": {
+        "name": "베기 공격",
+        "description": "추가 효과 발동 시 해당 베기 대미지가 실드에 2배의 대미지를 입힌다."
+    },
+    "ATK_Smash": {
+        "name": "진동 공격",
+        "description": "추가 효과 발동 시 해당 대미지의 전투 태세 감소 효과가 2배가 된다."
+    },
+    "ATK_Spike": {
+        "name": "관통 공격",
+        "description": "추가 효과 발동 시 해당 관통 대미지가 HP에 1.5배의 대미지를 입힌다."
+    },
+    "ATK_Thunder": {
+        "name": "번개 속성 공격",
+        "description": "추가 효과 발동 시 대상에게 6초 동안 지속되는 번개 속성 지속 대미지를 부여한다. 최대 6단계 중첩."
+    },
+    "ATK_Water": {
+        "name": "물 속성 공격",
+        "description": "추가 효과 발동 시 대상에게 6초 동안 지속되는 물 속성 지속 대미지를 부여한다. 최대 6단계 중첩."
+    },
+    "ATK_Wind": {
+        "name": "바람 속성 공격",
+        "description": "추가 효과 발동 시 대상에게 6초 동안 지속되는 바람 속성 지속 대미지를 부여한다. 최대 6단계 중첩."
+    },
+    "AtkUp": {
+        "name": "공격 상승"
+    },
+    "AttackRange": {
+        "name": "공격 범위"
+    },
+    "AtkRangeUp": {
+        "name": "공격 범위"
+    },
+    "AttackRange_Bullet": {
+        "name": "탄환 폭발 범위"
+    },
+    "AttackSpeed": {
+        "name": "공격 속도"
+    },
+    "AtkSpeedUp": {
+        "name": "공격 속도"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "낙하 공격 속도"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "차지 공격 속도"
+    },
+    "AttackSpeed_Reload": {
+        "name": "탄환 장전 속도"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "슬라이드 공격 속도"
+    },
+    "BulletConver": {
+        "name": "탄약 전환율",
+        "description": "[탄약 보급 상자]에서 탄약을 획득할 때, [탄약 보급 상자]에서 얻은 탄약의 양은 해당 무기의 탄약 량에 비례한다."
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "스파이럴 점프 속도"
+    },
+    "BulletMax": {
+        "name": "최대 탄약"
+    },
+    "BulletSpeed": {
+        "name": "탄환 속도"
+    },
+    "CRD": {
+        "name": "크리티컬 대미지"
+    },
+    "CrdUp": {
+        "name": "크리티컬 대미지"
+    },
+    "CRI": {
+        "name": "크리티컬 확률",
+        "description": "100% 초과 시 대미지의 크리티컬 레벨이 상승하며, 더 높은 크리티컬 대미지를 입힌다."
+    },
+    "CriUp": {
+        "name": "크리티컬 확률",
+        "description": "100% 초과 시 대미지의 크리티컬 레벨이 상승하며, 더 높은 크리티컬 대미지를 입힌다."
+    },
+    "ComboHoldTime": {
+        "name": "콤보 유지 시간"
+    },
+    "DEF": {
+        "name": "방어"
+    },
+    "DropDistance": {
+        "name": "습득 범위"
+    },
+    "ES": {
+        "name": "실드"
+    },
+    "MaxEs": {
+        "name": "실드"
+    },
+    "EnmityValue": {
+        "name": "필사",
+        "description": "자신의 HP 비율이 낮을수록 입히는 대미지가 상승한다."
+    },
+    "ExcelWeaponTag": {
+        "name": "무기 마스터리",
+        "description": "대응 유형 무기 장착 시, 해당 무기의 공격력이 20% 상승한다."
+    },
+    "FallAttackRate": {
+        "name": "낙하 공격 대미지"
+    },
+    "Hp": {
+        "name": "HP"
+    },
+    "JumpVelocityModifier": {
+        "name": "점프 속도"
+    },
+    "LevelLimit": {
+        "name": "최고 레벨"
+    },
+    "MagazineCapacity": {
+        "name": "탄창 용량"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "회피 횟수"
+    },
+    "MaxComboCount": {
+        "name": "최대 콤보 수"
+    },
+    "MaxHp": {
+        "name": "최대 HP"
+    },
+    "MaxSp": {
+        "name": "최대 정신력"
+    },
+    "ModSlotNum": {
+        "name": "악마의 쐐기 슬롯"
+    },
+    "ModVolume": {
+        "name": "악마의 쐐기 내성"
+    },
+    "MultiShoot": {
+        "name": "다중 사격",
+        "description": "탄환을 발사할 때 1발의 탄환을 추가로 발사하는 확률. 해당 추가 발사는 탄약을 소모하지 않는다. 100% 초과 시 일정 확률로 한 번에 여러 발의 탄환을 발사한다."
+    },
+    "MultiShootUpLayer": {
+        "name": "다중 사격",
+        "description": "탄환을 발사할 때 1발의 탄환을 추가로 발사하는 확률. 해당 추가 발사는 탄약을 소모하지 않는다. 100% 초과 시 일정 확률로 한 번에 여러 발의 탄환을 발사한다."
+    },
+    "MultiShootModifierRate": {
+        "name": "무기 다중 사격"
+    },
+    "NormalAttackRate": {
+        "name": "기본 공격 대미지"
+    },
+    "OnceDamagedPercent": {
+        "name": "한 번에 받는 최대 대미지 비율"
+    },
+    "RayLength": {
+        "name": "광선 길이"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "재장전 시 탄환 비소모 확률"
+    },
+    "SkillEfficiency": {
+        "name": "스킬 효율",
+        "description": "스킬이 소모하는 정신력에 영향을 준다."
+    },
+    "DamagedRate": {
+        "name": "받는 대미지"
+    },
+    "HitMontageRate": {
+        "name": "피격 시간 가속"
+    },
+    "SkillIntensity": {
+        "name": "스킬 위력",
+        "description": "스킬의 일부 대미지와 버프/디버프 효과에 영향을 준다."
+    },
+    "SkillRange": {
+        "name": "스킬 범위",
+        "description": "스킬의 일부 효과의 범위 크기에 영향을 준다."
+    },
+    "SkillRangeUp": {
+        "name": "스킬 범위",
+        "description": "스킬의 일부 효과의 범위 크기에 영향을 준다."
+    },
+    "SkillSustain": {
+        "name": "스킬 지속",
+        "description": "스킬의 일부 효과의 지속 시간에 영향을 준다."
+    },
+    "SlideAttackRate": {
+        "name": "슬라이드 공격 대미지"
+    },
+    "SlideFrictionModifier": {
+        "name": "슬라이딩 마찰"
+    },
+    "Sp": {
+        "name": "초기 정신력"
+    },
+    "SpRecoverValue": {
+        "name": "정신력 자동 회복 속도"
+    },
+    "StrongValue": {
+        "name": "격양",
+        "description": "자신의 HP 비율이 높을수록 입히는 대미지가 상승한다."
+    },
+    "TriggerEsRate": {
+        "name": "베기 추가 효과 발동 시 실드에 대한 대미지"
+    },
+    "TriggerHpRate": {
+        "name": "관통 추가 효과 발동 시 HP에 대한 대미지"
+    },
+    "TriggerProbModifierValue": {
+        "name": "무기 발동 확률"
+    },
+    "TriggerProbability": {
+        "name": "발동 확률",
+        "description": "한 번에 입히는 대미지로 추가 효과가 발동할 확률. 발동 시 해당 대미지에 포함된 모든 속성의 추가 효과가 발동된다."
+    },
+    "TriggerProb": {
+        "name": "발동 확률",
+        "description": "한 번에 입히는 대미지로 추가 효과가 발동할 확률. 발동 시 해당 대미지에 포함된 모든 속성의 추가 효과가 발동된다."
+    },
+    "WeaponCRIModifierRate": {
+        "name": "무기 크리티컬 확률"
+    },
+    "ToleranceCap": {
+        "name": "내성 최대치"
+    }
+}

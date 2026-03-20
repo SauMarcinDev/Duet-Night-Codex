@@ -1,0 +1,44 @@
+{
+    "name": "Camilla",
+    "skills": {
+        "3202": {
+            "Passive01Damage01": "Bono de daño adicional de [Laceración]",
+            "Skill01Buff01": "Bono de Velocidad de Habilidad por acumulación de [Ebriedad]",
+            "Skill01Buff02": "Velocidad de lanzamiento de [Dagas Rotatorias] por acumulación de [Ebriedad]",
+            "Skill01CostSp01": "Costo de Cordura por ataque de [Ráfaga Carmesí]",
+            "Skill02Damage01": "Daño de [Dagas Rotatorias]",
+            "Skill02LastTime": "Duración de [Dagas Rotatorias]",
+            "Skill02Speed": "Velocidad de lanzamiento de [Dagas Rotatorias]",
+            "term_Passive01": "Laceración",
+            "term_Skill01": "Ebriedad",
+            "term_Skill02": "Dagas Rotatorias",
+            "term_exp_Passive01": "Todo el daño de armas y habilidades (excepto [Dagas Rotatorias] y [Laceración]) detona 1 acumulación de [Laceración], lo que inflige daño adicional de atributo. Máximo de 20 detonaciones por segundo.",
+            "term_exp_Skill01": "Aumenta la Velocidad de Habilidad. Las [Dagas Rotatorias] se desplazan más rápido y su duración se pausa. Obtiene inmunidad al Aturdimiento por golpe. Todas las acumulaciones de [Ebriedad] se eliminan al terminar [Ráfaga Carmesí].",
+            "term_exp_Skill02": "Cada [Daga Rotatoria] completa una órbita alrededor del personaje cada 2 s. Al lanzarse, recorre hasta 30 metros antes de regresar. Si es impactada por [Ráfaga Carmesí] al regresar, se relanza hacia un enemigo aleatorio en un radio de 20 metros. Cada lanzamiento actualiza su velocidad según las acumulaciones de [Ebriedad]. Un máximo de 8 [Dagas Rotatorias] pueden existir a la vez."
+        },
+        "320201": {
+            "name": "Ráfaga Carmesí",
+            "description": "Lanza todas las [Dagas Rotatorias] y causa Daño Pyro a los enemigos frontales, por lo que otorga 1 acumulación de [Ebriedad] al usuario. Pulsa repetidamente o mantén presionado el botón de Habilidad Normal o de Ataque cuerpo a cuerpo para desatar una ráfaga de ataques."
+        },
+        "320202": {
+            "name": "Vals Escarlata",
+            "description": "Invoca 8 [Dagas Rotatorias] que orbitan a tu alrededor."
+        },
+        "320203": {
+            "name": "Sangre y Vino I",
+            "description": "El daño de [Dagas Rotatorias] inflige 1 acumulación de [Laceración], que se acumula hasta 20 veces."
+        },
+        "320204": {
+            "name": "Sangre y Vino II",
+            "description": "Detonar [Laceración] otorga 1 [Marca de Ebriedad]. Restaura la Cordura cada 20 marcas obtenidas."
+        }
+    },
+    "introns": {
+        "iLvl1": "El daño de [Dagas Rotatorias] tiene {0} probabilidad de activación de infligir 1 acumulación adicional de [Laceración].",
+        "iLvl2": "Los ataques de [Ráfaga Carmesí] pueden bloquear proyectiles. Cada acumulación de [Ebriedad] reduce el daño recibido en {0}.",
+        "iLvl3": "[Ráfaga Carmesí] nivel +2, [Vals Escarlata] nivel +1.",
+        "iLvl4": "El daño de la detonación de [Laceración] aumenta en {0}.",
+        "iLvl5": "[Vals Escarlata] nivel +2, [Ráfaga Carmesí] nivel +1.",
+        "iLvl6": "Todo el daño de armas y habilidades (excepto [Dagas Rotatorias] y [Laceración]) detona 2 acumulaciones de [Laceración]."
+    }
+}

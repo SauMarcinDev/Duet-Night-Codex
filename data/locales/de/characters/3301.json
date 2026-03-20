@@ -1,0 +1,48 @@
+{
+    "name": "Margie",
+    "subtitle": "Stadtstreiferin",
+    "skills": {
+        "3301": {
+            "Skill01Num": "Max. Ziele",
+            "Skill01Radius": "Zielradius der [Margies Schatzschaufel]",
+            "Skill02Damage": "Explosions-SCH",
+            "Skill02Damage2": "Zusätzlicher SCH",
+            "Skill02Damage2Radius": "Zusätzliche SCH-Reichweite",
+            "Skill02DamageExDamage": "Verstärkter Explosions-SCH",
+            "Skill02DamageExRadius": "Verstärkter Explosionsbereich",
+            "Skill02DamageRadius": "Explosionsbereich",
+            "Skill02DotDamage": "SCH der Eiferzone",
+            "Skill02DotDamageRadius": "Reichweite der Eiferzone",
+            "Skill02Time": "Dauer der Eiferzone",
+            "StunRadius": "Betäubungsradius"
+        },
+        "330101": {
+            "name": "Margies Schatzschaufel",
+            "description": "Greift mehrere Gegner im Umkreis an, verursacht Pyro-SCH und betäubt sie. Beim Einsatz dieser Fähigkeit durch Halten führt Margie einen dauerhaften Angriff aus."
+        },
+        "330102": {
+            "name": "Margies Brandmülltonne",
+            "description": "Wirft 3 [Margies Brandmülltonnen] nach vorne. Beim Auftreffen auf ein Ziel oder Hindernis explodieren sie sofort, verursachen Pyro-Flächenschaden und verbrauchen eine bestimmte Anzahl der Stapelungen von [Jackpot!] zur Verstärkung:\n Beim Verbrauch von 3 Stapelungen [Jackpot!]: Erhöht Explosionsbereich und -schaden.\n Beim Verbrauch von 6 Stapelungen [Jackpot!]: Erschafft eine Eiferzone nach der Explosion, die Gegnern innerhalb der Zone alle 2 Sek. einen Pyro-SCH zufügt.\n Beim Verbrauch von 9 Stapelungen [Jackpot!]: Verursacht nach der Explosion zusätzlich 2-mal Pyro-Flächenschaden."
+        },
+        "330103": {
+            "name": "Margies Sammelbeutel",
+            "description": "Wenn die Figur oder Verbündete Beute aufnehmen, erhält 1 Stapelung [Jackpot!], die für den Rest des Kampfes anhält. Jede Stapelung erhöht den Fähigkeits-SCH, bis zu 20-mal stapelbar."
+        },
+        "330104": {
+            "name": "Margies Aufmunterungslied",
+            "description": "Erhöht den ANG anderer Verbündeten."
+        }
+    },
+    "introns": {
+        "iLvl1": "Wenn [Margies Brandmülltonne] Stapelungen von [Jackpot!] verbraucht, besteht eine Chance von {0}, die verbrauchten Stapelungen wieder zurückzuerhalten.",
+        "iLvl2": "Beim Einsatz von [Margies Schatzschaufel] besteht eine Chance von {0}, bei 1 zufälligen Gegner innerhalb der Reichweite einmal zusätzlichen Schaden zu verursachen.",
+        "iLvl3": "Stufe von [Margies Schatzschaufel] +2; Stufe von [Margies Sammelbeutel] +1.",
+        "iLvl4": "Verlängert die Dauer der durch [Margies Brandmülltonne] erschaffenen Eiferzone um {0} Sek.",
+        "iLvl5": "Stufe von [Margies Brandmülltonne] +2; Stufe von [Margies Sammelbeutel] +1.",
+        "iLvl6": "Wenn [Margies Brandmülltonne] Schaden verursacht, erhöht sich der Schaden, der dem Ziel durch Margie zugefügt wird, um {0} für {1} Sek."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

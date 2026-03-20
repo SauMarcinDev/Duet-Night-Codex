@@ -1,0 +1,50 @@
+{
+    "name": "Outsider",
+    "subtitle": "The Stranger",
+    "skills": {
+        "5102": {
+            "Skill01Buff": "[Stealth] Duration",
+            "Skill02Buff": "[Relentless Hunt] Duration",
+            "Skill02BuffAdd": "Each [Fang Spike] Extends [Relentless Hunt] Duration by",
+            "Skill02BuffAddMax": "[Relentless Hunt] Max Extended Duration",
+            "Skill02Hp": "HP Lost for Each [Fang Spike] Retracted",
+            "Skill03Dmg": "[Fang Spike] DMG",
+            "Skill03DmgUp": "DMG Taken From [Outsider] Boost",
+            "Skill03DmgUpTime": "[Throatcutter] Duration",
+            "term_Skill01": "Stealth",
+            "term_Skill02": "Relentless Hunt",
+            "term_Skill03": "Fang Spike",
+            "term_exp_Skill01": "When in [Stealth] state, Outsider cannot be detected by enemies, and taking damage will not exit [Stealth].\nLaunching attack or using [Predator's Pounce] will exit [Stealth] state.",
+            "term_exp_Skill02": "When in [Relentless Hunt] state, Outsider is immune to Hitstun and gains weapon Attack Speed boost and Resolve boost.\nOutsider cannot receive Healing in this state, and any Healing received is converted into an equivalent amount of Ultra Shield.",
+            "term_exp_Skill03": "When generated, [Fang Spike] flies toward its target, dealing Anemo Damage to enemies along the path and infilcting [Throatcutter] on them.\nAfter flying for a period of time, [Fang Spike] falls and remains on the ground. A maximum of 10 [Fang Spikes] can exist at the same time.\n[Throatcutter]: increases damage taken from Outsider."
+        },
+        "510201": {
+            "name": "Stealthy Prowl",
+            "description": "Enters [Stealth] state and exits [Relentless Hunt] state. \nGenerates 2 [Fang Spikes] to attack nearby enemies when exiting [Stealth] state or using [Stealthy Prowl] again in [Stealth] state."
+        },
+        "510202": {
+            "name": "Predator's Pounce",
+            "description": "Retracts all [Fang Spikes] and enters [Relentless Hunt] state.\nFor each [Fang Spike] retracted, Outsider loses certain HP, which is converted into an equivalent amount of Ultra Shield, and it additionally extends the duration of [Relentless Hunt] state.\nWhen losing HP due to this effect, the minimum HP will not drop below 1."
+        },
+        "510203": {
+            "name": "Fang for Fang",
+            "description": "When taking damage, Outsider generates 1 [Fang Spike] to attack the damage dealer. This effect can only be triggered once per second."
+        },
+        "510204": {
+            "name": "Ravenous Gnaw",
+            "description": "When not in [Relentless Hunt] state, there is a chance to generate 1 [Fang Spike] to attack the target while dealing damage with a melee weapon. This effect can only be triggered once per second."
+        }
+    },
+    "introns": {
+        "iLvl1": "Exiting [Stealth] state increases the weapon CRIT Chance by {0} for {1}s.",
+        "iLvl2": "When [Fang for Fang] or [Ravenous Gnaw] generates [Fang Spike], there is a {0} chance to generate 1 additional [Fang Spike].",
+        "iLvl3": "[Stealthy Prowl] Level +2, [Fang Spike] Level +1.",
+        "iLvl4": "When in [Stealth] state, increases Movement Speed by {0}.",
+        "iLvl5": "[Predator's Pounce] Level +2, [Fang Spike] Level +1.",
+        "iLvl6": "When in [Relentless Hunt] state, Outsider deals additional Anemo Damage by {0}."
+    },
+    "profile": {
+        "allegiance": "The Noctoyagers",
+        "birthplace": "Hyperborean Empire"
+    }
+}

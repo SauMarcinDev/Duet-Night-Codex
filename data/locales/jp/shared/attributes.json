@@ -1,0 +1,242 @@
+{
+    "ATK": {
+        "name": "攻撃力"
+    },
+    "ATK_Dark": {
+        "name": "闇属性攻撃",
+        "description": "追加効果が発生すると、対象に闇属性の持続ダメージを与える（6秒持続）、同時に体勢回復速度をダウンさせる（最大6回まで重ねがけできる）。"
+    },
+    "ATK_Fire": {
+        "name": "火属性攻撃",
+        "description": "追加効果が発生すると、対象に火属性の持続ダメージを与える（6秒持続）。最大6回まで重ねがけできる。"
+    },
+    "ATK_Light": {
+        "name": "光属性攻撃",
+        "description": "追加効果が発生すると、対象に光属性の持続ダメージを与える（6秒持続、最大6回まで重ねがけできる）。さらに他の属性の追加効果の残り時間をリセットする。"
+    },
+    "ATK_Slash": {
+        "name": "切断攻撃力",
+        "description": "追加効果が発生すると、シールドに対する切断攻撃が通常の2倍になる。"
+    },
+    "ATK_Smash": {
+        "name": "衝撃攻撃力",
+        "description": "追加効果が発生すると、与ダメージによる体勢崩れ効果が通常の2倍になる。"
+    },
+    "ATK_Spike": {
+        "name": "貫通攻撃力",
+        "description": "追加効果が発生すると、敵HPに対する貫通ダメージが通常の1.5倍になる。"
+    },
+    "ATK_Thunder": {
+        "name": "雷属性攻撃",
+        "description": "追加効果が発生すると、対象に雷属性の持続ダメージを与える（6秒持続）。最大6回まで重ねがけできる。"
+    },
+    "ATK_Water": {
+        "name": "水属性攻撃",
+        "description": "追加効果が発生すると、対象に水属性の持続ダメージを与える（6秒持続）。最大6回まで重ねがけできる。"
+    },
+    "ATK_Wind": {
+        "name": "風属性攻撃",
+        "description": "追加効果が発生すると、対象に風属性の持続ダメージを与える（6秒持続）。最大6回まで重ねがけできる。"
+    },
+    "AtkUp": {
+        "name": "攻撃力アップ"
+    },
+    "AttackRange": {
+        "name": "攻撃範囲"
+    },
+    "AtkRangeUp": {
+        "name": "攻撃範囲"
+    },
+    "AttackRange_Bullet": {
+        "name": "弾丸炸裂範囲"
+    },
+    "AttackSpeed": {
+        "name": "攻撃速度"
+    },
+    "AtkSpeedUp": {
+        "name": "攻撃速度"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "落下攻撃速度"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "溜め攻撃速度"
+    },
+    "AttackSpeed_Reload": {
+        "name": "リロード速度"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "スライディング攻撃速度"
+    },
+    "BulletConver": {
+        "name": "弾薬変換率",
+        "description": "弾薬を補給する際、「弾薬補給箱」内の弾薬が武器の弾薬に変換されるパーセンテージ。"
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "スピンジャンプ速度"
+    },
+    "BulletMax": {
+        "name": "最大弾薬"
+    },
+    "BulletSpeed": {
+        "name": "弾速"
+    },
+    "CRD": {
+        "name": "クリティカルダメージ"
+    },
+    "CrdUp": {
+        "name": "クリティカルダメージ"
+    },
+    "CRI": {
+        "name": "クリティカル率",
+        "description": "100%を超えるとクリティカルレベルがアップし、クリティカルダメージが増量。"
+    },
+    "CriUp": {
+        "name": "クリティカル率",
+        "description": "100%を超えるとクリティカルレベルがアップし、クリティカルダメージが増量。"
+    },
+    "ComboHoldTime": {
+        "name": "コンボ持続時間"
+    },
+    "DEF": {
+        "name": "防御力"
+    },
+    "DropDistance": {
+        "name": "回収範囲"
+    },
+    "ES": {
+        "name": "シールド"
+    },
+    "MaxEs": {
+        "name": "シールド"
+    },
+    "EnmityValue": {
+        "name": "背水",
+        "description": "自身の最大HPに対する残りHP比率が低いほど与ダメージがアップ。"
+    },
+    "ExcelWeaponTag": {
+        "name": "武器熟練",
+        "description": "該当するタイプの武器を装着すると、攻撃力20%アップ。"
+    },
+    "FallAttackRate": {
+        "name": "落下攻撃ダメージ"
+    },
+    "Hp": {
+        "name": "HP"
+    },
+    "JumpVelocityModifier": {
+        "name": "ジャンプ速度"
+    },
+    "LevelLimit": {
+        "name": "レベル上限"
+    },
+    "MagazineCapacity": {
+        "name": "弾倉容量"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "回避回数"
+    },
+    "MaxComboCount": {
+        "name": "最大コンボ数"
+    },
+    "MaxHp": {
+        "name": "最大HP"
+    },
+    "MaxSp": {
+        "name": "最大SP"
+    },
+    "ModSlotNum": {
+        "name": "魔の楔スロット"
+    },
+    "ModVolume": {
+        "name": "魔の楔コスト"
+    },
+    "MultiShoot": {
+        "name": "多重射撃",
+        "description": "射撃時に追加の弾丸1発が発射される確率。追加の弾丸は弾薬を消費しない。100％を越えると一定確率で2発以上の弾丸が発射される。"
+    },
+    "MultiShootUpLayer": {
+        "name": "多重射撃",
+        "description": "射撃時に追加の弾丸1発が発射される確率。追加の弾丸は弾薬を消費しない。100％を越えると一定確率で2発以上の弾丸が発射される。"
+    },
+    "MultiShootModifierRate": {
+        "name": "武器多重射撃"
+    },
+    "NormalAttackRate": {
+        "name": "通常攻撃ダメージ"
+    },
+    "OnceDamagedPercent": {
+        "name": "1回の攻撃で受ける最大ダメージの割合"
+    },
+    "RayLength": {
+        "name": "射線の長さ"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "リロード時に弾薬を消費しない確率"
+    },
+    "SkillEfficiency": {
+        "name": "スキル効率",
+        "description": "スキルのSP消費量に影響。"
+    },
+    "DamagedRate": {
+        "name": "被ダメージ"
+    },
+    "HitMontageRate": {
+        "name": "のけ反り時間短縮"
+    },
+    "SkillIntensity": {
+        "name": "スキル威力",
+        "description": "スキルの一部ダメージとバフ・デバフ効果量に影響。"
+    },
+    "SkillRange": {
+        "name": "スキル範囲",
+        "description": "スキルの一部効果の範囲に影響。"
+    },
+    "SkillRangeUp": {
+        "name": "スキル範囲",
+        "description": "スキルの一部効果の範囲に影響。"
+    },
+    "SkillSustain": {
+        "name": "スキル耐久",
+        "description": "スキルの一部効果の持続時間に影響。"
+    },
+    "SlideAttackRate": {
+        "name": "スライディング攻撃ダメージ"
+    },
+    "SlideFrictionModifier": {
+        "name": "スライディング摩擦"
+    },
+    "Sp": {
+        "name": "初期SP"
+    },
+    "SpRecoverValue": {
+        "name": "SP自然回復速度"
+    },
+    "StrongValue": {
+        "name": "高揚",
+        "description": "自身の最大HPに対する残りHP比率が高いほど与ダメージがアップ。"
+    },
+    "TriggerEsRate": {
+        "name": "切断追加効果発動時のシールドへの与ダメージ"
+    },
+    "TriggerHpRate": {
+        "name": "貫通追加効果発動時のHPへの与ダメージ"
+    },
+    "TriggerProbModifierValue": {
+        "name": "武器の発動確率"
+    },
+    "TriggerProbability": {
+        "name": "発動確率",
+        "description": "毎回の攻撃で追加効果が発動する確率。追加効果が発動すると、そのダメージに含まれるすべての属性の追加効果が適用される。"
+    },
+    "TriggerProb": {
+        "name": "発動確率",
+        "description": "毎回の攻撃で追加効果が発動する確率。追加効果が発動すると、そのダメージに含まれるすべての属性の追加効果が適用される。"
+    },
+    "WeaponCRIModifierRate": {
+        "name": "武器クリティカル率"
+    },
+    "ToleranceCap": {
+        "name": "コスト上限"
+    }
+}

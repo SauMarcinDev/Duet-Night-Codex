@@ -1,0 +1,47 @@
+{
+    "name": "Hilda",
+    "subtitle": "Elegancia Protectora",
+    "skills": {
+        "3102": {
+            "BigFunnelDamage": "Daño de [Desempolvador Pesado]",
+            "BuffLastTime": "Duración de [Ira Elegante]",
+            "DodgeBuff": "Efecto de [Ira Elegante]",
+            "Skill01LaserLength": "Longitud de [Rayo Purificador Hipertermal]",
+            "Skill02FunnelLifeTime": "Duración de [Desempolvador Ligero]",
+            "Skill02FunnelRadius": "Radio de búsqueda de objetivo de [Desempolvador]",
+            "SmallFunnelDamage": "Daño de [Desempolvador Ligero]",
+            "term_Buff": "Ira Elegante",
+            "term_Debuff": "Desarmar",
+            "term_exp_Buff": "Aumenta la Velocidad de Ataque de [Desempolvador], la Velocidad de Rotación de [Limpieza por Pirólisis] y la Velocidad de Ataque de las armas a distancia.",
+            "term_exp_Debuff": "Desactiva permanentemente las armas a distancia."
+        },
+        "310201": {
+            "name": "Limpieza por Pirólisis",
+            "description": "Ordena a todos los [Desempolvadores] que giren continuamente alrededor de Hilda y disparen [Rayos Purificadores Hipertermales], durante lo cual se detiene el temporizador de duración de todos los [Desempolvadores Ligeros]. Los [Rayos Purificadores Hipertermal] infligen Daño Pyro a los enemigos, y al derrotarlos, Hilda puede recuperar la Cordura durante el disparo de los [Rayos Purificadores Hipertermales]."
+        },
+        "310202": {
+            "name": "Servicio Dedicado",
+            "description": "Inflige Daño Pyro a los enemigos cercanos y aplica [desarmar]. Por cada objetivo golpeado, invoca 1 [Desempolvador Ligero] alrededor de Hilda y restablece la duración de todos los [Desempolvadores Ligeros].\nLleva 2 [Desempolvadores Pesados] alrededor. Los [Desempolvadores Pesados] y los [Desempolvadores Ligeros] apuntan y disparan automáticamente a los enemigos cercanos cada 3 s, lo que inflige Daño Pyro.\nPuede haber un máximo de 6 [Desempolvadores Ligeros] simultáneamente."
+        },
+        "310203": {
+            "name": "Desinfección Automática",
+            "description": "Al esquivar, Hilda recarga el cargador de su arma a distancia al máximo y obtiene [Ira Elegante]."
+        },
+        "310204": {
+            "name": "Multitarea",
+            "description": "[Desempolvador] tiene una probabilidad de activación de disparar 1 proyectil adicional, la probabilidad es igual a [30% + 20% × multidisparo del arma a distancia de Hilda]. Aumenta el daño de [Rayo Purificador Hipertermal] en [30% + 20% × multidisparo del arma a distancia de Hilda]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Aumenta los intentos de esquiva de Hilda en 2 y el efecto que otorga [Ira Elegante] en un 30%.",
+        "iLvl2": "Aumenta la longitud de [Rayo Purificador Hipertermal] en un 50%. Cuando [Rayo Purificador Hipertermal] inflige daño, aplica un efecto al objetivo que aumenta el daño recibido de Hilda en {0} durante {1} s.",
+        "iLvl3": "[Limpieza por Pirólisis] nivel +2; [Desinfección Automática] nivel +1.",
+        "iLvl4": "Al usar [Servicio Dedicado], invoca 2 [Desempolvadores Ligeros] adicionales y reduce el daño infligido por el objetivo en {0} durante {1} s.",
+        "iLvl5": "[Servicio Dedicado] nivel +2; [Desinfección Automática] nivel +1.",
+        "iLvl6": "Aumenta la penetración de atributos de Hilda en {0} durante [Limpieza por Pirólisis]."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

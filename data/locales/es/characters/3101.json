@@ -1,0 +1,42 @@
+{
+    "name": "Lynn",
+    "subtitle": "Asedio Inquieto",
+    "skills": {
+        "3101": {
+            "LastTime": "Duración de [Supresión de Fuego]",
+            "WildFireCountMax": "Límite de recuento de [Herida Lacerada]",
+            "WildFireDamage": "Daño de [Laceración]",
+            "WildFireTime": "Duración de [Laceración]",
+            "term_Debuff": "Laceración",
+            "term_exp_Debuff": "Bajo la influencia de [Laceración], cada vez que el enemigo recibe daño de armas a distancia de [Lynn], el recuento de [Herida Lacerada] aumenta en 1. Al finalizar la duración de [Laceración], inflige Daño Pyro equivalente al recuento de [Herida Lacerada] × daño de [Laceración] al enemigo una vez."
+        },
+        "310101": {
+            "name": "Flor Mortal",
+            "description": "Inflige Daño Pyro a los enemigos frontales y aplica [Laceración]."
+        },
+        "310102": {
+            "name": "Festejo de Pólvora",
+            "description": "Cambia el arma a distancia a [Hansel y Gretel]. En este estado solo puede disparar y usar habilidades, y moverse mediante [Flor Mortal].\nDisparar inflige daño a todos los enemigos al frente. Mientras dispara, obtiene 1 acumulación de Velocidad de Ataque cada 0,2 s, hasta 35 acumulaciones.\nMientras usa [Hansel y Gretel], consume Cordura continuamente y es inmune al Aturdimiento al recibir daño. Al llegar a 0 de Cordura o volver a usar la habilidad, [Hansel y Gretel] se retira."
+        },
+        "310103": {
+            "name": "Disparo Rápido Táctico",
+            "description": "Cuando no dispara, obtiene 1 acumulación de [Precarga] por segundo, hasta 6 acumulaciones. Al disparar, consume todas las [Precarga] para obtener [Supresión de Fuego] durante un tiempo: aumenta el daño según las acumulaciones consumidas.\nDurante [Supresión de Fuego] no se puede obtener [Precarga]."
+        },
+        "310104": {
+            "name": "El Imperdonable",
+            "description": "Cuando el contador de [Herida Lacerada] alcanza su límite, se elimina [Laceración] e inflige daño."
+        }
+    },
+    "introns": {
+        "iLvl1": "Obtiene 6 acumulaciones de [Precarga] al entrar en combate. Además, Moral +{0} durante {1} s.",
+        "iLvl2": "Durante [Festejo de Pólvora], reduce el Daño Recibido en {0} y el intervalo para ganar Velocidad de Ataque baja a 0,06 s.",
+        "iLvl3": "[Flor Mortal] nivel +2; [Disparo Rápido Táctico] nivel +1.",
+        "iLvl4": "Aumenta el daño infligido a objetivos con un porcentaje de PV inferior a {0} en {1}.",
+        "iLvl5": "[Festejo de Pólvora] nivel +2; [Disparo Rápido Táctico] nivel +1.",
+        "iLvl6": "Durante [Festejo de Pólvora], al activar el efecto extra con [Hansel y Gretel], aplica [Laceración] al objetivo durante {0} s."
+    },
+    "profile": {
+        "allegiance": "La 13.ª Legión",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

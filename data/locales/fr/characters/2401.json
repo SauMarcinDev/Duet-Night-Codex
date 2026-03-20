@@ -1,0 +1,51 @@
+{
+    "name": "Fushu",
+    "subtitle": "Silhouette sous l’Abricotier",
+    "skills": {
+        "2401": {
+            "MaxSkill02SkillIntensity": "Limite d’augmentation de la Puissance de compétence",
+            "PassiveBase": "× nombre de [Yunchi]",
+            "Skill02BuffSustain": "Durée",
+            "Skill02Damage": "Dégâts de [Symbiose parfaite]",
+            "Skill02DamageRadius": "Rayon des dégâts de [Symbiose parfaite]",
+            "Skill02SkillIntensityRate": "Augmentation de la Puissance de compétence",
+            "section_skill02_01": "Thérapie des neuf aiguilles",
+            "term_Skill02Buff": "Thérapie des neuf aiguilles",
+            "term_Summon": "Invocation : Yunchi",
+            "term_exp_Skill02Buff": "Augmente la Puissance de compétence en fonction d’un pourcentage des Dégâts de compétence de Fushu.",
+            "term_exp_Summon": "Hérite de 100 % des statistiques de Fushu et inflige des Dégâts Hydro chaque seconde aux 5 ennemis les plus proches.\nToutes les 3 s, [Yunchi] soigne les alliés proches et leur restaure de la Lucidité."
+        },
+        "240101": {
+            "name": "Soutien céleste",
+            "description": "Invoque 1 [Yunchi]. Jusqu’à 2 peuvent être présents simultanément."
+        },
+        "240102": {
+            "name": "Symbiose parfaite",
+            "description": "Inflige des Dégâts Hydro aux ennemis proches. Accorde à l’utilisateur un Ultra-bouclier et une augmentation de la vitesse d’attaque, ainsi qu’à ses alliés proches un Ultra-bouclier et l’effet [Thérapie des neuf aiguilles]."
+        },
+        "240103": {
+            "name": "Rythme de l’âme",
+            "description": "Lorsque vous ou vos alliés utilisez une Compétence de combat ou une Compétence ultime, vous gagnez un cumul de Vitesse de compétence.\nMaximum : 2 cumuls. Obtenir un nouveau cumul réinitialise la durée restante."
+        },
+        "240104": {
+            "name": "Renfort spirituel",
+            "description": "Augmente la Puissance de compétence de Fushu en fonction du nombre de [Yunchi] présents sur le champ de bataille."
+        },
+        "240191": {
+            "name": "Harmonie des méridiens",
+            "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente les Dégâts de compétence de soi-même et des alliés lorsqu’au moins deux personnages partagent le même attribut élémentaire."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lorsque Fushu ou ses alliés proches bénéficient de [Thérapie des neuf aiguilles], leurs Dégâts de compétence ignorent {0} de la DÉF de la cible.",
+        "iLvl2": "Le nombre maximal de [Yunchi] pouvant être présents simultanément passe à {0}.",
+        "iLvl3": "[Soutien céleste] niveau +2 ; [Rythme de l’âme] niveau +1.",
+        "iLvl4": "Le nombre maximal de cumuls de [Rythme de l’âme] passe à {0}, et chaque cumul confère une augmentation de Vigueur de {1}.",
+        "iLvl5": "[Symbiose parfaite] niveau +2 ; [Rythme de l’âme] niveau +1.",
+        "iLvl6": "Pendant toute la durée de l’augmentation de la Vitesse d’attaque conférée par [Symbiose parfaite], les attaques normales de mêlée de Fushu infligent {0} de Dégâts Hydro supplémentaires."
+    },
+    "profile": {
+        "allegiance": "Pavillon de l’Éphémère",
+        "birthplace": "Huaxu"
+    }
+}

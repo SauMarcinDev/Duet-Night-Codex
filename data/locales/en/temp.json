@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "Immersive Theatre",
+        "Abyss_1": "Classic Repertoire",
+        "Abyss_2": "Immortal Repertoire",
+        "Abyss_3": "Featured Repertoire",
+        "Abyss_A": "Hero's Odyssey",
+        "Abyss_B": "Hero's Way Home"
+    },
+    "ActiveGeniemon": "Active Geniemon",
+    "Allegiance": "Allegiance",
+    "BirthDay": "Birthday",
+    "BirthPlace": "Birthplace",
+    "CharacterInfo": "Character Info",
+    "Gender": {
+        "name": "Gender",
+        "Female": "Female",
+        "Male": "Male"
+    },
+    "InactiveGeniemon": "Inactive Geniemon",
+    "RedemptionCode": "Redemption Code",
+    "Source": "Sources"
+}

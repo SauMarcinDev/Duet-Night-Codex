@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Database Dev Playground",
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "stats": {
+    "atk": "ATK",
+    "hp": "HP",
+    "sanity": "Sanity",
+    "def": "DEF (Static)",
+    "shield": "Shield (Static)",
+    "vol": "Tolerance Limit (Vol)"
+  },
+  "labels": {
+    "loading": "Loading Dictionaries...",
+    "skillLvl": "Skill Level {level} / {max}",
+    "charLvl": "Char Lvl {level} / {max}",
+    "multiplier": "Multiplier: x{value}",
+    "expNext": "EXP for NEXT level:",
+    "levelingChar": "Leveling: Character ({name})",
+    "source": "아이디어 조각 출처"
+  },
+  "profile": {
+    "allegiance": "세력",
+    "birthplace": "출생지",
+    "birthday": "생일",
+    "characterInfo": "캐릭터 소개",
+    "gender": "성별",
+    "genderOptions": {
+      "female": "여",
+      "male": "남"
+    },
+    "preferredMelee": "선호 근접 무기",
+    "preferredRanged": "선호 원거리 무기",
+    "traits": "특성",
+    "characterRoles": "캐릭터 역할"
+  },
+  "archive": {
+    "filters": {
+      "modType": "무기 유형",
+      "suitabilityType": "적성",
+      "suitabilityElements": "적합 원소",
+      "element": "원소",
+      "role": "역할",
+      "playStyle": "운용",
+      "preferredMelee": "근접 선호",
+      "preferredRanged": "원거리 선호",
+      "weaponKind": "무기 유형",
+      "category": "카테고리",
+      "meleeType": "근접",
+      "rangedType": "원거리",
+      "attackType": "공격 타입",
+      "trackType": "트랙 타입",
+      "wedgeCategory": "카테고리",
+      "rarity": "희귀도"
+    },
+    "actions": {
+      "clearFilters": "필터 초기화"
+    },
+    "help": {
+      "filterHint": "한 번 클릭해 포함 · 두 번 클릭해 제외 · 세 번째 클릭 또는 우클릭으로 초기화"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "캐릭터",
+    "melee": "근접",
+    "ranged": "원거리",
+    "meleeConsonance": "근접 공명",
+    "rangedConsonance": "원거리 공명"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "모험가",
+      "description": "전투에 뛰어나다."
+    },
+    "impressionBenefit": {
+      "name": "인상: 실리",
+      "description": "장단점을 저울질해 수익을 최대화한다."
+    },
+    "impressionChaos": {
+      "name": "인상: 혼돈",
+      "description": "내가 기쁜 게 가장 중요하다."
+    },
+    "gleaner": {
+      "name": "수집가",
+      "description": "채집에 뛰어나다."
+    },
+    "impressionEmpathy": {
+      "name": "인상: 공감",
+      "description": "공감 능력이 뛰어나 다른 이의 감정을 잘 헤아린다."
+    },
+    "piscator": {
+      "name": "숙련자",
+      "description": "낚시에 뛰어나다."
+    },
+    "fortuneFavour": {
+      "name": "신의 총애",
+      "description": "행운을 타고나, 계획되지 않은 수익을 얻곤 한다."
+    },
+    "geologist": {
+      "name": "지질학자",
+      "description": "채광에 뛰어나다."
+    },
+    "impressionMorality": {
+      "name": "인상: 도덕",
+      "description": "질서, 선함, 권선징악을 중요시한다."
+    },
+    "tamer": {
+      "name": "훈련사",
+      "description": "마령 훈련에 뛰어나다."
+    },
+    "keenInsight": {
+      "name": "본질의 깨우침",
+      "description": "세심하게 일을 처리해 퀘스트에 성공할 가능성이 더 높다."
+    },
+    "astuteMind": {
+      "name": "행운의 화신",
+      "description": "숙련도가 높아 일정 확률로 파견 보상을 배로 획득한다."
+    },
+    "impressionWisdom": {
+      "name": "인상: 지혜",
+      "description": "두뇌 회전이 빠르고, 특정 분야의 지식이 방대하다."
+    },
+    "raptAttention": {
+      "name": "정신 집중",
+      "description": "효율적으로 일을 처리해 더 빠르게 퀘스트를 완료할 수 있다."
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "DPS",
+      "description": "이 유형의 캐릭터는 대량의 대미지를 입힙니다."
+    },
+    "Support": {
+      "name": "서포트",
+      "description": "이 유형의 캐릭터는 다양한 서포트 효과를 제공합니다."
+    },
+    "SkillDMG": {
+      "name": "스킬 화력",
+      "description": "이 유형의 캐릭터는 주로 스킬 대미지를 가합니다."
+    },
+    "WeaponDMG": {
+      "name": "무기 화력",
+      "description": "이 유형의 캐릭터는 주로 무기 대미지를 입힙니다."
+    },
+    "Consonance": {
+      "name": "공명",
+      "description": "공명 무기 시너지를 활성화하거나 강화하는 데 특화되어 있다."
+    },
+    "Summon": {
+      "name": "소환",
+      "description": "전투를 돕는 개체나 구조물을 소환한다."
+    },
+    "CrowdControl": {
+      "name": "군중 제어",
+      "description": "적의 행동이나 이동을 방해한다."
+    },
+    "Healing": {
+      "name": "회복",
+      "description": "자신이나 아군의 HP 회복에 특화되어 있다."
+    },
+    "Shielding": {
+      "name": "보호막",
+      "description": "피해를 막아 주는 보호막을 생성한다."
+    },
+    "SanityRecovery": {
+      "name": "이성 회복",
+      "description": "이성 회복을 높여 전투 지속력을 강화한다."
+    },
+    "HPScale": {
+      "name": "HP 비례",
+      "description": "전투 성능이 주로 최대 HP에 비례한다."
+    },
+    "DEFScale": {
+      "name": "DEF 비례",
+      "description": "전투 성능이 주로 DEF에 비례한다."
+    },
+    "SanityScale": {
+      "name": "이성 비례",
+      "description": "전투 성능이 주로 최대 이성에 비례한다."
+    }
+  },
+  "playStyles": {
+    "MainChar": "메인",
+    "CombatPartner": "서포트",
+    "Any": "범용"
+  },
+  "elements": {
+    "Pyro": "불 속성",
+    "Hydro": "물 속성",
+    "Anemo": "바람 속성",
+    "Electro": "번개 속성",
+    "Lumino": "빛 속성",
+    "Umbro": "어둠 속성",
+    "Non": "무속성"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "활성 마령",
+      "Inactive": "비활성 마령"
+    },
+    "labels": {
+      "location": "위치",
+      "rarity": "희귀도",
+      "ascensionLevel": "각성 단계",
+      "activeSkill": "액티브 스킬",
+      "passiveSkill": "패시브 스킬",
+      "traits": "특성"
+    },
+    "locations": {
+      "Everywhere": "전 지역"
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+    "10101": {
+        "name": "Trancheur d’ambre",
+        "description": "L’arme portée par Berenica. Une lame ornementée d’élégantes dorures, forgée dans un métal noir rare que l’on ne trouve nulle part ailleurs. À l’évidence, ce n’est pas une arme que les habitants de l’Île du Purgatoire pourraient posséder.",
+        "skill": {
+            "description": "ATQ du personnage +<H>{0}</>."
+        }
+    },
+    "10102": {
+        "name": "Entraves du solitaire",
+        "description": "Puisse une ivresse sans fin combler chaque vide laissé par ta solitude.",
+        "skill": {
+            "description": "Chance de déclenchement +<H>{0}</>. Lorsqu’un personnage Hydro déclenche un Effet supplémentaire avec cette arme, les autres alliés obtiennent +<H>{1}</> d’ATQ pendant <H>{2}</> s."
+        }
+    },
+    "10103": {
+        "name": "Écho du passé",
+        "description": "Une épée d’origine inconnue, présente à tes côtés depuis aussi longtemps que tu t’en souviennes. Peut-être qu’un jour, elle deviendra la clé qui reliera le passé au présent.",
+        "skill": {
+            "description": "Portée d’attaque +<H>{0}</>. Lorsque cette arme inflige un coup critique, vous avez <H>{1}</> de chances de restaurer <H>{2}</> de Lucidité.\nCet effet peut se déclencher au maximum une fois toutes les <H>{3}</> s."
+        }
+    },
+    "10104": {
+        "name": "Stratagème habile",
+        "description": "La meilleure défense reste l’attaque... mais n’oublie jamais qu’un repos suffisant en est aussi la clef.",
+        "skill": {
+            "description": "DÉF +<H>{0}</>. Lorsque l’arme déclenche un Effet supplémentaire, elle a <H>{1}</> de chances de réduire le Bouclier de la cible d’une valeur équivalente à <H>{2}</> de la DÉF du porteur."
+        }
+    },
+    "10105": {
+        "name": "Rose vagabonde",
+        "description": "Je marcherai à tes côtés, vers des horizons lointains, bien au-delà des sables mouvants.",
+        "skill": {
+            "description": "Vitesse d’attaque +<H>{0}</>. Lors d’une Attaque chargée avec cette arme, <H>{1}</> de chances de réduire le temps de recharge du Soutien de Géniemon de <H>{2}</> s."
+        }
+    },
+    "10198": {
+        "name": "Épée chevaleresque",
+        "description": "Forgée selon les procédés les plus récents de traitement de surface, cette épée est l’arme de prédilection des chevaliers, dont la loyauté n’a d’égale que la discipline."
+    },
+    "10199": {
+        "name": "Lame en acier",
+        "description": "Une épée ordinaire, forgée dans un métal bon marché. Même si elle venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "10201": {
+        "name": "Baiser de la sirène",
+        "description": "Embrasse-moi... Embrasse-moi profondément, avant que ne vienne demain, avant que nos jeunes cœurs ne se fanent, avant que la mort ne nous sépare.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>. Lorsqu’une Attaque normale portée avec cette arme touche une cible, confère +<H>{1}</> de Vitesse d’attaque pendant <H>{2}</> s. Cumulable jusqu’à <H>{3}</> fois. L’effet est annulé lors du changement d’arme."
+        }
+    },
+    "10202": {
+        "name": "Hallebarde de jade printanier",
+        "description": "Une arme d’hast rapportée par les Tisse-Étoiles depuis leur terre natale, Huaxu. Sa lame s’inspire du saule, plante emblématique de leur patrie, symbole du « foyer ». Même s’ils tissent les cieux d’Atlasia de leurs constellations, un jour, ils retourneront vers cette contrée verdoyante et paisible.",
+        "skill": {
+            "description": "Vitesse d’attaque +<H>{0}</>. Les attaques avec cette arme infligent <H>{1}</> de dégâts supplémentaires aux cibles affectées par un Effet supplémentaire."
+        }
+    },
+    "10203": {
+        "name": "Péché impardonnable",
+        "description": "Le froid mord, le soleil brûle, et les années consument la vie des mortels.",
+        "skill": {
+            "description": "Puissance de compétence +<H>{0}</>. Lorsqu’un personnage Électro inflige des dégâts d’attaque plongeante, vous et vos alliés Électro gagnez 1 cumul d’augmentation des Dégâts de compétence de <H>{1}</> pendant <H>{2}</> s, cumulable jusqu’à <H>5</> fois."
+        }
+    },
+    "10204": {
+        "name": "Moisson de l’espoir",
+        "description": "J’ai enfoui une graine dans la terre gelée, dans l’espoir d’une lune des moissons qui peut-être ne viendra jamais.",
+        "skill": {
+            "description": "Ténacité +<H>{0}</>. Lorsqu’un personnage Anémo utilise sa compétence ultime, il obtient [Bénédiction des Mille Vents] :\nTénacité +<H>{1}</>, Vitesse d’attaque +<H>{2}</> pendant <H>{3}</> s.\nChaque Dégâts de compétence ou DGT d’arme à distance prolonge la durée de l’effet de <H>{4}</> s."
+        }
+    },
+    "10205": {
+        "name": "Rédemption radieuse",
+        "description": "Faux brandie par les chevaliers de l’Ordre Sacré de l’Iris, sous l’égide de l’Église Élyséenne.\n« Sainteté suprême ! Voici la lumière de la miséricorde divine, qui brise l’aveuglement des insensés et éclaire les cœurs égarés. »"
+    },
+    "10206": {
+        "name": "Sépulture errante",
+        "description": "Arme prisée des chasseurs d’Atlasia.\nMême face à un Souillé, un seul coup bien porté suffit à abattre la proie.",
+        "skill": {
+            "description": "Puissance de compétence +<H>{0}</>."
+        }
+    },
+    "10207": {
+        "name": "Royaume azuré",
+        "description": "Dans son cristal bleu repose la fureur des océans.\nLes supplications des ennemis y deviennent dissonance — étouffées avant même de troubler la symphonie de ce royaume."
+    },
+    "10208": {
+        "name": "Messagère de l’avenir",
+        "description": "Colombe immaculée qui vole pour défendre la dignité, elle jure de consacrer chaque plume à la voûte céleste appelée Avenir.",
+        "skill": {
+            "description": "Taux CRIT +<H>{0}</>. Lorsque cette arme inflige des dégâts avec une attaque normale, il y a <H>{1}</> de chances de recharger le chargeur de l’arme à distance équipée."
+        }
+    },
+    "10209": {
+        "name": "Faucheuse d’obsidienne",
+        "description": "Sa lame sanglante vise le cœur sans détour.\nTant que la lave brûlante n’a pas figé, il vous reste un instant — un seul — pour fuir votre destin."
+    },
+    "10298": {
+        "name": "Lance du gardien",
+        "description": "Fruit des dernières techniques d’affinage, cette lance accompagne les gardes les plus fiables — ceux qui tiennent la ligne sans jamais vaciller."
+    },
+    "10299": {
+        "name": "Lance en acier",
+        "description": "Une lance ordinaire, forgée dans un métal bon marché. Même si elle venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "10301": {
+        "name": "Fureur incandescente",
+        "description": "Brûle... brûle... brûle ! Ce feu purificateur consumera tout le mal de ce monde.",
+        "skill": {
+            "description": "PV max +<H>{0}</>. Lorsqu’un personnage Pyro subit des dégâts, il obtient +<H>{1}</> de Durée de compétence pendant <H>{2}</> s. Cumulable jusqu’à <H>{3}</> fois."
+        }
+    },
+    "10302": {
+        "name": "Brise-fer",
+        "description": "Nulle loi ne naît sans force — et seule une puissance inégalée peut en écrire le fer.",
+        "skill": {
+            "description": "Taux CRIT +<H>{0}</>. Lorsque l’arme déclenche un Effet supplémentaire, a <H>{1}</> de chances de passer directement au niveau de Combo maximal."
+        }
+    },
+    "10303": {
+        "name": "Désir incandescent",
+        "description": "Une lame immaculée, qui fend l’air d’un gémissement muet — avide, éternellement, d’être rougie d’écarlate.",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>."
+        }
+    },
+    "10304": {
+        "name": "Adieu éternel",
+        "description": "Tranche l’écho des âges révolus, et ouvre la voie à des siècles de paix.",
+        "skill": {
+            "description": "Vigueur +<H>{0}</>. Lorsqu’un personnage Électro utilise sa Compétence ultime, vous obtenez 1 cumul de +<H>{1}</> de Puissance de compétence pendant <H>{2}</> s (cumulable jusqu’à <H>{3}</> fois)."
+        }
+    },
+    "10398": {
+        "name": "Espadon d’écuyer",
+        "description": "Traitée avec les procédés les plus modernes, cette épée lourde est l’outil silencieux des serviteurs qui obéissent sans question."
+    },
+    "10399": {
+        "name": "Espadon en acier",
+        "description": "Un espadon ordinaire, forgé dans un métal bon marché. Même s’il venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "10401": {
+        "name": "Crocs de l’exilé",
+        "description": "Un loup solitaire n’a pour tout héritage que ses crocs. Devant lui, le dédale du destin ; sous ses pas, les cendres de sa patrie.",
+        "skill": {
+            "description": "Vitesse d’attaque +<H>{0}</>. Lorsqu’un Effet supplémentaire est déclenché avec cette arme et que les PV sont inférieurs à 25 %, a <H>{1}</> de chance de restaurer <H>{2}</> % des PV max."
+        }
+    },
+    "10402": {
+        "name": "Mémoire dorée",
+        "description": "Lorsque les vagues d’encre montèrent, son maître leva ces lames d’or vers le ciel — ultime offrande à un dieu silencieux, qui jamais ne répondit.",
+        "skill": {
+            "description": "DGT CRIT +<H>{0}</>. Les Attaques en glissade avec cette arme gagnent +<H>{1}</> de Taux CRIT."
+        }
+    },
+    "10403": {
+        "name": "Regard du requin abyssal",
+        "description": "En cet instant, vous êtes le chasseur des abysses — tapis dans les profondeurs, prêt à frapper.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>."
+        }
+    },
+    "10404": {
+        "name": "Sentence des vents",
+        "description": "Les flots déchaînés fendent le givre obscur ; lorsque les vents s’élèvent, une lueur glaciale jaillit.",
+        "skill": {
+            "description": "Portée d’attaque +<H>{0}</>. Lors d’une Attaque chargée avec cette arme, <H>{1}</> de chances de ne pas consommer de points de Combo."
+        }
+    },
+    "10498": {
+        "name": "Lames jumelles mortelles",
+        "description": "Affûtées grâce aux plus récentes techniques de traitement, ces deux lames sont le choix des assassins errants — ceux qui ne laissent derrière eux qu’un silence trop lourd."
+    },
+    "10499": {
+        "name": "Doubles lames en acier",
+        "description": "Taillées selon les procédés modernes, ces katanas sont prisés de ceux qui parcourent la route en solitaire."
+    },
+    "10501": {
+        "name": "Oneiros éternel",
+        "description": "Un vieux rêve tourné vers l’avenir.",
+        "skill": {
+            "description": "PV max +<H>{0}</>. Lorsqu’une attaque avec cette arme déclenche un Effet supplémentaire, vous gagnez <H>{1}</> de PV max supplémentaires pendant <H>{2}</> s (cumulable jusqu’à <H>{3}</> fois)."
+        }
+    },
+    "10502": {
+        "name": "Grâce d’Halcyon",
+        "description": "Le ciel prend en pitié chaque brin d’herbe ; une pluie de grâce vient soulager tout ce qui vit.",
+        "skill": {
+            "description": "Puissance de compétence +<H>{0}</>. Lorsqu’un personnage Hydro inflige un coup critique avec cette arme, augmente les Dégâts de compétence des alliés de <H>{1}</> pendant <H>{2}</> s."
+        }
+    },
+    "10503": {
+        "name": "Étreinte brisée",
+        "description": "Les liens entre humains ne naissent pas tous du cœur : cette épée-fouet, faite pour s’enrouler et s’entremêler, touche parfois plus profond que les mots — ou la confiance.",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>."
+        }
+    },
+    "10504": {
+        "name": "Vagues sinueuses",
+        "description": "Sur le rivage gisent des restes de corail flétri, où se sont figés les fragments des rêves brisés de l’océan d’azur.",
+        "skill": {
+            "description": "Chance de déclenchement +<H>{0}</>. Les Attaques chargées avec cette arme confèrent +<H>{1}</> d’augmentation de la Vitesse d’attaque pendant <H>{2}</> s. L’effet est annulé lors du changement d’arme."
+        }
+    },
+    "10598": {
+        "name": "Épée-fouet du bourreau",
+        "description": "Forgée d’après les techniques les plus récentes, cette épée-fouet est l’arme favorite de ceux qui se complaisent dans le carnage."
+    },
+    "10599": {
+        "name": "Épée-fouet en acier",
+        "description": "Une épée-fouet ordinaire, forgée dans un métal bon marché. Même si elle venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "10601": {
+        "name": "Momiji Itteki",
+        "description": "Arme atypique rendue célèbre par la tragédie <I>Momiji : Récits du soulèvement.</> On raconte que la tache carmin sur la garde serait le sang d’un roi — frappé par la main même qui avait juré de le protéger.",
+        "skill": {
+            "description": "DGT CRIT +<H>{0}</>. Infliger des dégâts augmente les dégâts infligés de <H>{1}</>, plus <H>{1}</> supplémentaires par niveau de Combo."
+        }
+    },
+    "10602": {
+        "name": "Ombre fanée",
+        "description": "Dans les yeux du mourant, on voit flotter une fleur de cerisier écarlate — légère, silencieuse... définitive.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>."
+        }
+    },
+    "10603": {
+        "name": "Grâce sacrée",
+        "description": "Une inscription pâlie court le long de la garde : « Louange à l’Église Élyséenne ! Puissent les Neuf Dieux répandre leur grâce sur la terre pécheresse du duché de Yashnia ! »",
+        "skill": {
+            "description": "ATQ du personnage +<H>{0}</>. Les Attaques chargées avec cette arme confèrent +<H>{1}</> de DGT CRIT pendant <H>{2}</> s. L’effet est annulé lors du changement d’arme."
+        }
+    },
+    "10698": {
+        "name": "Katana du solitaire",
+        "description": "Taillées selon les procédés modernes, ces katanas sont prisés de ceux qui parcourent la route en solitaire."
+    },
+    "10699": {
+        "name": "Katana en acier",
+        "description": "Un katana ordinaire, forgé dans un métal bon marché. Même s’il venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "20101": {
+        "name": "Singularité entropique",
+        "description": "Par la vérité, le monde se déconstruit — et tout ordre se dissout.",
+        "skill": {
+            "description": "Chance de déclenchement +<H>{0}</>. Chaque tir avec cette arme a une probabilité (selon sa Chance de déclenchement) de tirer un projectile supplémentaire sans consommer de munitions, infligeant des DGT de zone équivalents à <H>{1}</> de son ATQ."
+        }
+    },
+    "20102": {
+        "name": "Dépouilleur",
+        "description": "Arrachée à la spirale de morts empilées, voilà une erreur faite chair — une vérité qui n’aurait jamais dû naître.",
+        "skill": {
+            "description": "ATQ du personnage +<H>{0}</>."
+        }
+    },
+    "20103": {
+        "name": "Hiérophanie",
+        "description": "Le fracas des oracles divins résonnera dans le crâne de chaque hérétique.",
+        "skill": {
+            "description": "Tir multiple +<H>{0}</>. Lorsque cette arme déclenche un Effet supplémentaire, augmente les dégâts des armes de mêlée de <H>{1}</> pendant {2} s."
+        }
+    },
+    "20198": {
+        "name": "Pistolet du palefrenier",
+        "description": "Un pistolet poli selon les techniques modernes — arme de prédilection de ceux qui chevauchent sous le ciel ouvert."
+    },
+    "20199": {
+        "name": "Pistolet en acier",
+        "description": "Un pistolet ordinaire, forgé dans le métal le plus basique. Même s’il venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "20201": {
+        "name": "Duo infâme",
+        "description": "Dans la spirale où la mort s’amoncelle, chaque erreur enfante une autre — puis une autre encore.",
+        "skill": {
+            "description": "Puissance de compétence +<H>{0}</>."
+        }
+    },
+    "20203": {
+        "name": "Pulsation azurée",
+        "description": "L’immensité de l’océan pulse sans fin au rythme de la vie — foisonnante, vibrante, indomptable.",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>. Les projectiles rebondissent une fois après avoir touché un ennemi ou un élément du décor. Infliger des dégâts avec cette arme augmente les DGT d’arme des Doubles pistolets de <H>{1}</> pendant <H>{2}</> s."
+        }
+    },
+    "20205": {
+        "name": "Pneuma",
+        "description": "Le fracas des oracles divins résonnera dans le crâne de chaque hérétique.",
+        "skill": {
+            "description": "Taux CRIT +<H>{0}</>. Lorsqu’un coup critique est infligé avec cette arme, confère +<H>{1}</> Tir multiple pendant <H>{2}</> s.\nCumulable jusqu’à <H>{3}</> fois. L’effet est annulé lors du changement d’arme."
+        }
+    },
+    "20296": {
+        "name": "Doubles pistolets du palefrenier",
+        "description": "Des armes raffinées par les techniques les plus récentes, prisées des palefreniers qui vivent sous l’immensité du ciel."
+    },
+    "20298": {
+        "name": "Doubles pistolets en acier",
+        "description": "Une paire de pistolets ordinaires, forgée dans un métal bon marché. Même s’ils venaient à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "20301": {
+        "name": "Jugement stellaire",
+        "description": "Que les pénitents cessent donc de lever les yeux vers la nuit : le firmament n’écoute pas, et les étoiles n’accordent l’absolution à personne.",
+        "skill": {
+            "description": "Rayon de l’explosion +<H>{0}</>. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de <H>{1}</> pendant <H>{2}</> s, jusqu’à <H>{3} cumuls</>. Changer d’arme retire cet effet."
+        }
+    },
+    "20302": {
+        "name": "Banquet incandescent",
+        "description": "La nuit, des souliers rouges, la rosée sur les pétales. Un souffle effleure les tempes, les détonations précipitées déchirent l’air, et la poudre se dissipe... Tout participe à ce festin extatique de projectiles.",
+        "skill": {
+            "description": "Tir multiple +<H>{0}</>. Lorsqu’un personnage Pyro esquive, il gagne 1 cumul augmentant les Dégâts de compétence et les DGT d’arme à distance de <H>{1}</> pour <H>{2}</> s, jusqu’à <H>{3}</> cumuls."
+        }
+    },
+    "20303": {
+        "name": "Désintégrateur",
+        "description": "La plus pure manière de retourner à la nature : se réduire en cendre, puis disparaître dans la poussière qui attend.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>."
+        }
+    },
+    "20304": {
+        "name": "Résonance de Guixu",
+        "description": "Le bronze trempe l’ossature des rouages ; au milieu des ronces du néant se forge l’âme des héros.",
+        "skill": {
+            "description": "DGT CRIT +<H>{0}</>. Lorsque les projectiles touchent un ennemi ou un élément du décor, ils se divisent en 2 projectiles supplémentaires. En passant à cette arme, le Tir multiple augmente jusqu’à <H>{1}</>, puis diminue progressivement. Cet effet peut être déclenché une fois toutes les 10 s et disparaît en changeant d’arme."
+        }
+    },
+    "20305": {
+        "name": "Édit argenté",
+        "description": "Montée sur mille douilles argentées, l’ardeur divine s’abat — gravant le décret des dieux dans la poitrine de chaque hérétique.",
+        "skill": {
+            "description": "Vitesse d’attaque +<H>{0}</>. Lorsque cette arme déclenche un Effet supplémentaire, confère +<H>{1}</> d’augmentation de la Vitesse d’attaque pendant <H>{2}</> s (jusqu’à <H>{3}</> cumuls). L’effet est annulé lors du changement d’arme."
+        }
+    },
+    "20398": {
+        "name": "Lance-grenades de siège",
+        "description": "Arme traitée selon les standards les plus modernes, maniée par les assaillants intrépides qui réduisent les murailles au silence."
+    },
+    "20399": {
+        "name": "Lance-grenades en acier",
+        "description": "Un lance-grenades forgé selon les plus récentes techniques de fusion et de dorure. Recommandé par les maîtres-forgerons pour son excellent rapport qualité-prix, il est particulièrement prisé des voyageurs d’Atlasia."
+    },
+    "20401": {
+        "name": "Hurlement balistique",
+        "description": "Ce n’est qu’après la toute dernière plainte... que le monde retrouve enfin le silence.",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>."
+        }
+    },
+    "20402": {
+        "name": "Semeur silencieux",
+        "description": "Injecte des graines dans le corps... et laisse la destruction éclore de l’intérieur.",
+        "skill": {
+            "description": "Taux CRIT +<H>{0}</>. Les projectiles se fixent sur la cible et explosent après 3 s. Lorsque plusieurs projectiles adhèrent au même endroit, ils se cumulent et augmentent les dégâts ainsi que la portée de l’explosion. Avec 1/2/3 cumuls, l’explosion inflige <H>{1}</>/<H>{2}</>/<H>{3}</> des dégâts initiaux."
+        }
+    },
+    "20403": {
+        "name": "Aube du verdict",
+        "description": "Arme portée par les chevaliers de l’Ordre Sacré de l’Iris, au sein de l’Église Élyséenne. Sainteté suprême ! Nous faisons serment de répandre la parole des Neuf jusqu’aux confins d’Atlasia.",
+        "skill": {
+            "description": "DGT CRIT +<H>{0}</>. Les projectiles tirés suivent la direction du viseur. Plus la cible est éloignée, plus les dégâts augmentent, jusqu’à un maximum de +<H>{1}</>."
+        }
+    },
+    "20405": {
+        "name": "Art de la détonation",
+        "description": "— Hein ? Atlasia court à sa perte ? Bah. Tant qu’on peut faire tout sauter, ça me va.",
+        "skill": {
+            "description": "ATQ du personnage +<H>{0}</>. Lors de la charge, tire une balle spéciale se déplaçant lentement avant d’exploser après un court délai, infligeant des DGT de zone. Les tirs rapides peuvent provoquer son explosion anticipée en la touchant. Lorsqu’un personnage Umbro utilise sa Compétence ultime, il obtient +<H>{1}</> d’Efficacité de compétence pendant <H>{2}</> s."
+        }
+    },
+    "20498": {
+        "name": "Fusil du chasseur",
+        "description": "Raffiné par les techniques actuelles de surface : le compagnon fidèle des chasseurs aguerris."
+    },
+    "20499": {
+        "name": "Fusil à pompe en acier",
+        "description": "Un fusil à pompe ordinaire, forgé dans le métal le plus basique. Même s’il venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "20501": {
+        "name": "Disloqueur",
+        "description": "Quand la balle lacère la chair et brûle l’âme, jusqu’où peuvent tenir la bonté, l’honnêteté et le courage ?",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>."
+        }
+    },
+    "20502": {
+        "name": "Colère proscrite",
+        "description": "Arme des Corvins des Déchus. Écoutez... voici la colère des bannis ! Voici la cloche funèbre qui résonne pour l’Empire !",
+        "skill": {
+            "description": "Chance de déclenchement +<H>{0}</>. Tire un rayon d’énergie qui rebondit sur la cible et frappe jusqu’à 4 ennemis proches. Lorsqu’un personnage Électro déclenche un Effet supplémentaire avec cette arme, il obtient +<H>{1}</> de DGT d’arme pendant <H>{2}</> s."
+        }
+    },
+    "20503": {
+        "name": "Brasier salvateur",
+        "description": "Un lance-flammes manié par les chevaliers de l’Ordre Sacré de l’Iris. Sainteté suprême ! Ô feu sacré, descends sur nous ! En ton nom, nous jurons de réduire en cendres toute corruption.",
+        "skill": {
+            "description": "Chance de déclenchement +<H>{0}</>. Lorsqu’un Effet supplémentaire est déclenché avec cette arme, il y a <H>{1}</> de chances de recharger 1 projectile."
+        }
+    },
+    "20504": {
+        "name": "Hymne de l’aube",
+        "description": "Mitraillette utilisée par les chevaliers de l’Ordre Sacré de l’Iris, fidèles à l’Église Élyséenne.\n« Sainteté suprême ! Si nous pouvons contempler ne fût-ce qu’un éclat de l’aube, alors même couverts d’épines, nous la goûterons comme un baume céleste. »",
+        "skill": {
+            "description": "Tir multiple +<H>{0}</>. Infliger des dégâts avec cette arme augmente les dégâts proportionnellement au pourcentage de munitions restantes : moins il en reste, plus les dégâts augmentent, jusqu’à un maximum de <H>{1}</>.\nLe bonus maximal est atteint lorsque les munitions passent sous <H>{2}</>."
+        }
+    },
+    "20505": {
+        "name": "Muse trigonale",
+        "description": "La géométrie aux trois arêtes a reçu l’éloge de la déesse, prête à transformer l’art de la beauté en une acuité mortelle.",
+        "skill": {
+            "description": "Capacité du chargeur +<H>{0}</>. Après avoir consommé 10 munitions en tirant avec cette arme, toutes les munitions restantes du chargeur sont consommées pour tirer 1 projectile spécial infligeant des Dégâts de zone. Chaque munition consommée augmente les dégâts de ce tir de <H>{1}</>, jusqu’à un maximum de <H>{2}</>. Vaincre un ennemi avec cette arme a <H>{3}</> de chances d’obtenir 1 munition."
+        }
+    },
+    "20506": {
+        "name": "Voile nuageux",
+        "description": "Les nuées s’écartent, laissant s’élancer deux paons en plein vol ; sur un tapis de brocart fleuri, une danseuse esquisse ses pas gracieux.",
+        "skill": {
+            "description": "Capacité du chargeur +<H>{0}</>. Lorsqu’un coup critique est infligé avec cette arme, confère 1 cumul de Vitesse d’attaque +<H>{1}</> pendant <H>{2}</> s, cumulable jusqu’à <H>{3}</> fois. L’effet est annulé lors du changement d’arme."
+        }
+    },
+    "20507": {
+        "name": "Ode des profondeurs",
+        "description": "Le jeune marin, trop occupé à affaler la voile avant la tempête, n’a jamais compté les mots d’amour cachés sous les flots.\nIl ignorait que chaque chanson de sirène n’était qu’un murmure destiné à son cœur.",
+        "skill": {
+            "description": "DGT CRIT +<H>{0}</>. Lorsque les projectiles touchent le décor ou parcourent une certaine distance, ils reviennent vers l’utilisateur et ajoutent 1 munition.\nChaque augmentation de la munition maximale augmente les dégâts de <H>{1}</>, jusqu’à un maximum de <H>{2}</>."
+        }
+    },
+    "20509": {
+        "name": "Plume du tisseur de rêves",
+        "description": "D’une plume immaculée, j’ai tissé une frêle cage et refermé, entre ses barreaux, la sauvagerie du monde.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>. Lorsqu’un personnage Lumino inflige des dégâts supplémentaires, il y a <H>{1}</> de chances d’octroyer à ses alliés +<H>{2}</> ATQ pendant <H>{3}</> s (jusqu’à <H>{4}</> cumuls)."
+        }
+    },
+    "20510": {
+        "name": "Lumière éphémère",
+        "description": "En rêve, ma lame décroche la lune glacée qui se mire dans le fleuve ; sous l’éclair de son acier, un nouvel automne déjà s’éteint.",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>. Les projectiles reviennent après impact ou distance parcourue, ajoutant 1 munition. Lorsqu’un personnage Lumino déclenche un Effet supplémentaire, il obtient 1 cumul d’ATQ +<H>{1}</> pendant <H>{2}</> s, jusqu’à <H>{3} cumuls</>. L’utilisation de la compétence ultime réinitialise la durée de tous les cumuls à <H>{2}</> s."
+        }
+    },
+    "20598": {
+        "name": "Fusil d’assaut du pionnier",
+        "description": "Un fusil d’assaut façonné selon les procédés les plus récents, prisé des éclaireurs robustes qui ouvrent la voie."
+    },
+    "20599": {
+        "name": "Fusil d’assaut en acier",
+        "description": "Mitraillette façonnée selon les techniques récentes de forge et de dorure.\nUn modèle souvent recommandé par les artisans : solide, fiable et abordable — très prisé des voyageurs d’Atlasia."
+    },
+    "20601": {
+        "name": "Soupir du désert",
+        "description": "Toi, âme solitaire — lorsque tu te tiens au cœur des flammes et choisis de n’être plus qu’un grain de sable livré au vent, commence alors ta renaissance... et la conquête de ton propre destin.",
+        "skill": {
+            "description": "Vitesse d’attaque +<H>{0}</>. Chaque ennemi touché par une flèche augmente ses dégâts de <H>{1}</>, jusqu’à un maximum de <H>{2}</>."
+        }
+    },
+    "20602": {
+        "name": "Lumière de l’Apocalypse",
+        "description": "La corde vibre : la cible est à portée.\nReste calme, mon ami — le destin de ton ennemi est déjà scellé.",
+        "skill": {
+            "description": "Durée de compétence +<H>{0}</>. Lorsqu’un coup critique est infligé avec cette arme, confère aléatoirement à vos alliés l’un des effets suivants pendant <H>{1}</> s : ATQ +{2}, DÉF +{3}, Puissance de compétence +{4} ou Durée de compétence +{5}."
+        }
+    },
+    "20603": {
+        "name": "Inflorescence d’Embla",
+        "description": "Nul vivant ne sait ce qui repose au-delà de la Mer du Silence. Peut-être, dans ce chaos primordial, une fleur minuscule ose-t-elle encore éclore.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>. Pendant la charge, verrouille progressivement les ennemis dans la zone. Lors du relâchement, tire des flèches traçantes vers toutes les cibles verrouillées. Lorsqu’un personnage Lumino inflige des Dégâts de compétence, il obtient +<H>{1}</> de Dégâts de compétence pendant <H>{2}</> s."
+        }
+    },
+    "20604": {
+        "name": "Déchire-âme",
+        "description": "La vie et la mort s’entrelacent dans la flèche quittant la corde, faisant résonner une plainte capable de déchirer l’âme.",
+        "skill": {
+            "description": "Portée de compétence +<H>{0}</>."
+        }
+    },
+    "20698": {
+        "name": "Arc long du guetteur",
+        "description": "Traitée selon les techniques les plus modernes, cette arme silencieuse est celle des éclaireurs qui frappent sans jamais être vus."
+    },
+    "20699": {
+        "name": "Arc long en acier",
+        "description": "Un arc ordinaire, forgé dans un métal bon marché. Même s’il venait à se briser, nul n’en éprouverait le moindre regret."
+    },
+    "110101": {
+        "name": "Ymir",
+        "description": "« Zéro. » L’origine. Le commencement de toute chose."
+    },
+    "150101": {
+        "name": "Samaël",
+        "description": "« Et la Déesse s’adressa une fois encore au Septième Saint : \"Par cette épée, je scelle un pacte avec toi et ta lignée. Ceux qui posséderont une résilience inébranlable recevront ma bénédiction — et, avec elle, la protection de cette lame.\" »"
+    },
+    "310101": {
+        "name": "Hansel et Gretel",
+        "description": "« Qu’est-ce que tu vois en moi ? Je n’ai rien à t’offrir. Depuis toujours, je n’ai jamais rien eu. »\n« Non, Lynn. Tu as quelque chose... Ce que je veux, c’est ton \"rêve\". »"
+    },
+    "530101": {
+        "name": "Icare",
+        "description": "Envole-toi, envole-toi... Même avec de fausses ailes, comme de frêles graines portées par la brise, survole les remparts, franchis les terres gelées, traverse la nuit sans fin... et élance-toi vers la lumière brûlante du jour, vers le soleil réconfortant."
+    }
+}

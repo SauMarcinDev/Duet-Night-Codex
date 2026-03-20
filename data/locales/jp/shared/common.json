@@ -1,0 +1,34 @@
+{
+    "Faction": {
+        "Diguo": "ヒュペリア帝国",
+        "Dongguo": "華胥",
+        "Haiguo": "ルッカ共和国",
+        "Jiaohui": "エリュシオン礼賛会",
+        "None": "無所属",
+        "Yehang": "ノクトボイジャー小隊"
+    },
+    "tracks": {
+        "assault": "強襲",
+        "assaultAlt": "炎",
+        "sustain": "生存",
+        "sustainAlt": "月",
+        "ability": "異能",
+        "abilityAlt": "菱",
+        "specialisation": "特化",
+        "specialisationAlt": "円"
+    },
+    "weaponTypes": {
+        "sword": "片手剣",
+        "claymore": "大剣",
+        "dualblade": "双剣",
+        "katana": "太刀",
+        "polearm": "長柄武器",
+        "swordwhip": "ウィップブレード",
+        "crossbow": "デュアルガン",
+        "pistol": "ピストル",
+        "machinegun": "ライフル",
+        "bow": "弓",
+        "shotgun": "ショットガン",
+        "cannon": "ランチャー"
+    }
+}

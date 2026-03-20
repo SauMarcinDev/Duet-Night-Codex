@@ -1,0 +1,39 @@
+{
+    "name": "Tabethe",
+    "subtitle": "Flüssige Streiche",
+    "skills": {
+        "2301": {
+            "Rate": "Erhöhung des SCH der [Tentakel]",
+            "term_Summon": "Beschworenes Objekt: Tentakel",
+            "term_exp_Summon": "Erbt 100 % von Tabethes Attributen, verursacht kontinuierlich Hydro-SCH an Gegnern in der Nähe und erfasst bis zu 2 Gegner, um sie bewegungsunfähig zu machen."
+        },
+        "230101": {
+            "name": "Tabethes Spezialität!",
+            "description": "Befiehlt allen [Beschworenes Objekt: Tentakel], gleichzeitig anzugreifen, und erhöht deren verursachten SCH. Erhöht den Fähigkeits-SCH für sich selbst und Verbündete."
+        },
+        "230102": {
+            "name": "Gerechtigkeitskeilerei!",
+            "description": "Beschwört 9 [Tentakel] um Tabethe."
+        },
+        "230103": {
+            "name": "Die Farce beginnt!",
+            "description": "Beim Verursachen von KRIT-SCH mit einer Fernkampfwaffe besteht eine Chance, 1 [Tentakel] in der Nähe des Ziels zu beschwören, was nur einmal pro Sekunde ausgelöst werden kann. Es können maximal 18 [Tentakel] gleichzeitig existieren."
+        },
+        "230104": {
+            "name": "Tentakel überall!",
+            "description": "Beim Beschwören von [Tentakeln] wird die KRIT-Rate von Tabethe erhöht, bis zu 10-mal stapelbar."
+        }
+    },
+    "introns": {
+        "iLvl1": "Erhöht die Anzahl der [Tentakel], die durch [Gerechtigkeitskeilerei!] beschworen werden, auf 12, und die maximale Anzahl der [Tentakel], die gleichzeitig existieren können, auf 24.",
+        "iLvl2": "Wenn ein [Tentakel] SCH verursacht, besteht eine Chance von {0}, 1 Geschoss für Tabethe nachzuladen. Dieser Effekt kann nur einmal pro Sekunde ausgelöst werden.",
+        "iLvl3": "Stufe von [Tabethes Spezialität!] +2; Stufe von [Die Farce beginnt!] +1.",
+        "iLvl4": "Für jeden [Tentakel] auf dem Kampffeld erhöht sich Tabethes KRIT-Rate um {0}.",
+        "iLvl5": "Stufe von [Gerechtigkeitskeilerei!] +2; Stufe von [Die Farce beginnt!] +1.",
+        "iLvl6": "Von [Tentakel] erfasste Gegner erleiden einmal alle 2 Sek. Hydro-SCH in Höhe von {0} des ANG des [Tentakels]."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Republik Luca"
+    }
+}

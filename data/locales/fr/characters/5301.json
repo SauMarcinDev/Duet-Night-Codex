@@ -1,0 +1,53 @@
+{
+    "name": "Psyche",
+    "subtitle": "Papillon Onirique",
+    "skills": {
+        "5301": {
+            "ExtraConvertRate": "Taux de conversion en Ultra-bouclier",
+            "ExtraHpConsume": "Perte de PV par seconde",
+            "Skill01Damage": "Dégâts de [Poussière éthérée]",
+            "Skill01Damage2": "Dégâts de déclenchement de [Poussière d’écailles]",
+            "Skill01Range": "Rayon d’effet de [Mirage]",
+            "Skill01SpCost": "Coût en Lucidité",
+            "Skill01Sustain": "Durée de [Poussière d’écailles]",
+            "SummonedDamage": "Dégâts de [Mirage]",
+            "SummonedSlow": "Réduction de vitesse de [Mirage]",
+            "section_skill01_01": "Rêve de Chrysalide",
+            "section_skill01_02": "Chasse-lumière",
+            "term_Skill01": "Chasse-lumière",
+            "term_Skill01Mark": "Poussière d’écailles",
+            "term_Summon": "Mirage",
+            "term_exp_Skill01": "Psyche se projette vers l’avant en émettant 16 [Poussière éthérée].\nChaque projectile se verrouille automatiquement sur un ennemi aléatoire, inflige des Dégâts Anémo et applique 1 cumul de [Poussière d’écailles], jusqu’à 12 cumuls.",
+            "term_exp_Skill01Mark": "Les cibles marquées par [Poussière d’écailles] subissent des Dégâts Anémo lorsqu’elles reçoivent des dégâts d’arme à distance de [Psyche], consommant une charge de [Poussière d’écailles].",
+            "term_exp_Summon": "Ralentit continuellement les ennemis proches après son apparition. Après 5 s, inflige des Dégâts Anémo aux ennemis autour puis disparaît.\nLa création d’un nouveau [Mirage] force les précédents à déclencher immédiatement leurs dégâts avant de disparaître."
+        },
+        "530101": {
+            "name": "Rêve de Chrysalide",
+            "description": "Psyche se projette vers l’avant et crée un [Mirage] à son point de départ.\nCette compétence peut être utilisée à tout moment sans interrompre son action en cours. Sous l’état [Métamorphose radieuse], cette compétence est remplacée par [Chasse-lumière]."
+        },
+        "530102": {
+            "name": "Éclosion luminescente",
+            "description": "Psyche entre en état [Métamorphose radieuse] et gagne la capacité de voler.\nDans cet état, elle ne peut utiliser que ses compétences et ses attaques à distance.\nL’état consomme continuellement de la Lucidité, et s’interrompt lorsque la Lucidité tombe à 0 ou que la compétence est réactivée.\n\nSi ses PV sont supérieurs à 15 %, l’état consomme alors des PV au lieu de la Lucidité.\nLes PV consommés sont convertis en Ultra-bouclier selon un certain pourcentage."
+        },
+        "530103": {
+            "name": "Lueur changeante",
+            "description": "Lorsqu’elle inflige un DGT CRIT, Psyche obtient aléatoirement l’un des bonus suivants :\n– Attaque augmentée\n– Puissance de compétence augmentée\n– Ténacité renforcée\nElle voit en plus ses dégâts augmenter pour chaque bonus dont elle bénéficie, jusqu’à un total de 12 bonus comptabilisés."
+        },
+        "530104": {
+            "name": "Rosée éphémère",
+            "description": "Lorsqu’elle utilise [Éclosion luminescente] avec au moins 75 % de PV, Psyche obtient [Rosée éphémère] :\nPour le calcul des effets de Vigueur et de Ténacité, ses PV sont considérés comme étant à 1 %. Cet effet ne peut s’activer qu’une fois toutes les 120 s."
+        }
+    },
+    "introns": {
+        "iLvl1": "Utiliser [Rêve de Chrysalide] ou [Chasse-lumière] restaure {0} des PV max de Psyche et augmente ses dégâts de {1} pendant {2} s.",
+        "iLvl2": "Pendant l’état [Métamorphose radieuse], tire 16 projectiles de [Poussière éthérée] toutes les {0} s.\nLorsque [Poussière éthérée] ou [Poussière d’écailles] inflige des dégâts, il y a {1} de chances de faire apparaître un [Mirage] à l’emplacement de la cible.",
+        "iLvl3": "[Rêve de Chrysalide] niveau +2 ; [Lueur changeante] niveau +1.",
+        "iLvl4": "Sous l’état [Métamorphose radieuse], Psyche obtient [Éveil ailé] :\n– Immunité aux interruptions\n– Réduction des dégâts subis de {0}\n– Augmentation de la Portée ramassage auto de +15",
+        "iLvl5": "[Éclosion luminescente] niveau +2 ; [Lueur changeante] niveau +1.",
+        "iLvl6": "Pendant [Métamorphose radieuse], Psyche gagne +{0} en Pénétration (tous attributs)."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

@@ -1,0 +1,242 @@
+{
+    "ATK": {
+        "name": "ATQ"
+    },
+    "ATK_Dark": {
+        "name": "ATQ Umbro",
+        "description": "Lorsqu’un effet supplémentaire est déclenché, inflige à la cible des dégâts Umbro pendant 6 s et réduit sa vitesse de récupération de posture, jusqu’à 6 cumuls maximum."
+    },
+    "ATK_Fire": {
+        "name": "ATQ Pyro",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, applique sur la cible un effet de Dégâts Pyro sur la durée pendant 6 s (cumulable jusqu’à 6 fois)."
+    },
+    "ATK_Light": {
+        "name": "ATQ Lumino",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, applique sur la cible un effet de Dégâts Lumino sur la durée pendant 6 s (cumulable jusqu’à 6 fois), tout en réinitialisant la durée de tous les Effets supplémentaires actifs."
+    },
+    "ATK_Slash": {
+        "name": "ATQ tranchante",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, les Dégâts tranchants infligés aux boucliers sont doublés."
+    },
+    "ATK_Smash": {
+        "name": "ATQ contondante",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, l’affaiblissement de la posture infligé est doublée."
+    },
+    "ATK_Spike": {
+        "name": "ATQ perforante",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, les Dégâts perforants infligés aux PV sont multipliés par 1,5."
+    },
+    "ATK_Thunder": {
+        "name": "ATQ Électro",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, applique sur la cible un effet de Dégâts Électro sur la durée pendant 6 s (cumulable jusqu’à 6 fois)."
+    },
+    "ATK_Water": {
+        "name": "ATQ Hydro",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, applique sur la cible un effet de Dégâts Hydro sur la durée pendant 6 s (cumulable jusqu’à 6 fois)."
+    },
+    "ATK_Wind": {
+        "name": "ATQ Anémo",
+        "description": "Lorsqu’un Effet supplémentaire est déclenché, applique sur la cible un effet de Dégâts Anémo sur la durée pendant 6 s (cumulable jusqu’à 6 fois)."
+    },
+    "AtkUp": {
+        "name": "Augmentation d’ATQ"
+    },
+    "AttackRange": {
+        "name": "Portée d’attaque"
+    },
+    "AtkRangeUp": {
+        "name": "Portée d’attaque"
+    },
+    "AttackRange_Bullet": {
+        "name": "Portée d’explosion de projectile"
+    },
+    "AttackSpeed": {
+        "name": "Vitesse d’attaque"
+    },
+    "AtkSpeedUp": {
+        "name": "Vitesse d’attaque"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "Vitesse d’attaque plongeante"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "Vitesse d’attaque chargée"
+    },
+    "AttackSpeed_Reload": {
+        "name": "Vitesse de rechargement"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "Vitesse d’attaque en glissade"
+    },
+    "BulletConver": {
+        "name": "Taux de conversion des munitions",
+        "description": "Pourcentage des munitions provenant des Caisses de munitions converties en munitions compatibles avec cette arme."
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "Vitesse de bond cyclonique"
+    },
+    "BulletMax": {
+        "name": "Munitions max"
+    },
+    "BulletSpeed": {
+        "name": "Vitesse des projectiles"
+    },
+    "CRD": {
+        "name": "DGT CRIT"
+    },
+    "CrdUp": {
+        "name": "DGT CRIT"
+    },
+    "CRI": {
+        "name": "Taux CRIT",
+        "description": "Lorsque le taux CRIT dépasse 100 %, le niveau de CRIT augmente, infligeant des DGT CRIT plus élevés."
+    },
+    "CriUp": {
+        "name": "Taux CRIT",
+        "description": "Lorsque le taux CRIT dépasse 100 %, le niveau de CRIT augmente, infligeant des DGT CRIT plus élevés."
+    },
+    "ComboHoldTime": {
+        "name": "Durée du combo"
+    },
+    "DEF": {
+        "name": "DÉF"
+    },
+    "DropDistance": {
+        "name": "Portée ramassage auto"
+    },
+    "ES": {
+        "name": "Bouclier"
+    },
+    "MaxEs": {
+        "name": "Bouclier"
+    },
+    "EnmityValue": {
+        "name": "Ténacité",
+        "description": "Plus vos PV sont faibles, plus les dégâts infligés augmentent."
+    },
+    "ExcelWeaponTag": {
+        "name": "Arme de prédilection",
+        "description": "Augmente de 20 % l’ATQ de l’arme équipée si elle correspond au type de prédilection du personnage."
+    },
+    "FallAttackRate": {
+        "name": "Dégâts d’attaque plongeante"
+    },
+    "Hp": {
+        "name": "PV"
+    },
+    "JumpVelocityModifier": {
+        "name": "Vitesse de saut"
+    },
+    "LevelLimit": {
+        "name": "Niveau max"
+    },
+    "MagazineCapacity": {
+        "name": "Capacité du chargeur"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "Nombre d’esquives"
+    },
+    "MaxComboCount": {
+        "name": "Combo max"
+    },
+    "MaxHp": {
+        "name": "PV max"
+    },
+    "MaxSp": {
+        "name": "Lucidité max"
+    },
+    "ModSlotNum": {
+        "name": "Emplacement de Sceau démoniaque"
+    },
+    "ModVolume": {
+        "name": "Tolérance du Sceau démoniaque"
+    },
+    "MultiShoot": {
+        "name": "Tir multiple",
+        "description": "Probabilité de tirer un projectile supplémentaire sans consommer de munitions. Au-delà de 100 %, possibilité de tirer plusieurs projectiles additionnels."
+    },
+    "MultiShootUpLayer": {
+        "name": "Tir multiple",
+        "description": "Probabilité de tirer un projectile supplémentaire sans consommer de munitions. Au-delà de 100 %, possibilité de tirer plusieurs projectiles additionnels."
+    },
+    "MultiShootModifierRate": {
+        "name": "Tir multiple (Arme)"
+    },
+    "NormalAttackRate": {
+        "name": "Dégâts d’attaque normale"
+    },
+    "OnceDamagedPercent": {
+        "name": "Dégâts max reçus par coup (% des PV max)"
+    },
+    "RayLength": {
+        "name": "Longueur du rayon"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "Probabilité de rechargement sans consommer de munitions"
+    },
+    "SkillEfficiency": {
+        "name": "Efficacité de compétence",
+        "description": "Détermine la quantité de Lucidité consommée lors de l’utilisation d’une compétence."
+    },
+    "DamagedRate": {
+        "name": "Dégâts subis"
+    },
+    "HitMontageRate": {
+        "name": "Vitesse de récupération après coup reçu"
+    },
+    "SkillIntensity": {
+        "name": "Puissance de compétence",
+        "description": "Affecte les Dégâts de compétence ainsi que l’intensité de leurs bonus et malus."
+    },
+    "SkillRange": {
+        "name": "Portée de compétence",
+        "description": "Modifie la portée de certaines compétences."
+    },
+    "SkillRangeUp": {
+        "name": "Portée de compétence",
+        "description": "Modifie la portée de certaines compétences."
+    },
+    "SkillSustain": {
+        "name": "Durée de compétence",
+        "description": "Affecte la durée de certains effets de compétences."
+    },
+    "SlideAttackRate": {
+        "name": "Dégâts d’attaque en glissade"
+    },
+    "SlideFrictionModifier": {
+        "name": "Friction de glissade"
+    },
+    "Sp": {
+        "name": "Lucidité initiale"
+    },
+    "SpRecoverValue": {
+        "name": "Vitesse naturelle de régén. de Lucidité"
+    },
+    "StrongValue": {
+        "name": "Vigueur",
+        "description": "Plus vos PV sont élevés, plus les dégâts infligés augmentent."
+    },
+    "TriggerEsRate": {
+        "name": "Dégâts infligés aux boucliers lors d’un Effet supplémentaire : Tranchant"
+    },
+    "TriggerHpRate": {
+        "name": "Dégâts infligés aux PV lors d’un Effet supplémentaire : Perforant"
+    },
+    "TriggerProbModifierValue": {
+        "name": "Chance de déclenchement d’arme"
+    },
+    "TriggerProbability": {
+        "name": "Chance de déclenchement",
+        "description": "Probabilité de déclencher des Effets supplémentaires lors d’une attaque. Si l’attaque inflige plusieurs types de dégâts, tous les Effets supplémentaires associés se déclenchent simultanément."
+    },
+    "TriggerProb": {
+        "name": "Chance de déclenchement",
+        "description": "Probabilité de déclencher des Effets supplémentaires lors d’une attaque. Si l’attaque inflige plusieurs types de dégâts, tous les Effets supplémentaires associés se déclenchent simultanément."
+    },
+    "WeaponCRIModifierRate": {
+        "name": "Taux CRIT (Arme)"
+    },
+    "ToleranceCap": {
+        "name": "Limite de Tolérance"
+    }
+}

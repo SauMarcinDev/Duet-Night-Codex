@@ -1,0 +1,50 @@
+{
+    "name": "Outsider",
+    "subtitle": "Der Fremde",
+    "skills": {
+        "5102": {
+            "Skill01Buff": "Dauer der [Tarnung]",
+            "Skill02Buff": "Dauer der [Jagd]",
+            "Skill02BuffAdd": "Verlängerung der Dauer von [Jagd] für jeden [Reißzahnstachel]",
+            "Skill02BuffAddMax": "Max. verlängerte Dauer der [Jagd]",
+            "Skill02Hp": "Verlorenen LP für jeden eingezogenen [Reißzahnstachel]",
+            "Skill03Dmg": "SCH des [Reißzahnstachels]",
+            "Skill03DmgUp": "Erhöhung des erlittenen SCH durch [Outsider]",
+            "Skill03DmgUpTime": "Dauer des [Kehlenschneiders]",
+            "term_Skill01": "Tarnung",
+            "term_Skill02": "Jagd",
+            "term_Skill03": "Reißzahnstachel",
+            "term_exp_Skill01": "Im Zustand [Tarnung] kann Outsider von Gegnern nicht entdeckt werden, und er verlässt diesen Zustand auch nicht, wenn er Schaden erleidet. Beim Starten eines Angriffs oder beim Einsatz von [Jägers Sprungangriff] verlässt er den Zustand [Tarnung].",
+            "term_exp_Skill02": "Im Zustand [Jagd] ist Outsider immun gegen Trefferstarre und erhält eine Erhöhung der Waffen-Angriffs-GES sowie der Entschlossenheit. Outsider kann in diesem Zustand keine Heilung erhalten und jede erhaltene Heilung wird in eine entsprechende Menge Ultra-Schild umgewandelt.",
+            "term_exp_Skill03": "Beim Generieren fliegt [Reißzahnstachel] auf sein Ziel zu, verursacht Anemo-SCH an Gegnern auf seinem Weg und belegt sie mit [Kehlenschneider]. Nachdem er eine Weile geflogen ist, fällt der [Reißzahnstachel] zu Boden und bleibt liegen. Es können maximal 10 [Reißzahnstachel] gleichzeitig existieren."
+        },
+        "510201": {
+            "name": "Heimliche Pirsch",
+            "description": "Tritt in den Zustand [Tarnung] ein und verlässt den Zustand [Jagd].\n Erzeugt 2 [Reißzahnstachel], die zufällige Gegner in der Nähe angreifen, wenn der Zustand [Tarnung] aktiv beendet wird oder [Heimliche Pirsch] im Zustand [Tarnung] erneut eingesetzt wird."
+        },
+        "510202": {
+            "name": "Jägers Sprungangriff",
+            "description": "Zieht alle [Reißzahnstachel] ein und tritt in den Zustand [Jagd] ein.\n Für jeden eingezogenen [Reißzahnstachel] verliert Outsider eine gewisse LP-Anzahl, die in eine entsprechende Menge an Ultra-Schild umgewandelt wird, und zusätzlich wird die Dauer des Zustands [Jagd] verlängert. Werden LP aufgrund dieses Effekts verloren, sinken die LP nicht unter 1."
+        },
+        "510203": {
+            "name": "Zahn um Zahn",
+            "description": "Bei erlittenem Schaden generiert Outsider 1 [Reißzahnstachel], der den Schadensverursacher angreift. Dieser Effekt kann nur einmal pro Sekunde ausgelöst werden."
+        },
+        "510204": {
+            "name": "Unstillbarer Biss",
+            "description": "Außerhalb des Zustands [Jagd] besteht beim Verursachen von Schaden mit einer Nahkampfwaffe eine Chance, 1 [Reißzahnstachel] zu generieren, der das Ziel angreift. Dieser Effekt kann nur einmal pro Sekunde ausgelöst werden."
+        }
+    },
+    "introns": {
+        "iLvl1": "Das Verlassen des Zustands [Tarnung] erhöht die KRIT-Rate der Waffe um {0} für {1} Sek.",
+        "iLvl2": "Wenn [Zahn um Zahn] oder [Unstillbarer Biss] einen [Reißzahnstachel] generieren, besteht eine Chance von {0}, 1 zusätzlichen [Reißzahnstachel] zu generieren.",
+        "iLvl3": "Stufe von [Heimliche Pirsch] +2, Stufe von [Reißzahnstachel] +1.",
+        "iLvl4": "Im Zustand [Tarnung] erhöht sich die Bewegungs-GES um {0}.",
+        "iLvl5": "Stufe von [Jägers Sprungangriff] +2, Stufe von [Reißzahnstachel] +1.",
+        "iLvl6": "Im Zustand [Jagd] verursacht Outsider zusätzlichen Anemo-SCH in Höhe von {0}."
+    },
+    "profile": {
+        "allegiance": "Die Nachtfahrer",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

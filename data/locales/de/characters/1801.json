@@ -1,0 +1,51 @@
+{
+    "name": "Fina",
+    "subtitle": "Legende der Nachtigall",
+    "skills": {
+        "1801": {
+            "Buff": "SCH-Bonus jeder Stapelung",
+            "BuffTime": "Dauer",
+            "Passive": "Zusätzlicher SCH während des Kampfes",
+            "PassiveLayer": "[Märchenfeder]-Stapelung",
+            "Skill01Damage": "Verursachter SCH im Feld [Ausgelassene Teeparty]",
+            "Skill02Radius": "Effektradius von [Ausgelassene Teeparty]",
+            "section_skill03_01": "Märchenfeder",
+            "term_Passive": "Märchenfeder",
+            "term_Skill02": "Ausgelassene Teeparty",
+            "term_exp_Passive": "Verursacht zusätzlichen Lumino-SCH.",
+            "term_exp_Skill02": "Erzeugt ein Elementarfeld basierend auf dem Typ der [Teeparty-Gäste] — [Nachtigall] für Hydro, [Hund] für Pyro, [Einhorn] für Elektro und [Schmetterling] für Anemo.\n Wenn das Feld auftaucht oder sich sein Element verschiebt, erhalten Fina und Verbündete einen zusätzlichen Elementarschaden, der dem Typ des Felds entspricht. Während [Ausgelassene Teeparty] aktiv ist, verursacht das Feld außerdem alle 2 Sek. Elementarschaden an Gegnern innerhalb der Reichweite."
+        },
+        "180101": {
+            "name": "„An einem warmen Nachmittag“",
+            "description": "Verursacht Lumino-SCH an Gegnern vorne und reduziert ihre Bewegungs-GES.\n Während [Ausgelassene Teeparty] aktiv ist, versetzt diese Fähigkeit das Feld zur Position der Person, die sie einsetzt, erweitert die Reichweite entsprechend [Ausgelassene Teeparty] und erhöht ihren SCH."
+        },
+        "180102": {
+            "name": "„Die Teeparty beginnt!“",
+            "description": "Erschafft das Feld [Ausgelassene Teeparty] vor Fina. [Ausgelassene Teeparty] verbraucht ständig Geist und endet, wenn Geist auf den Wert 0 sinkt oder wenn diese Fähigkeit gedrückt gehalten wird.\n Während [Ausgelassene Teeparty] vertauscht ein erneuter Einsatz der Fähigkeit die Reihenfolge der [Teeparty-Gäste] – [Nachtigall], [Jagdhund], [Einhorn] und [Schmetterling].\n Der erneute Einsatz der Fähigkeit außerhalb der Reichweite von [Ausgelassene Teeparty] versetzt sie erneut an Finas aktuellen Standort."
+        },
+        "180103": {
+            "name": "„Böse Zauberer hassen Sonnenlicht!“",
+            "description": "Gewährt eine Erhöhung des Lumino-SCH, die während des gesamten Kampfes andauert. Jedes Mal, wenn [„An einem warmen Nachmittag“] eingesetzt wird, werden 6 Stapelungen [Märchenfeder] gewährt. Während [Ausgelassene Teeparty] aktiv ist, wird 1 Stapelung [Märchenfeder] pro Sekunde generiert (bis zu 30-mal stapelbafr)."
+        },
+        "180104": {
+            "name": "„Noch nicht zu Ende“",
+            "description": "Der Einsatz von [„An einem warmen Nachmittag“] erhöht den SCH von sich selbst und Verbündeten basierend auf der Anzahl von [Märchenfeder]-Stapelungen."
+        },
+        "180191": {
+            "name": "„Vorwärts, Poker-Karten-Soldaten!“",
+            "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht den Waffen-SCH für sich selbst und Verbündete, die ein Schwert oder ein Sturmgewehr beherrschen."
+        }
+    },
+    "introns": {
+        "iLvl1": "Ziele, die durch [Ausgelassene Teeparty] zusätzlichen Elementarschaden erhalten, bekommen einen Effekt, der ihren Durchschlag pro zusätzlichem Schadenseffekt, mit dem sie belegt sind, um {0} erhöht.",
+        "iLvl2": "Erhöht die max. Anzahl der Stapelungen von [Märchenfeder] auf 45. Der Einsatz von [„An einem warmen Nachmittag“] gewährt 3 zusätzliche Stapelungen. Während [Ausgelassene Teeparty] aktiv ist, wird 1 zusätzliche Stapelung pro Sekunde erhalten.",
+        "iLvl3": "Stufe von [„An einem warmen Nachmittag“] +2; Stufe von [„Böse Zauberer hassen Sonnenlicht!“] +1.",
+        "iLvl4": "Jede Stapelung [Märchenfeder] erhöht Finas Fähigkeits-SCH um {0} und die Fähigkeitsreichweite um {1}.",
+        "iLvl5": "Stufe von [„Die Teeparty beginnt!“] +2; Stufe von [„Böse Zauberer hassen Sonnenlicht!“] +1.",
+        "iLvl6": "Wenn Fina während [Ausgelassene Teeparty] SCH durch Waffen verursacht, wird die KRIT-Rate dieses Angriffs für jeden Bonuseffekt, den das Ziel erleidet, um {0} erhöht, und der Elementartyp des Schadens wird in den Schwachpunkt-Typ des Ziels umgewandelt."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

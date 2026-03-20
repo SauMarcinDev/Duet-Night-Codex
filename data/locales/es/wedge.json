@@ -1,0 +1,1072 @@
+{
+    "_meta": {
+        "generalDescription": "Un componente misterioso creado por la Academia de Alquimia. Puede mejorar significativamente las capacidades de combate de los Daimons.",
+        "nameOrder": "suffix-last",
+        "separator": " "
+    },
+    "_types": {
+        "MOD_Type_Name_Phoenix01": {
+            "prefix": "del Fénix"
+        },
+        "MOD_Type_Name_Pan01": {
+            "prefix": "del Fauno"
+        },
+        "MOD_Type_Name_Siren01": {
+            "prefix": "de la Sirena"
+        },
+        "MOD_Type_Name_Sphinx01": {
+            "prefix": "de la Esfinge"
+        },
+        "MOD_Type_Name_Griffin01": {
+            "prefix": "del Grifo"
+        },
+        "MOD_Type_Name_Typhon01": {
+            "prefix": "del Typhon"
+        },
+        "MOD_Type_Name_FeatheredSnake01": {
+            "prefix": "de Quetzalcoatl"
+        },
+        "MOD_Type_Name_Mephisto01": {
+            "prefix": "del Pactista"
+        },
+        "MOD_Type_Name_Jormungand01": {
+            "prefix": "de Jörmungandr"
+        },
+        "MOD_Type_Name_Anubis01": {
+            "prefix": "del Árbitro"
+        },
+        "MOD_Type_Name_Bahamut01": {
+            "prefix": "de Bahamut"
+        },
+        "MOD_Type_Name_Ifrit01": {
+            "prefix": "de Ifrit"
+        },
+        "MOD_Type_Name_Summanus01": {
+            "prefix": "de Summanus"
+        },
+        "MOD_Type_Name_Hastur01": {
+            "prefix": "de Hastur"
+        },
+        "MOD_Type_Name_Yatagarasu01": {
+            "prefix": "de Helios"
+        },
+        "MOD_Type_Name_Cerberus01": {
+            "prefix": "de Cerbero"
+        },
+        "MOD_Type_Name_Cerberus02": {
+            "prefix": "del Cerbero corrupto"
+        },
+        "MOD_Type_Name_Fenrir01": {
+            "prefix": "de Fenrir"
+        },
+        "MOD_Type_Name_Lilith01": {
+            "prefix": "de Lilith"
+        },
+        "MOD_Type_Name_Lilith02": {
+            "prefix": "de Lilith corrupta"
+        },
+        "MOD_Type_Name_Fafnir01": {
+            "prefix": "de Fafnir"
+        },
+        "MOD_Type_Name_Changeling01": {
+            "prefix": "de Metamorfo"
+        },
+        "MOD_Type_Name_Suyi01": {
+            "prefix": "Componente de Su Yi"
+        }
+    },
+    "1001": {
+        "name": "Llama"
+    },
+    "1002": {
+        "name": "Nirvana"
+    },
+    "1003": {
+        "name": "Bendición"
+    },
+    "1004": {
+        "name": "Alas"
+    },
+    "1005": {
+        "name": "Llama · Alas"
+    },
+    "1006": {
+        "name": "Nirvana · Bendición"
+    },
+    "1007": {
+        "name": "Firmeza"
+    },
+    "1008": {
+        "name": "Llama · Nirvana"
+    },
+    "1009": {
+        "name": "Llama · Bendición"
+    },
+    "1010": {
+        "name": "Llama · Firmeza"
+    },
+    "1011": {
+        "name": "Nirvana · Alas"
+    },
+    "1012": {
+        "name": "Nirvana · Firmeza"
+    },
+    "1013": {
+        "name": "Bendición · Alas"
+    },
+    "1014": {
+        "name": "Bendición · Firmeza"
+    },
+    "1015": {
+        "name": "Alas · Firmeza"
+    },
+    "1201": {
+        "name": "Voluntad"
+    },
+    "1202": {
+        "name": "Inspiración"
+    },
+    "1203": {
+        "name": "Poder"
+    },
+    "1204": {
+        "name": "Eternidad"
+    },
+    "1211": {
+        "name": "Voluntad · Efímera"
+    },
+    "1212": {
+        "name": "Voluntad · Meditación"
+    },
+    "1213": {
+        "name": "Eternidad · Abnegación"
+    },
+    "1214": {
+        "name": "Poder · Presagio"
+    },
+    "1215": {
+        "name": "Inspiración · Evanescencia"
+    },
+    "1216": {
+        "name": "Inspiración · Esquirlas"
+    },
+    "1217": {
+        "name": "Alas · Evanescencia"
+    },
+    "1218": {
+        "name": "Alas · Esquirlas"
+    },
+    "1301": {
+        "name": "Alas · Inspiración"
+    },
+    "1311": {
+        "name": "Embate",
+        "description": "Disminuye el Daño Recibido en {0}. Derrotar a un enemigo otorga 1 acumulación que aumenta el ATQ en {1} durante {2} s, hasta un máximo de {3} acumulaciones. La duración de este efecto se reinicia con cada nueva acumulación obtenida."
+    },
+    "1312": {
+        "name": "Intrepidez",
+        "description": "Durante Encargos o Ecos nocturnos, aumenta el Daño de Habilidad en {0} durante {1} s al inicio del combate."
+    },
+    "1313": {
+        "name": "Duelo",
+        "description": "Cuando hay 2 enemigos o menos en un radio de 20 m, el Daño Infligido aumenta en {0}."
+    },
+    "1314": {
+        "name": "Atrapado",
+        "description": "Aumenta el Daño Infligido en {0} por cada enemigo dentro de un radio de 20 m, hasta un máximo de {1}."
+    },
+    "1315": {
+        "name": "Avance",
+        "description": "Aumenta el Daño Infligido en {0} al atacar enemigos fuera de equilibrio (con la Postura completamente debilitada)."
+    },
+    "1316": {
+        "name": "Implacable",
+        "description": "Durante Encargos o Ecos nocturnos, cada resurrección aumenta el ATQ en {0}, hasta {1}."
+    },
+    "1321": {
+        "name": "Nihilidad · Fuego Salvaje"
+    },
+    "1322": {
+        "name": "Maremoto · Fuego Salvaje"
+    },
+    "1323": {
+        "name": "Infierno · Fuego Salvaje"
+    },
+    "1324": {
+        "name": "Trueno · Fuego Salvaje"
+    },
+    "1325": {
+        "name": "Tormenta · Fuego Salvaje"
+    },
+    "1326": {
+        "name": "Aurora · Fuego Salvaje"
+    },
+    "1331": {
+        "name": "Nihilidad · Sol de Medianoche"
+    },
+    "1332": {
+        "name": "Maremoto · Sol de Medianoche"
+    },
+    "1333": {
+        "name": "Infierno · Sol de Medianoche"
+    },
+    "1334": {
+        "name": "Trueno · Sol de Medianoche"
+    },
+    "1335": {
+        "name": "Tormenta · Sol de Medianoche"
+    },
+    "1336": {
+        "name": "Aurora · Sol de Medianoche"
+    },
+    "1400": {
+        "name": "Supremo",
+        "description": "Moral: Cuanto mayor sea el porcentaje de PV, mayor será el daño infligido, hasta un máximo de {0}."
+    },
+    "1401": {
+        "name": "Supremo · Moral"
+    },
+    "1402": {
+        "name": "Supremo · Tenacidad"
+    },
+    "1403": {
+        "name": "Supremo · Persecución",
+        "description": "Reduce el Daño de Habilidad en {0} y, al atacar con un arma, inflige {1} de daño adicional del mismo atributo."
+    },
+    "1404": {
+        "name": "Supremo · Serenidad",
+        "description": "Restaura {0} de Cordura adicional cada 3 s para ti y tus compañeros."
+    },
+    "1405": {
+        "name": "Supremo · Exaltación",
+        "description": "Aumenta el Daño Infligido por ti y tus compañeros en {0}."
+    },
+    "1410": {
+        "description": "Tenacidad: Cuanto menor sea el porcentaje de PV, mayor será el daño infligido, hasta un máximo de {0}."
+    },
+    "1420": {
+        "description": "Reduce el Daño de Habilidad en {0} y, al atacar con un arma, inflige {1} de daño adicional del mismo atributo."
+    },
+    "1430": {
+        "description": "Restaura {0} de Cordura adicional cada 3 s para ti y tus compañeros."
+    },
+    "1440": {
+        "description": "Aumenta el Daño Infligido por ti y tus compañeros en {0}."
+    },
+    "1502": {
+        "name": "Remolino",
+        "description": "Al realizar un Salto Espiral, inflige Daño Anemo igual a {0} del ATQ a los enemigos cercanos."
+    },
+    "1512": {
+        "name": "Brinco",
+        "description": "Tras derrotar a un enemigo en el aire, se reinicia el contador de saltos aéreos del personaje, hasta un máximo de {0} veces."
+    },
+    "1513": {
+        "name": "Oleada",
+        "description": "Al aterrizar desde una altura, inflige Daño Contundente igual a {0} del ATQ a los enemigos cercanos."
+    },
+    "1521": {
+        "name": "Recuperación"
+    },
+    "1522": {
+        "name": "Cortar",
+        "description": "Mientras está en el aire, reduce el daño recibido en {0}."
+    },
+    "1523": {
+        "name": "Inquebrantable",
+        "description": "Sobrevive a daño fatal, reduciendo el PV del personaje a 1. Este efecto solo puede activarse una vez cada {0} s como máximo."
+    },
+    "1524": {
+        "name": "Vigilante",
+        "description": "Al recibir daño, hay un {0} de probabilidad de reducir el daño recibido en {1}."
+    },
+    "1525": {
+        "name": "Rescate",
+        "description": "Al usar una Habilidad Definitiva, restaura PV igual a {0} del PV máximo a los compañeros en un radio de 10 metros. Este efecto solo puede activarse una vez cada {1} s."
+    },
+    "1526": {
+        "name": "Peñasco",
+        "description": "Otorga inmunidad a Aturdimiento por impacto, pero reduce el Daño Infligido en {0} (no afectado por otras Cuñas Demoníacas)."
+    },
+    "1531": {
+        "name": "Esquivar"
+    },
+    "1532": {
+        "name": "Encender",
+        "description": "Al esquivar, inflige Daño Pyro igual a {0} del ATQ a los enemigos cercanos al punto de inicio."
+    },
+    "1541": {
+        "name": "Cohesión"
+    },
+    "1601": {
+        "description": "Aumenta en un 20% las estadísticas de las Cuñas Demoníacas con los prefijos [Esfinge], [Sirena], [Grifo], [Typhon], [Pactista] y [Árbitro]."
+    },
+    "1602": {
+        "description": "Aumenta en un 20% las estadísticas de las Cuñas Demoníacas con los prefijos [Esfinge], [Sirena], [Grifo], [Typhon], [Pactista] y [Bahamut]."
+    },
+    "1603": {
+        "description": "Aumenta en un 20% las estadísticas de las Cuñas Demoníacas con los prefijos [Esfinge], [Sirena], [Grifo], [Typhon], [Pactista] y [Ifrit]."
+    },
+    "1604": {
+        "description": "Aumenta en un 20% las estadísticas de las Cuñas Demoníacas con los prefijos [Esfinge], [Sirena], [Grifo], [Typhon], [Pactista] y [Summanus]."
+    },
+    "1605": {
+        "description": "Aumenta en un 20% las estadísticas de las Cuñas Demoníacas con los prefijos [Esfinge], [Sirena], [Grifo], [Typhon], [Pactista] y [Hastur]."
+    },
+    "1606": {
+        "description": "Aumenta en un 20% las estadísticas de las Cuñas Demoníacas con los prefijos [Esfinge], [Sirena], [Grifo], [Typhon], [Pactista] y [Helios]."
+    },
+    "1700": {
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1710": {
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1711": {
+        "name": "Quemadura",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1712": {
+        "name": "Llama · Moral",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1713": {
+        "name": "Llama · Poder",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1714": {
+        "name": "Firmeza · Inspiración",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1715": {
+        "name": "Eternidad",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1716": {
+        "name": "Moral",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1720": {
+        "description": "When at least 4 Demon Wedges aligned with Track <Polarity>{0}</> are equipped, weapon attacks deal an additional {1} damage of the weapon's element."
+    },
+    "1721": {
+        "name": "Llama · Nirvana",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1722": {
+        "name": "Llama · Poder",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1723": {
+        "name": "Llama · Inspiración",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1724": {
+        "name": "Alas · Voluntad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1725": {
+        "name": "Moral",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1726": {
+        "name": "Voluntad",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1731": {
+        "name": "Llama · Firmeza",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1732": {
+        "name": "Llama · Eternidad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1733": {
+        "name": "Llama · Inspiración",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1734": {
+        "name": "Nirvana · Poder",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1735": {
+        "name": "Voluntad",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1736": {
+        "name": "Poder",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1741": {
+        "name": "Llama · Nirvana",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1742": {
+        "name": "Llama · Moral",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1743": {
+        "name": "Llama · Voluntad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1744": {
+        "name": "Firmeza · Eternidad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1745": {
+        "name": "Poder",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1746": {
+        "name": "Voluntad",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1751": {
+        "name": "Llama · Firmeza",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1752": {
+        "name": "Llama · Tenacidad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1753": {
+        "name": "Llama · Voluntad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1754": {
+        "name": "Alas · Eternidad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1755": {
+        "name": "Tenacidad",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1756": {
+        "name": "Eternidad",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1761": {
+        "name": "Quemadura",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1762": {
+        "name": "Llama · Tenacidad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1763": {
+        "name": "Llama · Eternidad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1764": {
+        "name": "Nirvana · Voluntad",
+        "description": "Una vez mejorada a +{0}, esta Cuña Demoníaca puede equiparse en múltiples unidades simultáneamente."
+    },
+    "1765": {
+        "name": "Moral",
+        "description": "Se activa únicamente cuando al menos 4 Cuñas Demoníacas de afinidad <Polarity>{0}</> están equipadas."
+    },
+    "1766": {
+        "name": "Eternidad",
+        "description": "When at least 4 Demon Wedges aligned with Track <Polarity>{0}</> are equipped, weapon attacks deal an additional {1} damage of the weapon's element."
+    },
+    "1801": {
+        "name": "Espada Brillante",
+        "description": "Por cada Espada equipada por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipada por un Compañero de combate.)"
+    },
+    "1802": {
+        "name": "Arma de Asta Brillante",
+        "description": "Por cada Arma de Asta equipada por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipada por un Compañero de combate.)"
+    },
+    "1803": {
+        "name": "Espadón Brillante",
+        "description": "Por cada Espadón equipado por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipado por un Compañero de combate.)"
+    },
+    "1804": {
+        "name": "Hojas Dobles Brillantes",
+        "description": "Por cada par de Hojas Dobles equipadas por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si están equipadas por un Compañero de combate.)"
+    },
+    "1805": {
+        "name": "Látigo Brillante",
+        "description": "Por cada Espada Látigo equipada por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipada por un Compañero de combate.)"
+    },
+    "1806": {
+        "name": "Katana Brillante",
+        "description": "Por cada Sable equipado por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipado por un Compañero de combate.)"
+    },
+    "1807": {
+        "name": "Pistola Brillante",
+        "description": "Por cada Pistola equipada por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipada por un Compañero de combate.)"
+    },
+    "1808": {
+        "name": "Pistolas Dobles Brillantes",
+        "description": "Por cada par de Pistolas Dobles equipadas por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si están equipadas por un Compañero de combate.)"
+    },
+    "1809": {
+        "name": "Lanzagranadas Brillante",
+        "description": "Por cada Lanzagranadas equipado por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipado por un Compañero de combate.)"
+    },
+    "1810": {
+        "name": "Escopeta Brillante",
+        "description": "Por cada Escopeta equipada por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipada por un Compañero de combate.)"
+    },
+    "1811": {
+        "name": "Rifle Brillante",
+        "description": "Por cada Rifle de Asalto equipado por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipado por un Compañero de combate.)"
+    },
+    "1812": {
+        "name": "Arco Brillante",
+        "description": "Por cada Arco equipado por ti o tu Compañero de combate, aumenta tu Daño Infligido en {0}, hasta {1}. (Sin efecto si está equipado por un Compañero de combate.)"
+    },
+    "1911": {
+        "name": "Sacrificio Ilusorio",
+        "description": "Cuando un personaje Umbro consume Cordura, obtiene 1 acumulación que aumenta la Prob. CRIT de su arma en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "1921": {
+        "name": "Velo Brumoso",
+        "description": "Las invocaciones de los personajes Hydro obtienen un aumento de Velocidad de ATQ igual a {0} de la Velocidad de ATQ del arma cuerpo a cuerpo del personaje, así como un aumento de Rango de Habilidad igual a {1} de su Rango de Habilidad."
+    },
+    "1922": {
+        "name": "Torrente Helado",
+        "description": "Cuando un personaje Hydro activa una habilidad, él y los aliados cercanos obtienen un aumento de ATQ igual a {1} de su ATQ (hasta 275) durante {0} s."
+    },
+    "1931": {
+        "name": "Incendio Devorador",
+        "description": "Cuando un personaje Pyro inflige daño, obtiene 1 acumulación que aumenta su ATQ en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "1941": {
+        "name": "Trueno Devorador",
+        "description": "Cuando un personaje Electro usa una habilidad, obtiene 1 acumulación que aumenta el Daño de Habilidad en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "1951": {
+        "name": "Céfiro Susurrante",
+        "description": "Cuando un personaje Anemo usa una Habilidad de Combate, obtiene un aumento de Daño de Habilidad de {1} durante {0} s."
+    },
+    "1952": {
+        "name": "Ciclón Turbulento",
+        "description": "Cuando un arma a distancia de un personaje Anemo activa un efecto adicional, otorga +{1} de Tenacidad al usuario y a los aliados cercanos durante {0} s."
+    },
+    "1961": {
+        "name": "Neón Prismático",
+        "description": "Cuando los enemigos cercanos a un personaje Lumino reciben Daño de Arma, la Prob. CRIT aumenta en {0}. Obtiene un +{1} adicional contra objetivos con desventajas."
+    },
+    "1962": {
+        "name": "Brillo y Resplandor",
+        "description": "Aumenta el ATQ de los personajes Lumino en [su Duración de Habilidad actual x {0}], hasta un máximo de {1}."
+    },
+    "2001": {
+        "name": "Ímpetu"
+    },
+    "2002": {
+        "name": "Enfoque"
+    },
+    "2003": {
+        "name": "Furia"
+    },
+    "2004": {
+        "name": "Celeridad"
+    },
+    "2005": {
+        "name": "Umbral"
+    },
+    "2006": {
+        "name": "Atadura"
+    },
+    "2007": {
+        "name": "Ímpetu · Enfoque"
+    },
+    "2008": {
+        "name": "Furia · Atadura"
+    },
+    "2009": {
+        "name": "Trammel·Impetus"
+    },
+    "2101": {
+        "name": "Filo"
+    },
+    "2102": {
+        "name": "Penetración"
+    },
+    "2103": {
+        "name": "Aplastamiento"
+    },
+    "2111": {
+        "name": "Filo · Atadura"
+    },
+    "2112": {
+        "name": "Penetración · Atadura"
+    },
+    "2113": {
+        "name": "Aplastamiento · Atadura"
+    },
+    "2201": {
+        "name": "Continuidad"
+    },
+    "2202": {
+        "name": "Fortuna",
+        "description": "Al obtener Puntos de Combo mediante ataques, hay un {0} de probabilidad de ganar 1 Punto de Combo adicional."
+    },
+    "2203": {
+        "name": "Continuidad · Atadura"
+    },
+    "2301": {
+        "name": "Máximo",
+        "description": "Aumenta la Prob. CRIT en {0} por cada Nivel de Combo."
+    },
+    "2302": {
+        "name": "Destino",
+        "description": "Aumenta la Probabilidad de Activación en {0} por cada Nivel de Combo."
+    },
+    "2311": {
+        "name": "Brutalidad",
+        "description": "Al derrotar a un enemigo, obtiene 1 acumulación que aumenta la Velocidad de ATQ en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "2312": {
+        "name": "Fervor",
+        "description": "Al derrotar a un enemigo, aumenta la Velocidad de Movimiento en {1} durante {0} s."
+    },
+    "2321": {
+        "name": "Vigilancia",
+        "description": "Al activar el Efecto Adicional: Contundente, obtiene 1 acumulación que aumenta el Daño CRIT en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "2322": {
+        "name": "Patrullar",
+        "description": "Al activar un Efecto Adicional, obtiene 1 acumulación que aumenta el Rango de ATQ en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "2401": {
+        "name": "Impacto"
+    },
+    "2403": {
+        "name": "Relámpago"
+    },
+    "2411": {
+        "name": "Impacto Rápido"
+    },
+    "2412": {
+        "name": "Impulso Rápido"
+    },
+    "2413": {
+        "name": "Golpe Fugaz"
+    },
+    "2421": {
+        "name": "Imagen Residual",
+        "description": "Al infligir daño con un Ataque Deslizante, hay un {0} de probabilidad de obtener 1 Combo adicional."
+    },
+    "2501": {
+        "name": "Cacería Filthoid",
+        "description": "Aumenta el daño infligido a los Filthoids en {0}."
+    },
+    "2502": {
+        "name": "Cacería de Legión",
+        "description": "Aumenta el daño infligido a los soldados del Imperio Hyperboreano en {0}."
+    },
+    "2503": {
+        "name": "Cacería del Heraldo Divino",
+        "description": "Aumenta el daño infligido a los miembros de la Iglesia Elysiana en {0}."
+    },
+    "2504": {
+        "name": "Cacería de los Abandonados",
+        "description": "Aumenta el daño infligido a los Abandonados en {0}."
+    },
+    "2511": {
+        "name": "Perforación"
+    },
+    "2512": {
+        "name": "Desgarre"
+    },
+    "3001": {
+        "name": "Ímpetu"
+    },
+    "3002": {
+        "name": "Enfoque"
+    },
+    "3003": {
+        "name": "Furia"
+    },
+    "3004": {
+        "name": "Celeridad"
+    },
+    "3005": {
+        "name": "Pliegue"
+    },
+    "3006": {
+        "name": "Atadura"
+    },
+    "3007": {
+        "name": "Ímpetu · Enfoque"
+    },
+    "3008": {
+        "name": "Furia · Atadura"
+    },
+    "3009": {
+        "name": "Focus·Coercion"
+    },
+    "3010": {
+        "name": "Rage·Converge"
+    },
+    "3011": {
+        "name": "Foldover·Dexterity"
+    },
+    "3012": {
+        "name": "Celerity·Quiver"
+    },
+    "3013": {
+        "name": "Arrow·Abundance"
+    },
+    "3101": {
+        "name": "Filo"
+    },
+    "3102": {
+        "name": "Penetración"
+    },
+    "3103": {
+        "name": "Aplastamiento"
+    },
+    "3111": {
+        "name": "Filo · Atadura"
+    },
+    "3112": {
+        "name": "Penetración · Atadura"
+    },
+    "3113": {
+        "name": "Aplastamiento · Atadura"
+    },
+    "3123": {
+        "name": "Aplastamiento · Carcaj"
+    },
+    "3201": {
+        "name": "Carcaj"
+    },
+    "3202": {
+        "name": "Flecha"
+    },
+    "3203": {
+        "name": "Destreza"
+    },
+    "3204": {
+        "name": "Abundancia"
+    },
+    "3301": {
+        "name": "Preparación",
+        "description": "Tras recargar, aumenta la Velocidad de ATQ en {0} durante {1} s."
+    },
+    "3311": {
+        "name": "Poder Persistente",
+        "description": "Al derrotar a un enemigo, provoca una explosión en la ubicación objetivo, infligiendo {0} de daño de tu arma a distancia a los enemigos dentro de un radio de {1} metros."
+    },
+    "3312": {
+        "name": "Fervor",
+        "description": "After defeating an enemy, the character gains Movement Speed +{0}, Slide Speed +{1}, and Helix Leap Speed +{2} for {3}s."
+    },
+    "3321": {
+        "name": "Tiranía",
+        "description": "Al infligir Daño CRIT, obtiene 1 acumulación que aumenta la Probabilidad de Activación en {0} durante {1} s, hasta un máximo de {2} acumulaciones."
+    },
+    "3322": {
+        "name": "Declinación",
+        "description": "Al infligir Daño CRIT, hay un {0} de probabilidad de desarmar al objetivo."
+    },
+    "3331": {
+        "name": "Cacería",
+        "description": "Al activar un Efecto Adicional, obtiene 1 acumulación que aumenta el Multidisparo en {1} durante {0} s, hasta un máximo de {2} acumulaciones."
+    },
+    "3332": {
+        "name": "Despreocupado",
+        "description": "Al activar un Efecto Adicional, hay un {0} de probabilidad de recargar 1 proyectil."
+    },
+    "3341": {
+        "name": "Austeridad",
+        "description": "Al infligir daño, aumenta el daño según el porcentaje de proyectiles restantes. Cuanto mayor sea el porcentaje, mayor será el aumento, hasta {0}."
+    },
+    "3342": {
+        "name": "Reversal",
+        "description": "For every {0} instances of Ranged Weapon DMG dealt with any weapon, the character gains Melee Weapon DMG +{1} for {2}s."
+    },
+    "3343": {
+        "name": "Decay",
+        "description": "Dealing Ranged Weapon DMG while at or above 35% HP with any weapon causes the character to lose 10% HP. Triggers once every {0}s."
+    },
+    "3401": {
+        "name": "Explosión Furiosa",
+        "description": "Aumenta el daño de los proyectiles explosivos en {0}."
+    },
+    "3402": {
+        "name": "Rayo Furioso",
+        "description": "Aumenta el daño de los rayos en {0}."
+    },
+    "3403": {
+        "name": "Enfoque"
+    },
+    "3404": {
+        "name": "Aceleración"
+    },
+    "3405": {
+        "name": "Ralentización"
+    },
+    "3411": {
+        "name": "Coacción"
+    },
+    "3501": {
+        "name": "Cacería Filthoid",
+        "description": "Aumenta el daño infligido a los Filthoids en {0}."
+    },
+    "3502": {
+        "name": "Cacería de Legión",
+        "description": "Aumenta el daño infligido a los soldados del Imperio Hyperboreano en {0}."
+    },
+    "3503": {
+        "name": "Cacería del Heraldo Divino",
+        "description": "Aumenta el daño infligido a los miembros de la Iglesia Elysiana en {0}."
+    },
+    "3504": {
+        "name": "Cacería de los Abandonados",
+        "description": "Aumenta el daño infligido a los Abandonados en {0}."
+    },
+    "3511": {
+        "name": "Perforación"
+    },
+    "3512": {
+        "name": "Desgarre"
+    },
+    "3601": {
+        "name": "Enfoque · Masa"
+    },
+    "3602": {
+        "name": "Celeridad · Astucia"
+    },
+    "3603": {
+        "name": "Carcaj · Preparación"
+    },
+    "3604": {
+        "name": "Lluvia de Flechas",
+        "description": "Reduce el Daño Infligido en {0} (no afectado por otros modificadores)."
+    },
+    "3701": {
+        "name": "Soul Siphon",
+        "description": "Defeating an enemy at or below the character's level restores {0} Sanity."
+    },
+    "3702": {
+        "name": "Flux",
+        "description": "When dealing damage to an enemy at or below the character's level, final damage is randomly set between 1% and {0} of its original value."
+    },
+    "3703": {
+        "name": "Curse",
+        "description": "When dealing damage to an enemy at or below the character's level, there is a {0} chance to turn it into a stationary oil barrel. The next time it takes damage, it is defeated instantly and deals Smash Damage equal to {1} of the character's ATK to enemies within 10 m."
+    },
+    "4201": {
+        "name": "Impact·Threshold"
+    },
+    "4202": {
+        "name": "Dropshot·Swift Dropshot"
+    },
+    "4203": {
+        "name": "Blitz·Flash Strike"
+    },
+    "4204": {
+        "name": "Respite",
+        "description": "Charged Attacks have a {0} chance to restore {1} Sanity. This effect can only be triggered once every {2}s max."
+    },
+    "4205": {
+        "name": "Fervor",
+        "description": "If a Normal Attack does not crit, the next Normal Attack gains +{0} CRIT Chance, stacking up to +{1}. The effect is removed when a Normal Attack crits."
+    },
+    "6111": {
+        "name": "Persecución",
+        "description": "Otorga +{1} de Daño Umbro adicional cuando la Duración de Habilidad es ≥ {0}."
+    },
+    "6112": {
+        "name": "Alas · Inspiración · Persecución",
+        "description": "Otorga +{1} de Daño Umbro adicional cuando la Duración de Habilidad es ≥ {0}."
+    },
+    "6113": {
+        "name": "Enfoque",
+        "description": "Otorga +{1} de Prob. CRIT al usuario y aliados cuando la Duración de Habilidad es ≥ {0}."
+    },
+    "6114": {
+        "name": "Alas · Inspiración · Enfoque",
+        "description": "Otorga +{1} de Prob. CRIT al usuario y aliados cuando la Duración de Habilidad es ≥ {0}."
+    },
+    "6121": {
+        "name": "Llama",
+        "description": "Otorga +{1} de ATQ cuando el Rango de Habilidad es ≥ {0}."
+    },
+    "6122": {
+        "name": "Alas · Inspiración · Llama",
+        "description": "Otorga +{1} de ATQ cuando el Rango de Habilidad es ≥ {0}."
+    },
+    "6123": {
+        "name": "Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario y aliados cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6124": {
+        "name": "Alas · Inspiración · Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario y aliados cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6131": {
+        "name": "Llama",
+        "description": "Otorga +{1} de ATQ cuando el Rango de Habilidad es ≥ {0}."
+    },
+    "6132": {
+        "name": "Alas · Inspiración · Llama",
+        "description": "Otorga +{1} de ATQ cuando el Rango de Habilidad es ≥ {0}."
+    },
+    "6133": {
+        "name": "Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario y aliados cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6134": {
+        "name": "Alas · Inspiración · Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario y aliados cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6141": {
+        "name": "Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6142": {
+        "name": "Alas · Inspiración · Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6143": {
+        "name": "Moral",
+        "description": "Otorga +{1} de Moral al usuario y aliados cuando la Cordura Máx. es ≥ {0}."
+    },
+    "6144": {
+        "name": "Alas · Inspiración · Moral",
+        "description": "Otorga +{1} de Moral al usuario y aliados cuando la Cordura Máx. es ≥ {0}."
+    },
+    "6151": {
+        "name": "Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6152": {
+        "name": "Alas · Inspiración · Voluntad",
+        "description": "Otorga +{1} de Daño de Habilidad al usuario cuando la Eficiencia de Habilidad es ≥ {0}."
+    },
+    "6153": {
+        "name": "Tenacidad",
+        "description": "Otorga +{1} de Tenacidad al usuario y aliados cuando la Cordura Máx. es ≥ {0}."
+    },
+    "6154": {
+        "name": "Alas · Inspiración · Tenacidad",
+        "description": "Otorga +{1} de Tenacidad al usuario y aliados cuando la Cordura Máx. es ≥ {0}."
+    },
+    "6161": {
+        "name": "Moral",
+        "description": "Otorga +{1} de Moral cuando el Rango de Habilidad es ≥ {0}."
+    },
+    "6162": {
+        "name": "Alas · Inspiración · Moral",
+        "description": "Otorga +{1} de Moral cuando el Rango de Habilidad es ≥ {0}."
+    },
+    "6163": {
+        "name": "Enfoque",
+        "description": "Otorga +{1} de Prob. CRIT al usuario y aliados cuando la Duración de Habilidad es ≥ {0}."
+    },
+    "6164": {
+        "name": "Alas · Inspiración · Enfoque",
+        "description": "Otorga +{1} de Prob. CRIT al usuario y aliados cuando la Duración de Habilidad es ≥ {0}."
+    },
+    "31321": {
+        "name": "Nihilidad · Voluntad"
+    },
+    "31322": {
+        "name": "Maremoto · Voluntad"
+    },
+    "31323": {
+        "name": "Infierno · Voluntad"
+    },
+    "31324": {
+        "name": "Trueno · Voluntad"
+    },
+    "31325": {
+        "name": "Tormenta · Voluntad"
+    },
+    "31326": {
+        "name": "Aurora · Voluntad"
+    },
+    "101001": {
+        "name": "Destello Ilusorio",
+        "description": "Mejora el Ataque Normal de Espada para infligir el doble de daño que el ataque estándar."
+    },
+    "101002": {
+        "name": "Dominio de Fisión",
+        "description": "Mejora el Ataque Cargado de Espada para infligir el doble de daño que el ataque estándar."
+    },
+    "101003": {
+        "name": "Florecimiento de Sombra de Espada",
+        "description": "Mejora el Ataque Cargado de Espada para invocar Sombras de espada que explotan al impactar o al desaparecer, infligiendo daño en un amplio área. Inflige el doble de daño que el ataque estándar."
+    },
+    "102001": {
+        "name": "Cascada Perforante",
+        "description": "Mejora el Ataque Cargado de Arma de Asta para lanzar 5 lanzas hacia adelante, golpeando a todos los enemigos en tu trayectoria e infligiendo el doble de daño que el ataque estándar."
+    },
+    "102002": {
+        "name": "Eco de Onda de Choque",
+        "description": "Mejora el Ataque Descendente de Arma de Asta para generar una onda de choque más grande al impactar, infligiendo el doble de daño que el ataque estándar."
+    },
+    "102003": {
+        "name": "Embestida Imponente",
+        "description": "Mejora el Ataque Normal de Arma de Asta para invocar lanzas espectrales que golpean al objetivo. Inflige el doble de daño que el ataque estándar."
+    },
+    "102004": {
+        "name": "Resonancia Perforante",
+        "description": "Mejora el Ataque Cargado de Arma de Asta para realizar un impulso hacia adelante, dañando a los enemigos en trayectoria e infligiendo el doble de daño que el ataque estándar."
+    },
+    "103001": {
+        "name": "Hoja sin filo",
+        "description": "Mejora el Ataque Normal de Espadón para liberar tres Ondas de Espada en el golpe final, atravesando a los enemigos en tu trayectoria e infligiendo el doble de daño que el ataque estándar."
+    },
+    "103002": {
+        "name": "Carga Salvaje",
+        "description": "Mejora el Ataque Cargado de Espadón para permitir moverse mientras se carga, capturando monstruos controlables a lo largo de tu trayectoria (hasta 4). Gastar puntos de Combo prolonga la duración de la carga. Al finalizar la carga o al liberar, desencadena un ataque de área amplio, que inflige el doble de daño que el ataque estándar."
+    },
+    "103003": {
+        "description": "Mejora el Ataque Normal de Espadón para invocar engranajes giratorios que lanzan una ráfaga de golpes. Inflige el doble de daño que el ataque estándar."
+    },
+    "104001": {
+        "name": "En Plena Flor",
+        "description": "Mejora el Ataque Deslizante de Hojas Dobles convirtiéndolo en un impulso letal, cortando a todos los enemigos en tu trayectoria e infligiendo el doble de daño que el ataque estándar."
+    },
+    "104002": {
+        "name": "Finta de Hoja",
+        "description": "Mejora el Ataque Normal de Hojas Dobles para combinar las dos espadas y realizar un ataque giratorio. Inflige el doble de daño que el ataque estándar."
+    },
+    "104003": {
+        "name": "Vals Segador",
+        "description": "Mejora el Ataque Cargado de Hojas Dobles para combinar las espadas y lanzarlas hacia adelante, dañando a los enemigos en su trayectoria. Inflige el doble de daño que el ataque estándar."
+    },
+    "106001": {
+        "name": "Ráfaga Creciente",
+        "description": "Mejora el Ataque Cargado de Katana. Al golpear a un enemigo, saltas y realizas un ataque descendente que inflige múltiples impactos a los enemigos cercanos e infligiendo el doble de daño que el ataque estándar."
+    },
+    "150401": {
+        "name": "Dron de Su Yi: Cañón detonador",
+        "description": "Mejora el Ataque Cargado de Katana. Al golpear a un enemigo, saltas y realizas un ataque descendente que inflige múltiples impactos a los enemigos cercanos e infligiendo el doble de daño que el ataque estándar."
+    },
+    "150402": {
+        "name": "Dron de Su Yi: Espadón"
+    },
+    "150403": {
+        "name": "Dron de Su Yi: Escudo"
+    },
+    "150404": {
+        "name": "Dron de Su Yi: Cañón Levitante"
+    },
+    "150405": {
+        "name": "Módulo de movilidad de Su Yi: Potenciador de capacidad de energía"
+    },
+    "150406": {
+        "name": "Módulo de movilidad de Su Yi: Potenciador de regeneración de energía"
+    },
+    "202003": {
+        "name": "Commanding Thrust",
+        "description": "Upgrades the Polearm Normal Attack to summon phantom spears that strike the target. Deals {0} more damage than the standard attack."
+    },
+    "203001": {
+        "name": "Edgeless Blade",
+        "description": "Upgrades the Greatsword Normal Attack to unleash 3 Swordwaves on the final hit, cleaving through enemies in its path. Deals {0} more damage than the standard attack."
+    },
+    "204001": {
+        "name": "In Full Bloom",
+        "description": "Upgrades the Dual Blades Sliding Attack into a lethal dash, slashing through all enemies in its path. Deals {0} more damage than the standard attack."
+    }
+}

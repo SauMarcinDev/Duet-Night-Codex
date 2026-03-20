@@ -1,0 +1,53 @@
+{
+    "name": "Psyche",
+    "subtitle": "Ensueño de la Crisálida",
+    "skills": {
+        "5301": {
+            "ExtraConvertRate": "Proporción de Conversión de Escudo Ultra",
+            "ExtraHpConsume": "Pérdida de PV por segundo",
+            "Skill01Damage": "Daño de [Polvo Etéreo]",
+            "Skill01Damage2": "Daño de [Estigma de Polvo]",
+            "Skill01Range": "Radio de Efecto de [Fantasma]",
+            "Skill01SpCost": "Costo de Cordura",
+            "Skill01Sustain": "Duración de [Estigma de Polvo]",
+            "SummonedDamage": "Daño de [Fantasma]",
+            "SummonedSlow": "Disminución de Velocidad de [Fantasma]",
+            "section_skill01_01": "Tejido de Crisálida Onírica",
+            "section_skill01_02": "Fototaxis",
+            "term_Skill01": "Fototaxis",
+            "term_Skill01Mark": "Estigma de Polvo",
+            "term_Summon": "Fantasma",
+            "term_exp_Skill01": "Se proyecta hacia adelante y dispara 16 [Polvos Etéreos]. Los [Polvos Etéreos] se fijan automáticamente en 1 enemigo aleatorio tras ser disparados, infligen Daño Anemo al impactar y aplican 1 acumulación de [Estigma de Polvo], hasta un máximo de 12 acumulaciones.",
+            "term_exp_Skill01Mark": "Cuando un objetivo con [Estigma de Polvo] recibe daño de arma a distancia de [Psyche], se consume 1 acumulación de [Estigma de Polvo] para infligir Daño Anemo una vez.",
+            "term_exp_Summon": "Tras generarse, aplica continuamente disminución de Velocidad de Movimiento a los enemigos cercanos. Tras 5 s, inflige Daño Anemo a los enemigos cercanos una vez y desaparece. Al generar un [Fantasma], hace que los [Fantasma] ya generados en el campo ejecuten inmediatamente el efecto de daño y desaparezcan."
+        },
+        "530101": {
+            "name": "Tejido de Crisálida Onírica",
+            "description": "Se proyecta hacia adelante y genera 1 [Fantasma] en su ubicación original. Esta habilidad se puede usar en cualquier momento sin interrumpir la acción actual. En estado [Metamorfosis Radiante], esta habilidad se reemplaza por [Fototaxis]."
+        },
+        "530102": {
+            "name": "Eclosión Fluorescente",
+            "description": "Entra en estado [Metamorfosis Radiante] y obtiene la habilidad de volar. En estado [Metamorfosis Radiante], solo puede usar habilidades y realizar disparo. El estado [Metamorfosis Radiante] consume Cordura continuamente. Cuando la Cordura baja a 0 o se vuelve a usar esta habilidad, el estado [Metamorfosis Radiante] termina.\nCuando el porcentaje de PV es mayor al 15%, el estado [Metamorfosis Radiante] consume PV por segundo en lugar de Cordura. Los PV consumidos se convierten en Escudo Ultra según una cierta proporción."
+        },
+        "530103": {
+            "name": "Resplandor Ámbar",
+            "description": "Al infligir Daño CRIT, obtiene aleatoriamente una de las siguientes mejoras: Aumento de ATQ, Aumento de Daño de Habilidad o Aumento de Tenacidad.\nAumenta el daño de Psyche por cada mejora que obtiene, hasta un máximo de 12 mejoras."
+        },
+        "530104": {
+            "name": "Efímero como el Rocío Matutino",
+            "description": "Al usar [Eclosión Fluorescente], si el porcentaje de PV es mayor o igual al 75%, obtiene [Efímero como el Rocío Matutino]: al calcular Moral y Tenacidad, el porcentaje de PV se considera forzosamente como 1%. Este efecto solo puede activarse una vez cada 120 s."
+        }
+    },
+    "introns": {
+        "iLvl1": "Al usar [Tejido de Crisálida Onírica] y [Fototaxis], restaura {0} de PV Máx. y obtiene un aumento de daño infligido de {1} durante {2} s.",
+        "iLvl2": "En estado [Metamorfosis Radiante], dispara 16 [Polvos Etéreos] cada {0} s. Cuando [Polvo Etéreo] o [Estigma de Polvo] inflige daño, hay una probabilidad de {1} de generar 1 [Fantasma] en la ubicación del objetivo.",
+        "iLvl3": "[Tejido de Crisálida Onírica] nivel +2; [Resplandor Ámbar] nivel +1.",
+        "iLvl4": "En estado [Metamorfosis Radiante], obtiene [Eclosión]: inmunidad al Aturdimiento al recibir daño, disminuye el daño recibido en {0} y aumenta el rango de recogida automática en 15.",
+        "iLvl5": "[Eclosión Fluorescente] nivel +2; [Resplandor Ámbar] nivel +1.",
+        "iLvl6": "En estado [Metamorfosis Radiante], aumenta la penetración de atributos de Psyche en {0}."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

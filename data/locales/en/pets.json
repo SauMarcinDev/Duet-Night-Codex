@@ -1,0 +1,332 @@
+{
+    "401": {
+        "name": "Equinex",
+        "description": "Often found near battlefields, ruins, or graveyards, this Geniemon feeds on the remains of the fallen. Its twin horns and grim habits have earned it a reputation as an ill omen across many regions.",
+        "skill": "Deals Umbro Damage equivalent to {0} of the main character's ATK to enemies within range, with an additional random attribute-based effect for {1}s.",
+        "passive": "The main character and Combat Partners gain:\nUmbro ATK +{0}, Max HP +{1}"
+    },
+    "402": {
+        "name": "Dripplet",
+        "description": "Floating through the air, Dripplet, with an affinity to water, normally curls its translucent body, making it nearly invisible in sunlight. Only when it rains does it unfurl gracefully, blossoming like an ethereal flower in mid-air.",
+        "skill": "Increases ATK for self and allies by {0} for {1}s.",
+        "passive": "The main character and Combat Partners gain:\nHydro ATK +{0}, Max HP +{1}"
+    },
+    "403": {
+        "name": "Zippyro",
+        "description": "Mostly comprised of heat-producing glands, Zippyro releases waves of intense heat whenever it opens its mouth.",
+        "skill": "Restores {0} Sanity to self and allies.",
+        "passive": "The main character and Combat Partners gain:\nPyro ATK +{0}, Max HP +{1}"
+    },
+    "404": {
+        "name": "Cubolt",
+        "description": "Commonly found in highlands, Cubolts were once hunted for their highly conductive fur. So when encountering humans, they curl into a ball and roll away at incredible speed.",
+        "skill": "Grants {0} Ultra Shield points to self and allies, and randomly applies one of the following effects for {1}s: +{2} ATK, +{3} DEF, +{4} Skill Intensity, or +{5} Skill Duration.",
+        "passive": "The main character and Combat Partners gain:\nElectro ATK +{0}, Max HP +{1}"
+    },
+    "405": {
+        "name": "Shroomie",
+        "description": "A parasitic Geniemon that grows inside fungi, gradually taking control of its host. The puffing sound it makes is caused by wind passing through the hollow space between its body and the husk of its host.",
+        "skill": "Heals self and allies by {0} of the main character's Max HP.",
+        "passive": "The main character and Combat Partners gain:\nAnemo ATK +{0}, Max HP +{1}"
+    },
+    "406": {
+        "name": "Lumi",
+        "description": "Agile, mischievous, and greedy, Lumi are lovers of shiny things. If you spot one, check your valuables!",
+        "skill": "Deals Lumino DMG equal to {0} of the main character's ATK to enemies within range, while decreasing their Damage Dealt by {1} for {2}s.",
+        "passive": "The main character and Combat Partners gain:\nLumino ATK +{0}, Max HP +{1}"
+    },
+    "407": {
+        "name": "Bro Boxie",
+        "description": "An introverted, carrion-feeding Geniemon that indiscriminately hoards anything it can encompass, using some for sustenance while stashing others away as materials for its nest.",
+        "skill": "Deals damage equal to {0} of the main character's ATK to nearby enemies. Detects 1 Geniemon and 1 Chest within 100m, marking their positions for 30s.",
+        "passive": "Auto-Pickup Range +{0}m, EXP gained from defeated enemies +{1}, and a {2} chance to drop bonus loot."
+    },
+    "408": {
+        "name": "Pearabbit",
+        "description": "A remarkably agile Geniemon. Its comically large ears not only fail to hinder its coordination but actually create a sleek, aerodynamic form that helps it move with incredible speed.",
+        "skill": "Grants self and allies -{0} Damage Taken for {1}s.",
+        "passive": "Jump Speed +{0}, Helix Leap Speed +{1}, Sliding Friction -{2}."
+    },
+    "409": {
+        "name": "Mr Goodnight",
+        "description": "A lazy but incredibly long-lived Geniemon that spends over 98% of its time in slumber. Perhaps that's the secret to its longevity.",
+        "skill": "Continuously heals self and allies, restoring {0} of their Max HP per second for {1}s.",
+        "passive": "ATK +{0}, Max HP +{1}, DEF +{2}."
+    },
+    "411": {
+        "name": "Nebuthis",
+        "description": "Often spotted drifting through abandoned castles and forgotten ruins, this Geniemon resembles a lone wisp of ghostly flame from afar.",
+        "skill": "Deals Umbro Damage equal to {0} of the main character's ATK to enemies within range and reduces their DEF by {1} for {2}s.",
+        "passive": "Increases Umbro ATK for the main character and the Combat Partners by {0} and the stats provided by Demon Wedges prefixed with [Phoenix] by {1}."
+    },
+    "412": {
+        "name": "Bunniva",
+        "description": "Squishy as pudding and cute as a button, the Frosted Bunny Geniemon was once a continental sensation — until a scholar from Aethyrie revealed that its adorable little \"eyes\"... weren't eyes at all, but part of its internal anatomy. Let's just say it's been less popular ever since.",
+        "skill": "Increases ATK of all allied [Summons] by {0} for {1}s.",
+        "passive": "Increases Hydro ATK for the main character and the Combat Partners by {0} and the stats provided by Demon Wedges prefixed with [Phoenix] by {1}."
+    },
+    "413": {
+        "name": "Pyrootail",
+        "description": "Wreathed in flames and native to scorching regions, this fiery Geniemon leaves a faint whiff of grilled meat wherever it goes.",
+        "skill": "Spawns 1 [Activated Sal Volatile], 1 [Tranquilizer Dewdrop], and 1 [Ammo Supply Chest]. Increases Skill Duration for self and allies by {0} for {1}s.",
+        "passive": "Increases Pyro ATK for the main character and the Combat Partners by {0} and the stats provided by Demon Wedges prefixed with [Phoenix] by {1}."
+    },
+    "414": {
+        "name": "Catizz",
+        "description": "Always crackling with static, this poor Geniemon is often shunned by others. No one truly knows what it looks like — all you ever see are a pair of lonely eyes, peeking out from behind a tiny toy car.",
+        "skill": "Grants self and allies {0} Ultra Shield points and restores their Sanity by {1}.",
+        "passive": "Increases Electro ATK for the main character and the Combat Partners by {0} and the stats provided by Demon Wedges prefixed with [Phoenix] by {1}."
+    },
+    "415": {
+        "name": "Dandemeow",
+        "description": "Light as thistledown and never still, this tiny, lively Geniemon floats endlessly from place to place, carried by a single seed — forever chasing the end of a journey that doesn't exist.",
+        "skill": "Heals self and allies for {0} of the main character's Max HP and grants +{1} DEF for {2}s.",
+        "passive": "Increases Anemo ATK for the main character and the Combat Partners by {0} and the stats provided by Demon Wedges prefixed with [Phoenix] by {1}."
+    },
+    "416": {
+        "name": "Ballbee",
+        "description": "Radiant as a burning star, this Geniemon is known to light the way for weary travellers. Just don't stare at it too long — its periodic flashes can be blinding.",
+        "skill": "Deals Lumino Damage equal to {0} of the main character's ATK to enemies within range and increases the Skill DMG taken by them by {1} for {2}s.",
+        "passive": "Increases Lumino ATK for the main character and the Combat Partners by {0} and the stats provided by Demon Wedges prefixed with [Phoenix] by {1}."
+    },
+    "421": {
+        "name": "Umbrelf",
+        "description": "A Geniemon of legendary rarity, its body gleams with the lustre of obsidian. Long believed to exist only in bardic ballads and the dreams of minstrels.",
+        "skill": "Deals Umbro DMG equal to {0} of the main character's ATK to nearby enemies, and increases [Morale] for self and allies by {1} for {2}s.",
+        "passive": "Increases Umbro ATK for the main character and the Combat Partners by {0} and the stats provided by Umbro Demon Wedges prefixed with [Griffin], [Typhon], and [Covenanter] by {1}."
+    },
+    "422": {
+        "name": "Hydrelf",
+        "description": "A Geniemon of legendary rarity, its body gleams with the lustre of iolite. Long believed to exist only in bardic ballads and the dreams of minstrels.",
+        "skill": "For each [Summon] summoned by the main character, increases damage dealt by self and allies by {0} for {1}s, up to {2}.",
+        "passive": "Increases Hydro ATK for the main character and the Combat Partners by {0} and the stats provided by Hydro Demon Wedges prefixed with [Griffin], [Typhon], and [Covenanter] by {1}."
+    },
+    "423": {
+        "name": "Pyrelf",
+        "description": "A Geniemon of legendary rarity, its body gleams with the lustre of carnelian. Long believed to exist only in bardic ballads and the dreams of minstrels.",
+        "skill": "Deals Pyro DMG equal to {0} of the main character's ATK to nearby enemies, and increases [Multishot] for self and allies by {1} for {2}s.",
+        "passive": "Increases Pyro ATK for the main character and the Combat Partners by {0} and the stats provided by Pyro Demon Wedges prefixed with [Griffin], [Typhon], and [Covenanter] by {1}."
+    },
+    "424": {
+        "name": "Electrelf",
+        "description": "A Geniemon of legendary rarity, its body gleams with the lustre of amethyst. Long believed to exist only in bardic ballads and the dreams of minstrels.",
+        "skill": "Restores {0} Sanity to self and allies, and increases their Skill DMG by {1} for {2}s.",
+        "passive": "Increases Electro ATK for the main character and the Combat Partners by {0} and the stats provided by Electro Demon Wedges prefixed with [Griffin], [Typhon], and [Covenanter] by {1}."
+    },
+    "425": {
+        "name": "Anemelf",
+        "description": "A Geniemon of legendary rarity, its body gleams with the lustre of emerald. Long believed to exist only in bardic ballads and the dreams of minstrels.",
+        "skill": "Increases [Resolve] by {0} for self and allies for {1}s. If the main character's HP falls below 25%, instantly heals them for {2} HP.",
+        "passive": "Increases Anemo ATK for the main character and the Combat Partners by {0} and the stats provided by Anemo Demon Wedges prefixed with [Griffin], [Typhon], and [Covenanter] by {1}."
+    },
+    "426": {
+        "name": "Luminelf",
+        "description": "A Geniemon of legendary rarity, its body gleams with the lustre of opal. Long believed to exist only in bardic ballads and the dreams of minstrels.",
+        "skill": "Deals Lumino DMG equal to {0} of the main character's ATK to nearby enemies, and grants +{1} Lumino additional DMG to self and allies for {2}s.",
+        "passive": "Increases Lumino ATK for the main character and the Combat Partners by {0} and the stats provided by Lumino Demon Wedges prefixed with [Griffin], [Typhon], and [Covenanter] by {1}."
+    },
+    "491": {
+        "name": "Healing Drone",
+        "description": "A Geniemon that has mimicked the form of a Healing Drone. Though the mechanisms behind Geniemon mimicry remain an enigma, this variant has fully adapted to life in the Aeolipile, evolving traits optimised for survival.",
+        "skill": "Heals the user and one selected ally for {0} of the main character's Max HP."
+    },
+    "492": {
+        "name": "Magnetix Drone",
+        "description": "A Geniemon that has mimicked the form of a Magnetix Drone. Though the mechanisms behind Geniemon mimicry remain an enigma, this variant has fully adapted to life in the Aeolipile, evolving traits optimised for survival.",
+        "skill": "Deals damage equal to {0} of the main character's ATK to nearby enemies."
+    },
+    "493": {
+        "name": "Jellomon",
+        "description": "A burrowing Geniemon that thrives in the cracks between layers of soil. It feeds on rot and decay, enriching the land by returning nutrients to the earth.",
+        "skill": "Grants Ultra Shield to self and allies equal to {0} of their respective Max Shield."
+    },
+    "4011": {
+        "name": "Miraculous Equinex"
+    },
+    "4012": {
+        "name": "Ardent Equinex"
+    },
+    "4013": {
+        "name": "Shiny Equinex"
+    },
+    "4021": {
+        "name": "Miraculous Dripplet"
+    },
+    "4022": {
+        "name": "Ardent Dripplet"
+    },
+    "4023": {
+        "name": "Shiny Dripplet"
+    },
+    "4031": {
+        "name": "Miraculous Zippyro"
+    },
+    "4032": {
+        "name": "Ardent Zippyro"
+    },
+    "4033": {
+        "name": "Shiny Zippyro"
+    },
+    "4041": {
+        "name": "Miraculous Cubolt"
+    },
+    "4042": {
+        "name": "Ardent Cubolt"
+    },
+    "4043": {
+        "name": "Shiny Cubolt"
+    },
+    "4051": {
+        "name": "Miraculous Shroomie"
+    },
+    "4052": {
+        "name": "Ardent Shroomie"
+    },
+    "4053": {
+        "name": "Shiny Shroomie"
+    },
+    "4061": {
+        "name": "Miraculous Lumi"
+    },
+    "4062": {
+        "name": "Ardent Lumi"
+    },
+    "4063": {
+        "name": "Shiny Lumi"
+    },
+    "4071": {
+        "name": "Miraculous Bro Boxie"
+    },
+    "4072": {
+        "name": "Ardent Bro Boxie"
+    },
+    "4073": {
+        "name": "Shiny Bro Boxie"
+    },
+    "4081": {
+        "name": "Miraculous Pearabbit"
+    },
+    "4082": {
+        "name": "Ardent Pearabbit"
+    },
+    "4083": {
+        "name": "Shiny Pearabbit"
+    },
+    "4091": {
+        "name": "Miraculous Mr Goodnight"
+    },
+    "4092": {
+        "name": "Ardent Mr Goodnight"
+    },
+    "4093": {
+        "name": "Shiny Mr Goodnight"
+    },
+    "4111": {
+        "name": "Miraculous Nebuthis"
+    },
+    "4112": {
+        "name": "Ardent Nebuthis"
+    },
+    "4113": {
+        "name": "Shiny Nebuthis"
+    },
+    "4121": {
+        "name": "Miraculous Bunniva"
+    },
+    "4122": {
+        "name": "Ardent Bunniva"
+    },
+    "4123": {
+        "name": "Shiny Bunniva"
+    },
+    "4131": {
+        "name": "Miraculous Pyrootail"
+    },
+    "4132": {
+        "name": "Ardent Pyrootail"
+    },
+    "4133": {
+        "name": "Shiny Pyrootail"
+    },
+    "4141": {
+        "name": "Miraculous Catizz"
+    },
+    "4142": {
+        "name": "Ardent Catizz"
+    },
+    "4143": {
+        "name": "Shiny Catizz"
+    },
+    "4151": {
+        "name": "Miraculous Dandemeow"
+    },
+    "4152": {
+        "name": "Ardent Dandemeow"
+    },
+    "4153": {
+        "name": "Shiny Dandemeow"
+    },
+    "4161": {
+        "name": "Miraculous Ballbee"
+    },
+    "4162": {
+        "name": "Ardent Ballbee"
+    },
+    "4163": {
+        "name": "Shiny Ballbee"
+    },
+    "4211": {
+        "name": "Umbrelf"
+    },
+    "4221": {
+        "name": "Hydrelf"
+    },
+    "4231": {
+        "name": "Pyrelf"
+    },
+    "4241": {
+        "name": "Electrelf"
+    },
+    "4251": {
+        "name": "Anemelf"
+    },
+    "4261": {
+        "name": "Luminelf"
+    },
+    "4911": {
+        "name": "Miraculous Healing Drone"
+    },
+    "4912": {
+        "name": "Ardent Healing Drone"
+    },
+    "4913": {
+        "name": "Ethereal Healing Drone"
+    },
+    "4921": {
+        "name": "Miraculous Magnetix Drone"
+    },
+    "4922": {
+        "name": "Ardent Magnetix Drone"
+    },
+    "4923": {
+        "name": "Ethereal Magnetix Drone"
+    },
+    "4931": {
+        "name": "Miraculous Jellomon"
+    },
+    "4932": {
+        "name": "Ardent Jellomon"
+    },
+    "4933": {
+        "name": "Ethereal Jellomon"
+    },
+    "4941": {
+        "name": "Luminous Jellomon"
+    },
+    "4942": {
+        "name": "Luminous Jellomon: At peace"
+    },
+    "4943": {
+        "name": "Luminous Jellomon: Deft"
+    }
+}

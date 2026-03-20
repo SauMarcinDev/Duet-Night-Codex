@@ -1,0 +1,504 @@
+{
+    "10101": {
+        "name": "Blade Amberglow",
+        "description": "The weapon that Berenica carries. A blade adorned with golden decorations. The blade is made from a black metal that is not commonly found. Clearly, this is not a weapon that the villagers of Purgatorio Island would normally possess.",
+        "skill": {
+            "description": "Character ATK +<H>{0}</>."
+        }
+    },
+    "10102": {
+        "name": "Shackle of Lonewolf",
+        "description": "May reckless revelries compensate for your loneliness.",
+        "skill": {
+            "description": "Trigger Probability +<H>{0}</>. When a Hydro character triggers a bonus effect with this weapon, other allies gain +<H>{1}</> ATK for <H>{2}</>s."
+        }
+    },
+    "10103": {
+        "name": "Remanent Reminiscence",
+        "description": "A sword of unknown origin. A sword that has been present since time immemorial. Perhaps one day, it will become the key to connecting the past and the present.",
+        "skill": {
+            "description": "ATK Range +<H>{0}</>. Landing a CRIT with this weapon has a <H>{1}</> chance to restore <H>{2}</> Sanity. Can trigger once every <H>{3}</>s."
+        }
+    },
+    "10104": {
+        "name": "Ingenious Tactics",
+        "description": "The best defence is a good offence — but of course, don't forget the importance of adequate rest.",
+        "skill": {
+            "description": "DEF +<H>{0}</>. When dealing damage with this weapon triggers Bonus Effect, there's a <H>{1}</> chance to decrease the target's Shield by <H>{2}</> of the user's DEF."
+        }
+    },
+    "10105": {
+        "name": "Wandering Rose",
+        "description": "I'll embark on a journey far beyond the sands, just like you.",
+        "skill": {
+            "description": "ATK Speed +<H>{0}</>. When performing a Charged Attack with this weapon, there is a <H>{1}</> chance to reduce Geniemon Support CD by <H>{2}</>s."
+        }
+    },
+    "10198": {
+        "name": "Chevalier Sword",
+        "description": "A sword refined with the latest surface-treatment techniques — favoured by knights renowned for their loyalty and discipline."
+    },
+    "10199": {
+        "name": "Metal Blade",
+        "description": "An ordinary sword. It's made from the cheapest metal, so there's no shame if it breaks."
+    },
+    "10201": {
+        "name": "Siren's Kiss",
+        "description": "Kiss me! Snog me! Before tomorrow arrives, before young hearts grow old, and before death do us part.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>. Each hit of Normal Attack with this weapon grants a <H>{1}</> ATK Speed Increase for <H>{2}</>s (up to <H>{3}</> stacks). Effect is removed when switching weapons."
+        }
+    },
+    "10202": {
+        "name": "Vernal Jade Halberd",
+        "description": "A polearm the Starweavers brought from their homeland —  Huaxu. The blade's design and colour are inspired by a unique plant in Huaxu called willow. In Huaxu, this plant typically carries the meaning of \"homeland\". Although the Starweavers are now busy weaving starry skies across every inch of Atlasia, one day they will return to their verdant homeland of lush willows.",
+        "skill": {
+            "description": "ATK Speed +<H>{0}</>. Deals +<H>{1}</> damage to targets afflicted with bonus effects."
+        }
+    },
+    "10203": {
+        "name": "Venial Sinscales",
+        "description": "As the years roll by, earthlings sufferingly become mediocritized.",
+        "skill": {
+            "description": "Skill Intensity +<H>{0}</>. When an Electro character deals damage using a Plunging Attack with this weapon, grants self and Electro allies +<H>{1}</> Skill DMG for <H>{2}</>s (up to <H>5</> stacks)."
+        }
+    },
+    "10204": {
+        "name": "Elpides Abound",
+        "description": "I buried a seed in the frozen earth, hoping for a harvest moon that may never come.",
+        "skill": {
+            "description": "Resolve +<H>{0}</>. After an Anemo character uses their Ultimate Skill, grants [Thousand Winds' Blessing]: increases Resolve by <H>{1}</> and ATK Speed by <H>{2}</> for <H>{3}</>s. Each instance of Skill DMG or Ranged Weapon DMG extends the duration by <H>{4}</>s."
+        }
+    },
+    "10205": {
+        "name": "Radiant Redemption",
+        "description": "A scythe wielded by the Holy Iris Knights of the Elysian Church. \"Holy exaltation! Hallowed be the light of divine mercy that shatters the prolonged folly of the unwise.\""
+    },
+    "10206": {
+        "name": "Wanewraith",
+        "description": "A type of scythe favoured by Atlasia hunters, capable of taking down small Filthoids one might encounter in the wild with a single swing.",
+        "skill": {
+            "description": "Skill Intensity +<H>{0}</>."
+        }
+    },
+    "10207": {
+        "name": "Azure Realm",
+        "description": "Encapsulating the fury of the ocean, its azure crystal silences the enemy's pleas for mercy before they can disturb the serenity of this realm."
+    },
+    "10208": {
+        "name": "Dove of Tomorrow",
+        "description": "A dove sworn to defend dignity, offering up each feather in the pursuit of peace.",
+        "skill": {
+            "description": "CRIT Chance +<H>{0}</>. When dealing damage using normal attack with this weapon, there is a <H>{1}</> chance to reload the user's ranged weapon magazine."
+        }
+    },
+    "10209": {
+        "name": "Obsidian Heart-Reaper",
+        "description": "Its blood-soaked blade strikes straight at the heart. Before the searing lava solidifies, there remains a fleeting moment to flee."
+    },
+    "10298": {
+        "name": "Sentinel Lance",
+        "description": "A lance refined with the latest surface-treatment techniques — favoured by steadfast guards who hold the line without falter."
+    },
+    "10299": {
+        "name": "Metal Lance",
+        "description": "An ordinary lance. Crafted from the cheapest metal, so there's no shame if it breaks."
+    },
+    "10301": {
+        "name": "Punitive Inferno",
+        "description": "Burn, burn, burn! This chastening fire will consume all evil in the world.",
+        "skill": {
+            "description": "Max HP +<H>{0}</>. When a Pyro character takes damage, grants +<H>{1}</> Skill Duration for <H>{2}</>s (up to <H>{3}</> stacks)."
+        }
+    },
+    "10302": {
+        "name": "Ironforger",
+        "description": "Only unmatched strength can forge laws of iron.",
+        "skill": {
+            "description": "CRIT Chance +<H>{0}</>. When dealing damage with this weapon triggers Bonus Effect, there is a <H>{1}</> chance to increase the Combo Level to maximum."
+        }
+    },
+    "10303": {
+        "name": "Pyrothirst",
+        "description": "An immaculate blade, slicing the air with a voiceless cry — forever longing to be stained in crimson.",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>."
+        }
+    },
+    "10304": {
+        "name": "Eternal Farewell",
+        "description": "Sever the echoes of aeons long fled; let peace of the ages rise in their stead.",
+        "skill": {
+            "description": "Morale +<H>{0}</>. When an Electro character uses their Ultimate Skill, grants +<H>{1}</> Skill Intensity for <H>{2}</>s (up to <H>{3}</> stacks)."
+        }
+    },
+    "10398": {
+        "name": "Squire Greatsword",
+        "description": "A greatsword refined with the latest surface-treatment techniques — favoured by silent retainers who serve without question."
+    },
+    "10399": {
+        "name": "Metal Greatsword",
+        "description": "Ordinary greatsword. Crafted from the cheapest metal, so there's no shame if it breaks."
+    },
+    "10401": {
+        "name": "Exiled Fangs",
+        "description": "A lone wolfhound has nothing but its fangs. Before it lies the maze of fate; beneath it, the scorched soil of home.",
+        "skill": {
+            "description": "ATK Speed +<H>{0}</>. When dealing damage with this weapon triggers Bonus Effect, if the user's HP percentage is below 25%, there's a <H>{1}</> chance to restore <H>{2}</> of the Max HP."
+        }
+    },
+    "10402": {
+        "name": "Aureate Yore",
+        "description": "As the dark tide rose, the wielder raised these golden blades in offering — a final prayer to a silent god who never answered.",
+        "skill": {
+            "description": "CRIT Damage +<H>{0}</>. Sliding Attacks with this weapon gain +<H>{1}</> CRIT Chance."
+        }
+    },
+    "10403": {
+        "name": "Fathomless Sharkgaze",
+        "description": "In this moment, you are the predator — lurking fathoms deep, waiting to strike.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>."
+        }
+    },
+    "10404": {
+        "name": "Skyfall Duality",
+        "description": "Raging tides shatter the blackened frost; as winds converge, a cold gleam is drawn.",
+        "skill": {
+            "description": "ATK Range +<H>{0}</>. Charged Attacks with this weapon have a <H>{1}</> chance not to consume Combo Points."
+        }
+    },
+    "10498": {
+        "name": "Assassin Dual Blades",
+        "description": "Twin blades refined with the latest surface-treatment techniques — favoured by nameless killers who leave only silence in their wake."
+    },
+    "10499": {
+        "name": "Metal Dual Blades",
+        "description": "A katana refined with the latest surface-treatment techniques — favoured by those who prefer to tread their paths alone."
+    },
+    "10501": {
+        "name": "Undying Oneiros",
+        "description": "An old dream toward the future.",
+        "skill": {
+            "description": "Max HP +<H>{0}</>. When this weapon triggers a bonus effect on hit, grants +<H>{1}</> Max HP for <H>{2}</>s (up to <H>{3}</> stacks)."
+        }
+    },
+    "10502": {
+        "name": "Halcyon Gracefall",
+        "description": "Heaven grants grace to all that grows; rain brings mercy where life still flows.",
+        "skill": {
+            "description": "Skill Intensity +<H>{0}</>. When a Hydro character deals CRIT DMG with this weapon, increases Skill DMG for allies by <H>{1}</> for <H>{2}</>s."
+        }
+    },
+    "10503": {
+        "name": "Tetherlash",
+        "description": "It is not emotion alone that binds the human heart. This coiling whipblade binds tighter than words, and strikes deeper than trust.",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>."
+        }
+    },
+    "10504": {
+        "name": "Viridis Reefs",
+        "description": "Withered coral lies strewn along the silent shore — fragments that cradle the sea's shattered dreams.",
+        "skill": {
+            "description": "Trigger Probability +<H>{0}</>. Charged Attacks with this weapon grant +<H>{1}</> ATK Speed for <H>{2}</>s. Effect is removed when switching weapons."
+        }
+    },
+    "10598": {
+        "name": "Executioner's Whipblade",
+        "description": "A whipblade refined with the latest surface-treatment techniques — favoured by those who revel in slaughter."
+    },
+    "10599": {
+        "name": "Metal Whipblade",
+        "description": "An ordinary whipblade. Crafted from the cheapest metal, so there's no shame if it breaks."
+    },
+    "10601": {
+        "name": "Momiji Itteki",
+        "description": "A uniquely shaped blade featured in the acclaimed tragedy Momiji: A Chronicle of Rebellion. Its crimson-stained hilt is said to bear the blood of a king — struck down by the very hand sworn to protect him.",
+        "skill": {
+            "description": "CRIT Damage +<H>{0}</>. When dealing damage with this weapon, increases Damage Dealt by <H>{1}</>, with an additional <H>{1}</> increase per Combo Level."
+        }
+    },
+    "10602": {
+        "name": "Withershade",
+        "description": "In the eyes of the dying, a single crimson petal drifts down — weightless, silent, and final.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>."
+        }
+    },
+    "10603": {
+        "name": "Sacred Favour",
+        "description": "Etched into the hilt in worn script: \"Praise be the Elysian Church. May the sacred grace of the Great Nine fall upon the wretched soil of Yashnia.\"",
+        "skill": {
+            "description": "Character ATK +<H>{0}</>. Charged Attacks with this weapon grant +<H>{1}</> CRIT Damage for <H>{2}</>s. Effect is removed when switching weapons."
+        }
+    },
+    "10698": {
+        "name": "Loner Katana",
+        "description": "A katana refined with the latest surface-treatment techniques — favoured by those who prefer to tread their paths alone."
+    },
+    "10699": {
+        "name": "Metal Katana",
+        "description": "An ordinary katana. Crafted from the cheapest metal, so there's no shame if it breaks."
+    },
+    "20101": {
+        "name": "Entropic Singularity",
+        "description": "Through truth's bullet, reality unravels.",
+        "skill": {
+            "description": "Trigger Probability +<H>{0}</>. Each shot with this weapon has a chance (based on its Weapon Trigger Probability) to fire an extra projectile at no Ammo cost, dealing AoE Damage equal to <H>{1}</> of its ATK."
+        }
+    },
+    "20102": {
+        "name": "Rendhusk",
+        "description": "A fallacy torn from the spiral of death — a truth that was never meant to be.",
+        "skill": {
+            "description": "Character ATK +<H>{0}</>."
+        }
+    },
+    "20103": {
+        "name": "Sacrosanct Decree",
+        "description": "The roar of divine oracles shall ring through every heretic's skull.",
+        "skill": {
+            "description": "Multishot +<H>{0}</>. When this weapon triggers a bonus effect on hit, increases Melee Weapon DMG by <H>{1}</> for {2}s."
+        }
+    },
+    "20198": {
+        "name": "Herdsman Pistol",
+        "description": "A pistol refined with the latest surface-treatment techniques — favoured by those who ride beneath open skies."
+    },
+    "20199": {
+        "name": "Metal Pistol",
+        "description": "An ordinary pistol. Crafted from the cheapest metal, so there's no shame if it breaks."
+    },
+    "20201": {
+        "name": "Excresduo",
+        "description": "Within death's spiralling layers, each flaw begets another — and another still.",
+        "skill": {
+            "description": "Skill Intensity +<H>{0}</>."
+        }
+    },
+    "20203": {
+        "name": "Bluecurrent Pulse",
+        "description": "The ocean's vast expanse pulses endlessly with the rhythm of life — abundant, exuberant, and resilient.",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>. When its projectiles hit enemies or the environment, they bounce once. When dealing damage with this weapon, increases Dual Pistols Damage by <H>{1}</> for <H>{2}</>s."
+        }
+    },
+    "20205": {
+        "name": "Sacrosanct Chorus",
+        "description": "The roar of divine oracles shall ring through every heretic's skull.",
+        "skill": {
+            "description": "CRIT Chance +<H>{0}</>. Dealing CRIT Damage with this weapon grants +<H>{1}</> Multishot for <H>{2}</>s (up to <H>{3}</> stacks). Effect is removed when switching weapons."
+        }
+    },
+    "20296": {
+        "name": "Herdman Dual Pistols",
+        "description": "Dual pistols refined with the latest surface-treatment techniques — favoured by those who ride beneath open skies."
+    },
+    "20298": {
+        "name": "Metal Dual Pistols",
+        "description": "Ordinary dual pistols. It's made from the cheapest metal, so there's no shame if it breaks."
+    },
+    "20301": {
+        "name": "Stellar Finality",
+        "description": "Let the penitent cease their stargazing — the heavens never listen, and the stars grant no absolution.",
+        "skill": {
+            "description": "Explosion Range +<H>{0}</>. When its projectiles explode, they split into 6 additional projectiles that explode and deal damage. When defeating a target with this weapon, grants 1 stack that increases CRIT Damage by <H>{1}</> for <H>{2}</>s, up to <H>{3}</> stacks.\nThis effect is removed when switching to another weapon."
+        }
+    },
+    "20302": {
+        "name": "Firearm Feast",
+        "description": "Nightfall, red dancing shoes, and dew on roses; rushes of air flashing across temples, outraged squeak of rapid gunshots, and smoke of gunpowder... All are witnessing a feast of projectiles.",
+        "skill": {
+            "description": "Multishot +<H>{0}</>. When a Pyro character performs a Dodge, grants 1 stack that increases Skill DMG and Ranged Weapon DMG by <H>{1}</> for <H>{2}</>s, up to <H>{3}</> stacks."
+        }
+    },
+    "20303": {
+        "name": "Destructo",
+        "description": "The truest return to nature is to crumble into ash and vanish into the waiting earth.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>."
+        }
+    },
+    "20304": {
+        "name": "Guixu Ratchet",
+        "description": "Bronze tempers the steel-born frame; amidst thorns, a soul forged for valour's claim.",
+        "skill": {
+            "description": "CRIT Damage +<H>{0}</>. When its projectiles hit enemies or the environment, they split into 2 additional projectiles that continue to travel. After switching to this weapon, increases Multishot by <H>{1}</>, which decreases over time. This effect can only be triggered once every 10s and is removed when switching to another weapon."
+        }
+    },
+    "20305": {
+        "name": "Silverwhite Edict",
+        "description": "Hellfire rides upon a thousand silver shells as they rain to the ground, engraving the gods' edict into the hearts of every heretic.",
+        "skill": {
+            "description": "ATK Speed +<H>{0}</>. When this weapon triggers a bonus effect on hit, grants +<H>{1}</> ATK Speed for <H>{2}</>s (up to <H>{3}</> stacks). Effect is removed when switching weapons."
+        }
+    },
+    "20398": {
+        "name": "Helepolis Grenade Launcher",
+        "description": "A grenade launcher refined with the latest surface-treatment techniques — favoured by fearless siegebreakers."
+    },
+    "20399": {
+        "name": "Metal Grenade Launcher",
+        "description": "A grenade launcher crafted using the latest smelting and gilding techniques. This model is a top recommendation from blacksmiths. Its perfect balance of quality and affordability has made it a popular choice among travellers across Atlasia."
+    },
+    "20401": {
+        "name": "Screamshot",
+        "description": "Only after the last cry fades... can silence return to the world.",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>."
+        }
+    },
+    "20402": {
+        "name": "Silent Sower",
+        "description": "Insert flower seeds into the body, allowing destruction to bloom from within.",
+        "skill": {
+            "description": "CRIT Chance +<H>{0}</>. The projectile it shoots attaches to the target and explodes after 3s. Projectiles attached to one another in the same position will stack up, increasing the damage and the range of the incoming explosion. When 1/2/3 projectiles are stacked, it deals <H>{1}</>/<H>{2}</>/<H>{3}</> of the original damage."
+        }
+    },
+    "20403": {
+        "name": "Day of Sacred Verdict",
+        "description": "A firearm used by the Holy Iris Knights from the Elysian Church. Holy exaltation! We vow to spread the word of the Great Nine to every corner of Atlasia.",
+        "skill": {
+            "description": "CRIT Damage +<H>{0}</>. Fired projectiles track the crosshair. When dealing damage with this weapon, the farther the target, the higher the damage, up to a maximum increase of <H>{1}</>."
+        }
+    },
+    "20405": {
+        "name": "Blast Artistry",
+        "description": "Atlasia's ending? So be it. There are worse fates than going out in flames and fireworks.",
+        "skill": {
+            "description": "Character ATK +<H>{0}</>. Charging fires a special bullet that travels slowly and explodes after a short delay, dealing AoE damage. Tap-firing bullets can trigger its early detonation on contact. When an Umbro character casts their Ultimate, grants +<H>{1}</> Skill Efficiency for <H>{2}</>s."
+        }
+    },
+    "20498": {
+        "name": "Hunter Shotgun",
+        "description": "A shotgun refined with the latest surface-treatment techniques — favoured by seasoned hunters of the wilds."
+    },
+    "20499": {
+        "name": "Metal Shotgun",
+        "description": "An ordinary shotgun. It's made from the cheapest metal, so there's no shame if it breaks."
+    },
+    "20501": {
+        "name": "Osteobreaker",
+        "description": "When bullets tear through flesh and scorch the soul, how long can kindness, integrity, and courage endure?",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>."
+        }
+    },
+    "20502": {
+        "name": "Exiled Thunderwyrm",
+        "description": "A firearm used by \"The Raven\" of The Forsakens. Hear the wrath of the exiled! The funeral bell of the Empire tolls!",
+        "skill": {
+            "description": "Trigger Probability +<H>{0}</>. Fires a Beam Attack that ricochets off the target and hits up to 4 enemies within range. When an Electro character triggers bonus effects with this weapon, the user gains +<H>{1}</> Weapon Damage for <H>{2}</>s."
+        }
+    },
+    "20503": {
+        "name": "Flamme De Epuration",
+        "description": "A flamethrower used by Holy Iris Knights from the Elysian Church. Holy exaltation! Let the sacred fire engulf us. In your name, we vow to burn away all evil.",
+        "skill": {
+            "description": "Trigger Probability +<H>{0}</>. When this weapon triggers a bonus effect on hit, there is a <H>{1}</> chance to reload 1 projectile."
+        }
+    },
+    "20504": {
+        "name": "Daybreak Hymn",
+        "description": "A machine gun wielded by the Holy Iris Knights of the Elysian Church. \"Holy exaltation! Should we but behold the first gleam of dawn, though our path be strewn with thorns, we shall embrace it as sweet succour.\"",
+        "skill": {
+            "description": "Multishot +<H>{0}</>. When dealing damage with this weapon, the lower the remaining Ammo percentage, the higher the damage dealt, up to a maximum increase of <H>{1}</>, with full effect when the Ammo count is below <H>{2}</>."
+        }
+    },
+    "20505": {
+        "name": "Trigon Muse",
+        "description": "From threefold geometry, the goddess bestowed her praise, entrusting beauty itself to be honed into lethal edge.",
+        "skill": {
+            "description": "Mag Capacity +<H>{0}</>. After firing 10 rounds, the weapon consumes all remaining rounds in the magazine to fire a special round that deals AoE DMG. For each round consumed, this damage increases by <H>{1}</>, up to <H>{2}</>. Defeating an enemy with this weapon has a <H>{3}</> chance to restore 1 round."
+        }
+    },
+    "20506": {
+        "name": "Cloudveil Unfurl",
+        "description": "Through parting clouds, a painted flight takes form, where peacocks meet on silk to court their grace.",
+        "skill": {
+            "description": "Mag Capacity +<H>{0}</>. On a CRIT with this weapon, grants 1 stack of +<H>{1}</> ATK Speed for <H>{2}</>s, stacking up to <H>{3}</> times. The effect is removed when switching weapons."
+        }
+    },
+    "20507": {
+        "name": "Submerged Serenade",
+        "description": "The young sailor, ever too preoccupied with stowing the mast before the tempest, never tallied the hidden love notes beneath the waves — unaware that each of the mermaid's songs was a serenade meant just for him.",
+        "skill": {
+            "description": "CRIT Damage +<H>{0}</>. Projectiles that hit the environment or travel a certain distance return to the user's position and increase the Ammo count by 1. For each additional Ammo count gained, the damage dealt by this weapon is increased by <H>{1}</>, up to a maximum increase of <H>{2}</>."
+        }
+    },
+    "20509": {
+        "name": "Dreamweaver's Feather",
+        "description": "With a snowy plume I wove a slender cage, sealing the savage world within.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>. When a Lumino character deals additional damage, there is a <H>{1}</> chance to grant allies +<H>{2}</> ATK for <H>{3}</>s (up to <H>{4}</> stacks)."
+        }
+    },
+    "20510": {
+        "name": "Ephemeral Lumina",
+        "description": "My sword stirred the argent moon mirrored in a river of dream; in time's hush, yet another autumn waned beneath its silver gleam.",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>. Projectiles that hit the environment or travel a certain distance return to the user's position and increase the Ammo count by 1. When a Lumino character triggers Bonus Effect, grants 1 stack that increases ATK by <H>{1}</> for <H>{2}</>s, up to <H>{3}</> stacks. Using an Ultimate Skill refreshes the duration of all stacks to <H>{2}</>s."
+        }
+    },
+    "20598": {
+        "name": "Pioneer Assault Rifle",
+        "description": "An assault Rifle refined with the latest surface-treatment techniques — favoured by tough vanguards who lead from the front."
+    },
+    "20599": {
+        "name": "Metal Assault Rifle",
+        "description": "A machine gun crafted using the latest smelting and gilding techniques. This model is a top recommendation from blacksmiths. Its perfect balance of quality and affordability has made it a popular choice among travellers across Atlasia."
+    },
+    "20601": {
+        "name": "Searing Sandwhisper",
+        "description": "Thou, a solitary soul, standest at the heart of burning flame, yet dost willingly become but a grain of sand, swept by the winds of change. So begins thy rebirth, and the claiming of thy fate anew.",
+        "skill": {
+            "description": "ATK Speed +<H>{0}</>. Each enemy struck by a single arrow increases the arrow's damage by <H>{1}</>, with a maximum increase of <H>{2}</>."
+        }
+    },
+    "20602": {
+        "name": "Arclight Apocalypses",
+        "description": "The bowstring hums, indicating the enemies are within range. Stay calm, my friend — your foe hasn't a whisper of a chance.",
+        "skill": {
+            "description": "Skill Duration +<H>{0}</>. Landing a CRIT hit with this weapon randomly grants other allies one of the following for <H>{1}</>s: +<H>{2}</> ATK, +<H>{3}</> DEF, +<H>{4}</> Skill Intensity, or +<H>{5}</> Skill Duration."
+        }
+    },
+    "20603": {
+        "name": "Embla Inflorescence",
+        "description": "No living soul knows what lies beyond the Misty Sea. Perhaps, in that primordial chaos, a single unseen flower still dares to bloom.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>. While charging, the weapon gradually locks onto nearby enemies. Upon release, fires tracking arrows at all locked targets. When a Lumino character deals Skill DMG, grants +<H>{1}</> Skill DMG for <H>{2}</>s."
+        }
+    },
+    "20604": {
+        "name": "Soulrend",
+        "description": "A twang of life and death, a soul-rending lament.",
+        "skill": {
+            "description": "Skill Range +<H>{0}</>."
+        }
+    },
+    "20698": {
+        "name": "Sentry Longbow",
+        "description": "A bow refined with the latest surface-treatment techniques — favoured by silent scouts who strike unseen."
+    },
+    "20699": {
+        "name": "Metal Longbow",
+        "description": "An ordinary bow. Crafted from the cheapest metal, so there's no shame if it breaks."
+    },
+    "110101": {
+        "name": "Ymir",
+        "description": "\"Zero\". The origin. The start of everything."
+    },
+    "150101": {
+        "name": "Samael",
+        "description": "\"The Goddess spoke again to the Seventh Saint, ‘With this sword, I forge this covenant with you and your descendants. Those with unwavering determination shall receive my blessing, and with it, this sword's protection.'\""
+    },
+    "310101": {
+        "name": "Hansel and Gretel",
+        "description": "\"What do you even see in me? I have nothing to sell to you. I had nothing from the very beginning.\" \"No, Lynn. You do. What I want is your 'dream'.\""
+    },
+    "530101": {
+        "name": "Icarus",
+        "description": "Fly. Fly... Even with false wings, like tiny flower seeds riding gentle winds, fly over the battlements, fly over the frozen earth, fly through the long night, and soar towards that scorching daylight, that warm sun.\""
+    }
+}

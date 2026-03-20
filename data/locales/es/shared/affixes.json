@@ -1,0 +1,53 @@
+{
+    "1001": {
+        "description": "Rango de recogida automática +{0} m"
+    },
+    "1002": {
+        "description": "Aumenta la tasa de obtención de botín en {0}"
+    },
+    "1003": {
+        "description": "EXP obtenida al derrotar enemigos +{0}"
+    },
+    "1004": {
+        "description": "Intento de Resurrección +{0}"
+    },
+    "1005": {
+        "description": "Velocidad de Movimiento +{0}"
+    },
+    "1006": {
+        "description": "Velocidad de Salto +{0}"
+    },
+    "1007": {
+        "description": "Vel. de Salto Espiral +{0}"
+    },
+    "1008": {
+        "description": "Velocidad de Deslizamiento +{0}"
+    },
+    "1009": {
+        "description": "Tiempo de Recarga de Esquiva -{0}"
+    },
+    "1010": {
+        "description": "ATQ +{0}"
+    },
+    "1011": {
+        "description": "DEF +{0}"
+    },
+    "1012": {
+        "description": "PV Máx. +{0}"
+    },
+    "1013": {
+        "description": "Escudo Máx. +{0}"
+    },
+    "1014": {
+        "description": "Tiempo de Recarga de Habilidad de Apoyo -{0}"
+    },
+    "1015": {
+        "description": "Otorga {0} EXP adicional al usarse como material"
+    },
+    "1016": {
+        "description": "Descifrar mecanismo rápida"
+    },
+    "1017": {
+        "description": "Recogida automática habilitada"
+    }
+}

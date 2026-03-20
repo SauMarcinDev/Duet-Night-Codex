@@ -1,0 +1,34 @@
+{
+    "Faction": {
+        "Diguo": "海伯利亞帝國",
+        "Dongguo": "華胥",
+        "Haiguo": "盧卡共和國",
+        "Jiaohui": "艾利西安傳頌會",
+        "None": "無陣營",
+        "Yehang": "夜航者小隊"
+    },
+    "tracks": {
+        "assault": "強襲趨向",
+        "assaultAlt": "焰",
+        "sustain": "維生趨向",
+        "sustainAlt": "月",
+        "ability": "異能趨向",
+        "abilityAlt": "菱",
+        "specialisation": "特化趨向",
+        "specialisationAlt": "圓"
+    },
+    "weaponTypes": {
+        "sword": "單手劍",
+        "claymore": "重劍",
+        "dualblade": "雙刀",
+        "katana": "太刀",
+        "polearm": "長柄",
+        "swordwhip": "鞭刃",
+        "crossbow": "雙槍",
+        "pistol": "手槍",
+        "machinegun": "突擊槍",
+        "bow": "弓",
+        "shotgun": "霰彈槍",
+        "cannon": "榴炮"
+    }
+}

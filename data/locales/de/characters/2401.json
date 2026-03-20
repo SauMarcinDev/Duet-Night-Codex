@@ -1,0 +1,51 @@
+{
+    "name": "Fushu",
+    "subtitle": "Aprikosensilhouette",
+    "skills": {
+        "2401": {
+            "MaxSkill02SkillIntensity": "Obergrenze der Erhöhung des Fähigkeits-SCH",
+            "PassiveBase": "× Die [Yunchi]-Anzahl",
+            "Skill02BuffSustain": "Dauer",
+            "Skill02Damage": "SCH der [Ganzheitlichen Harmonie]",
+            "Skill02DamageRadius": "Schadenradius der [Ganzheitlichen Harmonie]",
+            "Skill02SkillIntensityRate": "Erhöhung des Fähigkeits-SCH",
+            "section_skill02_01": "Neun-Nadel-Therapie",
+            "term_Skill02Buff": "Neun-Nadel-Therapie",
+            "term_Summon": "Beschworenes Objekt: Yunchi",
+            "term_exp_Skill02Buff": "Erhöht den Fähigkeits-SCH um einen Prozentsatz von [Fushu]s Fähigkeits-SCH.",
+            "term_exp_Summon": "Erbt 100 % von Fushus Attributen und verursacht pro Sekunde Hydro-SCH an den fünf nächststehenden Gegnern.\n [Yunchi] stellt einmal alle 3 Sek. LP und Geist für Teammitglieder in der Nähe wieder her."
+        },
+        "240101": {
+            "name": "Unterhimmelstrost",
+            "description": "Beschwört 1 [Yunchi]. Es können maximal 2 [Yunchi] gleichzeitig existieren."
+        },
+        "240102": {
+            "name": "Ganzheitliche Harmonie",
+            "description": "Verursacht Hydro-SCH an Gegnern in der Nähe. Gewährt einen Ultra-Schild und eine Erhöhung der Angriffs-GES. Verbündete in der Nähe erhalten einen Ultra-Schild und die [Neun-Nadel-Therapie]."
+        },
+        "240103": {
+            "name": "Archäus-Wiederbelebung",
+            "description": "Der Einsatz einer Fertigkeit oder eines Ultimates durch sich selbst oder Verbündete wird die Fähigkeits-GES erhöht, bis zu 2-mal stapelbar. Die Dauer wird beim Stapeln aktualisiert."
+        },
+        "240104": {
+            "name": "Blühende Vitalität",
+            "description": "Erhöht den Fähigkeits-SCH basierend auf der Anzahl der [Yunchi] auf dem Kampffeld."
+        },
+        "240191": {
+            "name": "Meridian-Synergie",
+            "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht den Fähigkeits-SCH für sich selbst und Verbündete, wenn 2 oder mehr Figuren im Team das gleiche Element teilen."
+        }
+    },
+    "introns": {
+        "iLvl1": "Wenn Fushu oder ihre Teammitglieder in der Nähe mit [Neun-Nadel-Therapie] belegt werden, ignorieren sie die VTD des Ziels um {0}, wenn sie Fähigkeits-SCH verursachen.",
+        "iLvl2": "Erhöht die maximale Anzahl der [Yunchi], die gleichzeitig auf dem Kampffeld erlaubt sind, auf {0}.",
+        "iLvl3": "Stufe von [Unterhimmelstrost] +2; Stufe von [Archäus-Wiederbelebung] +1.",
+        "iLvl4": "Erhöht die Stapelung-Obergrenze von [Archäus-Wiederbelebung] auf {0}.",
+        "iLvl5": "Stufe von [Ganzheitliche Harmonie] +2; Stufe von [Archäus-Wiederbelebung] +1.",
+        "iLvl6": "Während der Erhöhung der Angriffs-GES durch [Ganzheitliche Harmonie] verursacht Fushu {0} zusätzlichen Hydro-SCH."
+    },
+    "profile": {
+        "allegiance": "Halle der Vergänglichkeit",
+        "birthplace": "Huaxu"
+    }
+}

@@ -1,0 +1,141 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { formatTimelineDisplayDate, parseTimelineInput } from "@/data/timeline/utils";
+import { TimelineEvent } from "@/types/timeline";
+
+type NoticeTab = "Banners" | "Events" | "Patches" | "Progression" | "Other";
+
+const TABS: NoticeTab[] = ["Banners", "Events", "Patches", "Progression", "Other"];
+
+interface HomeNoticesProps {
+	events: TimelineEvent[];
+}
+
+export function HomeNotices({ events }: HomeNoticesProps) {
+	const [activeTab, setActiveTab] = useState<NoticeTab>("Banners");
+	const now = new Date();
+
+	const filteredNotices = useMemo(() => {
+		const now = new Date();
+		const noticesForTab = events
+			.filter((event) => event.category === activeTab)
+			.map((event) => ({
+				event,
+				parsedStart: parseTimelineInput(event.startDate, "startOfDay").date,
+				parsedEnd: parseTimelineInput(event.endDate, "endOfDay").date,
+			}));
+			const upcomingNoticesByNearest = noticesForTab
+				.filter(({ parsedStart }) => parsedStart.getTime() > now.getTime())
+				.sort((a, b) => a.parsedStart.getTime() - b.parsedStart.getTime());
+			const currentNotices = noticesForTab
+				.filter(({ parsedStart, parsedEnd }) => parsedStart.getTime() <= now.getTime() && parsedEnd.getTime() >= now.getTime())
+				.sort((a, b) => b.parsedStart.getTime() - a.parsedStart.getTime());
+			const pastNotices = noticesForTab
+				.filter(({ parsedEnd }) => parsedEnd.getTime() < now.getTime())
+				.sort((a, b) => b.parsedStart.getTime() - a.parsedStart.getTime());
+
+			const selectedUpcoming = [...upcomingNoticesByNearest.slice(0, 3)]
+				.sort((a, b) => b.parsedStart.getTime() - a.parsedStart.getTime());
+			const selectedCurrent = currentNotices.slice(0, 2);
+			const selectedPast = pastNotices.slice(0, 2);
+			const selectedIds = new Set([
+				...selectedUpcoming.map(({ event }) => event.id),
+			...selectedCurrent.map(({ event }) => event.id),
+			...selectedPast.map(({ event }) => event.id),
+		]);
+
+			const remainingUpcoming = upcomingNoticesByNearest
+				.filter(({ event }) => !selectedIds.has(event.id))
+				.sort((a, b) => b.parsedStart.getTime() - a.parsedStart.getTime());
+		const remainingCurrent = currentNotices.filter(({ event }) => !selectedIds.has(event.id));
+		const remainingPast = pastNotices.filter(({ event }) => !selectedIds.has(event.id));
+
+		const combined = [...selectedUpcoming, ...selectedCurrent, ...selectedPast];
+		const fillers = [...remainingUpcoming, ...remainingCurrent, ...remainingPast];
+
+		return [...combined, ...fillers]
+			.slice(0, 5)
+			.map(({ event }) => event);
+	}, [activeTab, events]);
+
+	return (
+		<div>
+			<h2 className="heading-bar mb-4 text-xl">Notices</h2>
+
+			<div className="mb-3 flex gap-1.5">
+				{TABS.map((tab) => (
+					<button
+						key={tab}
+						onClick={() => setActiveTab(tab)}
+						className={`tab-pill ${activeTab === tab ? "active" : ""}`}
+					>
+						{tab}
+					</button>
+				))}
+			</div>
+
+				<div className="min-h-[140px] space-y-1.5">
+					{filteredNotices.map((notice, i) => {
+						const parsedStart = parseTimelineInput(notice.startDate, "startOfDay").date;
+						const parsedEnd = parseTimelineInput(notice.endDate, "endOfDay").date;
+						const isPast = parsedEnd.getTime() < now.getTime();
+						const isCurrent = parsedStart.getTime() <= now.getTime() && parsedEnd.getTime() >= now.getTime();
+						const statusLabel = isPast ? "Past" : isCurrent ? "Current" : "Upcoming";
+						const statusClasses = isPast
+							? "border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.05)] text-[rgba(255,255,255,0.55)]"
+							: isCurrent
+								? "border-[rgba(240,201,109,0.28)] bg-[rgba(240,201,109,0.12)] text-[var(--accent-gold)]"
+								: "border-[rgba(123,200,255,0.24)] bg-[rgba(123,200,255,0.1)] text-[#9edbff]";
+						const cardClasses = isPast
+							? "border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.02)] opacity-75"
+							: isCurrent
+								? "border-[rgba(240,201,109,0.18)] bg-[rgba(255,255,255,0.04)]"
+								: "border-[rgba(123,200,255,0.14)] bg-[rgba(255,255,255,0.035)]";
+
+						return (
+								<div
+									key={notice.id}
+									className={`group fade-in cursor-pointer rounded-xl border px-3 py-2 transition-all duration-200 hover:translate-x-1 hover:border-[rgba(255,255,255,0.14)] hover:bg-[rgba(255,255,255,0.07)] ${cardClasses}`}
+									style={{ animationDelay: `${i * 40}ms` }}
+								>
+									<div className="flex items-start justify-between gap-2">
+											<div className="flex min-w-0 items-center gap-2">
+												<span className={`inline-flex shrink-0 items-center rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.18em] ${statusClasses}`}>
+													{statusLabel}
+												</span>
+												<span className="truncate text-sm font-semibold leading-snug text-white transition-colors group-hover:text-[var(--accent-gold)]">
+													{notice.title}
+													{notice.titleSuffix}
+												</span>
+											</div>
+										{(notice.subtitle || notice.subtitleSuffix) && (
+											<span className="shrink-0 truncate pl-2 text-[8px] font-bold uppercase tracking-widest text-[var(--accent-gold)] opacity-60">
+												{notice.subtitle}
+												{notice.subtitleSuffix && (
+													<span style={{ color: notice.subtitleSuffixColor }}>
+														{notice.subtitleSuffix}
+													</span>
+												)}
+											</span>
+										)}
+									</div>
+									<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-wider text-[var(--text-faint)]">
+										{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
+										{notice.endDate !== notice.startDate
+											? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
+										: ""}
+								</span>
+							</div>
+						);
+					})}
+
+				{filteredNotices.length === 0 && (
+					<p className="pt-2 text-sm italic text-[var(--text-faint)]">
+						No active {activeTab.toLowerCase()} at this time.
+					</p>
+				)}
+			</div>
+		</div>
+	);
+}

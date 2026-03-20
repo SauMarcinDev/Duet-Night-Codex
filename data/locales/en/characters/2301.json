@@ -1,0 +1,39 @@
+{
+    "name": "Tabethe",
+    "subtitle": "Aqueous Trickery",
+    "skills": {
+        "2301": {
+            "Rate": "[Tentacle] DMG Boost",
+            "term_Summon": "Summon: Tentacles",
+            "term_exp_Summon": "Inherits 100% of Tabethe's stats, continuously dealing Hydro Damage to nearby enemies and capturing up to 2 enemies to immobilise them."
+        },
+        "230101": {
+            "name": "Tabethe's Specialty!",
+            "description": "Commands all [Summon: Tentacles] to attack once, increasing their Damage Dealt. Also grants self and allies a boost to Skill DMG."
+        },
+        "230102": {
+            "name": "Brawl For Justice!",
+            "description": "Summons 9 [Tentacles] around Tabethe."
+        },
+        "230103": {
+            "name": "Have Tricks, Will Travel!",
+            "description": "Dealing CRIT Damage using a ranged weapon has a chance to summon 1 [Tentacle] near the target, which can only be triggered once per second.\nA maximum of 18 [Tentacles] can exist at the same time."
+        },
+        "230104": {
+            "name": "Tentacles Abound!",
+            "description": "When summoning [Tentacles], Tabethe gains 1 stack that increases her CRIT Chance, up to 10 stacks."
+        }
+    },
+    "introns": {
+        "iLvl1": "Increases the number of [Tentacles] summoned through [Brawl For Justice!] to 12 and the maximum number of [Tentacles] that can exist at the same time to 24.",
+        "iLvl2": "When [Tentacle] deals damage, there is a {0} chance to reload 1 projectile for Tabethe. This effect can only be triggered once every second.",
+        "iLvl3": "[Tabethe's Specialty!] Level +2; [Have Tricks, Will Travel!] Level +1.",
+        "iLvl4": "For each [Tentacle] on the field, increases Tabethe's CRIT Chance by {0}.",
+        "iLvl5": "[Brawl For Justice!] Level +2; [Have Tricks, Will Travel!] Level +1.",
+        "iLvl6": "Enemies captured by [Tentacle] take Hydro Damage equivalent to {0} of [Tentacle]'s ATK once every 2s."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Republic of Luca"
+    }
+}

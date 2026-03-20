@@ -1,0 +1,56 @@
+{
+    "name": "Frau Nifle",
+    "subtitle": "Fährfrau des Nebelmeers",
+    "skills": {
+        "1502": {
+            "Skill01Buff1": "Reduzierung des ANG",
+            "Skill01Buff2": "Reduzierung der Bewegungs-GES",
+            "Skill01BuffTime1": "Dauer der Reduzierung des ANG",
+            "Skill01BuffTime2": "Dauer der Reduzierung der Bewegungs-GES",
+            "Skill01Damage1": "SCH",
+            "Skill01Damage2": "SCH",
+            "Skill01Radius1": "Schadenradius",
+            "Skill01Radius2": "Schadenradius",
+            "Skill02BuffTime": "Dauer des [Bestattungsrituals]",
+            "Skill02Damage": "Verstärkungsprozentsatz des SCH der [Sonnenfinsternis]",
+            "Skill02Radius1": "Schadenradius der verstärkten [Sonnenfinsternis]",
+            "Skill02Radius2": "Schadenradius der verstärkten [Mondjagd]",
+            "Skill02Rate": "Umwandlungsverhältnis der Fähigkeitsreichweite von [Bestattungsritual]",
+            "Skill03MaxRate": "Obergrenze der Effekt-Auslöserate",
+            "Skill03Rate": "Effekt-Auslöserate",
+            "Skill04Rate": "Effekt-Auslöserate",
+            "section_skill01_01": "Mondjagd",
+            "section_skill01_02": "Sonnenfinsternis",
+            "term_Skill01": "Sonnenfinsternis",
+            "term_exp_Skill01": "Erschafft 1 [Sonnenfinsternis] und ersetzt diese Fähigkeit durch [Mondjagd].\n [Sonnenfinsternis]: Verursacht beim Erstellen Lumino-SCH bei allen Gegnern innerhalb der Reichweite und reduziert ihren ANG."
+        },
+        "150202": {
+            "name": "Nebelmeer-Requiem",
+            "description": "Tritt in den Zustand [Bestattungsritual] ein. Wenn die Fähigkeitsreichweite beim Eintritt 100 % übersteigt, wird der Überschuss zu einem festen Verhältnis in Fähigkeits-SCH umgewandelt und die Fähigkeitsreichweite verringert sich für die Dauer auf 100 %.\n Während [Bestattungsritual] erhalten Fernkampfwaffen eine Erhöhung der Auslöserate. [Mondjagd] und [Sonnenfinsternis] kosten keinen Geist. [Mondjagd] zieht Gegner in sein Zentrum. [Sonnenfinsternis] verursacht erhöhten Schaden.\n [Bestattungsritual] endet nach einer festgelegten Dauer oder nach dem Einsatz von insgesamt 6× [Mondjagd] und/oder [Sonnenfinsternis]."
+        },
+        "150203": {
+            "name": "Verwobene Rufe",
+            "description": "Basierend auf der Auslöserate der Fernkampfwaffe besteht beim Einsatz von [Mondjagd] eine Chance, dass außerdem [Sonnenfinsternis] am gleichen Ort erscheint, die wiederum eine weitere [Mondjagd] auslösen kann. Die derart generierten [Sonnenfinsternis] und [Mondjagd] werden durch [Nebelmeer-Requiem] nicht verstärkt."
+        },
+        "150204": {
+            "name": "Abenddämmerung",
+            "description": "[Mondjagd] kann Umbro-Bonuseffekte auslösen. [Sonnenfinsternis] kann Lumino-Bonuseffekte auslösen."
+        },
+        "150211": {
+            "name": "Mondjagd",
+            "description": "Erschafft 1 [Mondjagd] und ersetzt diese Fähigkeit durch [Sonnenfinsternis].\n [Mondjagd]: Verursacht beim Erscheinen Umbro-SCH bei allen Gegnern innerhalb der Reichweite und reduziert ihre Bewegungs-GES."
+        }
+    },
+    "introns": {
+        "iLvl1": "Erhöht die Auslöserate des Effekts [Verwobene Rufe] um {0} und seine max. Auslöserate auf {1}.",
+        "iLvl2": "Nachdem [Mondjagd] Schaden verursacht hat, erleiden die Ziele für 3 Sek. um {0} erhöhten Schaden durch [Sonnenfinsternis]; nachdem [Sonnenfinsternis] Schaden verursacht hat, erleiden die Ziele für 3 Sek. um {0} erhöhten Schaden durch [Mondjagd].",
+        "iLvl3": "Stufe von [Mondjagd] +2, Stufe von [Verwobene Rufe] +1.",
+        "iLvl4": "Erhöht Frau Nifles erhaltene Heilung um {0} und die Geisteswiederherstellung um {1}.",
+        "iLvl5": "Stufe von [Nebelmeer-Requiem] +2; Stufe von [Verwobene Rufe] +1.",
+        "iLvl6": "Wird Schaden mit einer Fernkampfwaffe verursacht, besteht eine Chance von {0}, entweder [Mondjagd] oder [Sonnenfinsternis] am Standort des Ziels zu erscahffen. Dieser Effekt kann nur einmal pro Sekunde ausgelöst werden."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Die Elysische Kirche"
+    }
+}

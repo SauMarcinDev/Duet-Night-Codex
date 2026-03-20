@@ -1,0 +1,71 @@
+{
+    "name": "Zhiliu",
+    "subtitle": "Zusammenfluss von Kairos",
+    "skills": {
+        "4102": {
+            "Skill01_Dmg01": "SCH der [Himmlischen Offenbarung: Zhen]",
+            "Skill01_Dmg02": "SCH der [Himmlischen Offenbarung: Xun]",
+            "Skill01_Range01": "Schadenradius der [Himmlischen Offenbarung: Zhen]",
+            "Skill01_Range02": "Schadenradius der [Himmlischen Offenbarung: Xun]",
+            "Skill01_Shield": "Ultra-Schild der [Himmlischen Offenbarung: Xun]",
+            "Skill02_Buff": "Erhöhung des Fähigkeits-SCH der [Klarheit des Schicksals]",
+            "Skill02_Dmg00": "SCH der [Himmel-Erde-Divination]",
+            "Skill02_Dmg01": "SCH des [Donnernden Orakels]",
+            "Skill02_Dmg02": "SCH von [Alles Gedeiht]",
+            "Skill02_Dmg03": "SCH der [Zhen-Xun-Konvergenz]",
+            "Skill02_Dmg04": "SCH der [Klarheit des Schicksals]",
+            "Skill02_Range00": "Schadenradius der [Himmel-Erde-Divination]",
+            "Skill02_Range01": "Reichweite des [Donnernden Orakels]",
+            "Skill02_Range02": "Schadenradius von [Alles Gedeiht]",
+            "Skill02_Range03": "Radius der [Vier-Reiche-Harmonisierung]",
+            "Skill02_Range04": "Schadenradius der [Zhen-Xun-Konvergenz]",
+            "Skill02_Range05": "Schadenradius der [Klarheit des Schicksals]",
+            "Skill02_Sp00": "Geisteskosten der [Himmel-Erde-Divination]",
+            "Skill02_Sp01": "Geisteskosten des [Donnernden Orakels]",
+            "Skill02_Sp02": "Geisteskosten von [Alles Gedeiht]",
+            "Skill02_Sp03": "Geisteskosten der [Klarheit des Schicksals]",
+            "Skill02_Sustain02": "Dauer der [Vier-Reiche-Harmonisierung]",
+            "Skill02_Sustain03": "SCH der [Klarheit des Schicksals]",
+            "section_skill01_01": "Himmlische Offenbarung: Zhen",
+            "section_skill01_02": "Himmlische Offenbarung: Xun",
+            "section_skill02_00": "Himmel-Erde-Divination",
+            "section_skill02_01": "Donnerndes Orakel",
+            "section_skill02_02": "Alles Gedeiht",
+            "section_skill02_03": "Klarheit des Schicksals",
+            "term_Skill02_01": "Donnerndes Orakel",
+            "term_Skill02_02": "Alles Gedeiht",
+            "term_Skill02_03": "Klarheit des Schicksals",
+            "term_exp_Skill02_01": "Wenn Zhiliu 2 [Talismane: Zhen] hat, wird [Himmel-Erde-Divination] mit [Donnerndes Orakel] ersetzt.\n [Donnerndes Orakel]: Verbraucht alle [Talismane], verursacht Elektro-SCH an Gegnern in einer geraden Linie vor sich.",
+            "term_exp_Skill02_02": "Wird [Himmel-und-Erde-Evolution] durch diese Fähigkeit ersetzt, wenn Zhiliu 1 [Talisman: Zhen] und 1 [Talisman: Xun] besitzt.\n [Donnerndes Orakel]: Verbraucht alle [Talismane], Verursacht DoT an Gegnern in einem Bereich nach vorne und erschafft anschließend ein Feld [Vier-Reiche-Harmonisierung] an ihrem Standort. Zielt alle 3 Sek. auf bis zu 5 Gegner innerhalb des Feldes und erschafft eine [Zhen-Xun-Konvergenz] an ihrem Standort, wodurch Elektro-Flächenschaden verursacht wird.",
+            "term_exp_Skill02_03": "Wenn Zhiliu 2 [Talismane: Xun] hat, wird [Himmel-Erde-Divination] durch [Klarheit des Schicksals] ersetzt.\n [Klarheit des Schicksals]: Verbraucht alle [Talismane], um Elektro-SCH an Gegnern im Umkreis zu verursachen und Zhilius Fähigkeits-SCH zu erhöhen."
+        },
+        "410201": {
+            "name": "Himmlische Offenbarung",
+            "description": "Drücken:\n Zhiliu setzt [Himmlische Offenbarung: Zhen] ein, verursacht Elektro-SCH an Gegnern in Reichweite vor sich und erhält 1 [Talisman: Zhen].\n Gedrückt halten:\n Zhiliu setzt [Himmlische Offenbarung: Xun] ein, verursacht Elektro-SCH an Gegnern in Reichweite vor sich und erhält Ultra-Schild sowie 1 [Talisman: Xun]."
+        },
+        "410202": {
+            "name": "Himmel-Erde-Divination",
+            "description": "Wenn die Figur weniger als 2 [Talismane] hält, wird Elektro-SCH an Gegnern in der Nähe verursacht.\n Wenn die Figur 2 oder mehr [Talismane] hält, wird diese Fähigkeit entsprechend der Kombination. durch eine andere Fähigkeit ersetzt."
+        },
+        "410203": {
+            "name": "Talisman-Paartanz",
+            "description": "Erhält [Talismane] durch [Himmlische Offenbarung], bis zu 2 [Talismane]. Wenn die Anzahl der [Talismane] das Limit überschreitet, wird der am frühesten erhaltene [Talisman] entfernt.\n Wird ein [Talisman] nach dem Einsatz von [Donnerndes Orakel], [Alles Gedeiht] oder [Klarheit des Schicksals] verbraucht, besteht für jeden [Talisman] eine auf der Auslöserate von Zhilius Nahkampfwaffen basierende Chance, erhalten zu bleiben."
+        },
+        "410204": {
+            "name": "Symbiose",
+            "description": "Erhält 1 Stapelung Moral, wenn die Figur oder Verbündete Elektro-Fähigkeits-SCH verursachen, bis zu 20 Stapelungen."
+        }
+    },
+    "introns": {
+        "iLvl1": "Das Einsetzen von [Donnerndes Orakel] verlängert die Dauer der SCH-Erhöhung von [Klarheit des Schicksals] um {0} Sek. und aktiviert [Vier-Reiche-Harmonisierung], um [Zhen-Xun-Konvergenz] ein weiteres Mal auszulösen. Jeder Bolzen der [Zhen-Xun-Konvergenz] verursacht dabei 60 % Basis-SCH.",
+        "iLvl2": "Verstärkt [Alles Gedeiht] mit alternativen Auslöseffekten. Drücken: [Zhen-Xun-Konvergenz] zielt auf bis zu 8 Gegner. Halten: [Vier-Reiche-Harmonisierung] bleibt für den Rest des Kampfes bestehen, verbraucht {0} Punkte Geist pro Sekunde; endet, wenn Geist 0 erreicht oder eine Fähigkeit bzw. Waffe eingesetzt wird.",
+        "iLvl3": "Stufe von [Himmlische Offenbarung] +2, Stufe von [Talisman-Paartanz] +1.",
+        "iLvl4": "Beim Einsetzen von [Himmlische Offenbarung] erhöht sich der ANG für Zhiliu und die in der Nähe stehenden Teammitglieder um {0} für {1} Sek.",
+        "iLvl5": "Stufe von [Himmel-Erde-Divination] +2, Stufe von [Talisman-Paartanz] +1.",
+        "iLvl6": "Erhöht Zhilius Durchschlag um {0}, solange sie sich im Wirkungsbereich von [Vier-Reiche-Harmonisierung] befindet."
+    },
+    "profile": {
+        "allegiance": "EverSpring",
+        "birthplace": "Huaxu"
+    }
+}

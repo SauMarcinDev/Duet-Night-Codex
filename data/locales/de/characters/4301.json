@@ -1,0 +1,59 @@
+{
+    "name": "Sibylle",
+    "subtitle": "Die Dohle",
+    "skills": {
+        "4301": {
+            "Skill01Damage": "SCH der [Göttlichen Herrschaft]",
+            "Skill01DamageSp": "SCH der [Bestrafung der Legion]",
+            "Skill01Radius": "Schadenradius der [Göttlichen Herrschaft]",
+            "Skill01RadiusSp": "Radius der [Bestrafung der Legion]",
+            "Skill01SecondEnergy": "Kosten der [Kraft des Donners]",
+            "Skill02DamageRate": "Übertragung des erlittenen SCH",
+            "Skill02ExploreDamage": "SCH",
+            "Skill02ExploreRange": "Schadenradius",
+            "Skill02LastTime": "Dauer",
+            "Skill02LinkDamage": "Verbund-SCH",
+            "Skill02LinkDamageSp": "Verstärkter Verbund-SCH",
+            "Skill02Radius": "Effektradius",
+            "Skill02SecondEnergy": "Kosten der [Kraft des Donners]",
+            "Skill03EnergyAdd": "Punktegewinn der [Kraft des Donners]",
+            "Skill04Rate": "Effekt-Wahrscheinlichkeit",
+            "section_skill02_01": "Beschworenes Objekt: Chaotische Donnerkugel",
+            "section_skill02_02": "Vernichtender Sturm",
+            "term_Skill01": "Bestrafung der Legion",
+            "term_Skill02": "Beschworenes Objekt: Chaotische Donnerkugel",
+            "term_Skill02Damage": "Vernichtender Sturm",
+            "term_exp_Skill01": "Nach einer Verzögerung von 1,5 Sek. wird alle 0,4 Sek. eine bestimmte Menge [Kraft des Donners] verbraucht, um einem zufälligen Gegner im Bereich Elektro-SCH zuzufügen. Das hält bis zu 10 Sek. an. Wenn [Kraft des Donners] auf 0 sinkt, verschwindet das [Bestrafung der Legion]-Feld. Es können maximal 3 solcher Felder gleichzeitig existieren.",
+            "term_exp_Skill02": "Erbt einen Prozentsatz von Sibylles max. LP, hat 0 VTD und wird als gegnerische Einheit behandelt.\n [Beschworenes Objekt: Chaotische Donnerkugel] ruft alle 3 Sek. einen [Vernichtenden Sturm] herbei.\n Nach der Beschwörung verbindet sich die [Beschworenes Objekt: Chaotische Donnerkugel] zunächst mit den 5 am weitesten entfernten Gegnern im Wirkungsbereich und anschließend jede Sekunde mit einem weiteren Gegner, bis zu insgesamt 10. Die [Beschworenes Objekt: Chaotische Donnerkugel] verursacht einmal pro Sekunde Elektro-SCH bei allen verbundenen Zielen.\n Wenn [Beschworenes Objekt: Chaotische Donnerkugel] SCH erleidet, wird ein gewisser Prozentsatz auf die verbundenen Gegner übertragen.",
+            "term_exp_Skill02Damage": "Verursacht Elektro-SCH an Gegnern in der Nähe."
+        },
+        "430101": {
+            "name": "Göttliche Herrschaft",
+            "description": "Verursacht Elektro-SCH an Gegnern in Reichweite vor sich und erschafft ein Feld [Bestrafung der Legion] an den Zielorten."
+        },
+        "430102": {
+            "name": "Sturmrufer",
+            "description": "Beschwört [Chaotische Donnerkugel].\n Es kann maximal 1 gleichzeitig existieren. Verbraucht [Kraft des Donners], um eine verstärkte [Chaotische Donnerkugel] zu beschwören. Das Intervall, in dem die verstärkte [Chaotische Donnerkugel] [Vernichtender Sturm] auslöst, wird auf 2 Sek. verkürzt, und ihr Verbund-SCH wird erhöht."
+        },
+        "430103": {
+            "name": "Kraft des Donners",
+            "description": "Wenn der verursachte SCH einen Bonuseffekt auslöst, erhält Sibylle eine bestimmte Anzahl der Punkte von [Kraft des Donners], bis zu 300 Punkte. [Göttliche Herrschaft] und [Sturmrufer] können durch das Verbrauchen von [Kraft des Donners] verstärkt werden."
+        },
+        "430104": {
+            "name": "Meisterin der Sturmwolken",
+            "description": "Der durch [Göttliche Herrschaft] und [Bestrafung der Legion] verursachte SCH löst mit einer gewissen Chance einen Bonuseffekt aus, der auf Sibylles Auslöserate der Nahkampfwaffen basiert."
+        }
+    },
+    "introns": {
+        "iLvl1": "Beim Erleiden von Schaden durch [Göttliche Herrschaft] und [Bestrafung der Legion] wird das Schadensübertragungsverhältnis der [Chaotischen Donnerkugel] um {0} erhöht.",
+        "iLvl2": "Die Obergrenze von [Kraft des Donners] wird auf 600 Punkte erhöht. Jeder Punkt von [Kraft des Donners] erhöht den Schaden von [Bestrafung der Legion] um {0}. Jeder Punkt von [Kraft des Donners] erhöht zudem das Schadensübertragungsverhältnis der [Chaotischen Donnerkugel] um {1}.",
+        "iLvl3": "Stufe von [Göttliche Herrschaft] +2; Stufe von [Kraft des Donners] +1.",
+        "iLvl4": "Wenn [Bestrafung der Legion] Schaden verursacht, besteht eine Chance von {0}, seinen Effekt einmal auszulösen.",
+        "iLvl5": "Stufe von [Sturmrufer] +2; Stufe von [Kraft des Donners] +1.",
+        "iLvl6": "Wenn ein Gegner zum ersten Mal mit der [Chaotischen Donnerkugel] verbunden ist, verursacht Sibylle bei diesem Ziel zusätzlich einmal [Bestrafung der Legion]-SCH mit 500 % des Basismultiplikators, wodurch der Elektro-Bonuseffekt garantiert ausgelöst wird."
+    },
+    "profile": {
+        "allegiance": "Die 13. Legion",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

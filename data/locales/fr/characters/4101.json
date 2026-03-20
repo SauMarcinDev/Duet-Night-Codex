@@ -1,0 +1,49 @@
+{
+    "name": "Rhythm",
+    "subtitle": "Appel du Phare",
+    "skills": {
+        "4101": {
+            "Passive_Per": "Taux de conversion",
+            "Skill02AddSpeed": "Augmentation de la Vitesse de déplacement",
+            "Skill02_BuffLastTime": "Durée de [Charge statique]",
+            "Skill02_Damage01": "Dégâts ciblés",
+            "Skill02_Damage02": "Dégâts de [Charge statique]",
+            "Skill02_Radius01": "Rayon d’effet",
+            "Skill02_Radius02": "Rayon d’effet de [Charge positive]",
+            "section_skill02_01": "Surtension",
+            "section_skill02_02": "Charge statique",
+            "term_Skill02_01": "Surtension",
+            "term_Skill02_02": "Charge statique",
+            "term_exp_Skill02_01": "Augmente la Vitesse de déplacement de soi-même et de ses alliés.\nChaque seconde, inflige des Dégâts Électro à un ennemi aléatoire à proximité, en alternant entre [Charge positive] et [Charge négative].\nLes ennemis dépourvus de [Charge statique] sont ciblés en priorité.",
+            "term_exp_Skill02_02": "Un ennemi avec [Charge positive] sélectionne toutes les 3 s une cible aléatoire avec [Charge négative] dans la zone.\nLes deux sont attirés vers un point médian et subissent des Dégâts Électro.\nS’il n’existe aucune cible portant la [Charge négative], une cible aléatoire est sélectionnée et les deux subissent les dégâts conjointement.\nUn ennemi portant une [Charge statique] voit sa durée rafraîchie s’il reçoit à nouveau la même charge. Il ne peut jamais recevoir le type opposé."
+        },
+        "410101": {
+            "name": "Ruée fulgurante",
+            "description": "Bondit en avant et inflige des Dégâts Électro aux ennemis sur sa trajectoire.\nSi l’[Énergie électrique] atteint au moins 30, en consomme 30, augmente la Vitesse de Bond ainsi que le multiplicateur de dégâts de [Ruée fulgurante], puis confère un bonus augmentant les dégâts infligés."
+        },
+        "410102": {
+            "name": "Vortex électrique",
+            "description": "Inflige des Dégâts Électro aux ennemis proches et entre en état [Surtension], consommant continuellement de la Lucidité.\nL’état prend fin lorsque la Lucidité atteint 0 ou lorsqu’il est réactivé."
+        },
+        "410103": {
+            "name": "Conversion tactique",
+            "description": "Convertit un pourcentage de la Lucidité consommée en [Énergie électrique].\nLe maximum d’[Énergie électrique] équivaut à la Lucidité max."
+        },
+        "410104": {
+            "name": "Cycle d’urgence",
+            "description": "Lorsqu’elle consomme de l’[Énergie électrique], 50 % de la quantité consommée est convertie en Lucidité."
+        }
+    },
+    "introns": {
+        "iLvl1": "La [Charge statique] inflige désormais des Dégâts de zone dans un rayon de 3 m.",
+        "iLvl2": "Lorsqu’un ennemi affecté par [Charge statique] est vaincu, sa [Charge statique] est transmise à une cible aléatoire dans un rayon de 20 m, conservant sa durée restante.",
+        "iLvl3": "[Ruée fulgurante] niveau +2 ; [Conversion tactique] niveau +1.",
+        "iLvl4": "Commence le combat avec un montant d’[Énergie électrique] équivalant à {0} de la Lucidité max.",
+        "iLvl5": "[Vortex électrique] niveau +2 ; [Conversion tactique] niveau +1.",
+        "iLvl6": "[Surtension] affecte désormais 2 ennemis par seconde."
+    },
+    "profile": {
+        "allegiance": "VIᵉ Légion",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

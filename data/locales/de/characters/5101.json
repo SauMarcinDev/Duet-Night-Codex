@@ -1,0 +1,54 @@
+{
+    "name": "Truffle und Filbert",
+    "subtitle": "Hopp Hopp, Kommissarin!",
+    "skills": {
+        "5101": {
+            "AtkDamage1": "1-Angriff-SCH von Filbert",
+            "AtkDamage2": "2-Angriff-SCH von Filbert",
+            "DecreasePerScd": "Reduzierung pro Sekunde der [Arbeitsleidenschaft]",
+            "FallAtkDamage": "Sturzangriff-SCH von Filbert",
+            "GoalDamage": "Endpunkt-SCH",
+            "GoalDamageRadius": "Endpunkt-Schadenradius",
+            "IncreasePerHit": "Erholung der [Arbeitsleidenschaft]",
+            "SpCostDot": "Geisteskosten pro Sekunde",
+            "section_skill01_01": "Huf-Getrappel",
+            "section_skill01_02": "Huf-Stampede",
+            "term_Skill01": "Huf-Stampede",
+            "term_Skill02_Value": "Arbeitsleidenschaft",
+            "term_exp_Skill01": "Beim Gedrückthalten der Fähigkeit verbraucht Truffle kontinuierlich Geist und stürmt im Reiten auf [Filbert] weiter, wobei sie Anemo-SCH an Gegnern auf ihrem Weg verursacht. Beim Zusammenstoß mit einem Hindernis endet der Sturm und verursacht Anemo-Flächenschaden am Endpunkt.",
+            "term_exp_Skill02_Value": "[Arbeitsleidenschaft] verliert 5 Punkte pro Sekunde und stellt 1 Punkt wieder her, wenn beim Bewegungsschub Schaden verursacht wird. Während [Huf-Stampede] verliert [Arbeitsleidenschaft] keine Punkte. Wenn [Arbeitsleidenschaft] auf 0 sinkt, steigt Truffle ab und setzt einmal [Huf-Getrappel] ein."
+        },
+        "510101": {
+            "name": "Huf-Getrappel",
+            "description": "Befiehlt [Filbert], vorwärts zu stürmen, wodurch Anemo-SCH an Gegnern auf dem Weg verursacht wird. Bei Kollision mit einem Hindernis wird am Endpunkt Anemo-SCH ausgelöst. Während diese Fähigkeit aktiv ist, werden Truffle und Verbündete geheilt und ihr SCH wird erhöht.\n Wenn Truffle auf Filbert reitet, wird diese Fähigkeit durch [Huf-Stampede] ersetzt."
+        },
+        "510102": {
+            "name": "Voller Bauch, volle Hände",
+            "description": "Reitet auf [Filbert] und erhält 100 Punkte [Arbeitsleidenschaft] erhöht die Bewegungs-GES und verursacht bei der Bewegung Anemo-SCH an Gegnern auf dem Weg.\n Wenn Truffle auf Filbert reitet, kann Truffle keine andere Waffe benutzen, kann aber Filbert befehlen anzugreifen. Wenn diese Fähigkeit erneut eingesetzt wird, steigt Truffle ab und setzt einmal [Huf-Getrappel] ein."
+        },
+        "510103": {
+            "name": "Hopp Hopp, Kommissarin!",
+            "description": "Für jede Sekunde, in der Truffle sich bewegt, erhält sie 1 Stapelung [Schwergewicht], bis zu 10 Stapelungen.\n [Schwergewicht]: Erhöht verursachten SCH und verringert erlittenen SCH."
+        },
+        "510104": {
+            "name": "Kampfnachschub",
+            "description": "Wenn Fähigkeits-SCH verursacht wird, besteht eine Chance, dass 1 [Munitionskiste] erscheint."
+        },
+        "510191": {
+            "name": "Spähen und picken",
+            "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht die Entschlossenheit für sich selbst und Verbündete, wenn 2 oder mehr Figuren im Team das gleiche Element teilen."
+        }
+    },
+    "introns": {
+        "iLvl1": "Reduziert die Verlust-GES von [Arbeitsleidenschaft] um 50 %.",
+        "iLvl2": "Beim Einsatz einer Fähigkeit wird der ANG der Verbundeten um {0} der Truffles max. LP für {1} Sek erhöht, bis zu {2}.",
+        "iLvl3": "Stufe von [Huf-Getrappel] 2; Stufe von [Hopp Hopp, Kommissarin!] +1.",
+        "iLvl4": "Erhöht die Stapelung-Obergrenze von [Schwergewicht] auf 20. Wenn Truffle auf Filbert aufsteigt, werden 20 Stapelungen [Schwergewicht] erhalten.",
+        "iLvl5": "Stufe von [Voller Bauch, volle Hände] +2; Stufe von [Hopp Hopp, Kommissarin!] +1.",
+        "iLvl6": "Nach dem Aufnehmen von [Aktiviertes Sal Volatil], [Beruhigungstautropfen] oder [Munitionskiste] wird Truffles Fähigkeits-SCH um {0} für {1} Sek. erhöht, bis zu {2}-mal stapelbar."
+    },
+    "profile": {
+        "allegiance": "Die Elysische Kirche",
+        "birthplace": "Die Elysische Kirche"
+    }
+}

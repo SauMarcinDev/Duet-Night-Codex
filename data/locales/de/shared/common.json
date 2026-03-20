@@ -1,0 +1,34 @@
+{
+    "Faction": {
+        "Diguo": "Hyperboreisches Imperium",
+        "Dongguo": "Huaxu",
+        "Haiguo": "Republik Luca",
+        "Jiaohui": "Die Elysische Kirche",
+        "None": "Keine Zugehörigkeit",
+        "Yehang": "Die Nachtfahrer"
+    },
+    "tracks": {
+        "assault": "Angriff",
+        "assaultAlt": "Flamme",
+        "sustain": "Erhalt",
+        "sustainAlt": "Mond",
+        "ability": "Fahigkeit",
+        "abilityAlt": "Diamant",
+        "specialisation": "Spezialisierung",
+        "specialisationAlt": "Kreis"
+    },
+    "weaponTypes": {
+        "sword": "Schwert",
+        "claymore": "Großschwert",
+        "dualblade": "Doppelklingen",
+        "katana": "Katana",
+        "polearm": "Stangenwaffe",
+        "swordwhip": "Peitschenschwert",
+        "crossbow": "Doppelpistolen",
+        "pistol": "Pistole",
+        "machinegun": "Sturmgewehr",
+        "bow": "Bogen",
+        "shotgun": "Schrotflinte",
+        "cannon": "Granatwerfer"
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "name": "Berenica",
+    "subtitle": "The Expectant Future",
+    "skills": {
+        "1101": {
+            "WaveDamage1": "1-Hit Swordwave DMG",
+            "WaveDamage2": "2-Hit Swordwave DMG",
+            "WaveDamage3": "3-Hit Swordwave DMG",
+            "WaveDamage4": "4-Hit Swordwave DMG",
+            "WaveDamage5": "5-Hit Swordwave DMG",
+            "WaveDamageOn": "Skill DMG",
+            "WaveWidth": "Swordwave Width"
+        },
+        "110101": {
+            "name": "Faintlight",
+            "description": "Charges forward, dealing Umbro AoE DMG 4 times along the path."
+        },
+        "110102": {
+            "name": "Netherflames",
+            "description": "Switches the melee weapon to [Ymir] and casts 1 Swordwave.\nWhen performing Normal Attack using [Ymir], unleashes Swordwaves in the attacking direction and constantly consumes Sanity, during which Benerica is immune to Hitstun when taking damage. Once Sanity drops to 0 or the skill is used again, [Ymir] is sheathed."
+        },
+        "110103": {
+            "name": "Recuperation",
+            "description": "When dealing damage with [Faintlight] or Sword, there is a chance to restore Sanity for Berenica."
+        },
+        "110104": {
+            "name": "Afterburn",
+            "description": "After using [Netherflames], the next use of [Faintlight] will not consume Sanity."
+        }
+    },
+    "introns": {
+        "iLvl1": "Upon using Helix Leap or [Faintlight], Berenica gains 1 stack that increases Skill Efficiency by {0} for {1}s, up to 3 stacks.",
+        "iLvl2": "Increases damage dealt to targets with a HP percentage lower than Berenica by {0}.",
+        "iLvl3": "[Faintlight] Level +2; [Recuperation] Level +1.",
+        "iLvl4": "Increases Berenica's Attack by {0} per Combo Level.",
+        "iLvl5": "[Netherflames] Level +2; [Recuperation] Level +1.",
+        "iLvl6": "When in [Netherflames] state, each attack has a chance to unleash 1 additional Swordwave. The probability equals to {0} of [Ymir]'s Trigger Probability."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

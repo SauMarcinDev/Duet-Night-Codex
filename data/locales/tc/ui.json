@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Database Dev Playground",
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "stats": {
+    "atk": "ATK",
+    "hp": "HP",
+    "sanity": "Sanity",
+    "def": "DEF (Static)",
+    "shield": "Shield (Static)",
+    "vol": "Tolerance Limit (Vol)"
+  },
+  "labels": {
+    "loading": "Loading Dictionaries...",
+    "skillLvl": "Skill Level {level} / {max}",
+    "charLvl": "Char Lvl {level} / {max}",
+    "multiplier": "Multiplier: x{value}",
+    "expNext": "EXP for NEXT level:",
+    "levelingChar": "Leveling: Character ({name})",
+    "source": "思緒片段來源"
+  },
+  "profile": {
+    "allegiance": "勢力",
+    "birthplace": "出生地",
+    "birthday": "生日",
+    "characterInfo": "角色介紹",
+    "gender": "性別",
+    "genderOptions": {
+      "female": "女",
+      "male": "男"
+    },
+    "preferredMelee": "偏好近戰武器",
+    "preferredRanged": "偏好遠程武器",
+    "traits": "特質",
+    "characterRoles": "角色定位"
+  },
+  "archive": {
+    "filters": {
+      "modType": "武器類型",
+      "suitabilityType": "適用對象",
+      "suitabilityElements": "適用元素",
+      "element": "元素",
+      "role": "角色定位",
+      "playStyle": "定位",
+      "preferredMelee": "近戰偏好",
+      "preferredRanged": "遠程偏好",
+      "weaponKind": "武器類型",
+      "category": "類別",
+      "meleeType": "近戰",
+      "rangedType": "遠程",
+      "attackType": "攻擊類型",
+      "trackType": "軌道類型",
+      "wedgeCategory": "類別",
+      "rarity": "稀有度"
+    },
+    "actions": {
+      "clearFilters": "清除篩選"
+    },
+    "help": {
+      "filterHint": "單擊加入 · 雙擊排除 · 第三次點擊或右鍵重置"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "角色",
+    "melee": "近戰",
+    "ranged": "遠程",
+    "meleeConsonance": "近戰共鳴",
+    "rangedConsonance": "遠程共鳴"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "冒險家",
+      "description": "擅長戰鬥"
+    },
+    "impressionBenefit": {
+      "name": "印象：功利",
+      "description": "注重權衡利弊，獲取收益。"
+    },
+    "impressionChaos": {
+      "name": "印象：渾沌",
+      "description": "做人最要緊的當然是自己開心。"
+    },
+    "gleaner": {
+      "name": "拾穗者",
+      "description": "擅長採集"
+    },
+    "impressionEmpathy": {
+      "name": "印象：共情",
+      "description": "同理心強，擅長感知他人情緒。"
+    },
+    "piscator": {
+      "name": "煙波客",
+      "description": "擅長釣魚"
+    },
+    "fortuneFavour": {
+      "name": "諸神寵兒",
+      "description": "幸運兒，常常得到計劃外的收益。"
+    },
+    "geologist": {
+      "name": "地質員",
+      "description": "擅長採礦"
+    },
+    "impressionMorality": {
+      "name": "印象：道德",
+      "description": "注重懲惡揚善，公序良俗。"
+    },
+    "tamer": {
+      "name": "訓練師",
+      "description": "擅長訓練魔靈"
+    },
+    "keenInsight": {
+      "name": "見微知著",
+      "description": "辦事細緻，更有可能成功地完成任務。"
+    },
+    "astuteMind": {
+      "name": "左右逢源",
+      "description": "得心應手，有機率獲得多倍的派遣獎勵。"
+    },
+    "impressionWisdom": {
+      "name": "印象：才智",
+      "description": "才思敏捷或某一領域知識豐富。"
+    },
+    "raptAttention": {
+      "name": "全神貫注",
+      "description": "辦事高效，可以更快完成任務。"
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "輸出",
+      "description": "角色可以造成高額輸出。"
+    },
+    "Support": {
+      "name": "輔助",
+      "description": "角色可以提供各種輔助效果。"
+    },
+    "SkillDMG": {
+      "name": "技能輸出",
+      "description": "角色傷害的傷害主要為技能傷害。"
+    },
+    "WeaponDMG": {
+      "name": "武器輸出",
+      "description": "角色傷害的傷害主要為武器傷害。"
+    },
+    "Consonance": {
+      "name": "共鳴",
+      "description": "擅長啟動或強化共鳴武器之間的協同效果。"
+    },
+    "Summon": {
+      "name": "召喚",
+      "description": "召喚實體或構造體協助戰鬥。"
+    },
+    "CrowdControl": {
+      "name": "控制",
+      "description": "限制敵人的行動或打斷其動作。"
+    },
+    "Healing": {
+      "name": "治療",
+      "description": "擅長為自己或隊友恢復生命值。"
+    },
+    "Shielding": {
+      "name": "護盾",
+      "description": "生成護盾以吸收受到的傷害。"
+    },
+    "SanityRecovery": {
+      "name": "理智恢復",
+      "description": "提升理智恢復能力以延長持續作戰時間。"
+    },
+    "HPScale": {
+      "name": "生命倍率",
+      "description": "戰鬥表現主要受最大生命值影響。"
+    },
+    "DEFScale": {
+      "name": "防禦倍率",
+      "description": "戰鬥表現主要受防禦力影響。"
+    },
+    "SanityScale": {
+      "name": "理智倍率",
+      "description": "戰鬥表現主要受最大理智影響。"
+    }
+  },
+  "playStyles": {
+    "MainChar": "站場",
+    "CombatPartner": "協戰",
+    "Any": "泛用"
+  },
+  "elements": {
+    "Pyro": "火屬性",
+    "Hydro": "水屬性",
+    "Anemo": "風屬性",
+    "Electro": "雷屬性",
+    "Lumino": "光屬性",
+    "Umbro": "暗屬性",
+    "Non": "無屬性"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "活力魔靈",
+      "Inactive": "失活魔靈"
+    },
+    "labels": {
+      "location": "出沒地",
+      "rarity": "稀有度",
+      "ascensionLevel": "覺醒階段",
+      "activeSkill": "主動技能",
+      "passiveSkill": "被動技能",
+      "traits": "特質"
+    },
+    "locations": {
+      "Everywhere": "全地區"
+    }
+  }
+}

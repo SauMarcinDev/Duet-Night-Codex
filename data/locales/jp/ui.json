@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Database Dev Playground",
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "stats": {
+    "atk": "ATK",
+    "hp": "HP",
+    "sanity": "Sanity",
+    "def": "DEF (Static)",
+    "shield": "Shield (Static)",
+    "vol": "Tolerance Limit (Vol)"
+  },
+  "labels": {
+    "loading": "Loading Dictionaries...",
+    "skillLvl": "Skill Level {level} / {max}",
+    "charLvl": "Char Lvl {level} / {max}",
+    "multiplier": "Multiplier: x{value}",
+    "expNext": "EXP for NEXT level:",
+    "levelingChar": "Leveling: Character ({name})",
+    "source": "想いの欠片の出所"
+  },
+  "profile": {
+    "allegiance": "勢力",
+    "birthplace": "出身",
+    "birthday": "誕生日",
+    "characterInfo": "キャラクター紹介",
+    "gender": "性別",
+    "genderOptions": {
+      "female": "女性",
+      "male": "男性"
+    },
+    "preferredMelee": "得意近接武器",
+    "preferredRanged": "得意遠隔武器",
+    "traits": "特性",
+    "characterRoles": "キャラ役割"
+  },
+  "archive": {
+    "filters": {
+      "modType": "武器タイプ",
+      "suitabilityType": "適性",
+      "suitabilityElements": "適性元素",
+      "element": "元素",
+      "role": "役割",
+      "playStyle": "運用",
+      "preferredMelee": "近接得意",
+      "preferredRanged": "遠隔得意",
+      "weaponKind": "武器種別",
+      "category": "カテゴリ",
+      "meleeType": "近接",
+      "rangedType": "遠隔",
+      "attackType": "攻撃タイプ",
+      "trackType": "トラック",
+      "wedgeCategory": "カテゴリ",
+      "rarity": "レア度"
+    },
+    "actions": {
+      "clearFilters": "フィルターをクリア"
+    },
+    "help": {
+      "filterHint": "1回クリックで含める・2回で除外・3回目または右クリックでリセット"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "キャラクター",
+    "melee": "近接",
+    "ranged": "遠隔",
+    "meleeConsonance": "近接共鳴",
+    "rangedConsonance": "遠隔共鳴"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "冒険家",
+      "description": "戦闘が得意。"
+    },
+    "impressionBenefit": {
+      "name": "フィーリングシステム：功利",
+      "description": "損得を冷静に見極めて、確実に利益を得よう。"
+    },
+    "impressionChaos": {
+      "name": "フィーリングシステム：混沌",
+      "description": "何より自分が楽しむことを優先しよう。"
+    },
+    "gleaner": {
+      "name": "収穂者",
+      "description": "収集が得意。"
+    },
+    "impressionEmpathy": {
+      "name": "フィーリングシステム：共感",
+      "description": "共感力が高く、他人の感情を敏感に察知しよう。"
+    },
+    "piscator": {
+      "name": "釣り名人",
+      "description": "釣りが得意。"
+    },
+    "fortuneFavour": {
+      "name": "神に選ばれし者",
+      "description": "運に恵まれ、思いがけない報酬を手にすることが多い。"
+    },
+    "geologist": {
+      "name": "地質隊員",
+      "description": "採掘が得意。"
+    },
+    "impressionMorality": {
+      "name": "フィーリングシステム：道徳",
+      "description": "正義感が強く、秩序や道徳を大切にしよう。"
+    },
+    "tamer": {
+      "name": "訓練士",
+      "description": "ジェネモンの訓練が得意。"
+    },
+    "keenInsight": {
+      "name": "観察眼",
+      "description": "細部まで丁寧に取り組むと、成功率が高くなる。"
+    },
+    "astuteMind": {
+      "name": "世渡り上手",
+      "description": "手慣れた仕事ぶりで、報酬を多く得ることもある。"
+    },
+    "impressionWisdom": {
+      "name": "フィーリングシステム：才知",
+      "description": "頭の回転が早く、特定の分野に深い知識を持とう。"
+    },
+    "raptAttention": {
+      "name": "完全集中",
+      "description": "効率重視で、任務をすばやくこなそう。"
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "DPS",
+      "description": "キャラクターは高いダメージを出せる。"
+    },
+    "Support": {
+      "name": "サポート",
+      "description": "キャラクターはさまざまなサポート行動ができる。"
+    },
+    "SkillDMG": {
+      "name": "スキル火力",
+      "description": "キャラクターの主なダメージソースはスキルダメージ。"
+    },
+    "WeaponDMG": {
+      "name": "武器火力",
+      "description": "キャラクターの主なダメージソースは武器ダメージ。"
+    },
+    "Consonance": {
+      "name": "共鳴",
+      "description": "共鳴武器シナジーの発動・強化に優れる。"
+    },
+    "Summon": {
+      "name": "召喚",
+      "description": "戦闘を補助する存在や構造物を召喚する。"
+    },
+    "CrowdControl": {
+      "name": "行動阻害",
+      "description": "敵の行動や移動を妨害する。"
+    },
+    "Healing": {
+      "name": "回復",
+      "description": "自身や味方のHP回復を得意とする。"
+    },
+    "Shielding": {
+      "name": "シールド",
+      "description": "被ダメージを防ぐシールドを展開する。"
+    },
+    "SanityRecovery": {
+      "name": "正気回復",
+      "description": "正気の回復力を高め、戦闘継続を助ける。"
+    },
+    "HPScale": {
+      "name": "HP依存",
+      "description": "性能が主に最大HPに依存する。"
+    },
+    "DEFScale": {
+      "name": "DEF依存",
+      "description": "性能が主にDEFに依存する。"
+    },
+    "SanityScale": {
+      "name": "正気依存",
+      "description": "性能が主に最大正気に依存する。"
+    }
+  },
+  "playStyles": {
+    "MainChar": "メイン",
+    "CombatPartner": "相方",
+    "Any": "万能"
+  },
+  "elements": {
+    "Pyro": "火属性",
+    "Hydro": "水属性",
+    "Anemo": "風属性",
+    "Electro": "雷属性",
+    "Lumino": "光属性",
+    "Umbro": "闇属性",
+    "Non": "無属性"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "活性化ジェネモン",
+      "Inactive": "非活性化ジェネモン"
+    },
+    "labels": {
+      "location": "出現地",
+      "rarity": "レア度",
+      "ascensionLevel": "覚醒段階",
+      "activeSkill": "アクティブスキル",
+      "passiveSkill": "パッシブスキル",
+      "traits": "特性"
+    },
+    "locations": {
+      "Everywhere": "全域"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+    "name": "Rebecca",
+    "subtitle": "Afinidad Aurelia",
+    "skills": {
+        "2101": {
+            "DotDamage": "Daño de [Veneno de Amor]",
+            "DotRadius": "Radio de transferencia de [Veneno de Amor]",
+            "DotSustain": "Duración de [Veneno de Amor]",
+            "Skill02": "Bono de daño por acumulación de [Veneno de Amor]",
+            "term_Dot": "Veneno de Amor",
+            "term_Summon": "Invocación: Aurelia Aurita",
+            "term_exp_Dot": "Inflige Daño Periódico Hydro cada 2 s. Al ser derrotado, un enemigo con [Veneno de Amor] contagia su efecto a los cercanos según sus acumulaciones y duración restante.",
+            "term_exp_Summon": "Hereda el 100% de las estadísticas de Rebecca y ataca continuamente a los enemigos cercanos con Daño Hydro."
+        },
+        "210101": {
+            "name": "Caricia Aureliana",
+            "description": "Invoca 1 [Aurelia Aurita]. Puede haber hasta 3 a la vez."
+        },
+        "210102": {
+            "name": "Néctar de Eros",
+            "description": "Inflige daño Hydro a los enemigos cercanos; el daño aumenta según las acumulaciones de [Veneno de Amor] del objetivo."
+        },
+        "210103": {
+            "name": "Prueba del Verdadero Amor",
+            "description": "Al infligir daño con un arma cuerpo a cuerpo o con [Aurelia Aurita], aplica 1 acumulación de [Veneno de Amor], hasta 6 acumulaciones."
+        },
+        "210104": {
+            "name": "Sinergia Enferma de Amor",
+            "description": "Al infligir daño con un Ataque Normal usando un arma cuerpo a cuerpo, existe una probabilidad de que [Veneno de Amor] infligido al objetivo cause daño adicional una vez.\nAl infligir daño con [Néctar de Eros] siempre se activará este efecto."
+        }
+    },
+    "introns": {
+        "iLvl1": "Al activar un efecto adicional, aplica 1 acumulación adicional de [Veneno de Amor].",
+        "iLvl2": "Aumenta el máximo simultáneo de [invocación: Aurelia Aurita] a 5 y el límite de acumulaciones de [Veneno de Amor] a 8.",
+        "iLvl3": "[Caricia Aureliana] nivel +2; [Prueba del Verdadero Amor] nivel +1.",
+        "iLvl4": "El daño recibido de objetivos con [Veneno de Amor] se reduce en {0}.",
+        "iLvl5": "[Néctar de Eros] nivel +2; [Prueba del Verdadero Amor] nivel +1.",
+        "iLvl6": "Al derrotar a un objetivo con [Veneno de Amor], Rebecca obtiene 1 acumulación de ATQ +{0} durante {1}s, hasta {2} acumulaciones; al acumular, la duración se restablece."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "República de Luca"
+    }
+}

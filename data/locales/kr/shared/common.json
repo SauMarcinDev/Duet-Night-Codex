@@ -1,0 +1,34 @@
+{
+    "Faction": {
+        "Diguo": "휘페르보레아 제국",
+        "Dongguo": "화서",
+        "Haiguo": "루카 공화국",
+        "Jiaohui": "엘리시안 교회",
+        "None": "무소속",
+        "Yehang": "팀 '녹토 보이저'"
+    },
+    "tracks": {
+        "assault": "공격 성향",
+        "assaultAlt": "화염",
+        "sustain": "유지 성향",
+        "sustainAlt": "월",
+        "ability": "이능 성향",
+        "abilityAlt": "마름모",
+        "specialisation": "특화 성향",
+        "specialisationAlt": "원"
+    },
+    "weaponTypes": {
+        "sword": "한손검",
+        "claymore": "대검",
+        "dualblade": "쌍도",
+        "katana": "대도",
+        "polearm": "장병기",
+        "swordwhip": "칼날 채찍",
+        "crossbow": "쌍권총",
+        "pistol": "권총",
+        "machinegun": "돌격소총",
+        "bow": "활",
+        "shotgun": "산탄총",
+        "cannon": "핸드 캐논"
+    }
+}

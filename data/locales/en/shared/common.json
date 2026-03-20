@@ -1,0 +1,41 @@
+{
+    "Faction": {
+        "Diguo": "The Hyperborean Empire",
+        "Dongguo": "Huaxu",
+        "Haiguo": "Republic of Luca",
+        "Jiaohui": "The Elysian Church",
+        "None": "No Affiliation",
+        "Yehang": "The Noctoyagers"
+    },
+    "tracks": {
+        "assault": "Assault",
+        "assaultAlt": "Flame",
+        "sustain": "Sustain",
+        "sustainAlt": "Moon",
+        "ability": "Ability",
+        "abilityAlt": "Diamond",
+        "specialisation": "Specialisation",
+        "specialisationAlt": "Circle"
+    },
+    "wedgeModTypes": {
+        "sword": "Sword",
+        "greatsword": "Greatsword",
+        "polearm": "Polearm",
+        "dualBlades": "Dual Blades",
+        "katana": "Katana"
+    },
+    "weaponTypes": {
+        "sword": "Sword",
+        "claymore": "Greatsword",
+        "dualblade": "Dual Blades",
+        "katana": "Katana",
+        "polearm": "Polearm",
+        "swordwhip": "Whipblade",
+        "crossbow": "Dual Pistols",
+        "pistol": "Pistol",
+        "machinegun": "Assault Rifle",
+        "bow": "Bow",
+        "shotgun": "Shotgun",
+        "cannon": "Grenade Launcher"
+    }
+}

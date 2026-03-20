@@ -1,0 +1,57 @@
+{
+    "name": "Yale and Oliver",
+    "subtitle": "Krackle × Kaboom",
+    "skills": {
+        "3103": {
+            "BombDamage": "[Tot Popper: Yale's Make] DMG",
+            "BuffLastTime": "[Bombing Frenzy] Duration",
+            "BuffSkillEff": "Skill Efficiency Boost per stack",
+            "DomainBuffRate": "Bonus Damage Multiplier per [Tot Popper] Detonated",
+            "DomainDamage": "Explosion DMG",
+            "DomainDebuff": "Movement Speed Decrease",
+            "DomainLifeTime": "Duration",
+            "DomainRadius": "Radius",
+            "DomainSpRecover": "Sanity Recovery per [Tot Popper] Detonated",
+            "ExBombDamage": "[Tot Popper: Oliver's Make] DMG",
+            "Skill01Damage01": "[Burgundy Flurry] Damage",
+            "Skill01DamageRadius01": "[Burgundy Flurry] Range",
+            "YeerFallDamage": "[Tot Popper] Landing DMG",
+            "YeerFallRange": "[Tot Popper] Landing Radius",
+            "section_skill02_01": "Nightmare Lab",
+            "term_Skill02": "Nightmare Lab",
+            "term_Summon01": "Tot Popper: Yale's Make",
+            "term_Summon02": "Tot Popper: Oliver's Make",
+            "term_exp_Skill02": "When in the area of [Nightmare Lab]:\nThe Movement Speed of enemies within range is decreased.\nThe detonation timers of [Tot Poppers] on the ground are paused, and they won't be detonated by other [Tot Poppers].\n\nWhen [Nightmare Lab] closes:\nDetonates all [Tot Poppers] within range and the lab explodes to deal Pyro Damage to the enemies within range. For each [Tot Popper] detonated, increases the explosion damage of [Nightmare Lab] and restores Sanity for Yale and Oliver.",
+            "term_exp_Summon01": "When dealing damage, causes greater Stance reduction to the target(s). The greater the difference between Yale and Oliver's Skill Range and the Skill Intensity, the higher the chance of deploying [Tot Popper: Yale's Make]. If the difference is no less than 50%, it's guaranteed to be a [Tot Popper: Yale's Make].",
+            "term_exp_Summon02": "Deals higher damage. The greater the difference between Yale and Oliver's Skill Intensity and the Skill Range provided by equipped Demon Wedges, the higher the chance of deploying [Tot Popper: Oliver's Make]. If the difference is no less than 50%, it's guaranteed to be a [Tot Popper: Oliver's Make]."
+        },
+        "310301": {
+            "name": "Tot Popper",
+            "description": "Drops a bomb named [Tot Popper], assuming the form of either [Tot Popper: Yale's Make] or [Tot Popper: Oliver's Make]. Upon landing, the bomb explodes after 2s, dealing Pyro Damage to enemies within a cross-shaped area and detonating any other [Tot Poppers] within range. A maximum of 10 [Tot Poppers] can exist at the same time."
+        },
+        "310302": {
+            "name": "Nightmare's Grasp",
+            "description": "Generates [Nightmare Lab] around Yale and Oliver. Using the skill again can close [Nightmare Lab] in advance."
+        },
+        "310303": {
+            "name": "The Rules of Bomb",
+            "description": "When a [Tot Popper] is deployed, if it's no less than 2 metres above the ground, it deals Pyro Damage to nearby enemies upon landing."
+        },
+        "310304": {
+            "name": "Bombing Memories",
+            "description": "Each time a [Tot Popper] is deployed, Yale and Oliver gains 1 stack of [Bombing Frenzy], up to 3 stacks.\n[Bombing Frenzy]: Increases Skill Efficiency."
+        }
+    },
+    "introns": {
+        "iLvl1": "If a [Tot Popper] is detonated by a different type of [Tot Popper], restores {0} point of Sanity for Yale and Oliver; if detonated by the same type, restores {1}.",
+        "iLvl2": "The Movement Speed decrease effect inflicted on enemies in [Nightmare Lab] is increased to {0}.",
+        "iLvl3": "[Tot Popper] Level +2; [The Rules of Bomb] Level +1.",
+        "iLvl4": "When deploying a [Tot Popper] in [Nightmare Lab], there's a {0} chance to deploy 1 additional [Tot Popper].",
+        "iLvl5": "[Nightmare's Grasp] Level +2; [The Rules of Bomb] Level +1.",
+        "iLvl6": "When Yale and Oliver is applied with [Bombing Frenzy], each deployed [Tot Popper] combines the features of both types, dealing higher damage and posing greater Stance reduction."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

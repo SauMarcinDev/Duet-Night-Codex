@@ -1,0 +1,60 @@
+{
+    "name": "Yuming",
+    "subtitle": "Sinless Cagedman",
+    "skills": {
+        "4201": {
+            "DebuffRadius": "[Thunderous Onslaught] Effect Radius",
+            "ExThunderDamage": "[Thunderous Onslaught] DMG",
+            "FallAttackDamage": "[Starlight Descent] DMG",
+            "FallAttackExtraRate": "[Starstorm Descent] DMG",
+            "FallAttackRadius": "[Starlight Descent] DMG Radius",
+            "Skill02SummonHp": "[Xuanjiao] Max DMG Absorption",
+            "ThunderDamage": "[Raging Thunder] DMG",
+            "ThunderDamageRadius": "[Raging Thunder] DMG Radius",
+            "term_BonusAttack": "Wyrmcall Clouds",
+            "term_FallAttack": "Starlight Descent",
+            "term_Marks": "Reverse Scale",
+            "term_Skill2Buff": "Thunderous Onslaught",
+            "term_Summon": "Xuanjiao Manifest",
+            "term_SuperFallAttack": "Starstorm Descent",
+            "term_exp_BonusAttack": "Spawns [Raging Thunders] at targets struck by [Starlight Descent] or [Starstorm Descent], dealing Electro AoE Damage. A maximum of 5 targets can be selected.",
+            "term_exp_FallAttack": "Plunges at high speed, dealing AoE Electro Damage on impact. This attack is regarded as a melee weapon Plunging Attack. Using this skill in [Xuanjiao Manifest] state triggers [Wyrmcall Clouds].",
+            "term_exp_Marks": "Reverse Scale persists, with a maximum of 6 scales existing at the same time. The scales are removed when the [Xuanjiao Manifest] state ends.",
+            "term_exp_Skill2Buff": "Targets with [Thunderous Onslaught] take additional Electro DMG from [Yuming] 1 time when damaged by [Yuming] or Electro allies. Can trigger on the same target once every 2s.",
+            "term_exp_Summon": "Immune to Hitstun. Xuanjiao hovers around [Yuming].\nXuanjiao absorbs HP damage inflicted on [Yuming]. When the absorbed amount reaches a set percentage of [Yuming]'s Max HP, [Xuanjiao Manifest] ends.",
+            "term_exp_SuperFallAttack": "Consumes all [Reverse Scales] to grant a Damage Dealt Increase to self.\nThen plunges at high speed, dealing Electro AoE Damage on impact. Counts as a Plunging Attack from a melee weapon. While in [Xuanjiao Manifest], also triggers [Wyrmcall Clouds]."
+        },
+        "420101": {
+            "name": "Precipitous Thunderfall",
+            "description": "Yuming leaps into the air, and the next Plunging Attack is replaced with [Starlight Descent]. Using this skill in [Xuanjiao Manifest] state grants Yuming 1 [Reverse Scale].\nWhen the amount of [Reverse Scale] reaches its maxium, [Starlight Descent] is enhanced to [Starstorm Descent]."
+        },
+        "420102": {
+            "name": "Grimscales",
+            "description": "Deals Electro AoE Damage to enemies in front and enters the [Xuanjiao Manifest] state.\nWhile active, applies [Thunderous Onslaught] to nearby enemies."
+        },
+        "420103": {
+            "name": "Soaring Sky-High",
+            "description": "During [Xuanjiao Manifest], grants DMG Boost to self and Electro allies."
+        },
+        "420104": {
+            "name": "Thunder Roars",
+            "description": "Yuming gains 6 [Reverse Scales] when using [Grimscales]."
+        },
+        "420191": {
+            "name": "Gallop Northwestward",
+            "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Morale for self and Electro allies."
+        }
+    },
+    "introns": {
+        "iLvl1": "While in [Xuanjiao Manifest], each [Precipitous Thunderfall] grants 1 extra [Reverse Scale]. Using [Starstorm Descent] also increases Weapon Attack Range by {0} and Skill Range by {1} for self and allies, lasting {2}s.",
+        "iLvl2": "[Thunderous Onslaught] deals {0} of its base damage.",
+        "iLvl3": "[Precipitous Thunderfall] Level +2; [Soaring Sky-High] Level +1.",
+        "iLvl4": "Plunging Attack deals additional Electro damage equal to {0} of Yuming's Skill Intensity, with a maximum of {1}.",
+        "iLvl5": "[Grimscales] Level +2; [Soaring Sky-High] Level +1.",
+        "iLvl6": "During [Xuanjiao Manifest], increases PEN stats by {0}. After triggering [Thunderous Onslaught] {1} times, deals an additional instance of [Thunderous Onslaught] damage at {2} of its original multiplier to all targets affected. Can trigger once every {3}s."
+    },
+    "profile": {
+        "allegiance": "Magistrates of Yingtian",
+        "birthplace": "Huaxu"
+    }
+}

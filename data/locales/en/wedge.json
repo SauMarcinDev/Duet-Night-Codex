@@ -1,0 +1,1072 @@
+{
+    "_meta": {
+        "generalDescription": "A mysterious component crafted by the Alchademy. It can significantly enhance the combat capabilities of Daimons.",
+        "nameOrder": "prefix-first",
+        "separator": " "
+    },
+    "_types": {
+        "MOD_Type_Name_Phoenix01": {
+            "prefix": "Phoenix's"
+        },
+        "MOD_Type_Name_Pan01": {
+            "prefix": "Pan's"
+        },
+        "MOD_Type_Name_Siren01": {
+            "prefix": "Siren's"
+        },
+        "MOD_Type_Name_Sphinx01": {
+            "prefix": "Sphinx's"
+        },
+        "MOD_Type_Name_Griffin01": {
+            "prefix": "Griffin's"
+        },
+        "MOD_Type_Name_Typhon01": {
+            "prefix": "Typhon's"
+        },
+        "MOD_Type_Name_FeatheredSnake01": {
+            "prefix": "Feathered Serpent's"
+        },
+        "MOD_Type_Name_Mephisto01": {
+            "prefix": "Covenanter's"
+        },
+        "MOD_Type_Name_Jormungand01": {
+            "prefix": "Jormungand's"
+        },
+        "MOD_Type_Name_Anubis01": {
+            "prefix": "Arbiter's"
+        },
+        "MOD_Type_Name_Bahamut01": {
+            "prefix": "Bahamut's"
+        },
+        "MOD_Type_Name_Ifrit01": {
+            "prefix": "Ifrit's"
+        },
+        "MOD_Type_Name_Summanus01": {
+            "prefix": "Summanus's"
+        },
+        "MOD_Type_Name_Hastur01": {
+            "prefix": "Hastur's"
+        },
+        "MOD_Type_Name_Yatagarasu01": {
+            "prefix": "Helios's"
+        },
+        "MOD_Type_Name_Cerberus01": {
+            "prefix": "Cerberus's"
+        },
+        "MOD_Type_Name_Cerberus02": {
+            "prefix": "Eldritch Cerberus's"
+        },
+        "MOD_Type_Name_Fenrir01": {
+            "prefix": "Fenrir's"
+        },
+        "MOD_Type_Name_Lilith01": {
+            "prefix": "Lilith's"
+        },
+        "MOD_Type_Name_Lilith02": {
+            "prefix": "Eldritch Lilith's"
+        },
+        "MOD_Type_Name_Fafnir01": {
+            "prefix": "Fafnir's"
+        },
+        "MOD_Type_Name_Changeling01": {
+            "prefix": "Changeling's"
+        },
+        "MOD_Type_Name_Suyi01": {
+            "prefix": "Su Yi's Component"
+        }
+    },
+    "1001": {
+        "name": "Blaze"
+    },
+    "1002": {
+        "name": "Nirvana"
+    },
+    "1003": {
+        "name": "Blessing"
+    },
+    "1004": {
+        "name": "Wings"
+    },
+    "1005": {
+        "name": "Blaze·Wings"
+    },
+    "1006": {
+        "name": "Nirvana·Blessing"
+    },
+    "1007": {
+        "name": "Standfast"
+    },
+    "1008": {
+        "name": "Blaze·Nirvana"
+    },
+    "1009": {
+        "name": "Blaze·Blessing"
+    },
+    "1010": {
+        "name": "Blaze·Standfast"
+    },
+    "1011": {
+        "name": "Nirvana·Wings"
+    },
+    "1012": {
+        "name": "Nirvana·Standfast"
+    },
+    "1013": {
+        "name": "Blessing·Wings"
+    },
+    "1014": {
+        "name": "Blessing·Standfast"
+    },
+    "1015": {
+        "name": "Wings·Standfast"
+    },
+    "1201": {
+        "name": "Volition"
+    },
+    "1202": {
+        "name": "Inspo"
+    },
+    "1203": {
+        "name": "Spectrum"
+    },
+    "1204": {
+        "name": "Eternity"
+    },
+    "1211": {
+        "name": "Volition·Instant"
+    },
+    "1212": {
+        "name": "Volition·Meditation"
+    },
+    "1213": {
+        "name": "Eternity·Abnegation"
+    },
+    "1214": {
+        "name": "Spectrum·Omen"
+    },
+    "1215": {
+        "name": "Inspo·Elapse"
+    },
+    "1216": {
+        "name": "Inspo·Shards"
+    },
+    "1217": {
+        "name": "Wings·Elapse"
+    },
+    "1218": {
+        "name": "Wings·Shards"
+    },
+    "1301": {
+        "name": "Wings·Inspo"
+    },
+    "1311": {
+        "name": "Onslaught",
+        "description": "Decreases Damage Taken by {0}. Defeating an enemy grants 1 stack that increases ATK by {1} for {2}s, up to {3} stacks. This effect duration refreshes with each new stack gained."
+    },
+    "1312": {
+        "name": "Intrepidity",
+        "description": "Increases Skill Intensity by {0} for {1}s when battle starts during commissions or Nocturnal Echoes."
+    },
+    "1313": {
+        "name": "Duel",
+        "description": "Increases Damage Dealt by {0} when facing less than 2 enemies within a 20-metre range."
+    },
+    "1314": {
+        "name": "Trapped",
+        "description": "Increases Damage Dealt by {0} per enemy within a 20-metre range (up to {1})."
+    },
+    "1315": {
+        "name": "Surge",
+        "description": "Increases Damage Dealt by {0} when attacking off-balance enemies (with Stance completely weakened)."
+    },
+    "1316": {
+        "name": "Relentless",
+        "description": "Increases your ATK by {0} with each revival during commissions or Nocturnal Echoes (up to {1})."
+    },
+    "1321": {
+        "name": "Nihility·Wildfire"
+    },
+    "1322": {
+        "name": "Seawave·Wildfire"
+    },
+    "1323": {
+        "name": "Inferno·Wildfire"
+    },
+    "1324": {
+        "name": "Thunder·Wildfire"
+    },
+    "1325": {
+        "name": "Squall·Wildfire"
+    },
+    "1326": {
+        "name": "Skylume·Wildfire"
+    },
+    "1331": {
+        "name": "Nihility·Midnight Sun"
+    },
+    "1332": {
+        "name": "Seawave·Midnight Sun"
+    },
+    "1333": {
+        "name": "Inferno·Midnight Sun"
+    },
+    "1334": {
+        "name": "Thunder·Midnight Sun"
+    },
+    "1335": {
+        "name": "Squall·Midnight Sun"
+    },
+    "1336": {
+        "name": "Skylume·Midnight Sun"
+    },
+    "1400": {
+        "name": "Prime",
+        "description": "Morale: The higher the HP percentage, the higher the damage dealt, up to {0}."
+    },
+    "1401": {
+        "name": "Prime·Morale"
+    },
+    "1402": {
+        "name": "Prime·Resolve"
+    },
+    "1403": {
+        "name": "Prime·Huntdown",
+        "description": "Skill DMG -{0}. When attacking with a weapon, deals {1} additional damage of the same element type."
+    },
+    "1404": {
+        "name": "Prime·Serenity",
+        "description": "Restores additional Sanity by {0} for you and your teammates every 3s."
+    },
+    "1405": {
+        "name": "Prime·Uplift",
+        "description": "Increases Damage Dealt by you and your teammate by {0}."
+    },
+    "1410": {
+        "description": "Resolve: The lower the HP percentage, the higher the damage dealt, up to {0}."
+    },
+    "1420": {
+        "description": "Skill DMG -{0}. When attacking with a weapon, deals {1} additional damage of the same element type."
+    },
+    "1430": {
+        "description": "Restores additional Sanity by {0} for you and your teammates every 3s."
+    },
+    "1440": {
+        "description": "Increases Damage Dealt by you and your teammate by {0}."
+    },
+    "1502": {
+        "name": "Helido",
+        "description": "When performing a Helix Leap, deals Anemo Damage equal to {0} of ATK to nearby enemies."
+    },
+    "1512": {
+        "name": "Prance",
+        "description": "After defeating an enemy in mid-air, reset the character's air jump count, up to a maximum of {0} times."
+    },
+    "1513": {
+        "name": "Blastwave",
+        "description": "Upon landing from a height, deals Smash Damage equal to {0} of ATK to nearby enemies."
+    },
+    "1521": {
+        "name": "Recovery"
+    },
+    "1522": {
+        "name": "Cutoff",
+        "description": "While taking damage in mid-air, the damage taken is reduced by {0}."
+    },
+    "1523": {
+        "name": "Unyielding",
+        "description": "Survives Fatal damage, reducing the character's HP to 1. This effect can only be triggered once every {0}s max."
+    },
+    "1524": {
+        "name": "Vigilant",
+        "description": "When taking damage, there is a {0} chance to reduce the damage taken by {1}."
+    },
+    "1525": {
+        "name": "Rescue",
+        "description": "When using an Ultimate Skill, restores HP equal to {0} of max HP to teammates within a 10-metre range. This effect can only be triggered once every {1}s."
+    },
+    "1526": {
+        "name": "Steadfast",
+        "description": "Gains immunity to Hitstun, but Damage Dealt is reduced by {0} (unaffected by other Demon Wedges)."
+    },
+    "1531": {
+        "name": "Sidestep"
+    },
+    "1532": {
+        "name": "Ignite",
+        "description": "When performing a Dodge, deals Pyro Damage equal to {0} of ATK to enemies near the starting point."
+    },
+    "1541": {
+        "name": "Cohesion"
+    },
+    "1601": {
+        "description": "Increases the stats of Demon Wedges prefixed with [Sphinx], [Siren], [Griffin], [Typhon], [Covenanter], and [Arbiter] by 20%."
+    },
+    "1602": {
+        "description": "Increases the stats of Demon Wedges prefixed with [Sphinx], [Siren], [Griffin], [Typhon], [Covenanter], and [Bahamut] by 20%."
+    },
+    "1603": {
+        "description": "Increases the stats of Demon Wedges prefixed with [Sphinx], [Siren], [Griffin], [Typhon], [Covenanter], and [Ifrit] by 20%."
+    },
+    "1604": {
+        "description": "Increases the stats of Demon Wedges prefixed with [Sphinx], [Siren], [Griffin], [Typhon], [Covenanter], and [Summanus] by 20%."
+    },
+    "1605": {
+        "description": "Increases the stats of Demon Wedges prefixed with [Sphinx], [Siren], [Griffin], [Typhon], [Covenanter], and [Hastur] by 20%."
+    },
+    "1606": {
+        "description": "Increases the stats of Demon Wedges prefixed with [Sphinx], [Siren], [Griffin], [Typhon], [Covenanter], and [Helios] by 20%."
+    },
+    "1700": {
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1710": {
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1711": {
+        "name": "Scorch",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1712": {
+        "name": "Blaze·Morale",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1713": {
+        "name": "Blaze·Spectrum",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1714": {
+        "name": "Standfast·Inspo",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1715": {
+        "name": "Eternity",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1716": {
+        "name": "Morale",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1720": {
+        "description": "When at least 4 Demon Wedges aligned with Track <Polarity>{0}</> are equipped, weapon attacks deal an additional {1} damage of the weapon's element."
+    },
+    "1721": {
+        "name": "Blaze·Nirvana",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1722": {
+        "name": "Blaze·Spectrum",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1723": {
+        "name": "Blaze·Inspo",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1724": {
+        "name": "Wings·Volition",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1725": {
+        "name": "Morale",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1726": {
+        "name": "Volition",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1731": {
+        "name": "Blaze·Standfast",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1732": {
+        "name": "Blaze·Eternity",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1733": {
+        "name": "Blaze·Inspo",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1734": {
+        "name": "Nirvana·Spectrum",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1735": {
+        "name": "Volition",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1736": {
+        "name": "Spectrum",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1741": {
+        "name": "Blaze·Nirvana",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1742": {
+        "name": "Blaze·Morale",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1743": {
+        "name": "Blaze·Volition",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1744": {
+        "name": "Standfast·Eternity",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1745": {
+        "name": "Spectrum",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1746": {
+        "name": "Volition",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1751": {
+        "name": "Blaze·Standfast",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1752": {
+        "name": "Blaze·Resolve",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1753": {
+        "name": "Blaze·Volition",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1754": {
+        "name": "Wings·Eternity",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1755": {
+        "name": "Resolve",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1756": {
+        "name": "Eternity",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1761": {
+        "name": "Scorch",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1762": {
+        "name": "Blaze·Resolve",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1763": {
+        "name": "Blaze·Eternity",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1764": {
+        "name": "Nirvana·Volition",
+        "description": "Once upgraded to +{0}, this Demon Wedge can be equipped in multiples."
+    },
+    "1765": {
+        "name": "Morale",
+        "description": "The element effect activates only when at least 4 Demon Wedges aligned to Track <Polarity>{0}</> are equipped."
+    },
+    "1766": {
+        "name": "Huntdown",
+        "description": "When at least 4 Demon Wedges aligned with Track <Polarity>{0}</> are equipped, weapon attacks deal an additional {1} damage of the weapon's element."
+    },
+    "1801": {
+        "name": "Gleaming Sword",
+        "description": "Increases your Damage Dealt by {0} per Sword equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1802": {
+        "name": "Gleaming Polearm",
+        "description": "Increases your Damage Dealt by {0} per Polearm equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1803": {
+        "name": "Gleaming Greatsword",
+        "description": "Increases your Damage Dealt by {0} per Greatsword equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1804": {
+        "name": "Gleaming Dual Blades",
+        "description": "Increases your Damage Dealt by {0} per Dual Blades equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1805": {
+        "name": "Gleaming Whipblade",
+        "description": "Increases your Damage Dealt by {0} per Whipblade equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1806": {
+        "name": "Gleaming Katana",
+        "description": "Increases your Damage Dealt by {0} per Katana equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1807": {
+        "name": "Gleaming Pistol",
+        "description": "Increases your Damage Dealt by {0} per Pistol equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1808": {
+        "name": "Gleaming Dual Pistols",
+        "description": "Increases your Damage Dealt by {0} per Dual Pistols equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1809": {
+        "name": "Gleaming Grenade Launcher",
+        "description": "Increases your Damage Dealt by {0} per Grenade Launcher equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1810": {
+        "name": "Gleaming Shotgun",
+        "description": "Increases your Damage Dealt by {0} per Shotgun equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1811": {
+        "name": "Gleaming Assault Rifle",
+        "description": "Increases your Damage Dealt by {0} per Assault Rifle equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1812": {
+        "name": "Gleaming Bow",
+        "description": "Increases your Damage Dealt by {0} per Bow equipped by you or your Combat Partner (up to {1}; does not apply when acting as Combat Partner)."
+    },
+    "1911": {
+        "name": "Illusionary Sacrifice",
+        "description": "When an Umbro character consumes Sanity, they gain 1 stack that increases weapon CRIT Chance by {1} for {0}s, up to {2} stacks."
+    },
+    "1921": {
+        "name": "Misty Veil",
+        "description": "Hydro characters' summon gains an ATK Speed boost equal to {0} of the summoner's melee weapon ATK Speed and a Skill Range boost equal to {1} of the summoner's Skill Range."
+    },
+    "1922": {
+        "name": "Frosty Torrent",
+        "description": "When a Hydro character uses a skill, the user and nearby allies gain an ATK Increase equal to {1} of the user's ATK (up to 275) for {0}s."
+    },
+    "1931": {
+        "name": "Devouring Wildfire",
+        "description": "When a Pyro character deals damage, gains 1 stack that increases ATK by {1} for {0}s, up to {2} stacks."
+    },
+    "1941": {
+        "name": "Ravaging Thunder",
+        "description": "When an Electro character uses skills, they gain 1 stack that increases Skill DMG by {1} for {0}s, up to {2} stacks."
+    },
+    "1951": {
+        "name": "Whispering Zephyr",
+        "description": "When an Anemo character uses Combat Skills, it gains a {1} Skill Intensity Increase for {0}s."
+    },
+    "1952": {
+        "name": "Turbulent Cyclone",
+        "description": "When an Anemo character's ranged weapon triggers a bonus effect, grants +{1} Resolve to the user and nearby allies for {0}s."
+    },
+    "1961": {
+        "name": "Prismatic Neon",
+        "description": "When enemies near a Lumino character take Weapon DMG, CRIT Chance increases by {0}. Gains an additional +{1} against targets with debuffs."
+    },
+    "1962": {
+        "name": "Gleam & Glimmer",
+        "description": "Increases the Lumino characters' ATK by [their current Skill Duration x {0}], up to {1}."
+    },
+    "2001": {
+        "name": "Impetus"
+    },
+    "2002": {
+        "name": "Focus"
+    },
+    "2003": {
+        "name": "Rage"
+    },
+    "2004": {
+        "name": "Celerity"
+    },
+    "2005": {
+        "name": "Threshold"
+    },
+    "2006": {
+        "name": "Trammel"
+    },
+    "2007": {
+        "name": "Impetus·Focus"
+    },
+    "2008": {
+        "name": "Rage·Trammel"
+    },
+    "2009": {
+        "name": "Trammel·Impetus"
+    },
+    "2101": {
+        "name": "Edge"
+    },
+    "2102": {
+        "name": "Penetration"
+    },
+    "2103": {
+        "name": "Crusher"
+    },
+    "2111": {
+        "name": "Edge·Trammel"
+    },
+    "2112": {
+        "name": "Penetration·Trammel"
+    },
+    "2113": {
+        "name": "Crusher·Trammel"
+    },
+    "2201": {
+        "name": "Continuity"
+    },
+    "2202": {
+        "name": "Fortune",
+        "description": "When gaining Combo Point through attacking, there is a {0} chance to gain 1 additional Combo Point."
+    },
+    "2203": {
+        "name": "Continuity·Trammel"
+    },
+    "2301": {
+        "name": "Utmost",
+        "description": "Each Combo Level increases CRIT Chance by {0}."
+    },
+    "2302": {
+        "name": "Kismet",
+        "description": "Each Combo Level increases Trigger Probability by {0}."
+    },
+    "2311": {
+        "name": "Brutality",
+        "description": "When defeating an enemy, gains 1 stack that increases ATK Speed by {1} for {0}s, up to {2} stacks."
+    },
+    "2312": {
+        "name": "Fervor",
+        "description": "Increases Movement Speed by {1} for {0}s after defeating an enemy."
+    },
+    "2321": {
+        "name": "Vigilance",
+        "description": "When triggering Bonus Effect: Smash, gains 1 stack that increases CRIT Damage by {1} for {0}s, up to {2} stacks."
+    },
+    "2322": {
+        "name": "Patrol",
+        "description": "When triggering Bonus Effect, gains 1 stack that increases ATK Range by {1} for {0}s, up to {2} stacks."
+    },
+    "2401": {
+        "name": "Dropshot"
+    },
+    "2403": {
+        "name": "Blitz"
+    },
+    "2411": {
+        "name": "Swift Dropshot"
+    },
+    "2412": {
+        "name": "Swift Momentum"
+    },
+    "2413": {
+        "name": "Flash Strike"
+    },
+    "2421": {
+        "name": "Afterimage",
+        "description": "{0} chance to get 1 additional Combo when dealing damage with Sliding Attack."
+    },
+    "2501": {
+        "name": "Filthoid Hunt",
+        "description": "Increases damage dealt to Filthoids by {0}."
+    },
+    "2502": {
+        "name": "Legion Hunt",
+        "description": "Increases damage dealt to Hyperborean soldiers by {0}."
+    },
+    "2503": {
+        "name": "Divine Herald Hunt",
+        "description": "Increases Damage Dealt to members of The Elysian Church by {0}."
+    },
+    "2504": {
+        "name": "Forsakens Hunt",
+        "description": "Increases Damage Dealt to members of The Forsakens by {0}."
+    },
+    "2511": {
+        "name": "Pierce"
+    },
+    "2512": {
+        "name": "Severance"
+    },
+    "3001": {
+        "name": "Impetus"
+    },
+    "3002": {
+        "name": "Focus"
+    },
+    "3003": {
+        "name": "Rage"
+    },
+    "3004": {
+        "name": "Celerity"
+    },
+    "3005": {
+        "name": "Foldover"
+    },
+    "3006": {
+        "name": "Trammel"
+    },
+    "3007": {
+        "name": "Impetus·Focus"
+    },
+    "3008": {
+        "name": "Rage·Trammel"
+    },
+    "3009": {
+        "name": "Focus·Coercion"
+    },
+    "3010": {
+        "name": "Rage·Converge"
+    },
+    "3011": {
+        "name": "Foldover·Dexterity"
+    },
+    "3012": {
+        "name": "Celerity·Quiver"
+    },
+    "3013": {
+        "name": "Arrow·Abundance"
+    },
+    "3101": {
+        "name": "Edge"
+    },
+    "3102": {
+        "name": "Penetration"
+    },
+    "3103": {
+        "name": "Crusher"
+    },
+    "3111": {
+        "name": "Edge·Trammel"
+    },
+    "3112": {
+        "name": "Penetration·Trammel"
+    },
+    "3113": {
+        "name": "Crusher·Trammel"
+    },
+    "3123": {
+        "name": "Crusher·Quiver"
+    },
+    "3201": {
+        "name": "Quiver"
+    },
+    "3202": {
+        "name": "Arrow"
+    },
+    "3203": {
+        "name": "Dexterity"
+    },
+    "3204": {
+        "name": "Abundance"
+    },
+    "3301": {
+        "name": "Loadout",
+        "description": "After reloading, increases ATK Speed by {0} for {1}s."
+    },
+    "3311": {
+        "name": "Lingering Might",
+        "description": "Triggers an explosion at the target location upon defeating an enemy, dealing {0} of your Ranged Weapon damage to enemies within a {1}-metre range."
+    },
+    "3312": {
+        "name": "Fervor",
+        "description": "After defeating an enemy, the character gains Movement Speed +{0}, Slide Speed +{1}, and Helix Leap Speed +{2} for {3}s."
+    },
+    "3321": {
+        "name": "Tyranny",
+        "description": "When dealing CRIT damage, gains 1 stack that increases Trigger Probability by {0} for {1}s, up to {2} stacks."
+    },
+    "3322": {
+        "name": "Decline",
+        "description": "When dealing CRIT Damage, there is a {0} chance to disarm the target."
+    },
+    "3331": {
+        "name": "Hunt",
+        "description": "When triggering Bonus Effect, gains 1 stack that increases Multishot by {1} for {0}s, up to {2} stacks."
+    },
+    "3332": {
+        "name": "Carefree",
+        "description": "Upon triggering Bonus Effects, there is a {0} chance to reload 1 bullet."
+    },
+    "3341": {
+        "name": "Frugality",
+        "description": "When dealing damage, increases the damage according to the percentage of the remaining projectiles. The higher the percentage, the greater the increase, up to {0}."
+    },
+    "3342": {
+        "name": "Reversal",
+        "description": "For every {0} instances of Ranged Weapon DMG dealt with any weapon, the character gains Melee Weapon DMG +{1} for {2}s."
+    },
+    "3343": {
+        "name": "Decay",
+        "description": "Dealing Ranged Weapon DMG while at or above 35% HP with any weapon causes the character to lose 10% HP. Triggers once every {0}s."
+    },
+    "3401": {
+        "name": "Furious Blast",
+        "description": "Increases explosive projectile damage by {0}."
+    },
+    "3402": {
+        "name": "Furious Beam",
+        "description": "Increases beam damage by {0}."
+    },
+    "3403": {
+        "name": "Converge"
+    },
+    "3404": {
+        "name": "Speed Boost"
+    },
+    "3405": {
+        "name": "Stall"
+    },
+    "3411": {
+        "name": "Coercion"
+    },
+    "3501": {
+        "name": "Filthoid Hunt",
+        "description": "Increases damage dealt to Filthoids by {0}."
+    },
+    "3502": {
+        "name": "Legion Hunt",
+        "description": "Increases damage dealt to Hyperborean soldiers by {0}."
+    },
+    "3503": {
+        "name": "Divine Herald Hunt",
+        "description": "Increases Damage Dealt to members of The Elysian Church by {0}."
+    },
+    "3504": {
+        "name": "Forsakens Hunt",
+        "description": "Increases Damage Dealt to members of The Forsakens by {0}."
+    },
+    "3511": {
+        "name": "Pierce"
+    },
+    "3512": {
+        "name": "Severance"
+    },
+    "3601": {
+        "name": "Focus·Mass"
+    },
+    "3602": {
+        "name": "Celerity·Cunning"
+    },
+    "3603": {
+        "name": "Quiver·Loadout"
+    },
+    "3604": {
+        "name": "Rain of Quivers",
+        "description": "Decreases Damage Dealt by {0} (unaffected by other modifiers)."
+    },
+    "3701": {
+        "name": "Soul Siphon",
+        "description": "Defeating an enemy at or below the character's level restores {0} Sanity."
+    },
+    "3702": {
+        "name": "Flux",
+        "description": "When dealing damage to an enemy at or below the character's level, final damage is randomly set between 1% and {0} of its original value."
+    },
+    "3703": {
+        "name": "Curse",
+        "description": "When dealing damage to an enemy at or below the character's level, there is a {0} chance to turn it into a stationary oil barrel. The next time it takes damage, it is defeated instantly and deals Smash Damage equal to {1} of the character's ATK to enemies within 10 m."
+    },
+    "4201": {
+        "name": "Impact·Threshold"
+    },
+    "4202": {
+        "name": "Dropshot·Swift Dropshot"
+    },
+    "4203": {
+        "name": "Blitz·Flash Strike"
+    },
+    "4204": {
+        "name": "Respite",
+        "description": "Charged Attacks have a {0} chance to restore {1} Sanity. This effect can only be triggered once every {2}s max."
+    },
+    "4205": {
+        "name": "Fervor",
+        "description": "If a Normal Attack does not crit, the next Normal Attack gains +{0} CRIT Chance, stacking up to +{1}. The effect is removed when a Normal Attack crits."
+    },
+    "6111": {
+        "name": "Huntdown",
+        "description": "Grants +{1} additional Umbro Damage when Skill Duration is ≥ {0}."
+    },
+    "6112": {
+        "name": "Wings·Inspo·Huntdown",
+        "description": "Grants +{1} additional Umbro Damage when Skill Duration is ≥ {0}."
+    },
+    "6113": {
+        "name": "Focus",
+        "description": "Grants +{1} CRIT Chance to self and allies when Skill Duration is ≥ {0}."
+    },
+    "6114": {
+        "name": "Wings·Inspo·Focus",
+        "description": "Grants +{1} CRIT Chance to self and allies when Skill Duration is ≥ {0}."
+    },
+    "6121": {
+        "name": "Blaze",
+        "description": "Grants +{1} ATK when Skill Range is ≥ {0}."
+    },
+    "6122": {
+        "name": "Wings·InspoBlaze",
+        "description": "Grants +{1} ATK when Skill Range is ≥ {0}."
+    },
+    "6123": {
+        "name": "Volition",
+        "description": "Grants +{1} Skill Intensity to self and allies when Skill Efficiency is ≥ {0}."
+    },
+    "6124": {
+        "name": "Wings·Inspo·Volition",
+        "description": "Grants +{1} Skill Intensity to self and allies when Skill Efficiency is ≥ {0}."
+    },
+    "6131": {
+        "name": "Blaze",
+        "description": "Grants +{1} ATK when Skill Range is ≥ {0}."
+    },
+    "6132": {
+        "name": "Wings·Inspo·Blaze",
+        "description": "Grants +{1} ATK when Skill Range is ≥ {0}."
+    },
+    "6133": {
+        "name": "Volition",
+        "description": "Grants +{1} Skill Intensity to self and allies when Skill Efficiency is ≥ {0}."
+    },
+    "6134": {
+        "name": "Wings·Inspo·Volition",
+        "description": "Grants +{1} Skill Intensity to self and allies when Skill Efficiency is ≥ {0}."
+    },
+    "6141": {
+        "name": "Volition",
+        "description": "Grants +{1} Skill Intensity when Skill Efficiency is ≥ {0}."
+    },
+    "6142": {
+        "name": "Wings·Inspo·Volition",
+        "description": "Grants +{1} Skill Intensity when Skill Efficiency is ≥ {0}."
+    },
+    "6143": {
+        "name": "Morale",
+        "description": "Grants +{1} Morale to self and allies when Max Sanity is ≥ {0}."
+    },
+    "6144": {
+        "name": "Wings·Inspo·Morale",
+        "description": "Grants +{1} Morale to self and allies when Max Sanity is ≥ {0}."
+    },
+    "6151": {
+        "name": "Volition",
+        "description": "Grants +{1} Skill Intensity when Skill Efficiency is ≥ {0}."
+    },
+    "6152": {
+        "name": "Wings·Inspo·Volition",
+        "description": "Grants +{1} Skill Intensity when Skill Efficiency is ≥ {0}."
+    },
+    "6153": {
+        "name": "Resolve",
+        "description": "Grants +{1} Resolve to self and allies when Max Sanity is ≥ {0}."
+    },
+    "6154": {
+        "name": "Wings·Inspo·Resolve",
+        "description": "Grants +{1} Resolve to self and allies when Max Sanity is ≥ {0}."
+    },
+    "6161": {
+        "name": "Morale",
+        "description": "Grants +{1} Morale when Skill Range is ≥ {0}."
+    },
+    "6162": {
+        "name": "Wings·Inspo·Morale",
+        "description": "Grants +{1} Morale when Skill Range is ≥ {0}."
+    },
+    "6163": {
+        "name": "Focus",
+        "description": "Grants +{1} CRIT Chance to self and allies when Skill Duration is ≥ {0}."
+    },
+    "6164": {
+        "name": "Wings·Inspo·Focus",
+        "description": "Grants +{1} CRIT Chance to self and allies when Skill Duration is ≥ {0}."
+    },
+    "31321": {
+        "name": "Nihility·Volition"
+    },
+    "31322": {
+        "name": "Seawave·Volition"
+    },
+    "31323": {
+        "name": "Inferno·Volition"
+    },
+    "31324": {
+        "name": "Thunder·Volition"
+    },
+    "31325": {
+        "name": "Squall·Volition"
+    },
+    "31326": {
+        "name": "Skylume·Volition"
+    },
+    "101001": {
+        "name": "Whirl of Illusion",
+        "description": "Upgrades Sword Normal Attack to deal double the damage of the standard attack."
+    },
+    "101002": {
+        "name": "Sundering Edgefield",
+        "description": "Upgrades Sword Charged Attack to deal double the damage of the standard attack."
+    },
+    "101003": {
+        "name": "Swordshadow Bloom",
+        "description": "Upgrades Sword Charged Attack to summon Swordshadows that explode on impact or upon vanishing, damaging enemies in a large AoE. Deals double the damage of the standard attack."
+    },
+    "102001": {
+        "name": "Puncture Cascade",
+        "description": "Upgrades the Polearm Charged Attack to throw 5 polearms forward, attacking enemies in your path for double the damage of the standard attack."
+    },
+    "102002": {
+        "name": "Shockwave Echo",
+        "description": "Upgrades the Polearm Plunging Attack to trigger a bigger shockwave on impact, dealing double the damage of the standard attack."
+    },
+    "102003": {
+        "name": "Commanding Thrust",
+        "description": "Upgrades Polearm Normal Attack to summon phantom spears that strike the target. Deals double the damage of the standard attack."
+    },
+    "102004": {
+        "name": "Piercing Ascent",
+        "description": "Upgrades Polearm Charged Attack to launch a forward dash, damaging enemies in the user's path for double the damage of the standard attack."
+    },
+    "103001": {
+        "name": "Edgeless Blade",
+        "description": "Upgrades the Greatsword Normal Attack to unleash 3 Swordwaves upon final hit, cleaving through enemies in your path for double the damage of the standard attack."
+    },
+    "103002": {
+        "name": "Savage Charge",
+        "description": "Upgrades the Greatsword Charged Attack to allow movement during charging while capturing controllable monsters along the path (up to 4). Spending combos extends the charging window, culminating in a powerful AoE attack upon release or timeout that deals double the damage of the standard attack."
+    },
+    "103003": {
+        "description": "Upgrades Greatsword Normal Attack to summon rotating gears that unleash a flurry of strikes. Deals double the damage of the standard attack."
+    },
+    "104001": {
+        "name": "In Full Bloom",
+        "description": "Upgrades the Dual Blades Sliding Attack into a lethal dash, slashing through all enemies in your path for double the damage of the standard attack."
+    },
+    "104002": {
+        "name": "Blade Feint",
+        "description": "Upgrades Dual Blades Normal Attack to combine the blades into a returning throw. Deals double the damage of the standard attack."
+    },
+    "104003": {
+        "name": "Reaping Waltz",
+        "description": "Upgrades Dual Blades Charged Attack to combine the blades and hurl them forward, damaging enemies in their path. Deals double the damage of the standard attack."
+    },
+    "106001": {
+        "name": "Crescent Flurry",
+        "description": "Upgrades the Katana Charged Attack. Upon striking an enemy, the character leaps into the air and slams down, dealing multiple hits to surrounding foes for double the damage of the standard attack."
+    },
+    "150401": {
+        "name": "Su Yi's Drone: Detonator Cannon",
+        "description": "Upgrades the Katana Charged Attack. Upon striking an enemy, the character leaps into the air and slams down, dealing multiple hits to surrounding foes for double the damage of the standard attack."
+    },
+    "150402": {
+        "name": "Su Yi's Drone: Greatsword"
+    },
+    "150403": {
+        "name": "Su Yi's Turret: Shield Projector"
+    },
+    "150404": {
+        "name": "Su Yi's Turret: Levitating Cannon"
+    },
+    "150405": {
+        "name": "Su Yi's Mobility Module: Energy Capacity Enhancer"
+    },
+    "150406": {
+        "name": "Su Yi's Mobility Module: Energy Regen Enhancer"
+    },
+    "202003": {
+        "name": "Commanding Thrust",
+        "description": "Upgrades the Polearm Normal Attack to summon phantom spears that strike the target. Deals {0} more damage than the standard attack."
+    },
+    "203001": {
+        "name": "Edgeless Blade",
+        "description": "Upgrades the Greatsword Normal Attack to unleash 3 Swordwaves on the final hit, cleaving through enemies in its path. Deals {0} more damage than the standard attack."
+    },
+    "204001": {
+        "name": "In Full Bloom",
+        "description": "Upgrades the Dual Blades Sliding Attack into a lethal dash, slashing through all enemies in its path. Deals {0} more damage than the standard attack."
+    }
+}

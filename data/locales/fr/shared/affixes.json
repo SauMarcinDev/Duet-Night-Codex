@@ -1,0 +1,56 @@
+{
+    "1001": {
+        "description": "Portée ramassage auto +{0} m"
+    },
+    "1002": {
+        "description": "Taux de butin augmenté de {0}"
+    },
+    "1003": {
+        "description": "EXP obtenue en vainquant des ennemis +{0}"
+    },
+    "1004": {
+        "description": "Tentatives de réanimation +{0}"
+    },
+    "1005": {
+        "description": "Vitesse de déplacement +{0}"
+    },
+    "1006": {
+        "description": "Vitesse de saut +{0}"
+    },
+    "1007": {
+        "description": "Vitesse de bond cyclonique +{0}"
+    },
+    "1008": {
+        "description": "Vitesse de glissade +{0}"
+    },
+    "1009": {
+        "description": "Temps de recharge d’esquive -{0}"
+    },
+    "1010": {
+        "description": "ATQ +{0}"
+    },
+    "1011": {
+        "description": "DÉF +{0}"
+    },
+    "1012": {
+        "description": "PV max +{0}"
+    },
+    "1013": {
+        "description": "Bouclier max +{0}"
+    },
+    "1014": {
+        "description": "Temps de recharge des compétences de soutien -{0}"
+    },
+    "1015": {
+        "description": "EXP octroyée lorsqu’utilisé comme matériau +{0}"
+    },
+    "1016": {
+        "description": "Permet de décrypter rapidement des mécanismes."
+    },
+    "1017": {
+        "description": "Récupération automatique en pêche"
+    },
+    "1018": {
+        "description": "Permet le déclenchement automatique des compétences de Soutien de Géniemon."
+    }
+}

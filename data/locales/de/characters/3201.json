@@ -1,0 +1,46 @@
+{
+    "name": "Hellfire",
+    "subtitle": "Inferno-Kerker",
+    "skills": {
+        "3201": {
+            "Skill01Damage": "SCH",
+            "Skill01DamageRadius": "Schadenradius",
+            "Skill01Dot": "DoT",
+            "Skill01DotRadius": "DoT-Radius",
+            "Skill01Sustain": "Dauerverlängerung",
+            "Skill01Time": "Dauer",
+            "section_skill01_01": "Vergeltung",
+            "section_skill01_02": "Durchdringende Vergeltung",
+            "term_Skill01": "Vergeltung",
+            "term_exp_Skill01": "Verursacht alle 2 Sek. Pyro-SCH an Gegnern in der Nähe. Wenn Hellfire während [Vergeltung] SCH erleidet, verlängert sich die Dauer des Zustands, und [Durchdringende Vergeltung] verursacht alle 2 Sekunden Pyro-SCH an Gegnern in der Nähe."
+        },
+        "320101": {
+            "name": "Glühendes Inferno",
+            "description": "Tritt in den Zustand [Vergeltung] ein."
+        },
+        "320102": {
+            "name": "Käfig der Verzweiflung",
+            "description": "Verursacht Pyro-SCH an Gegnern in der Umgebung und verspottet sie."
+        },
+        "320103": {
+            "name": "Strafentschlossenheit",
+            "description": "Erhöht die max. LP und stellt dauerhaft LP wieder her."
+        },
+        "320104": {
+            "name": "Schuldspruch",
+            "description": "Erhöht den Schaden an Gegnern, die durch Hellfire verspottet werden."
+        }
+    },
+    "introns": {
+        "iLvl1": "Erhöht den Schaden, der Gegnern im Umkreis von 6 m um Hellfire zugefügt wird, um {0}.",
+        "iLvl2": "Erhöht die durch [Strafentschlossenheit] gewährte LP-Wiederherstellung auf {0}.",
+        "iLvl3": "Stufe von [Glühendes Inferno] +2; Stufe von [Strafentschlossenheit] +1.",
+        "iLvl4": "Reduziert das Intervall, in dem [Durchdringende Vergeltung] Pyro-SCH verursacht, auf 1,4 Sek.",
+        "iLvl5": "Stufe von [Käfig der Verzweiflung] +2; Stufe von [Strafentschlossenheit] +1.",
+        "iLvl6": "Für jeweils 5 Punkte Geist, die durch Fähigkeiten der Verbündeten in der Nähe verbraucht werden, entfesselt Hellfire automatisch [Käfig der Verzweiflung]. Kann einmal alle {0} Sekunden ausgelöst werden."
+    },
+    "profile": {
+        "allegiance": "Königliches Militärgefängnis",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

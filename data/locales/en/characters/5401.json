@@ -1,0 +1,42 @@
+{
+    "name": "Daphne",
+    "subtitle": "Grace in Pluvia",
+    "skills": {
+        "5401": {
+            "BuffSustain": "[Purification Formula] Duration",
+            "DebuffSustain": "[Decay Formula] Duration",
+            "term_Buff": "Purification Formula",
+            "term_Debuff": "Decay Formula",
+            "term_exp_Buff": "Gains additional Anemo Damage.",
+            "term_exp_Debuff": "Decreases Attack and deals periodic Anemo Damage to affected targets once every 2s."
+        },
+        "540101": {
+            "name": "Emerald Effusion",
+            "description": "Grants [Emerald Effusion]. While active, alchemical smoke fills the area around the user, continuously healing self and allies while slowing enemies in the area. \nWhile [Emerald Effusion] is active, generates 2 [Azoth Projectiles] per second."
+        },
+        "540102": {
+            "name": "Repulsion Synthesis",
+            "description": "Heals self and allies, applying [Purification Formula]. Briefly restrains nearby enemies and inflicts [Decay Formula] on them. \nGenerates 1 [Azoth Projectile] per affected target (ally or enemy), up to a maximum of 12."
+        },
+        "540103": {
+            "name": "Azoth Projectile",
+            "description": "Increases Daphne's Ranged Weapon Trigger Probability when she possesses [Azoth Projectile].\nDaphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack consumes 1 [Azoth Projectile]."
+        },
+        "540104": {
+            "name": "Argent Lacrima",
+            "description": "When Daphne possesses [Azoth Projectile] and her ranged weapon attack deals damage, target hit by the ranged weapon attack incurs the DoT of [Decay Formula] 1 time. The damage is based on a certain percentage of Daphne's Ranged Weapon Trigger Probability."
+        }
+    },
+    "introns": {
+        "iLvl1": "While [Emerald Effusion] is active, self and allies gain +{0} Damage Dealt.",
+        "iLvl2": "During [Emerald Effusion] state, the [Azoth Projectile] Daphne gains per second increases to {0}.",
+        "iLvl3": "[Emerald Effusion] Level +2; [Azoth Projectile] Level +1.",
+        "iLvl4": "Restores {0} points of Sanity for each [Azoth Projectile] consumed.",
+        "iLvl5": "[Repulsion Synthesis] Level +2; [Azoth Projectile] Level +1.",
+        "iLvl6": "When a teammate applied with [Purification Formula] deals damage to an enemy inflicted with [Decay Formula], Daphne gains 1 stack that increases Damage Dealt by {0} for {1}s, up to {2} stacks. This effect can only be triggered once per second."
+    },
+    "profile": {
+        "allegiance": "The 13th Legion",
+        "birthplace": "Hyperborean Empire"
+    }
+}

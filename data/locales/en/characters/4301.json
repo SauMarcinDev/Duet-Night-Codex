@@ -1,0 +1,59 @@
+{
+    "name": "Sibylle",
+    "subtitle": "The Jackdaw",
+    "skills": {
+        "4301": {
+            "Skill01Damage": "[Divine Conqueror] DMG",
+            "Skill01DamageSp": "[Legion's Punishment] DMG",
+            "Skill01Radius": "[Divine Conqueror] DMG Radius",
+            "Skill01RadiusSp": "[Legion's Punishment] Radius",
+            "Skill01SecondEnergy": "[Might of Thunder] Cost",
+            "Skill02DamageRate": "DMG Taken Transfer",
+            "Skill02ExploreDamage": "Damage",
+            "Skill02ExploreRange": "Damage Radius",
+            "Skill02LastTime": "Duration",
+            "Skill02LinkDamage": "Link DMG",
+            "Skill02LinkDamageSp": "Enhanced Link DMG",
+            "Skill02Radius": "Effect Radius",
+            "Skill02SecondEnergy": "[Might of Thunder] Cost",
+            "Skill03EnergyAdd": "[Might of Thunder] Point Gained",
+            "Skill04Rate": "Effect Probability",
+            "section_skill02_01": "Summon: Chaotic Thunderorb",
+            "section_skill02_02": "Devastating Storm",
+            "term_Skill01": "Legion's Punishment",
+            "term_Skill02": "Summoned: Chaotic Thunderorb",
+            "term_Skill02Damage": "Devastating Storm",
+            "term_exp_Skill01": "After a 1.5-second delay, consumes [Might of Thunder] every 0.4s to strike a random enemy within range, dealing Electro Damage. Lasts up to 10s. When [Might of Thunder] is depleted, the [Legion's Punishment] field dissipates. A maximum of 3 fields can exist at once.",
+            "term_exp_Skill02": "Inherits a percentage of Sibylle's Max HP, has 0 DEF, and is treated as an enemy unit.\n[Summon: Chaotic Thunderorb] calls forth a [Devastating Storm] once every 3s.\nUpon summoning, [Summon: Chaotic Thunderorb] links to the 5 furthest enemies in range, linking 1 additional enemy per second, up to 10 in total. [Summon: Chaotic Thunderorb] deals Electro Damage to all linked targets once per second.\nWhen [Summon: Chaotic Thunderorb] takes damage, a percentage is transferred to the linked enemies.",
+            "term_exp_Skill02Damage": "Deals Electro Damage to nearby enemies."
+        },
+        "430101": {
+            "name": "Divine Conqueror",
+            "description": "Deals Electro Damage to enemies within range in front and creates a field of [Legion's Punishment] at the locations."
+        },
+        "430102": {
+            "name": "Stormcaller",
+            "description": "Summons [Chaotic Thunderorb]. A maximum of 1 can exist at the same time. \nConsumes [Might of Thunder] to summon an enhanced [Chaotic Thunderorb]. The interval for the enhanced [Chaotic Thunderorb] to trigger [Devastating Storm] is reduced to 2s, and its Link Damage is increased."
+        },
+        "430103": {
+            "name": "Might of Thunder",
+            "description": "When the damage dealt triggers Bonus Effect, Sibylle gains certain points of [Might of Thunder], up to 300 points.\n[Divine Conqueror] and [Stormcaller] can be empowered by consuming [Might of Thunder] points."
+        },
+        "430104": {
+            "name": "Master of Stormclouds",
+            "description": "Damage dealt by [Divine Conqueror] and [Legion's Punishment] has a chance to trigger Bonus Effect based on Sibylle's Melee Weapon Trigger Probability."
+        }
+    },
+    "introns": {
+        "iLvl1": "When taking damage from [Divine Conqueror] and [Legion's Punishment], [Chaotic Thunderorb]'s damage taken transfer ratio is increased by {0}.",
+        "iLvl2": "Increases [Might of Thunder] point cap to 600.\nEach point of [Might of Thunder] increases [Legion's Punishment] damage by {0}.\nEach point of [Might of Thunder] increases the damage taken transfer ratio of [Chaotic Thunderorb] by {1}.",
+        "iLvl3": "[Divine Conqueror] Level +2; [Might of Thunder] Level +1.",
+        "iLvl4": "When [Legion's Punishment] deals damage, there is a {0} chance to trigger its effect once.",
+        "iLvl5": "[Stormcaller] Level +2; [Might of Thunder] Level +1.",
+        "iLvl6": "When an enemy is linked to the [Summon: Chaotic Thunderorb] for the first time, [Sibylle] deals an additional instance of [Legion's Punishment] damage to that target at 500% of the base multiplier, guaranteed to trigger the Electro bonus effect."
+    },
+    "profile": {
+        "allegiance": "The 13th Legion",
+        "birthplace": "Hyperborean Empire"
+    }
+}

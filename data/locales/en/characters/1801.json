@@ -1,0 +1,51 @@
+{
+    "name": "Fina",
+    "subtitle": "Millitale of Nightingale",
+    "skills": {
+        "1801": {
+            "Buff": "Each Stack's Additional DMG",
+            "BuffTime": "Duration",
+            "Passive": "Additional DMG\nThroughout the Battle",
+            "PassiveLayer": "[Taleweaver Quill] Stack",
+            "Skill01Damage": "DMG Dealt in [Boisterous Tea Party]",
+            "Skill02Radius": "[Boisterous Tea Party] Effect Radius",
+            "section_skill03_01": "Taleweaver Quill",
+            "term_Passive": "Taleweaver Quill",
+            "term_Skill02": "Boisterous Tea Party",
+            "term_exp_Passive": "Deals additional Lumino Damage.",
+            "term_exp_Skill02": "Generates an elemental field based on the type of the [Tea Party Guests] — [Nightingale] for Hydro, [Hound] for Pyro, [Unicorn] for Electro, and [Butterfly] for Anemo.\nWhen the field appears or its element shifts, Fina and allies  deal an instance of additional damage matching the field's type. While [Boisterous Tea Party] is active, the field also deals elemental damage to enemies within range every 2s."
+        },
+        "180101": {
+            "name": "\"On a Warm Afternoon\"",
+            "description": "Deals Lumino Damage to enemies in front and reduces their Movement Speed.\nWhile [Boisterous Tea Party] is active, using this skill relocates the field to the user's position, expands its range to match [Boisterous Tea Party], and increases its damage."
+        },
+        "180102": {
+            "name": "\"Let the Tea Party Begin!\"",
+            "description": "Creates a [Boisterous Tea Party] field in front of Fina. [Boisterous Tea Party] continuously consumes Sanity and ends when Sanity drops to 0 or when this skill is held.\n\nDuring [Boisterous Tea Party], using the skill again will switch the field effects in the order of the [Tea Party Guests] — [Nightingale], [Hound], [Unicorn], and [Butterfly].\nUsing the skill again outside the range of [Boisterous Tea Party] will relocate it to Fina's current location."
+        },
+        "180103": {
+            "name": "\"Bad Sorcerers Hate Sunlight!\"",
+            "description": "Grants additional Lumino Damage that lasts throughout the battle. Each time [\"On a Warm Afternoon\"] is used, grants 6 stacks of [Taleweaver Quill]. While [Boisterous Tea Party] is active, generates 1 stack of [Taleweaver Quill] per second (up to 30 stacks)."
+        },
+        "180104": {
+            "name": "\"To Be Continued\"",
+            "description": "Using [\"On a Warm Afternoon\"] increases the user's and allies' damage based on the number of [Taleweaver Quill] stacks."
+        },
+        "180191": {
+            "name": "\"Advance, Poker Card Soldiers!\"",
+            "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Weapon DMG for self and allies proficient in Swords or Assault Rifles."
+        }
+    },
+    "introns": {
+        "iLvl1": "Targets granted the ability to deal additional elemental damage by [Boisterous Tea Party] gain an effect that increases their PEN stats by {0} for each type of additional damage effect they possess.",
+        "iLvl2": "Increases max [Taleweaver Quill] stacks to 45. Using [\"On a Warm Afternoon\"] grants 3 additional stacks. While [Boisterous Tea Party] is active, gains 1 extra stack per second.",
+        "iLvl3": "[\"On a Warm Afternoon\"] Level +2; [\"Bad Sorcerers Hate Sunlight!\"] Level +1.",
+        "iLvl4": "Each stack of [Taleweaver Quill] increases Fina's Skill Intensity by {0} and Skill Range by {1}.",
+        "iLvl5": "[\"Let the Tea Party Begin!\"] Level +2; [\"Bad Sorcerers Hate Sunlight!\"] Level +1.",
+        "iLvl6": "During [Boisterous Tea Party], when Fina deals weapon damage, for each Bonus Effect the target is suffering, the CRIT Chance of this attack is increased by {0}, and the elemental type of the damage is converted to the target's weakness type."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

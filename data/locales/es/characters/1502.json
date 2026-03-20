@@ -1,0 +1,56 @@
+{
+    "name": "Dama Nifle",
+    "subtitle": "La Barquera del Mar Nebuloso",
+    "skills": {
+        "1502": {
+            "Skill01Buff1": "Reducción de ATQ",
+            "Skill01Buff2": "Disminución de Velocidad de Movimiento",
+            "Skill01BuffTime1": "Duración de la reducción de ATQ",
+            "Skill01BuffTime2": "Duración de la reducción de la Velocidad de Movimiento",
+            "Skill01Damage1": "Daño",
+            "Skill01Damage2": "Daño",
+            "Skill01Radius1": "Radio de Daño",
+            "Skill01Radius2": "Radio de Daño",
+            "Skill02BuffTime": "Duración de [Rito Fúnebre]",
+            "Skill02Damage": "Aumento de Bono de daño de [Eclipse Solar] Mejorado",
+            "Skill02Radius1": "Radio de Daño de [Eclipse Solar] Mejorada",
+            "Skill02Radius2": "Radio de Daño de [Cacería Lunar] Mejorada",
+            "Skill02Rate": "Porcentaje de Rango de Habilidad de [Rito Fúnebre]",
+            "Skill03MaxRate": "Límite de Probabilidad de Activación del Efecto",
+            "Skill03Rate": "Probabilidad de Activación del Efecto",
+            "Skill04Rate": "Probabilidad de Activación del Efecto",
+            "section_skill01_01": "Cacería Lunar",
+            "section_skill01_02": "Eclipse Solar",
+            "term_Skill01": "Eclipse Solar",
+            "term_exp_Skill01": "Crea 1 [Eclipse Solar] y reemplaza esta habilidad por [Cacería Lunar].\n[Eclipse Solar]: Al generarse, inflige Daño Lumino en el área y reduce el ATQ de los enemigos."
+        },
+        "150202": {
+            "name": "Réquiem del Mar Nebuloso",
+            "description": "Entra en estado [Rito Fúnebre]. Al entrar, si el Rango de Habilidad supera el 100%, el exceso se convierte en Daño de Habilidad a una proporción fija y el Rango de Habilidad se reduce al 100% hasta que termine el estado.\nEn [Rito Fúnebre], aumenta la Probabilidad de Activación de Armas a distancia; [Cacería Lunar] y [Eclipse Solar] no consumen Cordura; [Cacería Lunar] atrae a los enemigos hacia el centro; [Eclipse Solar] aumenta Bono de daño.\n[Rito Fúnebre] termina tras cierto tiempo o después de lanzar 6 veces [Cacería Lunar] y [Eclipse Solar]."
+        },
+        "150203": {
+            "name": "Gritos Entrelazados",
+            "description": "Según la Probabilidad de Activación de Armas a distancia, al generar [Cacería Lunar] hay probabilidad de crear también [Eclipse Solar] en la misma ubicación, y viceversa. Las instancias de [Cacería Lunar] y [Eclipse Solar] generadas con este efecto no se benefician de [Réquiem del Mar Nebuloso]."
+        },
+        "150204": {
+            "name": "Anochecer",
+            "description": "[Cacería Lunar] puede activar efectos extra Umbro; [Eclipse Solar] puede activar efectos extra Lumino."
+        },
+        "150211": {
+            "name": "Cacería Lunar",
+            "description": "Crea 1 [Cacería Lunar] y reemplaza esta habilidad por [Eclipse Solar].\n[Cacería Lunar]: Al generarse, inflige Daño Umbro en el área y reduce la Velocidad de Movimiento de los enemigos."
+        }
+    },
+    "introns": {
+        "iLvl1": "Aumenta en {0} la Probabilidad de Activación de [Gritos Entrelazados] y eleva su límite máximo a {1}.",
+        "iLvl2": "Tras infligir daño con [Cacería Lunar], el daño de [Eclipse Solar] contra ese objetivo aumenta en {0} durante 3 s; tras infligir daño con [Eclipse Solar], el daño de [Cacería Lunar] contra ese objetivo aumenta en {0} durante 3 s.",
+        "iLvl3": "[Cacería Lunar] nivel +2, [Gritos Entrelazados] nivel +1.",
+        "iLvl4": "Aumenta la Curación Recibida de Dama Nifle en {0} y su Recuperación de Cordura en {1}.",
+        "iLvl5": "[Réquiem del Mar Nebuloso] nivel +2; [Gritos Entrelazados] nivel +1.",
+        "iLvl6": "Al infligir daño con un arma a distancia, hay {0} de probabilidad de generar aleatoriamente [Cacería Lunar] o [Eclipse Solar] en la posición del objetivo. Se activa como máximo una vez por segundo."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Iglesia Elysiana"
+    }
+}

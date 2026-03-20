@@ -1,0 +1,50 @@
+{
+    "name": "Outsider",
+    "subtitle": "El Forastero",
+    "skills": {
+        "5102": {
+            "Skill01Buff": "Duración de [Sigilo]",
+            "Skill02Buff": "Duración de [Caza Implacable]",
+            "Skill02BuffAdd": "Duración prolongada de [Caza Implacable] por [Púa de Colmillo]",
+            "Skill02BuffAddMax": "Límite de prolongación de [Caza Implacable]",
+            "Skill02Hp": "Pérdida de PV por cada [Púa de Colmillo]",
+            "Skill03Dmg": "Daño de [Púa de Colmillo]",
+            "Skill03DmgUp": "[Corta Gargantas] Aumento de Daño Recibido de [Outsider]",
+            "Skill03DmgUpTime": "Duración de [Corta Gargantas]",
+            "term_Skill01": "Sigilo",
+            "term_Skill02": "Caza Implacable",
+            "term_Skill03": "Púa de Colmillo",
+            "term_exp_Skill01": "En estado [Sigilo], no puede ser detectado por los enemigos y recibir daño no lo hará salir del estado [Sigilo]. Atacar o usar [Ataque del Depredador] hará que salga del estado [Sigilo].",
+            "term_exp_Skill02": "En el estado [Caza Implacable], es inmune al Aturdimiento al recibir daño y obtiene aumento de Velocidad de Ataque con armas y Tenacidad. En estado [Caza Implacable], no puede recibir curación. La curación se convierte en una cantidad equivalente de Escudo Ultra.",
+            "term_exp_Skill03": "Tras generarse, vuela hacia el objetivo e inflige Daño Anemo a los enemigos en su camino, inflige [Corta Gargantas]: aumenta el daño recibido de Outsider. Tras volar durante un tiempo, cae al suelo y permanece allí. Pueden existir un máximo de 10 simultáneamente."
+        },
+        "510201": {
+            "name": "Acecho Sigiloso",
+            "description": "Entra en estado [Sigilo] y sale del estado [Caza Implacable].\nGenera 2 [Púa de Colmillo] para atacar a enemigos aleatorios cercanos al salir activamente del estado [Sigilo] o al usar [Acecho Sigiloso] de nuevo en estado [Sigilo]."
+        },
+        "510202": {
+            "name": "Ataque del Depredador",
+            "description": "Retira todas las [Púas de Colmillo] y entra en el estado [Caza Implacable].\nPor cada [Púa de Colmillo] retirada, pierde ciertos PV, que se convierten en una cantidad equivalente de Escudo Ultra, y además prolonga la duración del estado [Caza Implacable]. Al perder PV debido a este efecto, el PV mínimo no descenderá por debajo de 1."
+        },
+        "510203": {
+            "name": "Ojo por Ojo",
+            "description": "Al recibir daño, se genera 1 [Púa de Colmillo] para atacar a la fuente del daño. Este efecto solo puede activarse una vez por segundo."
+        },
+        "510204": {
+            "name": "Mordisco Voraz",
+            "description": "Cuando no está en el estado [Caza Implacable], existe la posibilidad de generar 1 [Púa de Colmillo] para atacar al objetivo al infligir daño con un arma cuerpo a cuerpo. Este efecto solo puede activarse una vez por segundo."
+        }
+    },
+    "introns": {
+        "iLvl1": "Al salir del estado [Sigilo] aumenta la Prob. CRIT del arma en {0} durante {1} s.",
+        "iLvl2": "Cuando [Ojo por Ojo] o [Mordisco Voraz] genera [Púa de Colmillo], hay {0} de probabilidad de activación de generar 1 [Púa de Colmillo] adicional.",
+        "iLvl3": "[Acecho Sigiloso] nivel +2; [Púa de Colmillo] nivel +1.",
+        "iLvl4": "En estado [Sigilo], aumenta la Velocidad de Movimiento en {0}.",
+        "iLvl5": "[Ataque del Depredador] nivel +2; [Púa de Colmillo] nivel +1.",
+        "iLvl6": "En estado [Caza Implacable], obtiene {0} de Daño Anemo adicional."
+    },
+    "profile": {
+        "allegiance": "Los Noctoviajeros",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

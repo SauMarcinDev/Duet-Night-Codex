@@ -1,0 +1,65 @@
+{
+    "name": "Kezhou",
+    "subtitle": "Drift of the Sword",
+    "skills": {
+        "1503": {
+            "Passive2LastTime": "[Yet the Drifter Marks the Change] Duration",
+            "PassiveValue": "[Sword Intent]/[String Intent] Effect Percentage",
+            "PassiveValue01": "×[Sword Intent]",
+            "PassiveValue02": "×[String Intent]",
+            "Skill02Damage01": "[Edges of All Times] DMG",
+            "Skill02Damage01Range": "[Edges of All Times] DMG Radius",
+            "Skill02Damage02": "[Phanoplume] Path DMG",
+            "Skill02Damage02Rate": "[Phanoplume] Effect Percentage",
+            "Skill02Damage03": "Damage",
+            "Skill02Damage03Range": "Damage Radius",
+            "Skill02SpCost01": "[Lightswords Slice Starry Streams] Sanity Cost Reduced",
+            "Skill02SpCost02": "[Feathers Chase Dust In Dreams] — Sanity Cost Reduction",
+            "Skill02SpCostClose": "Sanity Cost",
+            "Skill02SpCostOpen": "Sanity Cost",
+            "Skill02WeaponRange": "[Phanosword] ATK Range Boost",
+            "Skill02_Claymore_RunAttack": "Damage from Greatswords' Normal Attacks",
+            "Skill02_Dualblade_RunAttack": "Damage from Dual Blades' Normal Attacks",
+            "Skill02_Polearm_RunAttack": "Damage from Polearms' Normal Attacks",
+            "Skill02_Sword_RunAttack": "Damage from Swords' Normal Attacks",
+            "Skill02_Weapon_Change": "DMG When Switching Attack Mode",
+            "Skill02_Weapon_Other": "Plunging/Sliding/Charged Attack DMG",
+            "section_skill02_01": "Lightswords Slice Starry Streams",
+            "section_skill02_02": "Feathers Chase Dust In Dreams",
+            "term_Skill02": "Feathers Chase Dust In Dreams",
+            "term_Skill02_01": "Phanosword",
+            "term_Skill02_02": "Phanoplume",
+            "term_exp_Skill02": "Ends [Aspect Manifestation] state and deals Lumino Damage to enemies in front.",
+            "term_exp_Skill02_01": "Inherits all stats from Kezhou's melee weapon and gains increased Attack Range.\n[Phanosword] has Normal Attack modes for Sword, Greatsword, Polearm, and Dual Blades. After executing the final hit of [Phanosword], it switches to a random attack mode and launches all [Phanoplumes].",
+            "term_exp_Skill02_02": "Kezhou can have a maximum of 7 [Phanoplumes] at the same time. When launched, each [Phanoplume] selects a random enemy to orbit and homes towards them to attack, dealing Lumino Damage to enemies along the path. After attacking the enemy 3 times, the [Phanoplume] dissipates.\nTargets hit by [Phanoplume] take additional damage, which is equivalent to a certain percentage of the DoT of Bonus Effect: Lumino multiplied by Kezhou's Melee Weapon Trigger Probability."
+        },
+        "150301": {
+            "name": "Drift of Youth",
+            "description": "Deals Lumino Damage to enemies within range 3 times and increases Kezhou's Ranged Weapon Attack Speed.\nWhile in [Aspect Manifestation] state, increases Kezhou's Melee Weapon Attack Speed, during which Kezhou is immune to Hitstun when taking damage."
+        },
+        "150302": {
+            "name": "Lightswords Slice Starry Streams",
+            "description": "Enters [Aspect Manifestation] state and summons [Edges of All Times] to rain from the sky, dealing Lumino Damage to enemies within range.\nWhile in [Aspect Manifestation] state, Kezhou's Melee Weapon becomes [Phanosword]. When triggering Bonus Effect using [Phanosword], generates 1 [Phanoplume].\nWhile in [Aspect Manifestation] state, this skill is replaced with [Feathers Chase Dust In Dreams]."
+        },
+        "150303": {
+            "name": "Life's A Fleeting, Shifting Tide",
+            "description": "Begins with 50 points each of [Sword Intent] and [String Intent] (maximum 100).\n[Sword Intent] increases Melee Weapon Damage Dealt and Melee Weapon Trigger Probability, and reduces the Sanity Cost of [Lightswords Slice Starry Streams]. At maximum [Sword Intent], Sanity Cost is further reduced by 30.\n[String Intent] increases Ranged Weapon Damage Dealt and Ranged Weapon Trigger Probability, and reduces the Sanity Cost of [Feathers Chase Dust In Dreams]. At maximum [String Intent], Sanity Cost is further reduced by 30.\nWhile in [Aspect Manifestation] state, each time damage is dealt with a melee weapon, 1 point of [Sword Intent] converts into [String Intent]. While out of [Aspect Manifestation] state, each time damage is dealt with a ranged weapon, 1 point of [String Intent] converts into [Sword Intent]. "
+        },
+        "150304": {
+            "name": "Yet the Drifter Marks the Change",
+            "description": "Upon entering [Aspect Manifestation] state, records the current [Sword Intent] points. For a period of time, if the [Sword Intent] point drops below this value, the [Sword Intent] effect applied to [Life's A Fleeting, Shifting Tide] will adopt the recorded value instead. This effect is invalid after exiting [Aspect Manifestation] state.\nUpon ending [Aspect Manifestation] state, records the current [String Intent] points. For a period of time, if the [String Intent] point drops below this value, the [String Intent] effect applied to [Life's A Fleeting, Shifting Tide] will adopt the recorded value instead. This effect is invalid while in [Aspect Manifestation] state."
+        }
+    },
+    "introns": {
+        "iLvl1": "Increases the effect percentage of [Sword Intent]/[String Intent] applied to [Life's A Fleeting, Shifting Tide] by {0}.\nWhen there is/are 1/2 enemy/enemies within 20 metres, the mutual conversion point between [Sword Intent] and [String Intent] is increased to 3/2 points when Kezhou deals weapon damage.",
+        "iLvl2": "When damage triggers a bonus effect, gains +{0} Damage Dealt for {1}s and restores {2} Sanity. Sanity restoration can occur once every {3}s.",
+        "iLvl3": "[Drift of Youth] Level +2; [Life's A Fleeting, Shifting Tide] Level +1.",
+        "iLvl4": "When using [Lightswords Slice Starry Streams], Kezhou gains [Blessed by Wind and Moon]: Grants immunity to Hitstun and reduces Damage Taken by {0} for {1}s.",
+        "iLvl5": "[Lightswords Slice Starry Streams] Level +2;\n[Life's A Fleeting, Shifting Tide] Level +1.",
+        "iLvl6": "When triggering Bonus Effect, Kezhou gains 1 stack that increases his PEN stats by {0} for {1}s, up to 18 stacks."
+    },
+    "profile": {
+        "allegiance": "Outer Peaks – Drifter",
+        "birthplace": "Huaxu"
+    }
+}

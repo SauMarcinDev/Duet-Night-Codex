@@ -1,0 +1,523 @@
+import { Character, LocalizableValue } from "@/types";
+import { SmartImage } from "@/components/codex/media/SmartImage";
+import {
+  getCharacterImageBases,
+  getCharacterImageFormats,
+  getCharacterVideoPaths,
+} from "@/lib/media";
+import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
+import { FormattedText } from "@/components/codex/details/common/FormattedText";
+import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
+import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
+
+type Translator = (key: string, params?: Record<string, string | number>) => string | null;
+
+type CharacterSkillTrainingSectionProps = {
+  character: Character;
+  t: Translator;
+  skillLevels: Record<number, number>;
+  onSkillLevelChange: (id: number, val: number) => void;
+};
+
+type SkillNode = {
+  skill: Character["characterSkillTree"]["combatLine"]["combatSkill"];
+  statBoosts?: [
+    Character["characterSkillTree"]["combatLine"]["statBoost1"],
+    Character["characterSkillTree"]["combatLine"]["statBoost2"],
+  ];
+  isPassive?: boolean;
+  aux?: [
+    Character["characterSkillTree"]["passiveLine"]["extraEffect"],
+    Character["characterSkillTree"]["passiveLine"]["teamBuff"],
+  ];
+};
+
+type DescriptionCarrier = {
+  descriptionSections?: Array<{
+    title?: string;
+    description: string;
+  }>;
+};
+
+function getDescriptionSections(node: DescriptionCarrier) {
+  return node.descriptionSections ?? [];
+}
+
+type GroupedAttributesItem<T extends { group?: LocalizableValue }> =
+  | { type: "group"; name: string; attrs: Array<{ attr: T; attrIdx: number }> }
+  | { type: "single"; attr: T; attrIdx: number };
+
+function groupAttributesByName<T extends { group?: LocalizableValue }>(
+  attributes: T[]
+): GroupedAttributesItem<T>[] {
+  const grouped: GroupedAttributesItem<T>[] = [];
+
+  attributes.forEach((attr, attrIdx) => {
+    if (attr.group) {
+      const groupName = Array.isArray(attr.group) ? attr.group.join("|") : String(attr.group);
+      const last = grouped[grouped.length - 1];
+      if (last?.type === "group" && last.name === groupName) {
+        last.attrs.push({ attr, attrIdx });
+      } else {
+        grouped.push({
+          type: "group",
+          name: groupName,
+          attrs: [{ attr, attrIdx }],
+        });
+      }
+      return;
+    }
+
+    grouped.push({ type: "single", attr, attrIdx });
+  });
+
+  return grouped;
+}
+
+type ScalableValue = number | { base: number; incremental?: number };
+
+function getScaledValue(value: ScalableValue, level: number): number {
+  if (typeof value === "number") return value;
+  return value.base + (value.incremental || 0) * (level - 1);
+}
+
+function getOptionalScaledValue(
+  value: ScalableValue | undefined,
+  level: number
+): number | null {
+  if (value === undefined) return null;
+  return getScaledValue(value, level);
+}
+
+type RenderableAttribute = {
+  isPercentage?: boolean;
+  isMultiplying?: boolean;
+  suffix?: LocalizableValue;
+  extraSuffix?: LocalizableValue;
+};
+
+function resolveTranslation(t: Translator, value: string | string[] | undefined): string {
+  if (!value) return "";
+  if (Array.isArray(value)) {
+    return value.map((item) => t(String(item)) || String(item)).join("");
+  }
+  return t(String(value)) || String(value);
+}
+
+function renderAttributeValue(
+  attr: RenderableAttribute,
+  value: number,
+  extraValue: number | null | undefined,
+  t: Translator,
+  maxFractionDigits: number
+) {
+  const valueText = value.toLocaleString(undefined, {
+    maximumFractionDigits: maxFractionDigits,
+    minimumFractionDigits: 0,
+  });
+  const extraValueText =
+    extraValue === null || extraValue === undefined
+      ? null
+      : extraValue.toLocaleString(undefined, {
+        maximumFractionDigits: maxFractionDigits,
+        minimumFractionDigits: 0,
+      });
+  const percentText = attr.isPercentage ? "%" : "";
+  const suffixText = resolveTranslation(t, attr.suffix as string | string[]);
+  const extraSuffixText = resolveTranslation(t, attr.extraSuffix as string | string[]);
+  const isPlusSuffix = suffixText.trim() === "+";
+  const normalSuffixText = isPlusSuffix ? ` ${suffixText}` : suffixText;
+
+  if (attr.isMultiplying) {
+    if (extraValueText !== null) {
+      // e.g. "274% x 3 + 667%" or "6m x 6m"
+      if (suffixText.includes("+")) {
+        return (
+          <>
+            {valueText}
+            {percentText}
+            {" x "}
+            {suffixText}
+            {" "}
+            {extraValueText}
+            {extraSuffixText}
+          </>
+        );
+      }
+
+      return (
+        <>
+          {valueText}
+          {percentText}
+          {suffixText}
+          {" x "}
+          {extraValueText}
+          {extraSuffixText}
+        </>
+      );
+    }
+
+    return (
+      <>
+        {valueText}
+        {percentText}
+        {suffixText ? (
+          <>
+            {" x "}
+            {suffixText}
+          </>
+        ) : null}
+      </>
+    );
+  }
+
+  return (
+    <>
+      {valueText}
+      {percentText}
+      {normalSuffixText}
+      {extraValueText !== null && (
+        <>
+          {" "}
+          {extraValueText}
+          {extraSuffixText}
+        </>
+      )}
+    </>
+  );
+}
+
+export function CharacterSkillTrainingSection({
+  character,
+  t,
+  skillLevels,
+  onSkillLevelChange,
+}: CharacterSkillTrainingSectionProps) {
+  const { skillAttributeDecimals, showInternalIds } = useCodexSettings();
+
+  const skillNodes: SkillNode[] = [
+    {
+      skill: character.characterSkillTree.combatLine.combatSkill,
+      statBoosts: [
+        character.characterSkillTree.combatLine.statBoost1,
+        character.characterSkillTree.combatLine.statBoost2,
+      ],
+    },
+    {
+      skill: character.characterSkillTree.ultimateLine.ultimateSkill,
+      statBoosts: [
+        character.characterSkillTree.ultimateLine.statBoost1,
+        character.characterSkillTree.ultimateLine.statBoost2,
+      ],
+    },
+    {
+      skill: character.characterSkillTree.passiveLine.corePassive,
+      isPassive: true,
+      aux: [
+        character.characterSkillTree.passiveLine.extraEffect,
+        character.characterSkillTree.passiveLine.teamBuff,
+      ],
+    },
+  ];
+
+  return (
+    <CollapsiblePanel title="Skill Training" className="relative z-10 mt-8 w-full">
+      <div className="rounded-xl border border-[var(--panel-border)] bg-[rgba(25,18,45,0.75)] p-5 backdrop-blur-md">
+        <h2 className="heading-bar text-2xl mb-4">Skill Training</h2>
+        <div className="mt-4 grid grid-cols-1 items-start gap-6 xl:grid-cols-3">
+          {skillNodes.map((node) => {
+            const skill = node.skill;
+            const currentSkillLvl = skillLevels[skill.id] || 10;
+
+            return (
+              <div key={skill.id} className="group relative flex flex-col">
+                {node.statBoosts && (
+                  <div className="absolute -top-5 right-4 z-30 flex gap-3">
+                    {node.statBoosts.map((boost, idx) => (
+                      <div
+                        key={idx}
+                        className="group/node relative flex h-[40px] w-[40px] cursor-help items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] transition-all duration-200 hover:scale-110 hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)]"
+                      >
+                        <span className="text-[11px] font-bold tracking-tighter text-[rgba(255,255,255,0.9)] transition-colors group-hover/node:text-[var(--accent-gold)]">
+                          +{boost?.attributes?.[0]?.value}
+                          {boost?.attributes?.[0]?.isPercentage ? "%" : ""}
+                        </span>
+
+                        <div className="pointer-events-none absolute bottom-full right-1/2 z-50 mb-3 hidden w-40 translate-x-1/2 rounded border border-[rgba(255,255,255,0.15)] bg-black/95 p-3 text-center text-[11px] shadow-[0_4px_25px_rgba(0,0,0,0.8)] group-hover/node:block">
+                          <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
+                            {t(String(boost?.name)) || String(boost?.name)}
+                          </p>
+                          <p className="italic leading-tight text-[var(--text-muted)]">
+                            {t(String(boost?.description)) || String(boost?.description)}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                <article className="relative z-10 flex flex-col overflow-hidden rounded-xl border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.03)] p-4 shadow-lg transition-all group-hover:border-[rgba(255,255,255,0.2)] group-hover:bg-[rgba(255,255,255,0.06)]">
+                  <div
+                    className={`pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full blur-3xl opacity-10 transition-opacity group-hover:opacity-20 ${node.isPassive ? "bg-[#a0a0ff]" : "bg-[var(--accent-gold)]"
+                      }`}
+                  />
+
+                  <div className="mb-4 flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <div className="h-14 w-14 overflow-hidden rounded-xl border border-[rgba(255,255,255,0.15)] bg-[rgba(0,0,0,0.3)] shadow-lg transition-colors group-hover:border-[var(--accent-gold)]">
+                        <SmartImage
+                          bases={getCharacterImageBases(character.internalName, skill.icon)}
+                          alt={`${skill.id} icon`}
+                          className="h-full w-full object-cover"
+                          formats={getCharacterImageFormats(skill.icon)}
+                          fallback={null}
+                        />
+                      </div>
+                      <div>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <p className="text-2xl font-bold leading-tight text-white">
+                            {t(String(skill.name)) ||
+                              t(`skills.${skill.id}.name`) ||
+                              String(skill.name)}
+                          </p>
+                          {showInternalIds && (
+                            <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
+                              {skill.id}
+                            </span>
+                          )}
+                        </div>
+                        <div className="mt-1 flex items-center gap-2">
+                          <span
+                            className={`rounded border px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-widest shadow-sm ${node.isPassive
+                              ? "text-[#a0a0ff] border-[#a0a0ff33] bg-[#a0a0ff11]"
+                              : "text-[var(--accent-gold)] border-[rgba(184,158,103,0.2)] bg-[rgba(184,158,103,0.1)]"
+                              }`}
+                          >
+                            {skill.category}
+                          </span>
+                          <span className="text-sm font-mono font-bold text-white opacity-80">
+                            Lv. {currentSkillLvl}
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="mb-4">
+                    <DetailSlider
+                      min={1}
+                      max={12}
+                      value={currentSkillLvl}
+                      onChange={(val) => onSkillLevelChange(skill.id, val)}
+                      small
+                    />
+                  </div>
+
+                  <div className="mb-4">
+                    <div className="relative z-20 border-l-2 border-[rgba(255,255,255,0.1)] pl-3 text-md italic leading-relaxed">
+                      <div className="text-[rgba(255,255,255,0.8)]">
+                        <FormattedText
+                          text={
+                            t(String(skill.description)) ||
+                            t(`skills.${skill.id}.description`) ||
+                            String(skill.description)
+                          }
+                        />
+                      </div>
+                      {getDescriptionSections(skill as DescriptionCarrier).map((section, idx) => (
+                        <div key={`skill-extra-${idx}`} className="mt-2">
+                          {section.title && (
+                            <p className="mb-0.5 text-[10px] font-bold uppercase tracking-wider text-[rgba(192,64,208,1)]">
+                              {t(String(section.title)) || String(section.title)}
+                            </p>
+                          )}
+                          <div className="text-sm font-medium not-italic text-[rgba(192,64,208,0.85)]">
+                            <FormattedText text={t(String(section.description)) || String(section.description)} />
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="mb-4 flex flex-col gap-1.5 rounded-lg border border-[rgba(255,255,255,0.03)] bg-[rgba(0,0,0,0.2)] p-2.5 shadow-inner">
+                    {groupAttributesByName(skill.attributes || []).map((item, groupIdx) => {
+                      if (item.type === "group") {
+                        return (
+                          <div key={`group-${groupIdx}`} className="mt-1 first:mt-0">
+                            <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-[var(--accent-gold)] opacity-50">
+                              {resolveTranslation(t, item.name as string | string[])}
+                            </p>
+                            <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
+                              {item.attrs.map(({ attr, attrIdx }) => {
+                                const val = getScaledValue(attr.values, currentSkillLvl);
+                                const extraVal = getOptionalScaledValue(attr.extraValues, currentSkillLvl);
+
+                                return (
+                                  <div
+                                    key={attrIdx}
+                                    className="flex justify-between border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
+                                  >
+                                    <span className="mr-2 truncate text-sm text-[var(--text-muted)]">
+                                      {resolveTranslation(t, attr.label as string | string[])}
+                                    </span>
+                                    <span className="text-sm font-mono font-bold text-white">
+                                      {renderAttributeValue(attr, val, extraVal, t, skillAttributeDecimals)}
+                                    </span>
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          </div>
+                        );
+                      }
+
+                      const { attr, attrIdx } = item;
+                      const val = getScaledValue(attr.values, currentSkillLvl);
+                      const extraVal = getOptionalScaledValue(attr.extraValues, currentSkillLvl);
+
+                      return (
+                        <div
+                          key={attrIdx}
+                          className="flex justify-between border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
+                        >
+                          <span className="mr-2 truncate text-sm text-[var(--text-muted)]">
+                            {resolveTranslation(t, attr.label as string | string[])}
+                          </span>
+                          <span className="text-sm font-mono font-bold text-white">
+                            {renderAttributeValue(attr, val, extraVal, t, skillAttributeDecimals)}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div className="mt-auto">
+                    {node.aux ? (
+                      <div className="grid grid-cols-1 gap-2 border-t border-[rgba(255,255,255,0.05)] pt-3">
+                        {node.aux.map((auxNode, idx) => (
+                          <div
+                            key={idx}
+                            className="rounded border border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.03)] p-3 transition-colors hover:bg-[rgba(255,255,255,0.05)]"
+                          >
+                            <div className="min-w-0">
+                              <div className="mb-1 flex items-start justify-between gap-3">
+                                <div className="min-w-0">
+                                  <div className="flex flex-wrap items-center gap-2">
+                                    <p className="min-w-0 text-md font-bold leading-tight text-white">
+                                      {t(String(auxNode?.name)) ||
+                                        t(`skills.${auxNode?.id}.name`) ||
+                                        String(auxNode?.name)}
+                                    </p>
+                                    {showInternalIds && auxNode?.id && (
+                                      <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[10px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
+                                        {auxNode.id}
+                                      </span>
+                                    )}
+                                  </div>
+                                </div>
+                                <p className="shrink-0 pt-0.5 text-right text-[10px] font-bold uppercase tracking-widest text-[var(--accent-gold)] opacity-80">
+                                  {idx === 0 ? "Extra Effect" : "Team Synergy"}
+                                </p>
+                              </div>
+                              <div className="text-sm italic leading-relaxed text-[rgba(255,255,255,0.65)]">
+                                <FormattedText
+                                  text={
+                                    t(String(auxNode?.description)) ||
+                                    t(`skills.${auxNode?.id}.description`) ||
+                                    String(auxNode?.description)
+                                  }
+                                />
+                                {getDescriptionSections((auxNode || {}) as DescriptionCarrier).map((section, sectionIdx) => (
+                                  <div key={`aux-extra-${idx}-${sectionIdx}`} className="mt-2 not-italic">
+                                    {section.title && (
+                                      <p className="mb-0.5 text-[10px] font-bold uppercase tracking-wider text-[rgba(192,64,208,1)]">
+                                        {t(String(section.title)) || String(section.title)}
+                                      </p>
+                                    )}
+                                    <div className="text-[rgba(192,64,208,0.85)]">
+                                      <FormattedText text={t(String(section.description)) || String(section.description)} />
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+                              {auxNode?.attributes && auxNode.attributes.length > 0 && (
+                                <div className="mt-2 flex flex-col gap-1 rounded-md border border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.2)] p-2">
+                                  {groupAttributesByName(auxNode.attributes).map((item, groupIdx) => {
+                                    if (item.type === "group") {
+                                      return (
+                                        <div key={`aux-group-${groupIdx}`} className="mt-1 first:mt-0">
+                                          <p className="mb-1 text-[9px] font-bold uppercase tracking-wider text-[var(--accent-gold)] opacity-50">
+                                            {resolveTranslation(t, item.name as string | string[])}
+                                          </p>
+                                          <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
+                                            {item.attrs.map(({ attr, attrIdx }) => (
+                                              <div
+                                                key={attrIdx}
+                                                className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[11px] last:border-b-0 last:pb-0"
+                                              >
+                                                <span className="pr-2 text-[var(--text-muted)]">
+                                                  {resolveTranslation(t, attr.label as string | string[])}
+                                                </span>
+                                                <span className="font-mono font-bold text-white">
+                                                  {renderAttributeValue(attr, attr.value, attr.extraValue, t, skillAttributeDecimals)}
+                                                </span>
+                                              </div>
+                                            ))}
+                                          </div>
+                                        </div>
+                                      );
+                                    }
+
+                                    const { attr, attrIdx } = item;
+                                    return (
+                                      <div
+                                        key={attrIdx}
+                                        className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[12px] last:border-b-0 last:pb-0"
+                                      >
+                                        <span className="pr-2 text-[var(--text-muted)]">
+                                          {resolveTranslation(t, (attr as any).label as string | string[])}
+                                        </span>
+                                        <span className="font-mono font-bold text-white">
+                                          {renderAttributeValue(attr, attr.value, attr.extraValue, t, skillAttributeDecimals)}
+                                        </span>
+                                      </div>
+                                    );
+                                  })}
+                                </div>
+                              )}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    ) : skill.video ? (
+                      <div className="relative overflow-hidden rounded-lg border border-[rgba(255,255,255,0.1)] bg-black aspect-[5/2]">
+                        <video
+                          loop
+                          muted
+                          autoPlay
+                          playsInline
+                          className="h-full w-full object-cover"
+                          poster={`${getCharacterImageBases(character.internalName, skill.icon)[0]}.svg`}
+                        >
+                          {getCharacterVideoPaths(character.internalName, skill.video).map((src) => (
+                            <source key={src} src={src} type="video/mp4" />
+                          ))}
+                        </video>
+                      </div>
+                    ) : (
+                      <div className="rounded-lg border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.01)] py-6 text-center">
+                        <p className="text-[10px] uppercase tracking-tighter text-[var(--text-muted)] opacity-40">
+                          System Core Synchronized
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                </article>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </CollapsiblePanel>
+  );
+}

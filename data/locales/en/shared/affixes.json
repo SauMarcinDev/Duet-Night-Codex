@@ -1,0 +1,56 @@
+{
+    "1001": {
+        "description": "Auto-Pickup Range +{0}m"
+    },
+    "1002": {
+        "description": "Increases loot drop rate by {0}"
+    },
+    "1003": {
+        "description": "EXP gained by defeating enemies +{0}"
+    },
+    "1004": {
+        "description": "Revival Attempt +{0}"
+    },
+    "1005": {
+        "description": "Movement Speed +{0}"
+    },
+    "1006": {
+        "description": "Jump Speed +{0}"
+    },
+    "1007": {
+        "description": "Helix Leap Speed +{0}"
+    },
+    "1008": {
+        "description": "Slide Speed +{0}"
+    },
+    "1009": {
+        "description": "Dodge CD -{0}"
+    },
+    "1010": {
+        "description": "ATK +{0}"
+    },
+    "1011": {
+        "description": "DEF +{0}"
+    },
+    "1012": {
+        "description": "Max HP +{0}"
+    },
+    "1013": {
+        "description": "Max Shield +{0}"
+    },
+    "1014": {
+        "description": "Support Skill CD -{0}"
+    },
+    "1015": {
+        "description": "Grants an additional {0} EXP when used as material"
+    },
+    "1016": {
+        "description": "Quick Crack Mechanism"
+    },
+    "1017": {
+        "description": "Auto reel-in enabled"
+    },
+    "1018": {
+        "description": "Auto-cast enabled for Geniemon Support Skills"
+    }
+}

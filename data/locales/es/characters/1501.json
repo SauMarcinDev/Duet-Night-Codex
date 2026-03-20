@@ -1,0 +1,46 @@
+{
+    "name": "Lisbell",
+    "subtitle": "Paciencia · Petulancia",
+    "skills": {
+        "1501": {
+            "DmgdDown": "Reducción de Daño Recibido con [Impaciencia]",
+            "ExtraTime": "Duración de [Impaciencia]",
+            "FullHeavyAttackDmg": "Daño de Ataque Cargado: nivel S",
+            "HeavyAttackCombo": "Puntos de combo obtenidos durante la carga",
+            "HeavyAttackLoopSp": "Costo de Cordura durante la carga",
+            "HeavyAttackSp": "Costo de Cordura del Ataque Cargado",
+            "PassiveLevel": "× nivel de mejora de [Samael]",
+            "PassiveTime": "Duración de la mejora de [Samael]",
+            "term_Buff01": "Impaciencia",
+            "term_exp_Buff01": "No sufre Aturdimiento al recibir daño y el Daño Recibido se reduce."
+        },
+        "150101": {
+            "name": "En Nombre de la Paciencia",
+            "description": "Se lanza hacia adelante e inflige daño de área Lumino 3 veces a lo largo del recorrido; luego cae e inflige daño Lumino de área."
+        },
+        "150102": {
+            "name": "¡No puedo más!",
+            "description": "Cambia el Arma cuerpo a cuerpo a [Samael] e inflige daño Lumino de área a los enemigos frontales. Mientras empuñas [Samael], usa la habilidad de nuevo para retirar [Samael].\nCon [Samael], los Ataques Normales encadenan hasta 4 golpes.\nCon [Samael], mantener para cargar consume Cordura con el tiempo; durante la carga, obtiene [Impaciencia] y gana puntos de combo cada 0,5 s.\nAl soltar, al alcanzar el nivel máximo de combo o al quedar sin Cordura, desata un Ataque Cargado que inflige daño Lumino de área al frente."
+        },
+        "150103": {
+            "name": "¡Bah!",
+            "description": "Al aumentar el nivel de combo, inflige Daño Lumino a los enemigos cercanos y mejora [Samael].\nEn niveles de combo C/B/A/S, el nivel de mejora de [Samael] pasa a 1/2/3/4. Al perder niveles de combo, el nivel de mejora actual de [Samael] persiste durante un tiempo adicional.\nSegún el nivel de mejora de [Samael], aumenta el Rango de Ataque y la Probabilidad de Activación del Arma de Consonancia del usuario."
+        },
+        "150104": {
+            "name": "¡¡¡No puedo mantener la calma!!!",
+            "description": "Al desatar el Ataque Cargado de [Samael] con nivel de combo S, la duración de [Impaciencia] se extiende."
+        }
+    },
+    "introns": {
+        "iLvl1": "Al usar [En Nombre de la Paciencia], el ATQ del personaje aumenta en {0} durante {1} s.",
+        "iLvl2": "Al activar un efecto adicional con daño, obtiene 1 punto de combo adicional.",
+        "iLvl3": "[En Nombre de la Paciencia] nivel +2, [¡Bah!] nivel +1.",
+        "iLvl4": "Al aumentar el Nivel de Combo, obtiene {0} puntos de combo adicionales.",
+        "iLvl5": "[¡No puedo más!] nivel +2, [¡Bah!] nivel +1.",
+        "iLvl6": "Después de usar [¡No puedo más!] o el Ataque Cargado de [Samael], obtiene {0} daño adicional Lumino durante {1}s."
+    },
+    "profile": {
+        "allegiance": "Iglesia Elysiana",
+        "birthplace": "Iglesia Elysiana"
+    }
+}

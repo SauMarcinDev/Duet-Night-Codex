@@ -1,0 +1,119 @@
+{
+  "events": {
+    "event-ode-to-the-bloom": {
+      "title": "Oda a la floración",
+      "description": "Inicia sesión durante 7 días para reclamar las recompensas"
+    },
+    "event-under-the-apricot-petals": {
+      "title": "Bajo los pétalos del albaricoquero"
+    },
+    "event-message-of-the-nightingale": {
+      "title": "Mensaje del Ruiseñor",
+      "description": "Inicia sesión durante 7 días para reclamar las recompensas"
+    },
+    "event-when-the-stone-falls": {
+      "title": "La ficha echada no se retracta"
+    },
+    "event-drift-of-youth": {
+      "title": "Deriva de la Juventud",
+      "description": "Inicia sesión durante 7 días para reclamar las recompensas"
+    },
+    "event-huaxu-incense-and-marvels": {
+      "title": "Huaxu — Incienso y Maravillas",
+      "description": "Huaxu, una tierra tranquila envuelta en incienso.\nHas sido invitado, esperando que Zhiliu te revele un paisaje etéreo, a la vez inmortal y nunca antes visto."
+    },
+    "progression-mystic-maze": {
+      "title": "Laberinto místico",
+      "subtitle": "El Abismo del Reino Celestial: Tomo I",
+      "description": "Permíteme guiarte por los interminables senderos del tiempo."
+    },
+    "event-voyage-into-the-long-night": {
+      "title": "Viaje hacia la larga noche"
+    },
+    "event-step-into-the-rainveil": {
+      "title": "Entra en la lluvia torrencial"
+    },
+    "event-stranger-from-afar": {
+      "title": "Visitante de lejos",
+      "description": "Como un Phoxcazador experimentado , se te ha recomendado ayudarla a prepararse. Recolecta lo que necesita y gana generosas recompensas."
+    },
+    "event-friendly-games": {
+      "title": "Juegos amistosos",
+      "description": "E-eh, ¡espera! ¡ESPERA! ¡Esta vez resolvamos esto... de manera civilizada, ¿vale!? ¡Por ejemplo... con una apuesta! ¡Si superas este pequeño desafío, el botín será todo tuyo!\n\n— Lulu, la saqueadora de botín, acurrucada en el suelo, pidiendo misericordia"
+    },
+    "event-roaring-drills": {
+      "title": "Ejercicios retumbantes",
+      "description": "Entrenamiento de artillería de precisión, una prueba de fuego. Apunta, dispara y cumple con todos los objetivos del ejercicio."
+    },
+    "event-guiding-luno": {
+      "title": "Guiando a Luno"
+    },
+    "event-bountiful-day": {
+      "title": "Día de abundancia",
+      "description": "Durante el evento, las tasas de caída de Cuña Demoníaca se incrementan en los encargos del Manual del Noctoviajero. También están disponibles encargos de Cuña Demoníaca de tiempo limitado."
+    },
+    "event-a-rainbow-coloured-dream": {
+      "title": "Un sueño de colores del arcoíris",
+      "description": "Cuando un joven ruiseñor deja su nido, descubre la inmensidad del cielo, roza los suaves campos... pero también enfrenta la lluvia helada y los vientos furiosos.\nSin embargo, la niña no dará marcha atrás: con su pincel mágico, pintará un sueño en cada tono. Y en este mundo duro y implacable, buscará un rincón de cielo eternamente claro, cálido como en los cuentos que la hacen soñar."
+    },
+    "event-lunos-special-theatre": {
+      "title": "Teatro Especial de Luno",
+      "description": "Cuando la Carnaval de la Vela de Plata terminó entre una serie de incidentes imprevistos, una nueva sombra se abatió sobre Lago Helado.\nEn este momento crítico, aún lleno de incertidumbre, apareció quien se proclama la Reina Demonio de la Luz."
+    },
+    "event-restless-hum": {
+      "title": "Tumulto inquietante"
+    },
+    "event-tummy-full-hands-full": {
+      "title": "Barriga llena, manos llenas"
+    },
+    "event-top-up-refund": {
+      "title": "Reembolso de recarga"
+    },
+    "event-marks-in-the-sand": {
+      "title": "Marcas en la arena"
+    },
+    "event-when-dreams-gild-the-night": {
+      "title": "Cuando los sueños se visten de noche"
+    },
+    "event-gleam-of-flowing-waters": {
+      "title": "Destello de aguas corrientes",
+      "description": "Las mareas para lavar el polvo, las olas para calmar el corazón."
+    },
+    "event-bon-voyage": {
+      "title": "Peregrinaje del largo viaje"
+    },
+    "event-hymn-of-abundance": {
+      "title": "Himno de la abundancia"
+    },
+    "event-helix-of-bonds": {
+      "title": "Espiral de los vínculos"
+    },
+    "event-intersecting-footprints": {
+      "title": "Huellas que se cruzan"
+    },
+    "event-curated-sealed-missive": {
+      "title": "Carta secreta seleccionada"
+    },
+    "event-covenant-of-avian-spirit": {
+      "title": "Pacto de Ave espiritual",
+      "description": "Una Ave espiritual onírica te trae una nueva ramita y nuevos desafíos.\nCompleta las Pruebas de Ave espiritual de tiempo limitado para ganar recompensas del evento."
+    },
+    "event-traces-in-the-sand": {
+      "title": "Marcas en la arena"
+    },
+    "banner-summer-dreams-aflutter": {
+      "title": "Sueños de verano"
+    },
+    "banner-oceans-distant-rhythm": {
+      "title": "Ritmo lejano del océano"
+    },
+    "progression-immersive-theatre": {
+      "title": "Teatro inmersivo",
+      "description": "Espectador o protagonista, la elección es tuya. Entra en tu propia escena, donde el coraje enfrenta a los adversarios más poderosos, y donde la alegría de un desenlace perfecto te espera."
+    },
+    "event-phoxhunter-summit": {
+      "title": "Cumbre de Phoxcazador",
+      "description": "La competencia está grabada en la naturaleza humana. Ha sostenido a nuestros pueblos, los ha hecho crecer y perdurar hasta hoy. Pero aquí, no se trata de la ley del más fuerte. Es una rivalidad controlada — un fuego que da impulso al grupo y forja leyendas."
+    }
+  }
+}

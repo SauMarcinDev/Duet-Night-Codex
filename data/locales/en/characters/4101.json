@@ -1,0 +1,49 @@
+{
+    "name": "Rhythm",
+    "subtitle": "Beaconlight Seeker",
+    "skills": {
+        "4101": {
+            "Passive_Per": "Conversion Percentage",
+            "Skill02AddSpeed": "Movement SPD Boost",
+            "Skill02_BuffLastTime": "[Electric Charge] Duration",
+            "Skill02_Damage01": "Targeted Damage",
+            "Skill02_Damage02": "[Electric Charge] DMG",
+            "Skill02_Radius01": "Effect Radius",
+            "Skill02_Radius02": "[Positive Charge] Effect Radius",
+            "section_skill02_01": "Electro Surge",
+            "section_skill02_02": "Electric Charge",
+            "term_Skill02_01": "Electro Surge",
+            "term_Skill02_02": "Electric Charge",
+            "term_exp_Skill02_01": "Increases Movement Speed for self and allies. Every second, deals Electro Damage to 1 random enemy in range, alternating between [Positive Charge] and [Negative Charge]. Prioritises enemies with no [Electric Charge].",
+            "term_exp_Skill02_02": "Target with [Positive Charge] selects 1 random target with [Negative Charge] within range every 3s, both being pulled towards the midpoint between their positions and taking Electro Damage. If no [Negative Charge] targets are around, selects 1 random target to take Electro Damage together. \nWhen a target with [Electric Charge] is inflicted with the same charge type again, the duration of the [Electric Charge] on them is refreshed, and they cannot be applied with the opposite [Electric Charge] type."
+        },
+        "410101": {
+            "name": "Volt Rush",
+            "description": "Rhythm leaps forward, dealing Electro Damage to enemies along the path.\nWhen the [Electric Energy] point is no less than 30, consumes 30 points to increase the leap speed and [Volt Rush]'s damage, and grants an effect that increases the damage dealt by Rhythm."
+        },
+        "410102": {
+            "name": "Electro Vortex",
+            "description": "Deals Electro Damage to enemies within range and enters [Electro Surge] state, during which it continuously consumes Sanity.\n[Electro Surge] state ends when Sanity drops to 0 or when the skill is used again."
+        },
+        "410103": {
+            "name": "Tactical Preservation",
+            "description": "When consuming Sanity, converts a percentage of consumed Sanity into [Electric Energy]. The upper limit of [Electric Energy] is equal to the max Sanity."
+        },
+        "410104": {
+            "name": "Poweroff Anxiety",
+            "description": "When consuming [Electric Energy], converts 50% of the consumed [Electric Energy] into Sanity."
+        }
+    },
+    "introns": {
+        "iLvl1": "[Electric Charge] deals AoE Damage within a 3-metre radius.",
+        "iLvl2": "When an enemy with [Electric Charge] is defeated, their [Electric Charge] is transferred to another random target within a 20-metre radius.\nThe transferred [Electric Charge] retains its remaining duration, allowing the effect to continue on the new target.",
+        "iLvl3": "[Volt Rush] Level +2, [Tactical Preservation] Level +1.",
+        "iLvl4": "At the start of battle, Rhythm gains [Electric Energy] equal to {0} of her Max Sanity.",
+        "iLvl5": "[Electro Vortex] Level +2, [Tactical Preservation] Level +1.",
+        "iLvl6": "The number of enemies [Electro Surge] deals damage to per second is increased to 2."
+    },
+    "profile": {
+        "allegiance": "The 6th Legion",
+        "birthplace": "Hyperborean Empire"
+    }
+}

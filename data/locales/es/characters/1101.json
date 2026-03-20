@@ -1,0 +1,43 @@
+{
+    "name": "Berenica",
+    "subtitle": "El Futuro Expectante",
+    "skills": {
+        "1101": {
+            "WaveDamage1": "Daño de onda de espada de 1.º golpe",
+            "WaveDamage2": "Daño de onda de espada de 2.º golpe",
+            "WaveDamage3": "Daño de onda de espada de 3.º golpe",
+            "WaveDamage4": "Daño de onda de espada de 4.º golpe",
+            "WaveDamage5": "Daño de onda de espada de 5.º golpe",
+            "WaveDamageOn": "Daño de onda de espada",
+            "WaveWidth": "Ancho de onda de espada"
+        },
+        "110101": {
+            "name": "Luz Tenue",
+            "description": "Carga hacia adelante y inflige daño Umbro de área 4 veces a lo largo de la trayectoria."
+        },
+        "110102": {
+            "name": "Llama Infernal",
+            "description": "Cambia el Arma cuerpo a cuerpo a [Ymir] y lanza 1 onda de espada. Al realizar un Ataque Normal con [Ymir], desata ondas de espada en la dirección del ataque.\nDurante el uso de [Ymir], Berenica no sufre Aturdimiento al recibir daño y consume Cordura continuamente. Cuando la Cordura llega a 0 o se vuelve a usar esta habilidad, [Ymir] se retira."
+        },
+        "110103": {
+            "name": "Recuperación",
+            "description": "Al infligir daño con [Luz Tenue] o con una espada, Berenica tiene probabilidad de recuperar Cordura."
+        },
+        "110104": {
+            "name": "Requemar",
+            "description": "Después de usar [Llama Infernal], el siguiente [Luz Tenue] no consumirá Cordura."
+        }
+    },
+    "introns": {
+        "iLvl1": "Al usar Salto Espiral o [Luz Tenue], Berenica obtiene 1 acumulación de Eficiencia de Habilidad +{0} durante {1} s, hasta 3 acumulaciones.",
+        "iLvl2": "Aumenta el daño infligido en {0} contra objetivos con un porcentaje de PV inferior al de Berenica.",
+        "iLvl3": "[Luz Tenue] nivel +2; [Recuperación] nivel +1.",
+        "iLvl4": "Aumenta el ATQ de Berenica en {0} por cada nivel del combo.",
+        "iLvl5": "[Llama Infernal] nivel +2; [Recuperación] nivel +1.",
+        "iLvl6": "Después de usar [Llama Infernal], al lanzar ondas de espada hay probabilidad de generar 1 onda adicional. La probabilidad equivale al {0} de la Probabilidad de Activación de [Ymir]."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperborean"
+    }
+}

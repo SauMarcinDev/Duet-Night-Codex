@@ -1,0 +1,53 @@
+{
+    "1001": {
+        "description": "Sammelradius +{0} m"
+    },
+    "1002": {
+        "description": "Erhöht Beute-Droprate um {0}"
+    },
+    "1003": {
+        "description": "Erhaltene EP durch das Besiegen von Gegnern +{0}"
+    },
+    "1004": {
+        "description": "Wiederbelebungsversuch +{0}"
+    },
+    "1005": {
+        "description": "Bewegungs-GES +{0}"
+    },
+    "1006": {
+        "description": "Sprung-GES +{0}"
+    },
+    "1007": {
+        "description": "Spiralsprung-GES +{0}"
+    },
+    "1008": {
+        "description": "Gleitungs-GES +{0}"
+    },
+    "1009": {
+        "description": "Ausweichen-Abk. -{0}"
+    },
+    "1010": {
+        "description": "ANG +{0}"
+    },
+    "1011": {
+        "description": "VTD +{0}"
+    },
+    "1012": {
+        "description": "Max. LP +{0}"
+    },
+    "1013": {
+        "description": "Max. Schild +{0}"
+    },
+    "1014": {
+        "description": "Abk. der Unterstützungsfähigkeit -{0}"
+    },
+    "1015": {
+        "description": "Gewährt bei der Verwendung als Material zusätzlich {0} Punkte EP"
+    },
+    "1016": {
+        "description": "Schnellbruch-Mechanismus"
+    },
+    "1017": {
+        "description": "Automatisches Einholen aktiviert"
+    }
+}

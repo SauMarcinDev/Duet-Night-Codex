@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Terrain de Jeu de Développement",
+    "home": "Accueil",
+    "settings": "Paramètres"
+  },
+  "stats": {
+    "atk": "ATQ",
+    "hp": "PV",
+    "sanity": "Santé Mentale",
+    "def": "DEF (Statique)",
+    "shield": "Bouclier (Statique)",
+    "vol": "Limite de Tolérance (Vol)"
+  },
+  "labels": {
+    "loading": "Chargement des Dictionnaires...",
+    "skillLvl": "Niveau de Compétence {level} / {max}",
+    "charLvl": "Niv Perso {level} / {max}",
+    "multiplier": "Multiplicateur : x{value}",
+    "expNext": "EXP pour le niveau SUIVANT :",
+    "levelingChar": "Mise à Niveau : Personnage ({name})",
+    "source": "Sources des Fragments de pensée"
+  },
+  "profile": {
+    "allegiance": "Affiliation",
+    "birthplace": "Lieu de naissance",
+    "birthday": "Anniversaire",
+    "characterInfo": "Présentation du personnage",
+    "gender": "Genre",
+    "genderOptions": {
+      "female": "Femme",
+      "male": "Homme"
+    },
+    "preferredMelee": "Arme de melee preferee",
+    "preferredRanged": "Arme a distance preferee",
+    "traits": "Traits",
+    "characterRoles": "Roles du personnage"
+  },
+  "archive": {
+    "filters": {
+      "modType": "Type d'arme",
+      "suitabilityType": "Compatibilite",
+      "suitabilityElements": "Elements compatibles",
+      "role": "Rôle",
+      "element": "Élément",
+      "playStyle": "Style de jeu",
+      "preferredMelee": "Mêlée préf.",
+      "preferredRanged": "Distance préf.",
+      "weaponKind": "Type d'arme",
+      "category": "Catégorie",
+      "meleeType": "Mêlée",
+      "rangedType": "Distance",
+      "attackType": "Type d'attaque",
+      "trackType": "Type de track",
+      "wedgeCategory": "Catégorie",
+      "rarity": "Rareté"
+    },
+    "actions": {
+      "clearFilters": "Effacer les filtres"
+    },
+    "help": {
+      "filterHint": "Un clic inclut · deux clics excluent · troisième clic ou clic droit réinitialise"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "Personnage",
+    "melee": "Melee",
+    "ranged": "Distance",
+    "meleeConsonance": "Consonance melee",
+    "rangedConsonance": "Consonance distance"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "Aventurier",
+      "description": "Compétent en combat."
+    },
+    "impressionBenefit": {
+      "name": "Impression : Avantage",
+      "description": "Privilégie le gain et l’efficacité des résultats."
+    },
+    "impressionChaos": {
+      "name": "Impression : Chaos",
+      "description": "Suit avant tout ses envies, libre de toute contrainte."
+    },
+    "gleaner": {
+      "name": "Collecteur",
+      "description": "Compétent en collecte de ressources."
+    },
+    "impressionEmpathy": {
+      "name": "Impression : Empathie",
+      "description": "Grande sensibilité émotionnelle et empathie naturelle."
+    },
+    "piscator": {
+      "name": "Pêcheur",
+      "description": "Compétent en pêche."
+    },
+    "fortuneFavour": {
+      "name": "Favori de la Fortune",
+      "description": "Souvent favorisé par la chance, obtient des gains inattendus."
+    },
+    "geologist": {
+      "name": "Prospecteur",
+      "description": "Compétent en extraction minière."
+    },
+    "impressionMorality": {
+      "name": "Impression : Morale",
+      "description": "Défend la justice et les bonnes mœurs."
+    },
+    "tamer": {
+      "name": "Dresseur",
+      "description": "Compétent dans l’entraînement des Géniemon."
+    },
+    "keenInsight": {
+      "name": "Sens affûté",
+      "description": "Souci du détail, augmente les chances de réussite."
+    },
+    "astuteMind": {
+      "name": "Opportuniste",
+      "description": "À l’aise dans toutes les situations, peut obtenir des récompenses bonus."
+    },
+    "impressionWisdom": {
+      "name": "Impression : Sagesse",
+      "description": "Esprit vif ou expertise approfondie dans un domaine."
+    },
+    "raptAttention": {
+      "name": "Focus absolu",
+      "description": "Travaille avec efficacité, réduisant la durée des expéditions."
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "DPS",
+      "description": "Inflige de lourds dégâts."
+    },
+    "Support": {
+      "name": "Soutien",
+      "description": "Apporte divers effets de soutien."
+    },
+    "SkillDMG": {
+      "name": "DGT compétence",
+      "description": "Dégâts principalement issus des compétences."
+    },
+    "WeaponDMG": {
+      "name": "DGT arme",
+      "description": "Dégâts principalement issus des attaques d’arme."
+    },
+    "Consonance": {
+      "name": "Consonance",
+      "description": "Excelle à activer ou renforcer les synergies des armes de consonance."
+    },
+    "Summon": {
+      "name": "Invocation",
+      "description": "Invoque des entités ou constructions pour assister au combat."
+    },
+    "CrowdControl": {
+      "name": "Contrôle de foule",
+      "description": "Entrave les ennemis ou perturbe leurs actions."
+    },
+    "Healing": {
+      "name": "Soin",
+      "description": "Se spécialise dans la restauration des PV pour soi ou les alliés."
+    },
+    "Shielding": {
+      "name": "Bouclier",
+      "description": "Crée des boucliers protecteurs pour absorber les dégâts reçus."
+    },
+    "SanityRecovery": {
+      "name": "Récup. de lucidité",
+      "description": "Améliore la récupération de lucidité pour maintenir le rythme du combat."
+    },
+    "HPScale": {
+      "name": "Échelle PV",
+      "description": "Les performances reposent principalement sur les PV max."
+    },
+    "DEFScale": {
+      "name": "Échelle DEF",
+      "description": "Les performances reposent principalement sur la DEF."
+    },
+    "SanityScale": {
+      "name": "Échelle lucidité",
+      "description": "Les performances reposent principalement sur la lucidité max."
+    }
+  },
+  "playStyles": {
+    "MainChar": "Personnage principal",
+    "CombatPartner": "Partenaire de combat",
+    "Any": "Polyvalent"
+  },
+  "elements": {
+    "Pyro": "Pyro",
+    "Hydro": "Hydro",
+    "Anemo": "Anémo",
+    "Electro": "Électro",
+    "Lumino": "Lumino",
+    "Umbro": "Umbro",
+    "Non": "Non-élémentaire"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "Géniemon actif",
+      "Inactive": "Géniemon inactif"
+    },
+    "labels": {
+      "location": "Lieu",
+      "rarity": "Rarete",
+      "ascensionLevel": "Niveau d'ascension",
+      "activeSkill": "Competence active",
+      "passiveSkill": "Competence passive",
+      "traits": "Traits"
+    },
+    "locations": {
+      "Everywhere": "Partout"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+    "name": "Su Yi",
+    "subtitle": "Joven Milano",
+    "skills": {
+        "1504": {
+            "_Skill01_SecondSpChangeScd01": "Consumo de [Energía del artífice] por segundo durante [Crucero]",
+            "_Skill01_SecondSpChangeScd02": "Consumo de [Energía del artífice] por segundo durante el ascenso",
+            "term_ExtraPassive_01": "Escudo del artífice",
+            "term_Passive_01": "Sobrecalentamiento",
+            "term_Skill02_01": "Suministro del artífice",
+            "term_Skill02_02": "Gran espada del artífice",
+            "term_Skill02_03": "Cañón del artífice",
+            "term_exp_ExtraPassive_01": "Se despliega automáticamente durante ataques cuerpo a cuerpo o a distancia. Cuando Su Yi recibe daño de PV, el [Escudo del artífice] absorbe esa instancia de daño. El escudo se rompe tras absorber daño equivalente a un porcentaje de los PV máximos de Su Yi.",
+            "term_exp_Passive_01": "Cada acumulación de Sobrecalentamiento consumida restaura Cordura y aumenta el daño de explosión generado por la [Plataforma del artífice].",
+            "term_exp_Skill02_01": "Proporciona proyectiles a la [Plataforma del artífice] y aumenta la Velocidad de Ataque. El efecto termina al retirar la Plataforma.",
+            "term_exp_Skill02_02": "Los Ataques Normales con la [Gran espada del artífice] consumen 5 proyectiles de la [Plataforma del artífice] e infligen Daño Lumino a los enemigos en su trayectoria.",
+            "term_exp_Skill02_03": "Dispara un proyectil hacia adelante que explota al impactar, infligiendo Daño Lumino de área. Si se equipa la Cuña Demoníaca [Reconfiguración del artífice], dispara un proyectil con mecha que busca enemigos aleatorios, infligiendo Daño Lumino de área cada 0,5 s en su trayectoria."
+        },
+        "150401": {
+            "name": "Crucero",
+            "description": "Entra en estado [Crucero], otorgando vuelo a alta velocidad e infligiendo Daño Lumino a los enemigos en la trayectoria. Este estado consume continuamente [Energía del artífice] y termina cuando la energía llega a 0 o se reutiliza la habilidad."
+        },
+        "150402": {
+            "name": "Armamento del artífice",
+            "description": "Consume toda la Cordura para invocar la [Plataforma del artífice]. Por cada cierta cantidad de Cordura consumida, otorga 1 acumulación de [Suministro del artífice], hasta un máximo de 10 acumulaciones. El arma cuerpo a cuerpo de Su Yi se convierte en [Gran espada del artífice] y el arma a distancia en [Cañón del artífice]. Mientras la [Plataforma del artífice] esté activa, Su Yi es inmune a aturdimiento por golpes. Reutilizar la habilidad retrae la [Plataforma del artífice]."
+        },
+        "150403": {
+            "name": "Potencial del artífice",
+            "description": "Cada proyectil disparado por la [Plataforma del artífice] otorga 1 acumulación de [Sobrecalentamiento], hasta un máximo de 400 acumulaciones. Retraer la [Plataforma del artífice] consume todas las acumulaciones de Sobrecalentamiento. Si se consumen 200 o más acumulaciones, la [Plataforma del artífice] se lanza hacia adelante y explota al impactar, infligiendo Daño Lumino de área."
+        },
+        "150404": {
+            "name": "Integración ofensiva y defensiva",
+            "description": "Al invocar la [Plataforma del artífice], genera un [Escudo del artífice]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Cuando la [Gran espada del artífice] o el [Cañón del artífice] inflige daño, se activa una instancia adicional de Daño Lumino de área en la ubicación del objetivo. Este efecto puede activarse una vez cada 0,5 s.",
+        "iLvl2": "[Suministro del artífice] también aumenta el Daño de Habilidad infligido.",
+        "iLvl3": "[Crucero] Niv. +2; [Potencial del artífice] Niv. +1.",
+        "iLvl4": "Cada proyectil consumido por la [Plataforma del artífice] restaura PV al [Escudo del artífice]. Mientras el [Escudo del artífice] esté activo, el daño recibido se reduce.",
+        "iLvl5": "[Armamento del artífice] Niv. +2; [Potencial del artífice] Niv. +1.",
+        "iLvl6": "Durante 10 s después de usar la Habilidad definitiva, cada proyectil disparado por la [Plataforma del artífice] restaura 1 proyectil, y el límite de acumulaciones de [Sobrecalentamiento] aumenta a 600."
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "name": "Daphne",
+    "subtitle": "Gnade im Regen",
+    "skills": {
+        "5401": {
+            "BuffSustain": "Dauer der [Reinigungsformel]",
+            "DebuffSustain": "Dauer der [Verfallsformel]",
+            "term_Buff": "Reinigungsformel",
+            "term_Debuff": "Verfallsformel",
+            "term_exp_Buff": "Gewährt Erhöhung des Anemo-SCH.",
+            "term_exp_Debuff": "Reduziert den ANG und verursacht alle 2 Sek. Anemo-DoT an betroffenen Zielen."
+        },
+        "540101": {
+            "name": "Smaragd-Verstreuung",
+            "description": "Gewährt [Smaragd-Verstreuung]. Während der Wirkungsdauer füllt alchemistischer Rauch den Bereich um die Figur, heilt kontinuierlich sich selbst und Verbündete und reduziert die Bewegungs-GES der Gegner im Bereich.\n Wenn [Smaragd-Verstreuung] aktiv ist, werden 2 [Azoth-Projektile] pro Sekunde generiert."
+        },
+        "540102": {
+            "name": "Abstoß-Synthese",
+            "description": "Heilt sich selbst und Verbündete und gewährt [Reinigungsformel]. Fesselt kurzzeitig nahe Gegner und belegt sie mit [Verfallsformel].\n Generiert 1 [Azoth-Projektil] pro betroffenem Verbündeten oder Gegner, bis zu maximal 12 Projektile."
+        },
+        "540103": {
+            "name": "Azoth-Projektil",
+            "description": "Erhöht Daphnes Auslöserate der Fernkampfwaffen, wenn sie [Azoth-Projektil] besitzt. Daphne kann bis zu 30 [Azoth-Projektile] bei sich tragen und jeder Angriff mit Fernkampfwaffen verbraucht 1 [Azoth-Projektil]."
+        },
+        "540104": {
+            "name": "Silberträne",
+            "description": "Wenn Daphne [Azoth-Projektil] besitzt und ihr Angriff mit Fernkampfwaffen SCH verursacht, erleidet das getroffene Ziel 1-mal den DoT von [Verfallsformel]. Der SCH basiert auf einem gewissen Prozentsatz von Daphnes Auslöserate der Fernkampfwaffen."
+        }
+    },
+    "introns": {
+        "iLvl1": "Während [Smaragd-Verstreuung] aktiv ist, wird der verursachte SCH von Daphne und Verbündeten um {0} erhöht.",
+        "iLvl2": "Während [Smaragd-Verstreuung] erhöht sich die Anzahl der [Azoth-Projektile], die Daphne pro Sekunde erhält, um {0}.",
+        "iLvl3": "Stufe von [Smaragd-Verstreuung] +2; Stufe von [Azoth-Projektil] +1.",
+        "iLvl4": "Stellt {0} Punkte Geist für jedes verbrauchte [Azoth-Projektil] wieder her.",
+        "iLvl5": "Stufe von [Abstoß-Synthese +2; Stufe von [Azoth-Projektil] +1.",
+        "iLvl6": "Wenn ein Teammitglied mit [Reinigungsformel] einem Gegner SCH zufügt, der mit [Verfallsformel] belegt ist, wird der verursachte SCH von Daphne um {0} für {1} Sek. erhöht, bis zu {2}-mal stapelbar. Dieser Effekt kann nur einmal pro Sekunde ausgelöst werden."
+    },
+    "profile": {
+        "allegiance": "Die 13. Legion",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

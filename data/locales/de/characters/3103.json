@@ -1,0 +1,57 @@
+{
+    "name": "Yale und Oliver",
+    "subtitle": "Knall × Boom",
+    "skills": {
+        "3103": {
+            "BombDamage": "SCH des [Kleinen Knallers: Yales Werk]",
+            "BuffLastTime": "Dauer des [Bombenfiebers]",
+            "BuffSkillEff": "Erhöhung der Fähigkeitseffizienz pro Stapelung",
+            "DomainBuffRate": "Bonus-Schadenmultiplikator pro detoniertem [Kleinen Knaller]",
+            "DomainDamage": "Explosions-SCH",
+            "DomainDebuff": "Reduzierung der Bewegungs-GES",
+            "DomainLifeTime": "Dauer",
+            "DomainRadius": "Radius",
+            "DomainSpRecover": "Geisteswiederherstellung pro detoniertem [Kleinen Knaller]",
+            "ExBombDamage": "SCH des [Kleinen Knallers: Olivers Werk]",
+            "Skill01Damage01": "SCH des [Burgunder-Gestöbers]",
+            "Skill01DamageRadius01": "Reichweite des [Burgunder-Gestöbers]",
+            "YeerFallDamage": "Landungs-SCH des [Kleinen Knallers]",
+            "YeerFallRange": "Landungsradius des [Kleinen Knallers]",
+            "section_skill02_01": "Alptraumlabor",
+            "term_Skill02": "Alptraumlabor",
+            "term_Summon01": "Kleiner Knaller: Yales Werk",
+            "term_Summon02": "Kleiner Knaller: Olivers Werk",
+            "term_exp_Skill02": "Im Bereich des [Alptraumlabors]:\n Die Bewegungs-GES von Gegnern im Bereich wird reduziert. Die Detonationstimer von [Kleinen Knallern] auf dem Boden werden pausiert und sie detonieren nicht durch andere [Kleine Knaller].\n Wenn das [Alptraumlabor] schließt:\n Detonieren alle [Kleinen Knaller] im Bereich, und das Labor löst eine Explosion aus, die Pyro-SCH an den Gegnern verursacht. Für jeden detonierten [Kleinen Knaller] steigt der Explosions-SCH des [Alptraumlabors] und es wird Geist für Yale und Oliver wiederhergestellt.",
+            "term_exp_Summon01": "Wird Schaden verursacht, erleidet das Ziel eine stärkere Reduzierung der Kampfhaltung. Je größer der Unterschied zwischen der Fähigkeitsreichweite und dem Fähigkeits-SCH von Yale und Oliver ist, desto höher ist die Chance, [Kleiner Knaller: Yales Werk] einzusetzen. Wenn der Unterschied nicht geringer als 50 % ist, ist es garantiert ein [Kleiner Knaller: Yales Werk].",
+            "term_exp_Summon02": "Verursacht höheren SCH. Je größer der Unterschied zwischen dem Fähigkeits-SCH und der Fähigkeitsreichweite von Yale und Oliver ist, die durch ausgerüstete Dämonenkeile bereitgestellt werden, desto höher ist die Chance, [Kleiner Knaller: Olivers Werk] einzusetzen. Wenn der Unterschied nicht geringer als 50 % ist, ist es garantiert ein [Kleiner Knaller: Olivers Werk]."
+        },
+        "310301": {
+            "name": "Kleiner Knaller",
+            "description": "Wirft eine Bombe namens [Kleiner Knaller], die entweder die Form von [Kleiner Knaller: Yales Werk] oder [Kleiner Knaller: Olivers Werk] annimmt. Nach der Landung detoniert die Bombe nach 2 Sek. und verursacht Pyro-SCH in einem kreuzförmigen Bereich, wodurch alle weiteren [Kleinen Knaller] im Umkreis ausgelöst werden. Es können maximal 10 [Kleine Knaller] gleichzeitig existieren."
+        },
+        "310302": {
+            "name": "Alptraumerinnerung",
+            "description": "Generiert [Alptraumlabor] um Yale und Oliver herum. Der erneute Einsatz dieser Fähigkeit kann das [Alptraumlabor] vorzeitig schließen."
+        },
+        "310303": {
+            "name": "Bomben-Spielregeln",
+            "description": "Wenn ein [Kleiner Knaller] eingesetzt wird und sich beim Abwurf mindestens 2 m über dem Boden befindet, verursacht er bei der Landung Pyro-SCH an nahe stehenden Gegnern."
+        },
+        "310304": {
+            "name": "Bomben-Erinnerungen",
+            "description": "Bei jedem Einsatz eines [Kleinen Knallers] erhalten Yale und Oliver 1 Stapelung [Bombenfieber], bis zu 3 Stapelungen."
+        }
+    },
+    "introns": {
+        "iLvl1": "[Bombenfieber]: Erhöht die Fähigkeitseffizienz. Wird ein [Kleiner Knaller] von einer anderen Art von [Kleiner Knaller] zur Detonation gebracht, stellen Yale und Oliver {0} Punkte Geist wieder her. Wird er von derselben Art detoniert, werden {1} Punkte Geist wiederhergestellt.",
+        "iLvl2": "Die Reduzierung der Bewegungs-GES von Gegnern im [Alptraumlabor] wird auf {0} erhöht.",
+        "iLvl3": "Stufe von [Kleiner Knaller] +2; Stufe von [Bomben-Spielregeln] +1.",
+        "iLvl4": "Beim Einsatz eines [Kleinen Knallers] im [Alptraumlabor] besteht eine Chance von {0}, 1 zusätzlichen [Kleinen Knaller] einzusetzen.",
+        "iLvl5": "Stufe von [Alptraumerinnerung] +2; Stufe von [Bomben-Spielregeln] +1.",
+        "iLvl6": "Wenn Yale und Oliver mit [Bombenfieber] belegt sind, vereint jeder eingesetzte [Kleiner Knaller] die Effekte beider Varianten, verursacht höheren Schaden und erhöht die Reduzierung der Kampfhaltung."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

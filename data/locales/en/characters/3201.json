@@ -1,0 +1,46 @@
+{
+    "name": "Hellfire",
+    "subtitle": "Inferno Penitentiary",
+    "skills": {
+        "3201": {
+            "Skill01Damage": "Damage",
+            "Skill01DamageRadius": "Damage Radius",
+            "Skill01Dot": "Periodic Damage",
+            "Skill01DotRadius": "Periodic Damage Radius",
+            "Skill01Sustain": "Duration Extension",
+            "Skill01Time": "Duration",
+            "section_skill01_01": "Retribution",
+            "section_skill01_02": "Puncture Retribution",
+            "term_Skill01": "Retribution",
+            "term_exp_Skill01": "Deals Pyro Damage to nearby enemies once every 2s.\nIf Hellfire takes damage during [Retribution], extends the state duration and deals [Puncture Retribution] Pyro Damage to nearby enemies once every 2s."
+        },
+        "320101": {
+            "name": "Raging Inferno",
+            "description": "Enters [Retribution] state."
+        },
+        "320102": {
+            "name": "Cage of Despair",
+            "description": "Deals Pyro Damage to surrounding enemies and taunts them."
+        },
+        "320103": {
+            "name": "Retributive Resolve",
+            "description": "Increases Max HP and continuously restores HP."
+        },
+        "320104": {
+            "name": "Guilty Verdict",
+            "description": "Increases damage dealt to enemies taunted by Hellfire."
+        }
+    },
+    "introns": {
+        "iLvl1": "Increases damage dealt to enemies within a 6-metre radius around Hellfire by {0}.",
+        "iLvl2": "Increases the HP recovery granted by [Retributive Resolve] to {0}.",
+        "iLvl3": "[Raging Inferno] Level +2; [Retributive Resolve] Level +1.",
+        "iLvl4": "Decreases the interval of dealing [Puncture Retribution] Pyro Damage to 1.4s.",
+        "iLvl5": "[Cage of Despair] Level +2; [Retributive Resolve] Level +1.",
+        "iLvl6": "For every 5 Sanity-consuming skill uses by nearby allies, Hellfire automatically unleashes [Cage of Despair]. Can trigger once every {0}s."
+    },
+    "profile": {
+        "allegiance": "Imperial Military Prison",
+        "birthplace": "Hyperborean Empire"
+    }
+}

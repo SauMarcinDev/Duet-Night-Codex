@@ -1,0 +1,46 @@
+{
+    "name": "Camilla",
+    "skills": {
+        "3202": {
+            "Passive01Damage01": "Bonus de dégâts de détonation de [Lacération]",
+            "Skill01Buff01": "Bonus de Vitesse de compétence par cumul d’[Ébriété]",
+            "Skill01Buff02": "Vitesse de projection des [Lames tournoyantes] par cumul d’[Ébriété]",
+            "Skill01CostSp01": "Coût en Lucidité par attaque de [Rafale pourpre]",
+            "Skill02Damage01": "Dégâts des [Lames tournoyantes]",
+            "Skill02Distance": "Distance de projection des [Lames tournoyantes]",
+            "Skill02LastTime": "Durée des [Lames tournoyantes]",
+            "Skill02Radius": "Portée de ciblage des [Lames tournoyantes]",
+            "Skill02Speed": "Vitesse de projection des [Lames tournoyantes]",
+            "term_Passive01": "Lacération",
+            "term_Skill01": "Ébriété",
+            "term_Skill02": "Lames tournoyantes",
+            "term_exp_Passive01": "Tous les DGT d’arme et les Dégâts de compétence (à l’exception de [Lames tournoyantes] et [Lacération]) détonent 1 [Lacération] et infligent des dégâts supplémentaires de l’attribut Pyro. Jusqu’à 40 détonations par seconde.",
+            "term_exp_Skill01": "La Vitesse de compétence est augmentée. La durée de [Lames tournoyantes] est suspendue. Vous devenez immunisé aux interruptions. Tous les cumuls d’[Ébriété] sont dissipés lorsque [Rafale pourpre] se termine.",
+            "term_exp_Skill02": "Chaque [Lames tournoyantes] inflige des dégâts aux ennemis tous les 2 s pendant qu’elle orbite autour du personnage.\nLorsqu’elle est projetée, elle vole sur une certaine distance avant de revenir. Si elle est touchée par [Rafale pourpre] durant son retour, elle est projetée à nouveau vers un ennemi aléatoire dans la portée.\nÀ chaque projection, sa vitesse est mise à jour en fonction des cumuls de [Ébriété].\nElle inflige des dégâts 1 fois sur son passage, et jusqu'à 8 [Lames tournoyantes] peuvent être présentes à la fois."
+        },
+        "320201": {
+            "name": "Rafale pourpre",
+            "description": "Projette toutes les [Lames tournoyantes], inflige des Dégâts Pyro aux ennemis devant et confère 1 cumul d’[Ébriété].\nMaintenir l’attaque ou utiliser une compétence normale ou une attaque de mêlée permet d'enchaîner des attaques successives."
+        },
+        "320202": {
+            "name": "Valse écarlate",
+            "description": "Invoque 8 [Lames tournoyantes] qui orbitent autour du personnage."
+        },
+        "320203": {
+            "name": "Sang au-dessus du vin",
+            "description": "Les [Lames tournoyantes] appliquent 1 [Lacération], jusqu’à un maximum de 20 cumuls."
+        },
+        "320204": {
+            "name": "Sang au-dessous du vin",
+            "description": "Détonner [Lacération] accorde 1 [Marque d’ivresse]. Toutes les 20 [Marques d’ivresse], restaure de la Lucidité."
+        }
+    },
+    "introns": {
+        "iLvl1": "Les dégâts des [Lames tournoyantes] ont {0} % de chances d’appliquer 1 [Lacération] supplémentaire.",
+        "iLvl2": "Lorsque vous êtes équipé de [Lames tournoyantes], les dégâts subis sont réduits de {0} et les dégâts infligés augmentent de {1}.",
+        "iLvl3": "[Rafale pourpre] niveau +2 ; [Valse écarlate] niveau +1.",
+        "iLvl4": "Les dégâts causés par la détonation de [Lacération] sont augmentés de {0}, et la vitesse de vol de [Lames tournoyantes] est augmentée à {1}.",
+        "iLvl5": "[Valse écarlate] niveau +2 ; [Rafale pourpre] niveau +1.",
+        "iLvl6": "Tous les DGT d’arme et tous les Dégâts de compétence (hors [Lames tournoyantes] et [Lacération]) détonent 2 [Lacérations]."
+    }
+}

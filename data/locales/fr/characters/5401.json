@@ -1,0 +1,42 @@
+{
+    "name": "Daphne",
+    "subtitle": "Grâce de la Pluie",
+    "skills": {
+        "5401": {
+            "BuffSustain": "Durée de [Formule purificatrice]",
+            "DebuffSustain": "Durée de [Formule de déclin]",
+            "term_Buff": "Formule purificatrice",
+            "term_Debuff": "Formule de déclin",
+            "term_exp_Buff": "Octroie un bonus de Dégâts Anémo.",
+            "term_exp_Debuff": "Réduit l’Attaque et inflige des Dégâts Anémo toutes les 2 s."
+        },
+        "540101": {
+            "name": "Effusion d’émeraude",
+            "description": "Confère l’effet [Effusion d’émeraude].\nTant que cet effet est actif, une brume alchimique emplit la zone autour de vous, restaurant continuellement les PV de soi-même et des alliés, et réduisant la Vitesse de déplacement des ennemis proches.\nPendant [Effusion d’émeraude], génère 2 [Charges d’Azoth] par seconde."
+        },
+        "540102": {
+            "name": "Alchimie dissidente",
+            "description": "Soigne soi-même et ses alliés, leur appliquant [Formule purificatrice].\nEntrave brièvement les ennemis proches et leur inflige [Formule de déclin].\nGénère 1 [Charge d’Azoth] par cible affectée (alliée ou ennemie), jusqu’à un maximum de 12 projectiles."
+        },
+        "540103": {
+            "name": "Charge d’Azoth",
+            "description": "Lorsque Daphne possède des [Charges d’Azoth], la Chance de déclenchement de son arme à distance augmente.\nElle peut détenir jusqu’à 30 [Charges d’Azoth]. Chaque attaque avec une arme à distance consomme 1 [Charge d’Azoth]."
+        },
+        "540104": {
+            "name": "Larmes argentées",
+            "description": "Lorsque Daphne possède des [Charges d’Azoth], infliger des dégâts avec une arme à distance applique une fois supplémentaire les Dégâts sur la durée de [Formule de déclin] à la cible.\nLe coefficient est calculé selon sa Chance de déclenchement d’arme à distance."
+        }
+    },
+    "introns": {
+        "iLvl1": "Tant que [Effusion d’émeraude] est actif, augmente les dégâts infligés par soi-même et ses alliés de {0}.",
+        "iLvl2": "Pendant [Effusion d’émeraude], Daphne génère désormais {0} [Charges d’Azoth] par seconde.",
+        "iLvl3": "[Effusion d’émeraude] niveau +2 ; [Charge d’Azoth] niveau +1.",
+        "iLvl4": "Pour chaque [Charge d’Azoth] consommée, Daphne récupère {0} de Lucidité.",
+        "iLvl5": "[Alchimie dissidente] niveau +2 ; [Charge d’Azoth] niveau +1.",
+        "iLvl6": "Lorsqu’un allié affecté par [Formule purificatrice] inflige des dégâts à un ennemi affecté par [Formule de déclin], Daphne obtient 1 cumul augmentant les dégâts infligés de {0} pendant {1} s, jusqu’à un maximum de {2} cumuls.\nCet effet ne peut se produire qu’une fois par seconde."
+    },
+    "profile": {
+        "allegiance": "XIIIᵉ Légion",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

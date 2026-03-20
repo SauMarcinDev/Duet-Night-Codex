@@ -1,0 +1,47 @@
+{
+    "name": "Hilda",
+    "subtitle": "Schützende Eleganz",
+    "skills": {
+        "3102": {
+            "BigFunnelDamage": "SCH des [Schweren Schmutzvertilgers]",
+            "BuffLastTime": "Dauer der [Eleganten Wut]",
+            "DodgeBuff": "Effekt der [Eleganten Wut]",
+            "Skill01LaserLength": "Reichweite des [Hyperthermischen Reinigungsstrahls]",
+            "Skill02FunnelLifeTime": "Dauer des [Leichten Schmutzvertilgers]",
+            "Skill02FunnelRadius": "Zielradius des [Schmutzvertilgers]",
+            "SmallFunnelDamage": "SCH des [Leichten Schmutzvertilgers]",
+            "term_Buff": "Elegante Wut",
+            "term_Debuff": "Entwaffnung",
+            "term_exp_Buff": "Erhöht die Angriffs-GES von [Schmutzvertilger], die Rotations-GES von [Pyrolytische Reinigung] und die Angriffs-GES von Fernkampfwaffen.",
+            "term_exp_Debuff": "Deaktiviert dauerhaft Fernkampfwaffen."
+        },
+        "310201": {
+            "name": "Pyrolytische Reinigung",
+            "description": "Befiehlt allen [Schmutzvertilgern], sich kontinuierlich um Hilda zu drehen und [Hyperthermische Reinigungsstrahlen] abzufeuern. Währenddessen wird die Dauer aller [Leichten Schmutzvertilger] angehalten. [Hyperthermische Reinigungsstrahlen] fügen getroffenen Gegnern Pyro-SCH zu. Während der Dauer von [Hyperthermischer Reinigungsstrahl] besteht beim Besiegen eines Gegners die Chance, Hilda Geist wiederherzustellen."
+        },
+        "310202": {
+            "name": "Hingebungsvoller Service",
+            "description": "Verursacht Pyro-SCH an Gegnern in der Umgebung und belegt sie mit [Entwaffnung]. Für jedes getroffene Ziel wird 1 [Leichter Schmutzvertilger] in der Nähe von Hilda beschworen und die Dauer aller [Leichten Schmutzvertilger] wird aktualisiert.\n Trägt 2 [Schwere Schmutzvertilger] herum. [Schwere Schmutzvertilger] und [Leichte Schmutzvertilger] zielen automatisch auf Gegner in der Nähe und schießen alle 3 Sek. auf sie, wobei sie Pyro-SCH verursachen.\n Es können maximal 6 [Leichte Schmutzvertilger] gleichzeitig existieren."
+        },
+        "310203": {
+            "name": "Automatische Reinigung",
+            "description": "Beim Ausweichen wird Hildas Fernkampfwaffen-Magazin vollständig nachgeladen, und sie erhält für kurze Zeit [Elegante Wut]."
+        },
+        "310204": {
+            "name": "Multitasking",
+            "description": "[Schmutzvertilger] hat eine Chance, beim Angriff 1 zusätzliches Geschoss abzufeuern, mit einer Wahrscheinlichkeit in Höhe von [30 % + 20 % × Hildas Mehrfachschussrate der Fernkampfwaffen]. Erhöht den SCH von [Hyperthermischer Reinigungsstrahl] um [30 % + 20 % × Hildas Mehrfachschussrate der Fernkampfwaffen]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Erhöht Hildas Ausweichversuche um 2 und den Effekt [Elegante Wut] um 30 %.",
+        "iLvl2": "Erhöht die Reichweite von [Hyperthermischer Reinigungsstrahl] um 50 %. Verursacht [Hyperthermischer Reinigungsstrahl] Schaden, wird das Ziel mit einem Effekt belegt, der den von Hilda verursachten Schaden um {0} für {1} Sek. erhöht.",
+        "iLvl3": "Stufe von [Pyrolytische Reinigung] +2; Stufe von [Automatische Reinigung] +1.",
+        "iLvl4": "Beim Einsatz von [Hingebungsvoller Service] werden 2 zusätzliche [Leichte Schmutzvertilger] beschworen und der vom Ziel verursachte SCH wird um {0} für {1} Sek. reduziert.",
+        "iLvl5": "Stufe von [Hingebungsvoller Service] +2; Stufe von [Automatische Reinigung] +1.",
+        "iLvl6": "Erhöht Hildas Durchschlag um {0} während [Pyrolytische Reinigung]."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

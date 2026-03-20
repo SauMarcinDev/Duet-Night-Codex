@@ -1,0 +1,243 @@
+{
+    "ATK": {
+        "name": "ATQ"
+    },
+    "ATK_Dark": {
+        "name": "ATQ Umbro",
+        "description": "Al activar un Efecto adicional, inflige al objetivo Daño Umbro durante 6s y reduce su velocidad de recuperación de postura, hasta un máximo de 6 acumulaciones."
+    },
+    "ATK_Fire": {
+        "name": "ATQ Pyro",
+        "description": "Al activar un Efecto adicional, aplica al objetivo un efecto de Daño Pyro durante 6s (acumulable hasta 6 veces)."
+    },
+    "ATK_Light": {
+        "name": "ATQ Lumino",
+        "description": "Al activar un Efecto adicional, aplica al objetivo un efecto de Daño Lumino durante 6s (acumulable hasta 6 veces), y actualiza la duración restante de todos los Efectos adicionales."
+    },
+    "ATK_Slash": {
+        "name": "ATQ Cortante",
+        "description": "Al activar un Efecto adicional, los Daños Cortantes infligidos a los escudos se duplican."
+    },
+    "ATK_Smash": {
+        "name": "ATQ Contundente",
+        "description": "Al activar un Efecto adicional, la reducción de la postura infligido se duplica."
+    },
+    "ATK_Spike": {
+        "name": "ATQ Perforante",
+        "description": "Al activar un Efecto adicional, los Daños Perforantes infligidos a los PV se multiplican por 1,5."
+    },
+    "ATK_Thunder": {
+        "name": "ATQ Electro",
+        "description": "Al activar un Efecto adicional, aplica al objetivo un efecto de Daño Electro durante 6s (acumulable hasta 6 veces)."
+    },
+    "ATK_Water": {
+        "name": "ATQ Hydro",
+        "description": "Al activar un Efecto adicional, aplica al objetivo un efecto de Daño Hydro durante 6s (acumulable hasta 6 veces)."
+    },
+    "ATK_Wind": {
+        "name": "ATQ Anemo",
+        "description": "Al activar un Efecto adicional, aplica al objetivo un efecto de Daño Anemo durante 6s (acumulable hasta 6 veces)."
+    },
+    "AtkUp": {
+        "name": "Aumento de ATQ"
+    },
+    "AttackRange": {
+        "name": "Rango de Ataque"
+    },
+    "AtkRangeUp": {
+        "name": "Rango de Ataque"
+    },
+    "AttackRange_Bullet": {
+        "name": "Rango de Explosión de Proyectil"
+    },
+    "AttackSpeed": {
+        "name": "Vel. de Ataque"
+    },
+    "AtkSpeedUp": {
+        "name": "Vel. de Ataque"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "Vel. de Ataque Descendente"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "Vel. de Ataque Cargado"
+    },
+    "AttackSpeed_Reload": {
+        "name": "Vel. de Recarga"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "Vel. de Ataque Deslizante"
+    },
+    "BulletConver": {
+        "name": "Tasa de Conversión de Munición",
+        "description": "Tasa de municiones provenientes de “Caja de suministros de munición” que se convierte en munición para esta arma."
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "Vel. de Salto Espiral"
+    },
+    "BulletMax": {
+        "name": "Munición Máx."
+    },
+    "BulletSpeed": {
+        "name": "Vel. de los Proyectiles"
+    },
+    "CRD": {
+        "name": "Daño CRIT"
+    },
+    "CrdUp": {
+        "name": "Daño CRIT"
+    },
+    "CRI": {
+        "name": "Prob. CRIT",
+        "description": "Cuando la tasa CRIT supera el 100%, el nivel de CRIT aumenta, infligiendo Daño CRIT más alto."
+    },
+    "CriUp": {
+        "name": "Prob. CRIT",
+        "description": "Cuando la tasa CRIT supera el 100%, el nivel de CRIT aumenta, infligiendo Daño CRIT más alto."
+    },
+    "ComboHoldTime": {
+        "name": "Duración del Combo"
+    },
+    "DEF": {
+        "name": "DEF"
+    },
+    "DropDistance": {
+        "name": "Rango de Recogida Automática"
+    },
+    "ES": {
+        "name": "Escudo"
+    },
+    "MaxEs": {
+        "name": "Escudo"
+    },
+    "EnmityValue": {
+        "name": "Tenacidad",
+        "description": "Cuanto menor sea el porcentaje de PV, mayor será el daño infligido."
+    },
+    "ExcelWeaponTag": {
+        "name": "Maestría en Arma",
+        "description": "Cuando se equipa con un arma correspondiente, aumenta el ataque del arma en un 20%."
+    },
+    "FallAttackRate": {
+        "name": "Daño de Ataque Descendente"
+    },
+    "Hp": {
+        "name": "PV"
+    },
+    "JumpVelocityModifier": {
+        "name": "Vel. de Salto"
+    },
+    "LevelLimit": {
+        "name": "Nivel Máximo"
+    },
+    "MagazineCapacity": {
+        "name": "Capacidad del Cargador"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "Intentos de Esquiva"
+    },
+    "MaxComboCount": {
+        "name": "Combo Máx."
+    },
+    "MaxHp": {
+        "name": "PV Máx."
+    },
+    "MaxSp": {
+        "name": "Cordura Máx."
+    },
+    "ModSlotNum": {
+        "name": "Espacio de la Cuña Demoníaca"
+    },
+    "ModVolume": {
+        "name": "Tolerancia de la Cuña Demoníaca"
+    },
+    "MultiShoot": {
+        "name": "Multidisparo",
+        "description": "Probabilidad de disparar un proyectil adicional sin consumir munición. Cuando supera el 100%, existe la posibilidad de disparar más de 1 proyectil adicional."
+    },
+    "MultiShootUpLayer": {
+        "name": "Multidisparo",
+        "description": "Probabilidad de disparar un proyectil adicional sin consumir munición. Cuando supera el 100%, existe la posibilidad de disparar más de 1 proyectil adicional."
+    },
+    "MultiShootModifierRate": {
+        "name": "Multidisparo de Arma"
+    },
+    "NormalAttackRate": {
+        "name": "Daño de Ataque Normal"
+    },
+    "OnceDamagedPercent": {
+        "name": "Daño máximo recibido por golpe (% de los PV máximos)"
+    },
+    "RayLength": {
+        "name": "Longitud del Rayo"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "Probabilidad de recarga sin consumir municiones"
+    },
+    "SkillEfficiency": {
+        "name": "Eficiencia de Habilidad",
+        "description": "Afecta el Costo de Cordura de una habilidad."
+    },
+    "DamagedRate": {
+        "name": "Daño Recibido"
+    },
+    "HitMontageRate": {
+        "name": "Tasa de Daño Recibido",
+        "description": "Acelera la recuperación tras recibir un golpe o ser derribado. Valores más altos reducen el tiempo que permaneces aturdido o en el suelo."
+    },
+    "SkillIntensity": {
+        "name": "Daño de Habilidad",
+        "description": "Afecta los Daños de habilidad así como la intensidad de sus bonificaciones y penalizaciones."
+    },
+    "SkillRange": {
+        "name": "Rango de Habilidad",
+        "description": "Afecta el alcance de los efectos de las habilidades."
+    },
+    "SkillRangeUp": {
+        "name": "Rango de Habilidad",
+        "description": "Afecta el alcance de los efectos de las habilidades."
+    },
+    "SkillSustain": {
+        "name": "Duración de Habilidad",
+        "description": "Afecta la duración de los efectos de las habilidades."
+    },
+    "SlideAttackRate": {
+        "name": "Daño de Ataque Deslizante"
+    },
+    "SlideFrictionModifier": {
+        "name": "Fricción Deslizante"
+    },
+    "Sp": {
+        "name": "Cordura Inicial"
+    },
+    "SpRecoverValue": {
+        "name": "Velocidad natural de regeneración de Cordura"
+    },
+    "StrongValue": {
+        "name": "Moral",
+        "description": "Cuanto mayor sea el porcentaje de PV, mayor será el daño infligido."
+    },
+    "TriggerEsRate": {
+        "name": "Daños infligidos a los escudos durante un Efecto adicional: Cortante"
+    },
+    "TriggerHpRate": {
+        "name": "Daños infligidos a los PV durante un Efecto adicional: Perforante"
+    },
+    "TriggerProbModifierValue": {
+        "name": "Probabilidad de Activación de Arma"
+    },
+    "TriggerProbability": {
+        "name": "Probabilidad de Activación",
+        "description": "Probabilidad de activar Efectos adicionales con un solo golpe. Una vez activados, si el ataque inflige varios tipos de daño, todos los Efectos adicionales asociados se activan simultáneamente."
+    },
+    "TriggerProb": {
+        "name": "Probabilidad de Activación",
+        "description": "Probabilidad de activar Efectos adicionales con un solo golpe. Una vez activados, si el ataque inflige varios tipos de daño, todos los Efectos adicionales asociados se activan simultáneamente."
+    },
+    "WeaponCRIModifierRate": {
+        "name": "Prob. CRIT de Arma"
+    },
+    "ToleranceCap": {
+        "name": "Límite de Tolerancia"
+    }
+}

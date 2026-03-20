@@ -1,0 +1,34 @@
+{
+    "Faction": {
+        "Diguo": "Empire Hyperboréen",
+        "Dongguo": "Huaxu",
+        "Haiguo": "République de Luca",
+        "Jiaohui": "Église Élyséenne",
+        "None": "Aucune affiliation",
+        "Yehang": "Les Vagabonds de la Nuit"
+    },
+    "tracks": {
+        "assault": "Assaut",
+        "assaultAlt": "Flamme",
+        "sustain": "Survie",
+        "sustainAlt": "Lune",
+        "ability": "Aptitude",
+        "abilityAlt": "Diamant",
+        "specialisation": "Specialisation",
+        "specialisationAlt": "Cercle"
+    },
+    "weaponTypes": {
+        "sword": "Épée",
+        "claymore": "Espadon",
+        "dualblade": "Doubles lames",
+        "katana": "Katana",
+        "polearm": "Arme d’hast",
+        "swordwhip": "Épée-fouet",
+        "crossbow": "Doubles pistolets",
+        "pistol": "Pistolet",
+        "machinegun": "Fusil d’assaut",
+        "bow": "Arc",
+        "shotgun": "Fusil à pompe",
+        "cannon": "Lance-grenades"
+    }
+}

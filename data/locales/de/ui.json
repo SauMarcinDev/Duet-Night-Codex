@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Database Dev Playground",
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "stats": {
+    "atk": "ATK",
+    "hp": "HP",
+    "sanity": "Sanity",
+    "def": "DEF (Static)",
+    "shield": "Shield (Static)",
+    "vol": "Tolerance Limit (Vol)"
+  },
+  "labels": {
+    "loading": "Loading Dictionaries...",
+    "skillLvl": "Skill Level {level} / {max}",
+    "charLvl": "Char Lvl {level} / {max}",
+    "multiplier": "Multiplier: x{value}",
+    "expNext": "EXP for NEXT level:",
+    "levelingChar": "Leveling: Character ({name})",
+    "source": "Quelle"
+  },
+  "profile": {
+    "allegiance": "Zugehörigkeit",
+    "birthplace": "Geburtsort",
+    "birthday": "Geburtstag",
+    "characterInfo": "Figureninformationen",
+    "gender": "Geschlecht",
+    "genderOptions": {
+      "female": "Weiblich",
+      "male": "Männlich"
+    },
+    "preferredMelee": "Bevorzugte Nahkampfwaffe",
+    "preferredRanged": "Bevorzugte Fernkampfwaffe",
+    "traits": "Merkmale",
+    "characterRoles": "Charakterrollen"
+  },
+  "archive": {
+    "filters": {
+      "modType": "Waffentyp",
+      "suitabilityType": "Eignung",
+      "suitabilityElements": "Geeignete Elemente",
+      "role": "Rolle",
+      "element": "Element",
+      "playStyle": "Spielstil",
+      "preferredMelee": "Nah-Präf.",
+      "preferredRanged": "Fern-Präf.",
+      "weaponKind": "Waffentyp",
+      "category": "Kategorie",
+      "meleeType": "Nah",
+      "rangedType": "Fern",
+      "attackType": "Angriffstyp",
+      "trackType": "Track-Typ",
+      "wedgeCategory": "Kategorie",
+      "rarity": "Seltenheit"
+    },
+    "actions": {
+      "clearFilters": "Filter zurücksetzen"
+    },
+    "help": {
+      "filterHint": "Ein Klick schließt ein · zwei Klicks schließen aus · dritter Klick oder Rechtsklick setzt zurück"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "Charakter",
+    "melee": "Nah",
+    "ranged": "Fern",
+    "meleeConsonance": "Nah-Konsonanz",
+    "rangedConsonance": "Fern-Konsonanz"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "Abenteurer",
+      "description": "Geschickt im Kampf"
+    },
+    "impressionBenefit": {
+      "name": "Eindruck: Nutzen",
+      "description": "Priorisiert Gewinne und Abwägungen."
+    },
+    "impressionChaos": {
+      "name": "Eindruck: Chaos",
+      "description": "Schätzt Spontaneität und persönliche Freiheit mehr als Ordnung."
+    },
+    "gleaner": {
+      "name": "Schnitter",
+      "description": "Geschickt im Sammeln von Ressourcen"
+    },
+    "impressionEmpathy": {
+      "name": "Eindruck: Empathie",
+      "description": "Unglaublich sensibel und einfühlsam."
+    },
+    "piscator": {
+      "name": "Fischer",
+      "description": "Geschickt im Fischen"
+    },
+    "fortuneFavour": {
+      "name": "Gunst der Götter",
+      "description": "Vom Glück begünstigt – erhält mit größerer Wahrscheinlichkeit unerwartete Gewinne."
+    },
+    "geologist": {
+      "name": "Geologe",
+      "description": "Geschickt im Bergbau"
+    },
+    "impressionMorality": {
+      "name": "Eindruck: Moral",
+      "description": "Steht für Gerechtigkeit und Integrität."
+    },
+    "tamer": {
+      "name": "Zähmer",
+      "description": "Geschickt im Trainieren von Geniemons"
+    },
+    "keenInsight": {
+      "name": "Scharfsinn",
+      "description": "Detailorientiert, was die Erfolgschancen erhöht."
+    },
+    "astuteMind": {
+      "name": "Schlauer Verstand",
+      "description": "Anpassungsfähig, mit der Chance auf Bonusbelohnungen."
+    },
+    "impressionWisdom": {
+      "name": "Eindruck: Weisheit",
+      "description": "Schlagfertig oder sehr gut informiert in bestimmten Bereichen."
+    },
+    "raptAttention": {
+      "name": "Aufmerksame Konzentration",
+      "description": "Erledigt Aufgaben mit größerer Effizienz und verkürzt die Fertigstellung."
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "DPS",
+      "description": "Spezialisiert auf hohen Schaden."
+    },
+    "Support": {
+      "name": "Support",
+      "description": "Bietet eine Vielzahl an Buffs oder Unterstützungs-Effekten."
+    },
+    "SkillDMG": {
+      "name": "Fert.-SCH",
+      "description": "Konzentriert sich auf fähigkeitenbasierten Schaden."
+    },
+    "WeaponDMG": {
+      "name": "Waffen-SCH",
+      "description": "Konzentriert sich auf waffenbasierten Schaden."
+    },
+    "Consonance": {
+      "name": "Konsonanz",
+      "description": "Ist stark darin, Konsonanzwaffen-Synergien zu aktivieren oder zu verstärken."
+    },
+    "Summon": {
+      "name": "Beschwörung",
+      "description": "Beschwört Wesen oder Konstrukte zur Unterstützung im Kampf."
+    },
+    "CrowdControl": {
+      "name": "Massenkontrolle",
+      "description": "Behindert Gegner oder unterbricht ihre Aktionen."
+    },
+    "Healing": {
+      "name": "Heilung",
+      "description": "Stellt vor allem HP für sich selbst oder Verbündete wieder her."
+    },
+    "Shielding": {
+      "name": "Schild",
+      "description": "Erzeugt Schutzschilde, um eingehenden Schaden abzufangen."
+    },
+    "SanityRecovery": {
+      "name": "Sanity-Regeneration",
+      "description": "Verbessert die Sanity-Regeneration für längere Kampfeinsätze."
+    },
+    "HPScale": {
+      "name": "HP-Skalierung",
+      "description": "Die Kampfleistung skaliert hauptsächlich mit maximalen HP."
+    },
+    "DEFScale": {
+      "name": "DEF-Skalierung",
+      "description": "Die Kampfleistung skaliert hauptsächlich mit DEF."
+    },
+    "SanityScale": {
+      "name": "Sanity-Skalierung",
+      "description": "Die Kampfleistung skaliert hauptsächlich mit maximaler Sanity."
+    }
+  },
+  "playStyles": {
+    "MainChar": "Hauptcharakter",
+    "CombatPartner": "Kampfpartner",
+    "Any": "Vielseitig"
+  },
+  "elements": {
+    "Pyro": "Pyro",
+    "Hydro": "Hydro",
+    "Anemo": "Anemo",
+    "Electro": "Elektro",
+    "Lumino": "Lumino",
+    "Umbro": "Umbro",
+    "Non": "Elementarlos"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "Aktives Geniemon",
+      "Inactive": "Inaktives Geniemon"
+    },
+    "labels": {
+      "location": "Ort",
+      "rarity": "Seltenheit",
+      "ascensionLevel": "Aufstiegsstufe",
+      "activeSkill": "Aktive Fahigkeit",
+      "passiveSkill": "Passive Fahigkeit",
+      "traits": "Merkmale"
+    },
+    "locations": {
+      "Everywhere": "Uberall"
+    }
+  }
+}

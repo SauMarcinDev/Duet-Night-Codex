@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "Théâtre immersif",
+        "Abyss_1": "Représentation classique",
+        "Abyss_2": "Représentation immortelle",
+        "Abyss_3": "Représentation à l’affiche",
+        "Abyss_A": "Odyssée du héros",
+        "Abyss_B": "Retour du héros"
+    },
+    "ActiveGeniemon": "Géniemon actif",
+    "Allegiance": "Affiliation",
+    "BirthDay": "Anniversaire",
+    "BirthPlace": "Lieu de naissance",
+    "CharacterInfo": "Présentation du personnage",
+    "Gender": {
+        "name": "Genre",
+        "Female": "Femme",
+        "Male": "Homme"
+    },
+    "InactiveGeniemon": "Géniemon inactif",
+    "RedemptionCode": "Code d’échange",
+    "Source": "Sources des Fragments de pensée"
+}

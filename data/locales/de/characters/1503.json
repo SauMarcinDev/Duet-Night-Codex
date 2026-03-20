@@ -1,0 +1,65 @@
+{
+    "name": "Kezhou",
+    "subtitle": "Schwertdrift",
+    "skills": {
+        "1503": {
+            "Passive2LastTime": "Dauer von [Doch der Wanderer kündigt die Veränderung an]",
+            "PassiveValue": "Effektprozentsatz von [Schwertabsicht] und [Saitenabsicht]",
+            "PassiveValue01": "× [Schwertabsicht]",
+            "PassiveValue02": "× [Saitenabsicht]",
+            "Skill02Damage01": "SCH der [Schneiden aller Zeiten]",
+            "Skill02Damage01Range": "Schadenradius der [Schneiden aller Zeiten]",
+            "Skill02Damage02": "Pfad-SCH von [Phanofeder]",
+            "Skill02Damage02Rate": "[Phanofeder]-Effektprozentsatz",
+            "Skill02Damage03": "SCH",
+            "Skill02Damage03Range": "Schadenradius",
+            "Skill02SpCost01": "Reduziert Geisteskosten von [Sternenstreifendes Frostschwert]",
+            "Skill02SpCost02": "Reduziert Geisteskosten von [Staubjagende Feder]",
+            "Skill02SpCostClose": "Geisteskosten",
+            "Skill02SpCostOpen": "Geisteskosten",
+            "Skill02WeaponRange": "Erhöhung der Angriffsreichweite von [Phanoschwert]",
+            "Skill02_Claymore_RunAttack": "SCH durch Standardangriffe im Großschwert-Modus",
+            "Skill02_Dualblade_RunAttack": "SCH durch Standardangriffe im Doppelklingen-Modus",
+            "Skill02_Polearm_RunAttack": "SCH durch Standardangriffe im Stangenwaffe-Modus",
+            "Skill02_Sword_RunAttack": "SCH durch Standardangriffe im Schwert-Modus",
+            "Skill02_Weapon_Change": "SCH beim Wechsel des Angriffsmodus",
+            "Skill02_Weapon_Other": "Sturz-/Gleit-/Geladener Angriff-SCH",
+            "section_skill02_01": "Sternenstreifendes Frostschwert",
+            "section_skill02_02": "Staubjagende Feder",
+            "term_Skill02": "Staubjagende Feder",
+            "term_Skill02_01": "Phanoschwert",
+            "term_Skill02_02": "Phanofeder",
+            "term_exp_Skill02": "Beendet den Zustand [Aspektmanifestation] und verursacht Lumino-SCH an Gegnern vor sich.",
+            "term_exp_Skill02_01": "Erbt alle Attributen von Kezhous Nahkampfwaffe und erhält eine größere Angriffsreichweite. [Phanoschwert] verfügt über Standardangriff-Modi für Schwert, Großschwert, Stangenwaffe und Doppelklingen. Nach dem Ausführen des finalen Angriffs von [Phanoschwert] wird zu einem zufälligen Angriffsmodus gewechselt und alle [Phanofedern] werden entfesselt.",
+            "term_exp_Skill02_02": "Kezhou kann maximal 7 [Phanofedern] gleichzeitig haben. Beim Entfesseln wählt jede [Phanofeder] einen zufälligen Gegner, umkreist ihn und fliegt auf ihn zu, um ihm anzugreifen – dabei verursacht sie Lumino-SCH an Gegnern auf ihrer Flugbahn. Nachdem die [Phanofeder] den Gegner 3-mal angegriffen hat, löst sie sich auf. Von der [Phanofeder] getroffene Ziele erleiden zusätzlichen SCH in Höhe eines bestimmten Prozentsatzes des anhaltenden Lumino-Bonuseffekts-SCH, basierend auf der Auslöserchance der eigenen Nahkampfwaffe."
+        },
+        "150301": {
+            "name": "Drift der Jugend",
+            "description": "Verursacht 3-mal Lumino-SCH an Gegnern innerhalb der Reichweite und erhöht Kezhous Angriffs-GES mit Fernkampfwaffen. Im Zustand [Aspektmanifestation] wird Kezhous Angriffs-GES mit Nahkampfwaffen erhöht – wenn Kezhou dabei Schaden erleidet, ist er immun gegen Trefferstarre."
+        },
+        "150302": {
+            "name": "Sternenstreifendes Frostschwert",
+            "description": "Tritt in den Zustand [Aspektmanifestation] ein und beschwört [Schneiden aller Zeiten], die vom Himmel regnen und Lumino-SCH an Gegnern innerhalb der Reichweite verursachen.\n Im Zustand [Aspektmanifestation] wird Kezhous Nahkampfwaffe in das [Phanoschwert] gewechselt. Beim Auslösen des Bonuseffekts mit dem [Phanoschwert] wird 1 [Phanofeder] erzeugt.\n Im Zustand [Aspektmanifestation] wird diese Fähigkeit durch [Staubjagende Feder] ersetzt."
+        },
+        "150303": {
+            "name": "Das Leben treibt, die Gezeiten wandeln",
+            "description": "Startet mit jeweils 50 Punkten [Schwertabsicht] und [Saitenabsicht] (max. 100).\n [Schwertabsicht] erhöht den verursachten SCH von Nahkampfwaffen sowie die Auslöserate von Nahkampfwaffen und reduziert die Geisteskosten von [Sternenstreifendes Frostschwert]. Bei max. [Schwertabsicht] werden die Geisteskosten um weitere 20 Punkte reduziert.\n [Saitenabsicht] erhöht den verursachen SCH von Fernkampfwaffen sowie die Auslöserate von Fernkampfwaffen und reduziert die Geisteskosten von [Staubjagende Feder]. Bei max. [Saitenabsicht] werden die Geisteskosten um weitere 20 Punkte reduziert.\n Jedes Mal, wenn Schaden durch eine Fernkampfwaffe verursacht wird, verwandelt sich 1 Punkt [Saitenabsicht] in [Schwertabsicht]. Jedes Mal, wenn Schaden durch eine Nahkampfwaffe verursacht wird, verwandelt sich 1 Punkt [Schwertabsicht] in [Saitenabsicht]."
+        },
+        "150304": {
+            "name": "Doch der Wanderer kündigt die Veränderung an",
+            "description": "Beim Eintritt in den Zustand [Aspektmanifestation] werden die aktuellen [Schwertabsicht]-Punkte gespeichert. Fällt ein [Schwertabsicht]-Punkt unter diesen Wert, nimmt der bei [Das Leben treibt, die Gezeiten wandeln] angewendete [Schwertabsicht]-Effekt für eine gewisse Zeit den gespeicherten Wert an. Beim Verlassen von [Aspektmanifestation] geht dieser Effekt verloren.\n Beim Verlassen in den Zustand [Aspektmanifestation] werden die aktuellen [Saitenabsicht]-Punkte gespeichert. Fällt ein [Saitenabsicht]-Punkt unter diesen Wert, nimmt der bei [Das Leben treibt, die Gezeiten wandeln] angewendete [Saitenabsicht]-Effekt für eine gewisse Zeit den gespeicherten Wert an. Beim Eintritt in den Zustand [Aspektmanifestation] geht dieser Effekt verloren."
+        }
+    },
+    "introns": {
+        "iLvl1": "Erhöht den Effektprozentsatz von [Schwertabsicht]/[Saitenabsicht], der bei [Das Leben treibt, die Gezeiten wandeln] angewendet wird, um {0}. Befindet sich im Umkreis von 20 Metern 1/2 Gegner, wird der gemeinsame Umwandlungspunkt zwischen [Schwertabsicht] und [Saitenabsicht] beim Verursachen von Waffen-SCH durch Kezhou auf 3/2 Punkte erhöht.",
+        "iLvl2": "Wenn ein Bonuseffekt ausgelöst wird, wird der verursachte SCH um {0} für {1} Sek. erhöht und es wird {2} Punkte Geist wiederhergestellt. Die Geist-Wiederherstellung kann einmal alle {3} Sek. ausgelöst werden.",
+        "iLvl3": "Stufe von [Drift der Jugend] +2; Stufe von [Das Leben treibt, die Gezeiten wandeln] +1.",
+        "iLvl4": "Beim Einsatz von [Sternenstreifendes Frostschwert] erhält Kezhou [Gesegnet von Wind und Mond]: Immun gegen Trefferstarre und reduziert den erlittenen SCH um {0} für {1} Sek.",
+        "iLvl5": "Stufe von [Sternenstreifendes Frostschwert] +2;\n Stufe von [Das Leben treibt, die Gezeiten wandeln] +1.",
+        "iLvl6": "Beim Auslösen eines Bonuseffekts wird Kezhous Durchschlag um {0} für {1} Sek. erhöht, bis zu 6-mal stapelbar."
+    },
+    "profile": {
+        "allegiance": "Außenberge – Wanderer",
+        "birthplace": "Huaxu"
+    }
+}

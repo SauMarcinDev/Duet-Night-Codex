@@ -1,0 +1,500 @@
+{
+    "10101": {
+        "name": "Hoja de Ámbar Radiante",
+        "description": "El arma que porta Berenica es una hoja adornada con oro. El metal negro del arma no pertenece a ningún material ordinario. Es evidente que no es un arma que los aldeanos de la Isla del Purgatorio pudieran poseer.",
+        "skill": {
+            "description": "ATQ del personaje +<H>{0}</>."
+        }
+    },
+    "10102": {
+        "name": "Grillete del Lobo Solitario",
+        "description": "Que una celebración sin límites pueda llenar todos los vacíos que genera tu soledad.",
+        "skill": {
+            "description": "Probabilidad de Activación +<H>{0}</>. Cuando un personaje Hydro activa un efecto extra con esta arma, los demás aliados obtienen ATQ +<H>{1}</> durante <H>{2}</> s."
+        }
+    },
+    "10103": {
+        "name": "Reminiscencia Remanente",
+        "description": "Una espada de una mano de origen desconocido que ha estado a tu lado desde siempre. Quizás, algún día, se convierta en la llave que una el pasado con el presente.",
+        "skill": {
+            "description": "Rango de ATQ +<H>{0}</>. Al acertar un Daño CRIT con esta arma, hay <H>{1}</> de probabilidad de restaurar <H>{2}</> de Cordura. Se activa como máximo cada <H>{3}</> s."
+        }
+    },
+    "10104": {
+        "name": "Tácticas Geniales",
+        "description": "La mejor defensa es un buen ataque. Pero no olvides que descansar lo suficiente también es muy importante.",
+        "skill": {
+            "description": "DEF +<H>{0}</>. Al infligir daño con esta arma y activar un efecto extra, hay <H>{1}</> de probabilidad de reducir el escudo del objetivo en un valor equivalente al <H>{2}</> de la DEF del usuario."
+        }
+    },
+    "10105": {
+        "name": "Rosa Errante",
+        "description": "Al igual que tú, emprenderé el viaje hacia El más allá, más allá de las arenas que se deslizan.",
+        "skill": {
+            "description": "Velocidad de Ataque +<H>{0}</>. Al realizar un Ataque Cargado con esta arma, hay <H>{1}</> de probabilidad de reducir el enfriamiento del apoyo de Geniemon en <H>{2}</> s."
+        }
+    },
+    "10198": {
+        "name": "Espada del Caballero",
+        "description": "Una espada de una mano forjada con la tecnología más avanzada de refinamiento, el arma predilecta de los caballeros leales."
+    },
+    "10199": {
+        "name": "Espada Metálica",
+        "description": "Una espada de una mano común, hecha del metal más barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "10201": {
+        "name": "Beso de Sirena",
+        "description": "¡Bésame! ¡Bésame mucho! Antes de que llegue el mañana, antes de que la juventud se desvanezca, antes de que la muerte nos separe.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>. Al realizar Ataque Normal con esta arma, obtienes 1 acumulación que aumenta la velocidad de ataque en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "10202": {
+        "name": "Alabarda de Jade Primaveral",
+        "description": "Un Arma de Asta traída desde Huaxu, la tierra natal de los Tejestrellas. La forma y el color de su hoja se inspiran en una planta propia de Huaxu: el sauce, que simboliza el hogar. Aunque recorran cada rincón de Atlasia tejiendo el cielo estrellado, algún día regresarán a su frondosa tierra natal.",
+        "skill": {
+            "description": "Velocidad de Ataque +<H>{0}</>. Al infligir daño con esta arma, aumenta el daño contra objetivos afectados por efectos extra de atributo en <H>{1}</>."
+        }
+    },
+    "10203": {
+        "name": "Pecado Imperdonable",
+        "description": "Entre el frío de la luna y el calor del sol, la vida humana se va consumiendo.",
+        "skill": {
+            "description": "Daño de Habilidad +<H>{0}</>. Cuando un personaje Electro inflige daño con un Ataque Descendente usando esta arma, otorga a sí mismo y a los aliados Electro +<H>{1}</> de Daño de Habilidad durante <H>{2}</> s (hasta <H>5</> acumulaciones)."
+        }
+    },
+    "10204": {
+        "name": "Abundancia de Esperanza",
+        "description": "Planté una semilla en la tierra helada, esperando una cosecha que tal vez nunca llegue.",
+        "skill": {
+            "description": "Tenacidad +<H>{0}</>. Tras usar su Habilidad Definitiva, un personaje Anemo obtiene [Plegaria de los Mil Vientos]: Tenacidad +<H>{1}</> y Velocidad de Ataque +<H>{2}</> durante <H>{3}</> s. Cada vez que inflige Daño de Habilidad o Daño de Arma a distancia, la duración se extiende <H>{4}</> s."
+        }
+    },
+    "10205": {
+        "name": "Resplandor Redentor",
+        "description": "Guadaña empleada por los Caballeros del Iris Sagrado de la Iglesia Elysiana. ¡Exaltación divina! He contemplado la luz con que los dioses se apiadan del mundo, haciendo pedazos la prolongada ignorancia de los necios."
+    },
+    "10206": {
+        "name": "Alma Desvanecida",
+        "description": "La podredumbre es el término de toda existencia. Acéptala, y podrás alcanzar un refugio eterno.",
+        "skill": {
+            "description": "Daño de Habilidad +<H>{0}</>."
+        }
+    },
+    "10207": {
+        "name": "Imperio Azul",
+        "description": "En el cristal azul profundo se encierra la furia del océano. Las súplicas del enemigo son notas musicales disonantes, destinadas a ser silenciadas en la partitura de este reino."
+    },
+    "10208": {
+        "name": "Paloma del Futuro",
+        "description": "Una paloma blanca que lucha por defender la dignidad, jura entregar cada una de sus plumas para defender la paz.",
+        "skill": {
+            "description": "Prob. CRIT +<H>{0}</>. Al infligir daño usando un ataque normal con esta arma, hay una probabilidad de <H>{1}</> de recargar el cargador del arma a distancia del usuario."
+        }
+    },
+    "10209": {
+        "name": "Segador de Corazón de Obsidiana",
+        "description": "La daga ensangrentada apunta a tu corazón. Antes de que la lava se enfríe todavía tienes tiempo de huir."
+    },
+    "10298": {
+        "name": "Lanza del Guardián",
+        "description": "Una lanza forjada con la tecnología más avanzada de refinamiento, el arma predilecta de los guardias más firmes."
+    },
+    "10299": {
+        "name": "Lanza Metálica",
+        "description": "Una lanza común, forjada en metal barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "10301": {
+        "name": "Inferno Punitivo",
+        "description": "¡Arde, arde, arde! Las llamas del juicio reducirán a cenizas toda la maldad de este mundo.",
+        "skill": {
+            "description": "PV Máx. +<H>{0}</>. Cuando un personaje Pyro recibe daño, obtiene 1 acumulación que aumenta la Duración de Habilidad en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones."
+        }
+    },
+    "10302": {
+        "name": "Forjador de Hierro",
+        "description": "Solo un poder supremo puede imponer una ley de hierro.",
+        "skill": {
+            "description": "Prob. CRIT +<H>{0}</> Al infligir daño con esta arma y activar un efecto extra, hay <H>{1}</> de probabilidad de aumentar el nivel del combo al máximo."
+        }
+    },
+    "10303": {
+        "name": "Sed Abrasadora",
+        "description": "Un sable inmaculado que al cortar el aire, ansía teñirse de rojo carmesí.",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>."
+        }
+    },
+    "10304": {
+        "name": "Despedida Eterna",
+        "description": "Que se quiebren los ecos del pasado, y se inaugure la paz para todas las generaciones.",
+        "skill": {
+            "description": "Moral +<H>{0}</>. Cuando un personaje Electro usa su Habilidad Definitiva, obtiene 1 acumulación que aumenta el Daño de Habilidad en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones."
+        }
+    },
+    "10398": {
+        "name": "Mandoble de Escudero",
+        "description": "Un espadón forjado con la tecnología más avanzada de refinamiento, el arma predilecta de los sirvientes silenciosos."
+    },
+    "10399": {
+        "name": "Mandoble Metálico",
+        "description": "Un mandoble común, forjado en metal barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "10401": {
+        "name": "Colmillos Exiliados",
+        "description": "Un lobo solitario que no tiene nada más que sus colmillos. Frente a él se extiende el camino perdido del destino, bajo sus patas, las cenizas de su tierra natal.",
+        "skill": {
+            "description": "Velocidad de Ataque +<H>{0}</>. Al infligir daño con esta arma y activar un efecto extra, si los PV del usuario están por debajo del 25%, hay <H>{1}</> de probabilidad de restaurar <H>{2}</> de sus PV Máx."
+        }
+    },
+    "10402": {
+        "name": "Antaño Aureo",
+        "description": "Cuando se hundió en las oscuras olas del mar, el portador de las hojas dobles alzó su posesión más preciada en ofrenda a los dioses… sin embargo estos no le concedieron misericordia.",
+        "skill": {
+            "description": "Daño CRIT +<H>{0}</>. Los Ataques Deslizantes con esta arma obtienen Prob. CRIT +<H>{1}</>."
+        }
+    },
+    "10403": {
+        "name": "Mirada de Tiburón Insondable",
+        "description": "Ahora, eres el cazador de las profundidades.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>."
+        }
+    },
+    "10404": {
+        "name": "Dualidad del Ocaso Celeste"
+    },
+    "10498": {
+        "name": "Hojas Dobles del Asesino",
+        "description": "Un par de hojas dobles forjadas con la tecnología más avanzada de refinamiento, el arma predilecta de los asesinos errantes."
+    },
+    "10499": {
+        "name": "Hojas Dobles Metálicas",
+        "description": "Un sable curvo forjado con la tecnología más avanzada de refinamiento, el arma predilecta de los caminantes solitarios."
+    },
+    "10501": {
+        "name": "Oneiros Inmortal",
+        "description": "Un sueño del pasado que mira hacia el futuro.",
+        "skill": {
+            "description": "PV Máx. +<H>{0}</>. Al infligir daño con esta arma y activar un efecto extra, obtienes 1 acumulación que aumenta los PV Máx. en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones."
+        }
+    },
+    "10502": {
+        "name": "Llovizna Serena",
+        "description": "El cielo se compadece de toda vida, y su lluvia benévola da amparo a todos los seres.",
+        "skill": {
+            "description": "Daño de Habilidad +<H>{0}</>. Cuando un personaje Hydro inflige Daño CRIT con esta arma, aplica a los aliados Daño de Habilidad +<H>{1}</> durante <H>{2}</> s."
+        }
+    },
+    "10503": {
+        "name": "Látigo de Cadenas",
+        "description": "No son solo los sentimientos conectan a las personas. La espada látigo, al retorcerse y entrelazarse, también permite que los corazones se abran profundamente entre sí.",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>."
+        }
+    },
+    "10504": {
+        "name": "Arrecifes Esmeralda",
+        "description": "Restos de coral que yacen marchitos sobre la playa, donde se condensan los fragmentos de sueños del mar infinito.",
+        "skill": {
+            "description": "Probabilidad de Activación +<H>{0}</>. Al realizar un Ataque Cargado con esta arma, obtienes Velocidad de Ataque +<H>{1}</> durante <H>{2}</> s. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "10598": {
+        "name": "Látigo de Verdugo",
+        "description": "Una espada látigo forjada con la tecnología más avanzada de refinamiento, el arma predilecta de los caminantes solitarios."
+    },
+    "10599": {
+        "name": "Látigo Metálico",
+        "description": "Una espada látigo común, forjado en metal barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "10601": {
+        "name": "Momiji Itteki",
+        "description": "Un sable de diseño poco común que aparece en la célebre tragedia “Momiji: Crónica de la rebelión”. Algunos dicen que la mancha roja en su empuñadura es la sangre derramada cuando su primer dueño mató a su propio rey.",
+        "skill": {
+            "description": "Daño CRIT +<H>{0}</>. Al infligir daño con esta arma, el daño infligido aumenta en <H>{1}</> y, por cada nivel de combo, aumenta otros <H>{1}</>."
+        }
+    },
+    "10602": {
+        "name": "Sombra Marchita",
+        "description": "En los ojos de quien va a morir se refleja una flor de cerezo carmesí que desciende desde la rama.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>."
+        }
+    },
+    "10603": {
+        "name": "Fervor Sagrado",
+        "description": "En la empuñadura se distingue una inscripción apenas legible: “Alabada sea la Iglesia Elysiana”. Gracias por llevar la sagrada bendición de los Nueve Dioses al Principado de Yashnia, tierra de pecadores.",
+        "skill": {
+            "description": "ATQ del personaje +<H>{0}</>. Al realizar un Ataque Cargado con esta arma, obtienes daño CRIT +<H>{1}</> durante <H>{2}</> s. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "10698": {
+        "name": "Katana del Solitario",
+        "description": "Un sable curvo forjado con la tecnología más avanzada de refinamiento, el arma predilecta de los caminantes solitarios."
+    },
+    "10699": {
+        "name": "Katana Metálica",
+        "description": "Una katana común, forjada en metal barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "20101": {
+        "name": "Singularidad Entrópica",
+        "description": "Reconstruir el mundo a través de la verdad.",
+        "skill": {
+            "description": "Probabilidad de Activación +<H>{0}</>. Cada disparo con esta arma tiene una probabilidad (según su Probabilidad de Activación de Arma) de disparar un proyectil adicional sin consumir munición, que inflige daño de área igual al <H>{1}</> del ATQ de esta arma."
+        }
+    },
+    "20102": {
+        "name": "Desgarrador",
+        "description": "Un error que se abre paso desde la espiral de muertes acumuladas.",
+        "skill": {
+            "description": "ATQ del personaje +<H>{0}</>."
+        }
+    },
+    "20103": {
+        "name": "Decreto Sacrosanto",
+        "description": "El estruendo del oráculo resonará en las cabezas de todos los herejes.",
+        "skill": {
+            "description": "Multidisparo +<H>{0}</>. Al infligir daño con esta arma y activar un efecto extra, aumenta el daño de las Armas cuerpo a cuerpo en <H>{1}</> durante {2} s."
+        }
+    },
+    "20198": {
+        "name": "Pistola del Pastor",
+        "description": "Pistola forjada con la tecnología más avanzada de refinamiento, el arma predilecta de los pastores."
+    },
+    "20199": {
+        "name": "Pistola Metálica",
+        "description": "Una pistola común, forjada en metal barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "20201": {
+        "name": "Excresencia",
+        "description": "Dentro de la espiral de muertes acumuladas, los errores no hacen más que multiplicarse.",
+        "skill": {
+            "description": "Daño de Habilidad +<H>{0}</>."
+        }
+    },
+    "20203": {
+        "name": "Pulsación Azulada",
+        "description": "El mar infinito late sin cesar con el pulso de la vida, abundante, vibrante, y a la vez interminable.",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>. Al impactar a enemigos o al entorno, los proyectiles rebotan una vez. Al infligir daño con esta arma, aumenta el daño de las Pistolas Dobles en <H>{1}</> durante <H>{2}</> s."
+        }
+    },
+    "20205": {
+        "name": "Coro Sagrado",
+        "description": "El estruendo del oráculo resonará en las cabezas de todos los herejes.",
+        "skill": {
+            "description": "Prob. CRIT +<H>{0}</> Al infligir Daño CRIT con esta arma, obtienes 1 acumulación que aumenta el multidisparo en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "20296": {
+        "name": "Pistolas Dobles de Pastor",
+        "description": "Pistolas Dobles forjadas con la tecnología más avanzada de refinamiento, el arma predilecta de los pastores."
+    },
+    "20298": {
+        "name": "Pistolas Dobles Metálicas",
+        "description": "Pistolas Dobles comunes, forjadas en metal barato, incluso si se rompen no representan una gran pérdida."
+    },
+    "20301": {
+        "name": "Finalidad Estelar",
+        "description": "Que el penitente no mire al cielo, las innumerables estrellas jamás escuchan las plegarias de los pecadores.",
+        "skill": {
+            "description": "Alcance de Explosión +<H>{0}</>. Al explotar, los proyectiles se dividen en 6 proyectiles adicionales que explotan e infligen daño. Al derrotar a un objetivo con esta arma, obtienes 1 acumulación que aumenta el daño CRIT en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "20302": {
+        "name": "Banquete Incandescente",
+        "description": "Bajo el telón de la noche, se ven zapatos rojos, las rosas cubiertas de rocío, fuegos artificiales, la pólvora flota en el aire, sí, esto es un gran festín.",
+        "skill": {
+            "description": "Multidisparo +<H>{0}</>. Cuando un personaje Pyro esquiva, obtiene 1 acumulación que aumenta el Daño de Habilidad y el Daño de Armas a distancia en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones."
+        }
+    },
+    "20303": {
+        "name": "Destrucción",
+        "description": "Para volver a la naturaleza es necesario fundirse con las cenizas y perderse en la tierra.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>."
+        }
+    },
+    "20304": {
+        "name": "Trinquete de Guixu",
+        "description": "Huesos mecánicos templados en bronce, espinas que regresan de la ruina, y forjan un alma heroica.",
+        "skill": {
+            "description": "Daño CRIT +<H>{0}</>. Cuando los proyectiles impactan a enemigos o al entorno, se dividen en 2 proyectiles adicionales que continúan su trayectoria. Tras cambiar a esta arma, aumenta el multidisparo hasta un máximo de <H>{1}</>, que disminuye con el tiempo. Este efecto se activa como máximo una vez cada 10 s y desaparece al cambiar de arma."
+        }
+    },
+    "20305": {
+        "name": "Edicto Plateado",
+        "description": "El fuego de la justicia cabalga sobre miles de proyectiles de plata mientras caen al suelo, grabando el edicto de los dioses en los corazones de cada hereje.",
+        "skill": {
+            "description": "Velocidad de Ataque +<H>{0}</>. Al atacar con esta arma y activar un efecto extra, obtienes 1 acumulación que aumenta la Velocidad de Ataque en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "20398": {
+        "name": "Lanzagranadas de Helepolis",
+        "description": "Un lanzagranadas forjado con la tecnología más avanzada de refinamiento, el arma predilecta de los valientes asediadores de ciudades."
+    },
+    "20399": {
+        "name": "Lanzagranadas Metálica",
+        "description": "Un lanzagranadas fabricado usando las técnicas más recientes de refinamiento. Este modelo cuenta con la máxima recomendación de los herreros. Su equilibrio perfecto entre calidad y precio lo ha convertido en una opción popular entre los viajeros de toda Atlasia."
+    },
+    "20401": {
+        "name": "Chirrido",
+        "description": "Solo después del lamento, el mundo regresa al silencio.",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>."
+        }
+    },
+    "20402": {
+        "name": "Sembrador Silencioso",
+        "description": "Sembrar flores en la piel para que desde dentro brote la destrucción.",
+        "skill": {
+            "description": "Prob. CRIT +<H>{0}</> Los proyectiles se adhieren al objetivo y explotan tras 3 s de demora. Los proyectiles unidos en la misma posición se acumulan y aumentan el daño y el alcance de la explosión. Con 1/2/3 acumulaciones, inflige <H>{1}</>/<H>{2}</>/<H>{3}</> del daño original."
+        }
+    },
+    "20403": {
+        "name": "Día del Veredicto Sagrado",
+        "description": "Un arma de fuego empleada por los Caballeros del Iris Sagrado de la Iglesia Elysiana. ¡Exaltación divina! Juramos que el mensaje de los Nueve Dioses resonará en cada rincón de Atlasia.",
+        "skill": {
+            "description": "Daño CRIT +<H>{0}</>. Los proyectiles disparados siguen la dirección de la mira. Al infligir daño con esta arma, cuanto más lejos esté el objetivo, mayor será el daño, hasta un aumento máximo de <H>{1}</>."
+        }
+    },
+    "20405": {
+        "name": "Arte Explosivo",
+        "description": "¿Ah, sí? ¿Atlasia va a ser destruida? Me da igual, que se destruya todo.",
+        "skill": {
+            "description": "ATQ del personaje +<H>{0}</>. Al cargar, dispara un proyectil especial que avanza lentamente y explota tras un breve retraso, lo que inflige daño de área. Los disparos pueden detonar ese proyectil al impactarlo de forma anticipada. Cuando un personaje Umbro usa su Habilidad Definitiva, obtiene eficiencia de habilidad +<H>{1}</> durante <H>{2}</> s."
+        }
+    },
+    "20498": {
+        "name": "Escopeta del Cazador",
+        "description": "Una escopeta forjada con la tecnología más avanzada de refinamiento, el arma predilecta de los cazadores experimentados."
+    },
+    "20499": {
+        "name": "Escopeta Metálica",
+        "description": "Una escopeta común, forjada en metal barato, incluso si se rompe no representa una gran pérdida."
+    },
+    "20501": {
+        "name": "Rompehuesos",
+        "description": "Ante el brutal dolor que provocan las balas, capaz de desgarrar la piel, los huesos y el alma... ¿cuánto tiempo podrán resistir la bondad, la firmeza y el valor?",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>."
+        }
+    },
+    "20502": {
+        "name": "Hidra del Trueno Desterrada",
+        "description": "El arma utilizada por “El Cuervo” de Los Abandonados. ¡Escucha! ¡Esta es la furia de los exiliados! ¡Son las campanas que resuenan por la caída del Imperio!",
+        "skill": {
+            "description": "Probabilidad de Activación +<H>{0}</>. Dispara un rayo que, tras impactar a un enemigo, rebota y alcanza hasta 4 enemigos cercanos. Cuando un personaje Electro activa un efecto extra al infligir daño con esta arma, el usuario obtiene daño de arma +<H>{1}</> durante <H>{2}</> s."
+        }
+    },
+    "20503": {
+        "name": "Llama de Purificación",
+        "description": "Un lanzallamas empleado por los Caballeros del Iris Sagrado de la Iglesia Elysiana. ¡Exaltación divina! Que el fuego sagrado descienda sobre nosotros, en tu nombre, juramos reducir a cenizas toda corrupción.",
+        "skill": {
+            "description": "Probabilidad de Activación +<H>{0}</>. Al infligir daño con esta arma y activar un efecto extra, hay <H>{1}</> de probabilidad de recargar 1 proyectil."
+        }
+    },
+    "20504": {
+        "name": "Himno del Amanecer",
+        "description": "Una ametralladora empuñada por los Caballeros del Iris Sagrado de la Iglesia Elysiana. “¡Santa exaltación! Si tan solo contemplamos el primer rayo del amanecer, aunque nuestro camino esté sembrado de espinas, lo acogeremos como un dulce socorro.”",
+        "skill": {
+            "description": "Multidisparo +<H>{0}</>. Al infligir daño con esta arma, cuanto menor sea el porcentaje de munición restante en el cargador, mayor será el daño, hasta un máximo de <H>{1}</>. Al estar por debajo de <H>{2}</> de munición, se alcanza el máximo."
+        }
+    },
+    "20505": {
+        "name": "Musa del Trígono",
+        "description": "De la geometría triple, la diosa concedió su alabanza, confiando la belleza misma para ser afilada en un filo letal.",
+        "skill": {
+            "description": "Capacidad del Cargador +<H>{0}</>. Tras disparar 10 balas, el arma consume todas las balas restantes en el cargador para disparar una bala especial que inflige daño de área. Por cada bala consumida, este daño aumenta en <H>{1}</>, hasta <H>{2}</>. Al derrotar a un enemigo con esta arma hay <H>{3}</> de probabilidad de restaurar 1 bala."
+        }
+    },
+    "20506": {
+        "name": "Danza del Velo Celeste",
+        "description": "Las nubes se apartan, dejando que dos pavos reales se lancen al vuelo; sobre una alfombra de brocado florido, una bailarina esboza sus pasos gráciles.",
+        "skill": {
+            "description": "Capacidad del Cargador +<H>{0}</>. Al infligir Daño CRIT con esta arma, obtienes 1 acumulación que aumenta la Velocidad de Ataque en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones. El efecto se elimina al cambiar de arma."
+        }
+    },
+    "20507": {
+        "name": "Serenata Sumergida",
+        "description": "El joven marinero, siempre demasiado preocupado por guardar el mástil antes de la tempestad, nunca contabilizó las notas de amor ocultas bajo las olas, sin saber que cada una de las canciones de la sirena era una serenata destinada sólo a él.",
+        "skill": {
+            "description": "Daño CRIT +<H>{0}</>. Los proyectiles que impactan el entorno o recorren cierta distancia regresan a la posición del usuario y aumentan la munición en 1. Cada aumento de la munición máxima de esta arma, el daño infligido aumenta en <H>{1}</>, hasta <H>{2}</>."
+        }
+    },
+    "20509": {
+        "name": "Pluma Tejedora de Sueños",
+        "description": "Con una pluma de nieve tejí una jaula delgada, sellando el mundo salvaje en su interior.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>. Cuando un personaje Lumino inflige daño adicional, hay <H>{1}</> de probabilidad de aplicar a los aliados 1 acumulación que aumenta el ATQ en <H>{2}</> durante <H>{3}</> s, hasta <H>{4}</> acumulaciones."
+        }
+    },
+    "20510": {
+        "name": "Luminiscencia Efímera",
+        "description": "Mi espada agitó la luna plateada reflejada en un río de sueños; en el silencio del tiempo, otro otoño se desvanecía bajo su brillo plateado.",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>. Los proyectiles que impactan el entorno o recorren cierta distancia regresan a la posición del usuario y aumentan la munición en 1. Cuando un personaje Lumino activa un efecto extra al infligir daño, obtiene 1 acumulación que aumenta el ATQ en <H>{1}</> durante <H>{2}</> s, hasta <H>{3}</> acumulaciones. Al usar una Habilidad Definitiva, restablece la duración de todas las acumulaciones a <H>{2}</> s."
+        }
+    },
+    "20598": {
+        "name": "Rifle de Asalto Pionero",
+        "description": "Un rifle de asalto perfeccionado con las últimas técnicas de tratamiento de superficies, preferido por las vanguardias duras que lideran desde el frente."
+    },
+    "20599": {
+        "name": "Rifle de Asalto Metálico",
+        "description": "Una ametralladora fabricada con las últimas técnicas de fundición y dorado. Este modelo es una de las mejores recomendaciones de los herreros. Su equilibrio perfecto entre calidad y precio lo ha convertido en una opción popular entre los viajeros de Atlasia."
+    },
+    "20601": {
+        "name": "Suspiro del Desierto",
+        "description": "Tú, alma solitaria, te encuentras en el corazón de la llama ardiente, pero voluntariamente te conviertes en un grano de arena, arrastrado por los vientos del cambio. Así comienza tu renacimiento y la reivindicación de tu destino de nuevo.",
+        "skill": {
+            "description": "Velocidad de Ataque +<H>{0}</>. Cada enemigo golpeado por una flecha aumenta su daño en <H>{1}</>, hasta un máximo de <H>{2}</>."
+        }
+    },
+    "20602": {
+        "name": "Arco de Luz Apocalíptico",
+        "description": "La cuerda del arco zumba, indicando que los enemigos están a tiro. Mantén la calma, amigo mío: tu enemigo no tiene ni una mínima oportunidad.",
+        "skill": {
+            "description": "Duración de Habilidad +<H>{0}</>. Al infligir Daño CRIT con esta arma, aplica aleatoriamente a los aliados durante <H>{1}</> s uno de los siguientes efectos: ATQ +<H>{2}</>, DEF +<H>{3}</>, Daño de Habilidad +<H>{4}</> o Duración de Habilidad +<H>{5}</>."
+        }
+    },
+    "20603": {
+        "name": "Inflorescencia de Embla",
+        "description": "Ningún ser viviente sabe qué hay más allá del Mar Nebuloso. Quizás, en ese caos primordial, una sola flor invisible aún se atreva a florecer.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>. Al cargar, fija gradualmente a los enemigos dentro del rango; al soltar, dispara flechas de localización a los objetivos fijados. Cuando un personaje Lumino inflige Daño de Habilidad, obtiene Daño de Habilidad +<H>{1}</> durante <H>{2}</> s."
+        }
+    },
+    "20604": {
+        "name": "Desgarralmas",
+        "description": "Un sonido de vida y muerte, un lamento desgarrador.",
+        "skill": {
+            "description": "Rango de Habilidad +<H>{0}</>."
+        }
+    },
+    "20698": {
+        "name": "Arco Largo del Centinela",
+        "description": "Un arco refinado con las últimas técnicas de tratamiento de superficies, el preferido de los exploradores silenciosos que atacan sin ser vistos."
+    },
+    "20699": {
+        "name": "Arco Largo Metálico",
+        "description": "Un arco común y corriente. Fabricado con el metal más barato, así que no hay problema si se rompe."
+    },
+    "110101": {
+        "name": "Ymir",
+        "description": "“Cero”. El origen. El inicio de todo."
+    },
+    "150101": {
+        "name": "Samael",
+        "description": "“La Diosa volvió a hablar al Séptimo Santo: ‘Con esta espada, forjo este pacto contigo y tus descendientes. Quienes tengan una determinación inquebrantable recibirán mi bendición y, con ella, la protección de esta espada’”."
+    },
+    "310101": {
+        "name": "Hansel y Gretel",
+        "description": "“¿Qué ves en mí? No tengo nada que venderte. No tuve nada desde el principio.” “No, Lynn. Tú sí. Lo que quiero es tu ’sueño’.”"
+    },
+    "530101": {
+        "name": "Icarus",
+        "description": "Vuela. Vuela... Aunque tengas alas falsas, como pequeñas semillas de flores que surcan el viento, vuela sobre las almenas, vuela sobre la tierra helada, vuela a través de la larga noche y elévate hacia esa luz abrasadora, ese sol cálido."
+    }
+}

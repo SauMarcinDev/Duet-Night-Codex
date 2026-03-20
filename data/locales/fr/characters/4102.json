@@ -1,0 +1,71 @@
+{
+    "name": "Zhiliu",
+    "subtitle": "Augure des Eaux Calmes",
+    "skills": {
+        "4102": {
+            "Skill01_Dmg01": "Dégâts de [Révélation céleste : Zhen]",
+            "Skill01_Dmg02": "Dégâts de [Révélation céleste : Xun]",
+            "Skill01_Range01": "Rayon des dégâts de [Révélation céleste : Zhen]",
+            "Skill01_Range02": "Rayon des dégâts de [Révélation céleste : Xun]",
+            "Skill01_Shield": "Ultra-bouclier de [Révélation céleste : Xun]",
+            "Skill02_Buff": "Augmentation des Dégâts de compétence de [Clarté du destin]",
+            "Skill02_Dmg00": "Dégâts de [Divination cosmique]",
+            "Skill02_Dmg01": "Dégâts de [Voix du tonnerre]",
+            "Skill02_Dmg02": "Dégâts de [Convergence primordiale]",
+            "Skill02_Dmg03": "Dégâts de [Convergence Zhen-Xun]",
+            "Skill02_Dmg04": "Dégâts de [Clarté du destin]",
+            "Skill02_Range00": "Rayon des dégâts de [Divination cosmique]",
+            "Skill02_Range01": "Zone d’effet de [Voix du tonnerre]",
+            "Skill02_Range02": "Rayon des dégâts de [Convergence primordiale]",
+            "Skill02_Range03": "Rayon de la zone [Harmonie des Quatre Royaumes]",
+            "Skill02_Range04": "Rayon des dégâts de [Convergence Zhen-Xun]",
+            "Skill02_Range05": "Rayon des dégâts de [Clarté du destin]",
+            "Skill02_Sp00": "Coût en Lucidité de [Divination cosmique]",
+            "Skill02_Sp01": "Coût en Lucidité de [Voix du tonnerre]",
+            "Skill02_Sp02": "Coût en Lucidité de [Convergence primordiale]",
+            "Skill02_Sp03": "Coût en Lucidité de [Clarté du destin]",
+            "Skill02_Sustain02": "Durée de la zone [Harmonie des Quatre Royaumes]",
+            "Skill02_Sustain03": "Durée de [Clarté du destin]",
+            "section_skill01_01": "Révélation céleste : Zhen",
+            "section_skill01_02": "Révélation céleste : Xun",
+            "section_skill02_00": "Divination cosmique",
+            "section_skill02_01": "Voix du tonnerre",
+            "section_skill02_02": "Convergence primordiale",
+            "section_skill02_03": "Clarté du destin",
+            "term_Skill02_01": "Voix du tonnerre",
+            "term_Skill02_02": "Convergence primordiale",
+            "term_Skill02_03": "Clarté du destin",
+            "term_exp_Skill02_01": "[Voix du tonnerre] remplace [Divination cosmique] lorsque Zhiliu possède 2 [Talismans : Zhen].\nConsomme tous les [Talismans] et inflige des Dégâts Électro en ligne droite devant elle.",
+            "term_exp_Skill02_02": "Lorsque vous possédez un [Talisman : Zhen] et un [Talisman : Xun], [Divination cosmique] est remplacée par cette compétence.\nRetire tous les [Talismans]. Inflige des dégâts sur la durée aux ennemis situés devant, puis crée un champ d’[Harmonie des Quatre Royaumes] à leur position.\nToutes les 3 s, sélectionne jusqu’à 5 ennemis dans la zone pour générer une [Convergence Zhen-Xun] à leur emplacement, infligeant des DGT Électro de zone.",
+            "term_exp_Skill02_03": "[Clarté du destin] remplace [Divination cosmique] lorsque Zhiliu possède 2 [Talismans : Xun].\nConsomme tous les [Talismans], inflige des Dégâts Électro autour d’elle et augmente ses Dégâts de compétence."
+        },
+        "410201": {
+            "name": "Révélation céleste",
+            "description": "Appui simple : utilise [Révélation céleste : Zhen], inflige des Dégâts Électro aux ennemis devant elle et obtient 1 [Talisman : Zhen].\nAppui maintenu : utilise [Révélation céleste : Xun], inflige des Dégâts Électro aux ennemis autour d’elle, confère un Ultra-bouclier, et obtient 1 [Talisman : Xun]."
+        },
+        "410202": {
+            "name": "Divination cosmique",
+            "description": "Inflige des Dégâts Électro aux ennemis proches lorsque vous possédez moins de 2 [Talismans].\nLorsque vous détenez 2 [Talismans] ou plus, cette compétence est remplacée par une autre selon leur combinaison."
+        },
+        "410203": {
+            "name": "Rituel jumelé",
+            "description": "Zhiliu obtient des [Talismans] en utilisant [Révélation céleste], jusqu’à un maximum de 2. Si un [Talisman] excède la limite, le plus ancien est retiré.\nAprès utilisation de [Voix du tonnerre], [Convergence primordiale] ou [Clarté du destin], chaque [Talisman] consommé a une chance d’être conservé, basée sur la Chance de déclenchement de l’arme de mêlée."
+        },
+        "410204": {
+            "name": "Équilibre mutuel",
+            "description": "Lorsque vous ou vos alliés infligez des DGT de compétence Électro, vous gagnez un cumul de Vigueur. Maximum : 20 cumuls."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lors de l’utilisation d’[Oracle du tonnerre], prolonge de {0} s la durée de l’effet d’augmentation des Dégâts de compétence conféré par [Clarté du destin].\nDe plus, [Harmonie des Quatre Royaumes] déclenche une occurrence supplémentaire de [Convergence Zhen-Xun], chacune infligeant 60 % des dégâts de base.",
+        "iLvl2": "Renforce [Convergence primordiale] avec des effets alternatifs selon la manière d’activation :\n– Appui simple : [Convergence Zhen-Xun] peut cibler jusqu’à 8 ennemis.\n– Appui long : le champ [Harmonie des Quatre Royaumes] devient permanent, consommant {0} de Lucidité par seconde.\nL’effet prend fin lorsque la Lucidité tombe à 0, ou lors de l’utilisation d’une compétence ou d’une arme.",
+        "iLvl3": "[Révélation céleste] niveau +2 ; [Rituel jumelé] niveau +1.",
+        "iLvl4": "Utiliser [Révélation céleste] augmente l’ATQ de Zhiliu et des alliés proches de {0} pendant {1} s.",
+        "iLvl5": "[Divination cosmique] niveau +2 ; [Rituel jumelé] niveau +1.",
+        "iLvl6": "Lorsque Zhiliu se trouve dans la zone d’[Harmonie des Quatre Royaumes], sa Pénétration (tous attributs) augmente de {0} et elle bénéficie en continu de l’augmentation des Dégâts de compétence conférée par [Clarté du destin]."
+    },
+    "profile": {
+        "allegiance": "Éternel Printemps",
+        "birthplace": "Huaxu"
+    }
+}

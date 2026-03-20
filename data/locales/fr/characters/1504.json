@@ -1,0 +1,44 @@
+{
+    "name": "Su Yi",
+    "subtitle": "Jeune Milan",
+    "skills": {
+        "1504": {
+            "_Skill01_SecondSpChangeScd01": "Coût d’Énergie d’artifice par seconde pendant [Croisière]",
+            "_Skill01_SecondSpChangeScd02": "Coût d’Énergie d’artifice par seconde lors de l’ascension",
+            "term_ExtraPassive_01": "Bouclier d’artifice",
+            "term_Passive_01": "Surchauffe",
+            "term_Skill02_01": "Ravitaillement d’artifice",
+            "term_Skill02_02": "Grande épée d’artifice",
+            "term_Skill02_03": "Canon d’artifice",
+            "term_exp_ExtraPassive_01": "Se déploie automatiquement lors des attaques de mêlée ou à distance.\nLorsque Su Yi subit des dégâts de PV, le [Bouclier d’artifice] absorbe cette instance de dégâts. Après avoir absorbé des dégâts équivalents à un certain pourcentage des PV max de Su Yi, le bouclier se dissipe.",
+            "term_exp_Passive_01": "Chaque cumul consommé restaure de la Lucidité et augmente les dégâts de l’explosion générée par la [Plateforme d’artifice].",
+            "term_exp_Skill02_01": "Fournit des projectiles à la [Plateforme d’artifice] et augmente la Vitesse d’attaque. L’effet est supprimé lorsque la plateforme est rappelée.",
+            "term_exp_Skill02_02": "Les attaques normales avec la [Grande épée d’artifice] consomment 5 projectiles de la [Plateforme d’artifice] et infligent des Dégâts Lumino aux ennemis sur la trajectoire.",
+            "term_exp_Skill02_03": "Tire un projectile vers l’avant qui explose au contact d’un obstacle, infligeant des Dégâts Lumino de zone.\nSi le Sceau démoniaque [Reconfiguration d’artifice] est équipé, tire à la place un projectile à mèche qui se dirige vers des ennemis aléatoires, infligeant des Dégâts Lumino de zone toutes les 0,5 s sur son passage."
+        },
+        "150401": {
+            "name": "Croisière",
+            "description": "Entre en état [Croisière], conférant une capacité de vol à grande vitesse et infligeant des Dégâts Lumino aux ennemis sur la trajectoire. Cet état consomme continuellement de l’[Énergie d’artifice]. Il prend fin lorsque l’énergie atteint 0 ou lorsque la compétence est réutilisée."
+        },
+        "150402": {
+            "name": "Armement d’artifice",
+            "description": "Consomme toute la Lucidité pour invoquer la [Plateforme d’artifice]. Pour chaque quantité de Lucidité consommée, confère 1 cumul de [Ravitaillement d’artifice], jusqu’à un maximum de 10 cumuls. L’arme de mêlée est remplacée par la [Grande épée d’artifice], et l’arme à distance par le [Canon d’artifice].\nTant que la [Plateforme d’artifice] est active, les dégâts reçus n’infligent pas d’interruptions. Réutiliser cette compétence rappelle la [Plateforme d’artifice]."
+        },
+        "150403": {
+            "name": "Potentiel d’artifice",
+            "description": "Chaque projectile consommé par la [Plateforme d’artifice] confère 1 cumul de [Surchauffe], cumulable jusqu’à 400 fois. Lorsque la [Plateforme d’artifice] est rappelée, tous les cumuls de [Surchauffe] sont consommés.\nSi au moins 200 cumuls sont consommés, la [Plateforme d’artifice] est projetée vers l’avant et explose au contact d’un obstacle, infligeant des Dégâts Lumino de zone."
+        },
+        "150404": {
+            "name": "Intégration offensive et défensive",
+            "description": "Lors de l’invocation de la [Plateforme d’artifice], génère un [Bouclier d’artifice]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lorsque la [Grande épée d’artifice] ou le [Canon d’artifice] inflige des dégâts, déclenche une instance supplémentaire de Dégâts Lumino de zone à l’emplacement de la cible. Cet effet peut se déclencher une fois toutes les 0,5 s.",
+        "iLvl2": "[Ravitaillement d’artifice] confère en plus une augmentation des Dégâts de compétence infligés.",
+        "iLvl3": "[Croisière] niveau +2 ; [Potentiel d’artifice] niveau +1.",
+        "iLvl4": "Chaque projectile consommé par la [Plateforme d’artifice] restaure des PV au [Bouclier d’artifice]. Tant que le [Bouclier d’artifice] est actif, les dégâts subis sont réduits.",
+        "iLvl5": "[Armement d’artifice] niveau +2 ; [Potentiel d’artifice] niveau +1.",
+        "iLvl6": "Pendant 10 s après l’activation de la compétence ultime, chaque projectile consommé par la [Plateforme d’artifice] restitue 1 projectile.\nLa limite de cumuls de [Surchauffe] passe alors à 600."
+    }
+}

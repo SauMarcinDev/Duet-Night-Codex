@@ -1,0 +1,47 @@
+{
+    "name": "Hilda",
+    "subtitle": "Protective Elegance",
+    "skills": {
+        "3102": {
+            "BigFunnelDamage": "[Heavy Dirtexpeller] DMG",
+            "BuffLastTime": "[Elegant Anger] Duration",
+            "DodgeBuff": "[Elegant Anger] Effect",
+            "Skill01LaserLength": "[Hyperthermal Purgejet] Length",
+            "Skill02FunnelLifeTime": "[Light Dirtexpeller] Duration",
+            "Skill02FunnelRadius": "[Dirtexpeller] Targeting Radius",
+            "SmallFunnelDamage": "[Light Dirtexpeller] DMG",
+            "term_Buff": "Elegant Anger",
+            "term_Debuff": "Disarm",
+            "term_exp_Buff": "Increases the ATK Speed of [Dirtexpeller], the Rotation Speed of [Pyrolytic Cleaning] and the ATK Speed of ranged weapons.",
+            "term_exp_Debuff": "Permanently disables ranged weapons."
+        },
+        "310201": {
+            "name": "Pyrolytic Cleaning",
+            "description": "Commands all [Dirtexpellers] to continuously revolve around Hilda and fire [Hyperthermal Purgejets], during which the duration timer for all [Light Dirtexpellers] pauses.\n[Hyperthermal Purgejets] deal Pyro Damage to enemies, and defeating an enemy has a chance to restore Sanity for Hilda during the [Hyperthermal Purgejets] firing."
+        },
+        "310202": {
+            "name": "Wholehearted Service",
+            "description": "Deals Pyro Damage to surrounding enemies and inflicts [Disarm] on them. For each target hit, summons 1 [Light Dirtexpeller] around Hilda and resets the duration timer for all [Light Dirtexpellers].\nCarries 2 [Heavy Dirtexpellers] around. [Heavy Dirtexpellers] and [Light Dirtexpellers] automatically target and shoot nearby enemies once every 3s, dealing Pyro Damage.\nA maximum of 6 [Light Dirtexpellers] can exist at the same time."
+        },
+        "310203": {
+            "name": "Automatic Sanitizing",
+            "description": "When dodging, Hilda reloads her ranged weapon Magazine to maximum and gains [Elegant Anger]."
+        },
+        "310204": {
+            "name": "Multitasking",
+            "description": "[Dirtexpeller] has a chance to fire 1 additional projectile, the probability equals to [30%+20%×Hilda's Ranged Weapon Multishot].\nIncreases the damage of [Hyperthermal Purgejet] by [30%+20%×Hilda's Ranged Weapon Multishot]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Increases Hilda's Dodge Attempts by 2 and the effect [Elegant Anger] grants by 30%.",
+        "iLvl2": "Increases the length of [Hyperthermal Purgejet] by 50%.\nWhen [Hyperthermal Purgejet] deals damage, inflicts an effect to the target that increases damage taken from Hilda by {0} for {1}s.",
+        "iLvl3": "[Pyrolytic Cleaning] Level +2; [Automatic Sanitizing] Level +1.",
+        "iLvl4": "When using [Wholehearted Service], summons 2 additional [Light Dirtexpellers], and decreases the target's damage by {0} for {1}s.",
+        "iLvl5": "[Wholehearted Service] Level +2; [Automatic Sanitizing] Level +1.",
+        "iLvl6": "Increases Hilda's PEN stats by {0} during [Pyrolytic Cleaning]."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

@@ -1,0 +1,242 @@
+{
+    "ATK": {
+        "name": "攻擊"
+    },
+    "ATK_Dark": {
+        "name": "暗屬性攻擊",
+        "description": "觸發額外效果時，為目標附加持續6秒的暗屬性持續傷害，同時降低目標的戰姿回復速度，最多疊加6層。"
+    },
+    "ATK_Fire": {
+        "name": "火屬性攻擊",
+        "description": "觸發額外效果時，為目標附加持續6秒的火屬性持續傷害，最多疊加6層。"
+    },
+    "ATK_Light": {
+        "name": "光屬性攻擊",
+        "description": "觸發額外效果時，為目標附加持續6秒的光屬性持續傷害，最多疊加6層，同時刷新所有屬性的額外效果狀態的剩餘時間。"
+    },
+    "ATK_Slash": {
+        "name": "切割攻擊",
+        "description": "觸發額外效果時，該次切割傷害對護盾值造成的傷害變成原來的2倍。"
+    },
+    "ATK_Smash": {
+        "name": "震盪攻擊",
+        "description": "觸發額外效果時，該次傷害的戰姿削減變成原來的2倍。"
+    },
+    "ATK_Spike": {
+        "name": "貫穿攻擊",
+        "description": "觸發額外效果時，該次貫穿傷害對生命值造成的傷害變成原來的1.5倍。"
+    },
+    "ATK_Thunder": {
+        "name": "雷屬性攻擊",
+        "description": "觸發額外效果時，為目標附加持續6秒的雷屬性持續傷害，最多疊加6層。"
+    },
+    "ATK_Water": {
+        "name": "水屬性攻擊",
+        "description": "觸發額外效果時，為目標附加持續6秒的水屬性持續傷害，最多疊加6層。"
+    },
+    "ATK_Wind": {
+        "name": "風屬性攻擊",
+        "description": "觸發額外效果時，為目標附加持續6秒的風屬性持續傷害，最多疊加6層。"
+    },
+    "AtkUp": {
+        "name": "攻擊提高"
+    },
+    "AttackRange": {
+        "name": "攻擊範圍"
+    },
+    "AtkRangeUp": {
+        "name": "攻擊範圍"
+    },
+    "AttackRange_Bullet": {
+        "name": "子彈爆炸範圍"
+    },
+    "AttackSpeed": {
+        "name": "攻擊速度"
+    },
+    "AtkSpeedUp": {
+        "name": "攻擊速度"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "下落攻擊速度"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "蓄力攻擊速度"
+    },
+    "AttackSpeed_Reload": {
+        "name": "子彈裝填速度"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "滑行攻擊速度"
+    },
+    "BulletConver": {
+        "name": "彈藥轉化率",
+        "description": "從[彈藥補給箱]獲得彈藥時，[彈藥補給箱]中的彈藥轉化為此武器彈藥的比率。"
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "螺旋飛躍速度"
+    },
+    "BulletMax": {
+        "name": "最大彈藥"
+    },
+    "BulletSpeed": {
+        "name": "子彈速度"
+    },
+    "CRD": {
+        "name": "暴擊傷害"
+    },
+    "CrdUp": {
+        "name": "暴擊傷害"
+    },
+    "CRI": {
+        "name": "暴擊率",
+        "description": "超過100%時，將提升傷害的暴擊等級，造成更高的暴擊傷害。"
+    },
+    "CriUp": {
+        "name": "暴擊率",
+        "description": "超過100%時，將提升傷害的暴擊等級，造成更高的暴擊傷害。"
+    },
+    "ComboHoldTime": {
+        "name": "連擊持續時間"
+    },
+    "DEF": {
+        "name": "防禦"
+    },
+    "DropDistance": {
+        "name": "拾取範圍"
+    },
+    "ES": {
+        "name": "護盾"
+    },
+    "MaxEs": {
+        "name": "護盾"
+    },
+    "EnmityValue": {
+        "name": "背水",
+        "description": "自身生命值比例越低造成的傷害越高。"
+    },
+    "ExcelWeaponTag": {
+        "name": "武器精通",
+        "description": "裝備對應類型的武器時，該武器的攻擊提高20%。"
+    },
+    "FallAttackRate": {
+        "name": "下落攻擊傷害"
+    },
+    "Hp": {
+        "name": "生命"
+    },
+    "JumpVelocityModifier": {
+        "name": "跳躍速度"
+    },
+    "LevelLimit": {
+        "name": "等級上限"
+    },
+    "MagazineCapacity": {
+        "name": "彈匣容量"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "閃避次數"
+    },
+    "MaxComboCount": {
+        "name": "最大連擊數"
+    },
+    "MaxHp": {
+        "name": "最大生命"
+    },
+    "MaxSp": {
+        "name": "最大神智"
+    },
+    "ModSlotNum": {
+        "name": "魔之楔槽位"
+    },
+    "ModVolume": {
+        "name": "魔之楔耐受值"
+    },
+    "MultiShoot": {
+        "name": "多重射擊",
+        "description": "發射子彈時額外發射1枚子彈的機率，該額外發射不消耗彈藥。超過100%時，有機率一次額外發射多枚子彈。"
+    },
+    "MultiShootUpLayer": {
+        "name": "多重射擊",
+        "description": "發射子彈時額外發射1枚子彈的機率，該額外發射不消耗彈藥。超過100%時，有機率一次額外發射多枚子彈。"
+    },
+    "MultiShootModifierRate": {
+        "name": "武器多重射擊"
+    },
+    "NormalAttackRate": {
+        "name": "普通攻擊傷害"
+    },
+    "OnceDamagedPercent": {
+        "name": "單次受到最大傷害百分比"
+    },
+    "RayLength": {
+        "name": "射線長度"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "換彈不消耗備彈概率"
+    },
+    "SkillEfficiency": {
+        "name": "技能效益",
+        "description": "影響技能的神智消耗大小。"
+    },
+    "DamagedRate": {
+        "name": "受到的傷害"
+    },
+    "HitMontageRate": {
+        "name": "受擊時間加速"
+    },
+    "SkillIntensity": {
+        "name": "技能威力",
+        "description": "影響技能中的部分傷害以及正面/負面效果量的大小。"
+    },
+    "SkillRange": {
+        "name": "技能範圍",
+        "description": "影響技能中的部分效果作用範圍的大小。"
+    },
+    "SkillRangeUp": {
+        "name": "技能範圍",
+        "description": "影響技能中的部分效果作用範圍的大小。"
+    },
+    "SkillSustain": {
+        "name": "技能耐久",
+        "description": "影響技能中的部分效果持續時長的大小。"
+    },
+    "SlideAttackRate": {
+        "name": "滑行攻擊傷害"
+    },
+    "SlideFrictionModifier": {
+        "name": "滑行摩擦"
+    },
+    "Sp": {
+        "name": "初始神智"
+    },
+    "SpRecoverValue": {
+        "name": "神智自然回復速度"
+    },
+    "StrongValue": {
+        "name": "昂揚",
+        "description": "自身生命值比例越高造成的傷害越高。"
+    },
+    "TriggerEsRate": {
+        "name": "觸發切割額外效果時對護盾傷害"
+    },
+    "TriggerHpRate": {
+        "name": "觸發貫穿額外效果時對生命傷害"
+    },
+    "TriggerProbModifierValue": {
+        "name": "武器觸發機率"
+    },
+    "TriggerProbability": {
+        "name": "觸發機率",
+        "description": "單次傷害觸發額外效果的概率。觸發時，觸發該次傷害包含的所有屬性的額外效果。"
+    },
+    "TriggerProb": {
+        "name": "觸發機率",
+        "description": "單次傷害觸發額外效果的概率。觸發時，觸發該次傷害包含的所有屬性的額外效果。"
+    },
+    "WeaponCRIModifierRate": {
+        "name": "武器暴擊率"
+    },
+    "ToleranceCap": {
+        "name": "耐受值上限"
+    }
+}

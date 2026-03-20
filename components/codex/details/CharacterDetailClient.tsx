@@ -1,0 +1,168 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { Character, Weapon } from "@/types";
+import { getLevelData, CHAR_EXP_TABLE } from "@/data/shared/GameLevelData";
+import { SmartImage } from "@/components/codex/media/SmartImage";
+import { getCharacterImageBases } from "@/lib/media";
+import { createTranslator } from "@/lib/i18n";
+import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
+import { CharacterSidebarPanel } from "@/components/codex/details/character/CharacterSidebarPanel";
+import { CharacterStatsPanel } from "@/components/codex/details/character/CharacterStatsPanel";
+import { CharacterSkillTrainingSection } from "@/components/codex/details/character/CharacterSkillTrainingSection";
+import { CharacterIntronSection } from "@/components/codex/details/character/CharacterIntronSection";
+import { CharacterConsonanceSection } from "@/components/codex/details/character/CharacterConsonanceSection";
+import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
+import { getNormalizedReleaseStatus } from "@/lib/release";
+
+const ELEMENT_ATK_MAP: Record<string, string> = {
+  Pyro: "ATK_Fire.name",
+  Hydro: "ATK_Water.name",
+  Anemo: "ATK_Wind.name",
+  Electro: "ATK_Thunder.name",
+  Lumino: "ATK_Light.name",
+  Umbro: "ATK_Dark.name",
+};
+
+const PROFILE_TABS = ["Profile", "Talent", "Introns", "Ascension"];
+
+export function CharacterDetailClient({
+  character,
+  consonanceWeapon,
+  dictionary,
+}: {
+  character: Character;
+  consonanceWeapon?: Weapon | null;
+  dictionary: Record<string, unknown>;
+}) {
+  const t = createTranslator(dictionary);
+  const { skillAttributeDecimals } = useCodexSettings();
+  const [activeTab, setActiveTab] = useState("Talent");
+  const [level, setLevel] = useState(80);
+  const [now] = useState<Date>(() => new Date());
+  const [skillLevels, setSkillLevels] = useState<Record<number, number>>({
+    [character.characterSkillTree.combatLine.combatSkill.id]: 10,
+    [character.characterSkillTree.ultimateLine.ultimateSkill.id]: 10,
+    [character.characterSkillTree.passiveLine.corePassive.id]: 10,
+  });
+
+  const levelData = getLevelData(level, "char") ?? { mult: 1, vol: 20, expMax: 0 };
+
+  const totalExp = useMemo(() => {
+    let sum = 0;
+    for (let i = 1; i <= level; i++) sum += CHAR_EXP_TABLE[i] || 0;
+    return sum;
+  }, [level]);
+
+  const miniSplashBases = useMemo(
+    () => getCharacterImageBases(character.internalName, character.images.miniSplash),
+    [character.internalName, character.images.miniSplash]
+  );
+  const profileTabs = useMemo(
+    () => (character.consonanceWeapon && consonanceWeapon
+      ? ["Profile", "Talent", "Consonance", "Introns", "Ascension"]
+      : PROFILE_TABS),
+    [character.consonanceWeapon, consonanceWeapon]
+  );
+
+  const currentStats = useMemo(
+    () => ({
+      hp: Math.round(character.baseStats.hp * levelData.mult),
+      atk: character.baseStats.atk * levelData.mult,
+      def: character.baseStats.def,
+      shield: Math.round(character.baseStats.shield * levelData.mult),
+      sanity: character.baseStats.sanity,
+    }),
+    [character.baseStats, levelData.mult]
+  );
+
+  const releaseStatus = useMemo(
+    () => getNormalizedReleaseStatus(character, now),
+    [character, now]
+  );
+
+  const handleSkillLevelChange = (id: number, val: number) => {
+    setSkillLevels((prev) => ({ ...prev, [id]: val }));
+  };
+
+  return (
+    <>
+      <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
+      <section className="relative min-h-[calc(100vh-70px)] overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] p-4">
+      {/* Splash art — locked to a fixed viewport-height window so it never moves when panels below expand */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden overflow-hidden xl:flex" style={{ height: "calc(100vh - 70px)" }}>
+        <div className="relative h-full w-full">
+          <SmartImage
+            bases={getCharacterImageBases(character.internalName, character.images.splash)}
+            alt={`${character.internalName} splash`}
+            className="h-full w-full object-contain object-center scale-110"
+            fallback={null}
+          />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_50%,var(--panel-bg)_70%)]" />
+        </div>
+      </div>
+
+      <div className="relative z-10 grid grid-cols-1 items-start gap-4 xl:grid-cols-[300px_1fr_400px]">
+          <CharacterSidebarPanel
+            character={character}
+            t={t}
+            miniSplashBases={miniSplashBases}
+            profileTabs={profileTabs}
+            activeTab={activeTab}
+            setActiveTab={setActiveTab}
+        />
+
+        <div className="hidden xl:block" />
+
+        <CharacterStatsPanel
+          character={character}
+          t={t}
+          level={level}
+          onLevelChange={setLevel}
+          currentStats={currentStats}
+          stepExp={levelData.expMax}
+          totalExp={totalExp}
+          elementAtkLabel={t(ELEMENT_ATK_MAP[character.element]) || "ATK"}
+          atkFractionDigits={skillAttributeDecimals}
+        />
+      </div>
+
+      {activeTab === "Talent" && (
+        <CharacterSkillTrainingSection
+          character={character}
+          t={t}
+          skillLevels={skillLevels}
+          onSkillLevelChange={handleSkillLevelChange}
+        />
+      )}
+
+      {activeTab === "Introns" && (
+        <CharacterIntronSection character={character} t={t} />
+      )}
+
+      {activeTab === "Consonance" && consonanceWeapon && (
+        <CharacterConsonanceSection
+          character={character}
+          weapon={consonanceWeapon}
+          dictionary={dictionary}
+          t={t}
+          level={level}
+          atkFractionDigits={skillAttributeDecimals}
+        />
+      )}
+
+      {activeTab === "Profile" && (
+        <div className="rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-12 text-center mt-8 w-full backdrop-blur-md">
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">Profile Database Synchronizing...</p>
+        </div>
+      )}
+
+      {activeTab === "Ascension" && (
+        <div className="rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-12 text-center mt-8 w-full backdrop-blur-md">
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">Ascension Materials Synchronizing...</p>
+        </div>
+      )}
+      </section>
+    </>
+  );
+}

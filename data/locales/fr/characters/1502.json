@@ -1,0 +1,56 @@
+{
+    "name": "Dame Nifle",
+    "subtitle": "Passeuse de la Mer du Silence",
+    "skills": {
+        "1502": {
+            "Skill01Buff1": "Réduction d’ATQ",
+            "Skill01Buff2": "Réduction de la Vitesse de déplacement",
+            "Skill01BuffTime1": "Durée de la réduction d’ATQ",
+            "Skill01BuffTime2": "Durée de la réduction de Vitesse de déplacement",
+            "Skill01Damage1": "Dégâts",
+            "Skill01Damage2": "Dégâts",
+            "Skill01Radius1": "Rayon de dégâts",
+            "Skill01Radius2": "Rayon de dégâts",
+            "Skill02BuffTime": "Durée de [Rite funéraire]",
+            "Skill02Damage": "Augmentation des dégâts de [Éclipse solaire] renforcée",
+            "Skill02Radius1": "Rayon des dégâts de [Éclipse solaire] renforcée",
+            "Skill02Radius2": "Rayon des dégâts de [Chasse lunaire] renforcée",
+            "Skill02Rate": "Taux de conversion de la Portée de compétence de [Rite funéraire]",
+            "Skill03MaxRate": "Limite de chance d’effet",
+            "Skill03Rate": "Chance d’effet",
+            "Skill04Rate": "Chance d’effet",
+            "section_skill01_01": "Chasse lunaire",
+            "section_skill01_02": "Éclipse solaire",
+            "term_Skill01": "Éclipse solaire",
+            "term_exp_Skill01": "Génère une [Éclipse solaire] et remplace cette compétence par [Chasse lunaire].\n[Éclipse solaire] : inflige des Dégâts Lumino de zone à la création et réduit l’ATQ des ennemis affectés."
+        },
+        "150202": {
+            "name": "Requiem de la Mer du Silence",
+            "description": "Entre en état [Rite funéraire].\nÀ l’activation, si la Portée de compétence dépasse 100 %, l’excédent est converti en Puissance de compétence selon un ratio fixe, et la Portée est ramenée à 100 % pour la durée de l’effet.\nPendant [Rite funéraire] :\nla Chance de déclenchement des armes à distance est augmentée ;\n[Chasse lunaire] et [Éclipse solaire] ne consomment pas de Lucidité ;\n[Chasse lunaire] attire les ennemis vers son centre ;\n[Éclipse solaire] inflige davantage de dégâts.\nL’état prend fin après une durée déterminée ou après 6 utilisations combinées de [Chasse lunaire] et [Éclipse solaire]."
+        },
+        "150203": {
+            "name": "Lamentation entrelacée",
+            "description": "Selon la Chance de déclenchement de l’arme à distance, utiliser [Chasse lunaire] peut également générer une [Éclipse solaire] au même emplacement, et inversement.\nLes [Chasses lunaires] et [Éclipses solaires] créées de cette manière ne bénéficient pas du renforcement de [Requiem de la Mer du Silence]."
+        },
+        "150204": {
+            "name": "Crépuscule",
+            "description": "[Chasse lunaire] peut déclencher des Effets supplémentaires Umbro. [Éclipse solaire] peut déclencher des Effets supplémentaires Lumino."
+        },
+        "150211": {
+            "name": "Chasse lunaire",
+            "description": "Génère 1 [Chasse lunaire] et remplace cette compétence par [Éclipse solaire].\n[Chasse lunaire] : inflige des Dégâts Umbro de zone à la création et réduit la Vitesse de déplacement des ennemis affectés."
+        }
+    },
+    "introns": {
+        "iLvl1": "Augmente la Chance d’activation de l’effet de [Lamentation entrelacée] de {0}, et sa limite passe à {1}.",
+        "iLvl2": "Lorsqu’une [Chasse lunaire] inflige des dégâts, la cible subit +{0} de dégâts d’[Éclipse solaire] pendant 3 s.\nInversement, lorsqu’une [Éclipse solaire] inflige des dégâts, la cible subit +{0} de dégâts de [Chasse lunaire] pendant 3 s.",
+        "iLvl3": "Niveau de [Chasse lunaire] +2, niveau de [Lamentation entrelacée] +1.",
+        "iLvl4": "Augmente les soins reçus par Dame Nifle de {0} et sa Régénération de Lucidité de {1}.",
+        "iLvl5": "[Requiem de la Mer du Silence] niveau +2 ; [Lamentation entrelacée] niveau +1.",
+        "iLvl6": "Lorsque Dame Nifle inflige des dégâts avec une arme à distance, a {0} de chance de générer aléatoirement 1 [Chasse lunaire] ou 1 [Éclipse solaire] à l’emplacement de la cible. Effet limité à une fois par seconde."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Église Élyséenne"
+    }
+}

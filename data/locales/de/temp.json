@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "Immersives Theater",
+        "Abyss_1": "Klassisches Repertoire",
+        "Abyss_2": "Unsterbliches Repertoire",
+        "Abyss_3": "Vorgestelltes Repertoire",
+        "Abyss_A": "Odyssee des Helden",
+        "Abyss_B": "Heimweg des Helden"
+    },
+    "ActiveGeniemon": "Aktives Geniemon",
+    "Allegiance": "Zugehörigkeit",
+    "BirthDay": "Geburtstag",
+    "BirthPlace": "Geburtsort",
+    "CharacterInfo": "Figureninformationen",
+    "Gender": {
+        "name": "Geschlecht",
+        "Female": "Weiblich",
+        "Male": "Männlich"
+    },
+    "InactiveGeniemon": "Inaktives Geniemon",
+    "RedemptionCode": "Gutscheincode",
+    "Source": "Quelle"
+}

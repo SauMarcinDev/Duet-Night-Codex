@@ -1,0 +1,46 @@
+{
+    "name": "Hellfire",
+    "subtitle": "Penitenciaría Infernal",
+    "skills": {
+        "3201": {
+            "Skill01Damage": "Daño",
+            "Skill01DamageRadius": "Radio de Daño",
+            "Skill01Dot": "Daño Periódico",
+            "Skill01DotRadius": "Radio de Daño Periódico",
+            "Skill01Sustain": "Prolongación de la Duración",
+            "Skill01Time": "Duración",
+            "section_skill01_01": "Retribución",
+            "section_skill01_02": "Retribución por Punzada",
+            "term_Skill01": "Retribución",
+            "term_exp_Skill01": "Inflige Daño Pyro a los enemigos cercanos una vez cada 2 s. Si Hellfire recibe daño durante la duración, prolonga el efecto e inflige Daño Pyro adicional [Retribución por Punzada] a los enemigos cercanos una vez cada 2 s."
+        },
+        "320101": {
+            "name": "Infierno Furioso",
+            "description": "Entra en estado [Retribución]."
+        },
+        "320102": {
+            "name": "Jaula de Desesperación",
+            "description": "Inflige Daño Pyro a los enemigos cercanos y aplica Provocación al objetivo."
+        },
+        "320103": {
+            "name": "Resolución Retributiva",
+            "description": "Aumenta los PV Máx. y recuperación de PV continuamente."
+        },
+        "320104": {
+            "name": "Veredicto de Culpabilidad",
+            "description": "Aumenta el daño infligido a los enemigos provocados por Hellfire."
+        }
+    },
+    "introns": {
+        "iLvl1": "Aumenta el daño infligido a los enemigos en un radio de 6 metros alrededor de Hellfire en {0}.",
+        "iLvl2": "Aumenta la recuperación de PV otorgada por [Resolución Retributiva] a {0}.",
+        "iLvl3": "[Infierno Furioso] nivel +2; [Resolución Retributiva] nivel +1.",
+        "iLvl4": "Disminuye el intervalo de infligir Daño Pyro de [Retribución por Punzada] a 1,4 s.",
+        "iLvl5": "[Jaula de Desesperación] nivel +2; [Resolución Retributiva] nivel +1.",
+        "iLvl6": "Por cada 5 usos de habilidades de aliados cercanos que consumen Cordura, Hellfire desata automáticamente [Jaula de Desesperación]. Se puede activar una vez cada {0}s."
+    },
+    "profile": {
+        "allegiance": "Prisión Militar Real",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

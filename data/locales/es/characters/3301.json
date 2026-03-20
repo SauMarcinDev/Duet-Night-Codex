@@ -1,0 +1,48 @@
+{
+    "name": "Margie",
+    "subtitle": "Vagabunda del Paisaje Urbano",
+    "skills": {
+        "3301": {
+            "Skill01Num": "Objetivos máximos",
+            "Skill01Radius": "Radio de objetivo de [Pala del Tesoro de Margie]",
+            "Skill02Damage": "Daño de Explosión",
+            "Skill02Damage2": "Daño Adicional",
+            "Skill02Damage2Radius": "Rango de Daño Adicional",
+            "Skill02DamageExDamage": "Daño de Explosión Mejorado",
+            "Skill02DamageExRadius": "Rango de Explosión Mejorado",
+            "Skill02DamageRadius": "Rango de Explosión",
+            "Skill02DotDamage": "Daño de Zona Ferviente",
+            "Skill02DotDamageRadius": "Rango de Zona Ferviente",
+            "Skill02Time": "Duración de Zona Ferviente",
+            "StunRadius": "Radio de aturdimiento"
+        },
+        "330101": {
+            "name": "Pala del Tesoro de Margie",
+            "description": "Ataca a los enemigos dentro del alcance, infligiendo Daño Pyro y aturdiéndolos. Al mantener esta habilidad, Margie realiza un ataque continuo."
+        },
+        "330102": {
+            "name": "Basurero Combustible de Margie",
+            "description": "Lanza 3 [Basureros Combustibles de Margie] hacia adelante. Explotan inmediatamente al impactar cualquier obstáculo, infligen Daño Pyro en área y consumen ciertas acumulaciones de [¡Tesoro!] para mejorar:\nAl consumir 3 acumulaciones de [¡Tesoro!]: aumenta el alcance y el daño de la explosión.\nAl consumir 6 acumulaciones de [¡Tesoro!]: crea una zona ferviente tras la explosión que inflige Daño Pyro cada 2 s a los enemigos dentro de la zona.\nAl consumir 9 acumulaciones de [¡Tesoro!]: inflige Daño Pyro en área 2 veces adicionales después de la explosión."
+        },
+        "330103": {
+            "name": "Saco de Reciclaje de Margie",
+            "description": "Cuando el usuario o sus aliados recogen botín, el usuario obtiene 1 acumulación de [¡Tesoro!], que dura el resto de la batalla. Cada acumulación aumenta el Daño de Habilidad, hasta un máximo de 20 acumulaciones."
+        },
+        "330104": {
+            "name": "Canción Animadora de Margie",
+            "description": "Otorga aumento de ATQ a otros aliados."
+        }
+    },
+    "introns": {
+        "iLvl1": "Cuando [Basurero Combustible de Margie] consume acumulaciones de [¡Tesoro!], hay una probabilidad de {0} de recuperar las acumulaciones consumidas.",
+        "iLvl2": "Al usar [Pala del Tesoro de Margie], hay una probabilidad de activación de {0} de infligir daño adicional a 1 enemigo aleatorio dentro del alcance una vez.",
+        "iLvl3": "[Pala del Tesoro de Margie] nivel +2; [Saco de Reciclaje de Margie] nivel +1.",
+        "iLvl4": "Prolonga la duración de la zona ferviente creada por [Basurero Combustible de Margie] a {0} s.",
+        "iLvl5": "[Basurero Combustible de Margie] nivel +2; [Saco de Reciclaje de Margie] nivel +1.",
+        "iLvl6": "Cuando [Basurero Combustible de Margie] inflige daño, el daño infligido al objetivo por Margie aumenta en {0} durante {1} s."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "name": "Rebecca",
+    "subtitle": "Aurelia Affinity",
+    "skills": {
+        "2101": {
+            "DotDamage": "[Poison of Love] DMG",
+            "DotRadius": "[Poison of Love] Transfer Radius",
+            "DotSustain": "[Poison of Love] Duration",
+            "Skill02": "DMG Boost\nper stack of [Poison of Love]",
+            "term_Dot": "Poison of Love",
+            "term_Summon": "Summon: Aurelia Aurita",
+            "term_exp_Dot": "Deals Hydro Damage once every 2s.\nWhen defeated, enemies inflicted with [Poison of Love] transfer their [Poison of Love] to nearby enemies based on the current stack count and remaining duration.",
+            "term_exp_Summon": "Inherits 100% of Rebecca's stats, continuously dealing Hydro Damage to nearby enemies."
+        },
+        "210101": {
+            "name": "Aurelian Caress",
+            "description": "Summons 1 [Aurelia Aurita]. A maximum of 3 can exist at the same time."
+        },
+        "210102": {
+            "name": "Lada Lovedew",
+            "description": "Deals Hydro Damage to nearby enemies; the damage is increased based on the number of [Poison of Love] stacks inflicted on the enemies."
+        },
+        "210103": {
+            "name": "Truelove Trial",
+            "description": "When dealing damage with a melee weapon or [Aurelia Aurita]'s attack, inflicts 1 stack of [Poison of Love] on the target, up to 6 stacks."
+        },
+        "210104": {
+            "name": "Lovesick Synergy",
+            "description": "When dealing damage with a Normal Attack using a melee weapon, there's a chance to have [Poison of Love] inflicted on the target to deal additional damage once.\nDealing damage with [Lada Lovedew] will always trigger this effect."
+        }
+    },
+    "introns": {
+        "iLvl1": "When triggering Bonus Effect, inflicts 1 additional stack of [Poison of Love] on the target.",
+        "iLvl2": "Increases the maximum number of [Aurelia Aurita] allowed on the field to 5 and the stack cap of [Poison of Love] to 8.",
+        "iLvl3": "[Aurelian Caress] Level +2; [Truelove Trial] Level +1.",
+        "iLvl4": "Takes {0} less damage from targets inflicted with [Poison of Love].",
+        "iLvl5": "[Lada Lovedew] Level +2; [Truelove Trial] Level +1.",
+        "iLvl6": "When defeating a target inflicted with [Poison of Love], Rebecca gains 1 stack that increases Attack by {0} for {1}s, up to {2} stacks. The remaining time of the effect is refreshed with each new stack gained."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Republic of Luca"
+    }
+}

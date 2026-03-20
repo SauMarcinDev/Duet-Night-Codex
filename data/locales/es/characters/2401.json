@@ -1,0 +1,51 @@
+{
+    "name": "Fushu",
+    "subtitle": "Silueta bajo Albaricoques",
+    "skills": {
+        "2401": {
+            "MaxSkill02SkillIntensity": "Límite de aumento de Daño de Habilidad",
+            "PassiveBase": "× cantidad de [Yunchi]",
+            "Skill02BuffSustain": "Duración",
+            "Skill02Damage": "Daño de [Armonía Holística]",
+            "Skill02DamageRadius": "Radio de daño de [Armonía Holística]",
+            "Skill02SkillIntensityRate": "Aumento de Daño de Habilidad",
+            "section_skill02_01": "Terapia de las Nueve Agujas",
+            "term_Skill02Buff": "Terapia de las Nueve Agujas",
+            "term_Summon": "Invocación: Yunchi",
+            "term_exp_Skill02Buff": "Aumenta el Daño de Habilidad en un porcentaje del Daño de Habilidad de [Fushu].",
+            "term_exp_Summon": "Hereda el 100% de las estadísticas de Fushu e inflige Daño Hydro una vez por segundo a los 5 enemigos más cercanos.\nCada 3 s, [Yunchi] restaura PV y Cordura a aliados cercanos."
+        },
+        "240101": {
+            "name": "Consuelo Subcelestial",
+            "description": "Invoca 1 [Yunchi]. Puede haber hasta 2 simultáneamente."
+        },
+        "240102": {
+            "name": "Armonía Holística",
+            "description": "Inflige Daño Hydro a los enemigos cercanos, otorga Escudo Ultra y velocidad de ataque al usuario, y otorga Escudo Ultra y [Terapia de las Nueve Agujas] a aliados."
+        },
+        "240103": {
+            "name": "Renacimiento de Archaeus",
+            "description": "Cuando usted o sus aliados usan una Habilidad de Combate o una Habilidad Definitiva, gana una acumulación de Velocidad de Habilidad. Máximo: 2 acumulaciones. Obtener una nueva acumulación reinicia la duración restante."
+        },
+        "240104": {
+            "name": "Rebosante de Vitalidad",
+            "description": "Aumenta el Daño de Habilidad según el número de [Yunchi] presentes."
+        },
+        "240191": {
+            "name": "Sinergia de Meridianos",
+            "description": "<H>[Disponible solo al desplegarse como Compañero de combate]</>\nAumenta el Daño de Habilidad del propio personaje y de los aliados si 2 o más personajes del equipo comparten el mismo elemento."
+        }
+    },
+    "introns": {
+        "iLvl1": "Con [Terapia de las Nueve Agujas], al infligir Daño de Habilidad se ignora {0} de la DEF del objetivo.",
+        "iLvl2": "El número máximo de [Yunchi] que pueden estar presentes simultáneamente aumenta a {0}.",
+        "iLvl3": "[Consuelo Subcelestial] nivel +2; [Renacimiento de Archaeus] nivel +1.",
+        "iLvl4": "Aumenta el límite de acumulaciones de [Renacimiento de Archaeus] a {0}; cada acumulación también otorga Moral +{1}.",
+        "iLvl5": "[Armonía Holística] nivel +2; [Renacimiento de Archaeus] nivel +1.",
+        "iLvl6": "Durante el efecto de aumento de Velocidad de Ataque otorgado por [Armonía Holística], el Ataque Normal cuerpo a cuerpo de Fushu inflige {0} de Daño Hydro adicional."
+    },
+    "profile": {
+        "allegiance": "Pabellón de lo Efímero",
+        "birthplace": "Huaxu"
+    }
+}

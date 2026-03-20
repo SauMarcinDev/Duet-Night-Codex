@@ -1,0 +1,47 @@
+{
+    "name": "Randy",
+    "subtitle": "Paresseux Stratège",
+    "skills": {
+        "4202": {
+            "Skill01DebuffDmg": "Dégâts sur la durée",
+            "Skill01DebuffRate": "Réduction d’ATQ",
+            "Skill02EsConvertRate": "Octroie un Ultra-bouclier",
+            "Skill02EsDamage": "Dégâts",
+            "Skill02Sustain": "Durée du [Bouclier de résonance]",
+            "section_skill01_01": "Lassitude amère",
+            "section_skill02_01": "Choc",
+            "term_Skill01": "Barrière",
+            "term_Skill01Buff": "Lassitude amère",
+            "term_exp_Skill01": "Bloque et absorbe les projectiles provenant de l’avant. La [Barrière] disparaît après avoir absorbé un montant de dégâts égal à 100 % des PV max de Randy.",
+            "term_exp_Skill01Buff": "Réduit l’Attaque et inflige des Dégâts Électro toutes les 2 s."
+        },
+        "420201": {
+            "name": "Repos mérité",
+            "description": "Randy déploie une [Barrière] devant lui et inflige des Dégâts Électro aux ennemis proches.\nTant que la [Barrière] est active, Randy consomme progressivement de la Lucidité, ne peut ni se déplacer ni utiliser ses armes, et ne subit aucune interruption lorsqu’il reçoit des dégâts.\nLa [Barrière] applique continuellement [Lassitude amère] aux ennemis alentour. Réactiver la compétence dissipe la [Barrière]."
+        },
+        "420202": {
+            "name": "Cadeau surprise",
+            "description": "Lance un [Bouclier de résonance] vers l’avant, provoquant un [Choc] lorsqu’il s’immobilise. Tant qu’il demeure sur le champ de bataille, déclenche un [Choc] toutes les 3 s. Le [Choc] inflige des Dégâts Électro uniquement aux boucliers ennemis, proportionnels à la DÉF de Randy, et confère un Ultra-bouclier basé sur la DÉF de Randy et de ses alliés.\nSi la cible n’a plus de bouclier, le [Choc] la paralyse."
+        },
+        "420203": {
+            "name": "Flegme assuré",
+            "description": "Lorsqu’il confère un Ultra-bouclier à un allié, Randy lui applique 1 cumul augmentant sa DÉF en fonction de la DÉF de Randy, jusqu’à 10 cumuls."
+        },
+        "420204": {
+            "name": "Repos justifié",
+            "description": "Chaque fois que la [Barrière] a absorbé un montant égal à 70 % des PV max de Randy, il consomme de la Lucidité pour réinitialiser la [Barrière] et inflige de nouveau les dégâts d’activation de [Repos mérité]."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lorsque la [Barrière] absorbe un projectile, applique 1 cumul de [Lassitude amère] à l’ennemi à l’origine du tir pendant 3 s, jusqu’à 2 cumuls.\n[Cet effet ne peut être cumulé que de cette manière.]",
+        "iLvl2": "Chaque niveau de Randy augmente son maximum d’Ultra-bouclier de {0} points.",
+        "iLvl3": "[Repos mérité] niveau +2 ; [Flegme assuré] niveau +1.",
+        "iLvl4": "Lorsqu’un ennemi est touché par [Choc], il subit immédiatement les dégâts de son effet [Lassitude amère].",
+        "iLvl5": "[Cadeau surprise] niveau +2 ; [Flegme assuré] niveau +1.",
+        "iLvl6": "Lorsqu’un [Choc] atteint une cible, inflige des Dégâts Électro supplémentaires équivalents à {0} de la somme du Bouclier + Ultra-bouclier de Randy."
+    },
+    "profile": {
+        "allegiance": "XIIIᵉ Légion",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

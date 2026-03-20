@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "体験型劇場",
+        "Abyss_1": "古典劇",
+        "Abyss_2": "不滅の名作",
+        "Abyss_3": "話題作",
+        "Abyss_A": "勇者征途",
+        "Abyss_B": "勇者帰郷"
+    },
+    "ActiveGeniemon": "活性化ジェネモン",
+    "Allegiance": "勢力",
+    "BirthDay": "誕生日",
+    "BirthPlace": "出身",
+    "CharacterInfo": "キャラクター紹介",
+    "Gender": {
+        "name": "性別",
+        "Female": "女性",
+        "Male": "男性"
+    },
+    "InactiveGeniemon": "非活性化ジェネモン",
+    "RedemptionCode": "交換コードを使用",
+    "Source": "想いの欠片の出所"
+}

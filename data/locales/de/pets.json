@@ -1,0 +1,332 @@
+{
+    "401": {
+        "name": "Äquinex",
+        "description": "Ein Geniemon, der häufig auf Schlachtfeldern, in Ruinen oder auf Friedhöfen auftaucht und sich von Kadavern ernährt. Mit seinen Zwillingshörnern und düsteren Gewohnheiten gilt er in vielen Gegenden als böses Omen.",
+        "skill": "Verursacht Umbro-SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern innerhalb der Reichweite, mit einem zusätzlichen zufälligen attributbasierten Effekt für {1} Sek.",
+        "passive": "Die Hauptfigur und die Kampfbegleiter erhalten:\n Umbro-ANG +{0}, Max. LP +{1}"
+    },
+    "402": {
+        "name": "Tröpfchen",
+        "description": "Ein wasserliebender Geniemon, der in der Luft schwebt und seinen halbtransparenten Körper meist zusammenzieht, sodass er im Sonnenlicht kaum zu sehen ist. Erst bei Regen entfaltet er seinen Leib und blüht wie eine Blume am Himmel auf.",
+        "skill": "Erhöht den ANG für sich selbst und Verbündete um {0} für {1} Sek.",
+        "passive": "Die Hauptfigur und die Kampfbegleiter erhalten:\n Hydro-ANG +{0}, Max. LP +{1}"
+    },
+    "403": {
+        "name": "Zippyro",
+        "description": "Ein Geniemon, dessen Körper größtenteils aus wärmeerzeugenden Drüsen besteht; sobald er sein Maul öffnet, strömen glühende Hitzewellen aus seinem Inneren.",
+        "skill": "Stellt {0} Punkte Geist für sich selbst und Verbündete wieder her.",
+        "passive": "Die Hauptfigur und die Kampfbegleiter erhalten:\n Pyro-ANG +{0}, Max. LP +{1}"
+    },
+    "404": {
+        "name": "Flauschblitz",
+        "description": "Ein häufig in Hochländern entdeckter Geniemon, der wegen der hervorragenden Leitfähigkeit seines Fells einst stark von Menschen bejagt wurde. Trifft man ihn heute in der Wildnis, rollt er sich meist blitzschnell zu einer Kugel zusammen und flieht.",
+        "skill": "Gewährt sich selbst und Verbündeten {0} Punkte Ultra-Schild und wendet zufällig einen der folgenden Effekte für {1} Sek. an: +{2} ANG, +{3} VTD, +{4} Fähigkeits-SCH oder +{5} Fähigkeitsdauer.",
+        "passive": "Die Hauptfigur und die Kampfbegleiter erhalten:\n Elektro-ANG +{0}, Max. LP +{1}"
+    },
+    "405": {
+        "name": "Wankelpilz",
+        "description": "Ein parasitärer Geniemon, der im Inneren von Pilzen heranwächst und allmählich die Kontrolle über seinen Wirt übernimmt. Das „Puff-Puff“-Geräusch, das er bei der Bewegung macht, entsteht, wenn Luft durch den Hohlraum zwischen seinem eigentlichen Körper und dem Pilz strömt.",
+        "skill": "Heilt sich selbst und Verbündete für {0} der max. LP der Haupfigur.",
+        "passive": "Die Hauptfigur und die Kampfbegleiter erhalten:\n Anemo-ANG +{0}, Max. LP +{1}"
+    },
+    "406": {
+        "name": "Lumi",
+        "description": "Ein flinker, schelmischer und gieriger Geniemon. Wenn du ihn siehst, prüfe bitte sofort, ob dir nicht etwas Glänzendes fehlt.",
+        "skill": "Verursacht Lumino-SCH in Höhe von {0} des ANG der Hauptcfigur an Gegnern in Reichweite und reduziert ihren verursachten SCH um {1} für {2} Sek.",
+        "passive": "Die Hauptfigur und die Kampfbegleiter erhalten:\n Lumino-ANG +{0}, Max. LP +{1}"
+    },
+    "407": {
+        "name": "Brobox",
+        "description": "Ein scheuer, aasfressender Geniemon, der alles hortet, was er tragen kann: Ein Teil dient ihm als Nahrung, der Rest als Nistmaterial, mit dem er seine Kisten ausstopft.",
+        "skill": "Verursacht SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern in der Nähe. Entdeckt 1 Geniemon und 1 Truhe im Umkreis von 100 m und markiert ihre Position für 30 Sek.",
+        "passive": "Sammelradius +{0} m, erhaltene EP durch handlungsunfähige Gegner +{1} und eine Chance von {2}, dass Bonus-Beute erscheint."
+    },
+    "408": {
+        "name": "Perlhäschen",
+        "description": "Ein äußerst beweglicher Geniemon, dessen riesige Ohren ihn nicht behindern, sondern ihm vielmehr eine perfekte, stromlinienförmige Gestalt fürs Rennen verleihen.",
+        "skill": "Reduziert den erlittenen SCH für sich selbst und Verbündeten um {0} für {1} Sek.",
+        "passive": "Sprung-GES +{0}, Spiralsprung-GES +{1}, Gleitreibung -{2}."
+    },
+    "409": {
+        "name": "Herr Gutenacht",
+        "description": "Ein fauler, aber langlebiger Geniemon. Statistiken zufolge verbringt er über 98 % seines Lebens schlafend. Vielleicht ist genau das Geheimnis seiner Langlebigkeit.",
+        "skill": "Heilt sich selbst und Verbündete kontinuierlich, stellt {0} ihrer max. LP pro Sekunde für {1} Sek. wieder her.",
+        "passive": "ANG +{0}, max. LP +{1}, VTD +{2}."
+    },
+    "411": {
+        "name": "Schwebetinten",
+        "description": "Ein Geniemon, der häufig in verlassenen Gebäuden wie alten Burgen oder Ruinen anzutreffen ist. Aus der Ferne wirkt er wie schwebendes Irrlicht.",
+        "skill": "Verursacht Umbro-SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern innerhalb der Reichweite und reduziert ihre VTD um {1} für {2} Sek.",
+        "passive": "Erhöht den Umbro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Dämonenkeile mit dem Präfix [Phönix] bereitgestellten Attributen um {1}."
+    },
+    "412": {
+        "name": "Zuckerschneehase",
+        "description": "Die puddingartige Weichheit und das niedliche Aussehen machten den Geniemon Zuckerschneehasen einst auf dem ganzen Kontinent Atlasia ungeheuer beliebt. Doch seit ein Gelehrter aus Aethyrie darauf hinwies, dass die zwei schwarzen Punkte keine Augen, sondern seine Eingeweide sind, hat seine Beliebtheit nie wieder das frühere Niveau erreicht.",
+        "skill": "Erhöht den ANG aller verbündeten beschworenen Objekte um {0} für {1} Sek.",
+        "passive": "Erhöht den Hydro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Dämonenkeile mit dem Präfix [Phönix] bereitgestellten Attributen um {1}."
+    },
+    "413": {
+        "name": "Flackerflamme",
+        "description": "Ein von Flammen umhüllter Geniemon, der in heißen Regionen lebt. Gerade deshalb verströmt er ständig einen leichten Duft von angebratenem Fleisch.",
+        "skill": "Erzeugt 1 [Aktiviertes Sal Volatil], 1 [Beruhigungstautropfen] und 1 [Munitionskiste]. Erhöht die Fähigkeitsdauer für sich selbst und Verbündete um {0} für {1} Sek.",
+        "passive": "Erhöht den Pyro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Dämonenkeile mit dem Präfix [Phönix] bereitgestellten Attributen um {1}."
+    },
+    "414": {
+        "name": "Katzizzi",
+        "description": "Ein bedauernswerter Geniemon, der wegen der Elektrizität, die seinen ganzen Körper durchzieht, von anderen gemieden wird. Niemand kennt sein wahres Aussehen. Man sieht stets nur jene einsamen Augen, die sich hinter einem kleinen Spielzeugauto verbergen.",
+        "skill": "Gewährt sich selbst und Verbündeten {0} Punkte Ultra-Schild und stellt ihren Geist um {1} Punkte wieder her.",
+        "passive": "Erhöht den Elektro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Dämonenkeile mit dem Präfix [Phönix] bereitgestellten Attributen um {1}."
+    },
+    "415": {
+        "name": "Fluffgras",
+        "description": "Ein lebhafter, kleiner Geniemon, der niemals lange an einem Ort bleiben kann. Er klammert sich an Löwenzahnsamen und treibt umher, auf der Suche nach einem Ziel, das gar nicht existiert.",
+        "skill": "Heilt sich selbst und Verbündete um {0} der max. LP der Hauptfigur und gewährt +{1} DEF für {2} Sek.",
+        "passive": "Erhöht den Anemo-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Dämonenkeile mit dem Präfix [Phönix] bereitgestellten Attributen um {1}."
+    },
+    "416": {
+        "name": "Kugelbiene",
+        "description": "Ein strahlend leuchtender Geniemon, der Reisenden gelegentlich als Lichtquelle und Wegweiser dient. Da er periodisch gleißende Blitze aussendet, sollte man ihn nicht zu lange anstarren.",
+        "skill": "Verursacht Lumino-SCH in Höhe von {0} des ANG der Hauptfigur und erhöht den durch sie erlittenen Fähigkeits-SCH um {1} für {2} Sek.",
+        "passive": "Erhöht den Lumino-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Dämonenkeile mit dem Präfix [Phönix] bereitgestellten Attributen um {1}."
+    },
+    "421": {
+        "name": "Umbrelf",
+        "description": "Ein extrem seltener Geniemon mit dem glänzenden Schimmer von Obsidian, einst für ein reines Fantasiewesen aus den Liedern der Wanderbarden gehalten.",
+        "skill": "Verursacht Umbro-SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern in der Nähe und erhöht die [Moral] für sich selbst und Verbündete um {1} für {2} Sek.",
+        "passive": "Erhöht den Umbro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Umbro-Dämonenkeile mit dem Präfix [Greif], [Typhon], und [Paktierer] bereitgestellten Attributen um {1}."
+    },
+    "422": {
+        "name": "Hydrelf",
+        "description": "Ein extrem seltener Geniemon mit dem glänzenden Schimmer von Iolith, einst für ein reines Fantasiewesen aus den Liedern der Wanderbarden gehalten.",
+        "skill": "Für jede von der Hauptfigur beschworenes Objekt erhöht sich der selbst und durch Verbündete verursachte SCH um {0} für {1} Sek., bis zu {2}.",
+        "passive": "Erhöht den Hydro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Hydro-Dämonenkeile mit dem Präfix [Greif], [Typhon], und [Paktierer] bereitgestellten Attributen um {1}."
+    },
+    "423": {
+        "name": "Pyrelf",
+        "description": "Ein extrem seltener Geniemon mit dem glänzenden Schimmer von Karneol, einst für ein reines Fantasiewesen aus den Liedern der Wanderbarden gehalten.",
+        "skill": "Verursacht Pyro-SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern in der Nähe und erhöht die [Mehrfachschussrate] für sich selbst und Verbündete um {1} für {2} Sek.",
+        "passive": "Erhöht den Pyro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Pyro-Dämonenkeile mit dem Präfix [Greif], [Typhon], und [Paktierer] bereitgestellten Attributen um {1}."
+    },
+    "424": {
+        "name": "Electrelf",
+        "description": "Ein extrem seltener Geniemon mit dem glänzenden Schimmer von Amethyst, einst für ein reines Fantasiewesen aus den Liedern der Wanderbarden gehalten.",
+        "skill": "Stellt {0} Punkte Geist bei sich selbst und Verbündeten wieder her und erhöht ihren Fähigkeits-SCH um {1} für {2} Sek.",
+        "passive": "Erhöht den Elektro-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Elektro-Dämonenkeile mit dem Präfix [Greif], [Typhon], und [Paktierer] bereitgestellten Attributen um {1}."
+    },
+    "425": {
+        "name": "Anemelf",
+        "description": "Ein extrem seltener Geniemon mit dem glänzenden Schimmer von Smaragd, einst für ein reines Fantasiewesen aus den Liedern der Wanderbarden gehalten.",
+        "skill": "Erhöht die [Entschlossenheit] um {0} für sich selbst und Verbündete für {1} Sek. Wenn die LP der Hauptfigur unter 25 % fallen, wird er sofort um {2} LP geheilt.",
+        "passive": "Erhöht den Anemo-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Anemo-Dämonenkeile mit dem Präfix [Greif], [Typhon], und [Paktierer] bereitgestellten Attributen um {1}."
+    },
+    "426": {
+        "name": "Luminelf",
+        "description": "Ein extrem seltener Geniemon mit dem glänzenden Schimmer von Opal, einst für ein reines Fantasiewesen aus den Liedern der Wanderbarden gehalten.",
+        "skill": "Verursacht Lumino-SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern in der Nähe und gewährt +{1} zusätzlicher Lumino-SCH für sich selbst und Verbündete für {2} Sek.",
+        "passive": "Erhöht den Lumino-ANG der Hauptfigur und der Kampfbegleiter um {0} und die durch Lumino-Dämonenkeile mit dem Präfix [Greif], [Typhon], und [Paktierer] bereitgestellten Attributen um {1}."
+    },
+    "491": {
+        "name": "Heildrohne",
+        "description": "Ein Geniemon, der die Form einer Heildrohne nachahmt. Bis heute haben Gelehrte das Prinzip und die Regeln der Geniemon-Mimikry noch nicht entschlüsselt. Man weiß nur, dass sich der Heildrohnen-Geniemon vollständig an die Umgebung vom Aeolipile angepasst und die günstigsten Eigenschaften für sein Überleben entwickelt hat.",
+        "skill": "Heilt sich selbst und einen ausgewählten Verbündeten um {0} % der max. LP der Hauptfigur."
+    },
+    "492": {
+        "name": "Magnetdrohne",
+        "description": "Ein Geniemon, der die Form einer Magnetdrohne nachahmt. Bis heute haben Gelehrte das Prinzip und die Regeln der Geniemon-Mimikry noch nicht entschlüsselt. Man weiß nur, dass sich der Magnetdrohnen-Geniemon vollständig an die Umgebung vom Aeolipile angepasst und die günstigsten Eigenschaften für sein Überleben entwickelt hat.",
+        "skill": "Verursacht SCH in Höhe von {0} des ANG der Hauptfigur an Gegnern in der Nähe."
+    },
+    "493": {
+        "name": "Geleemon",
+        "description": "Ein aasfressender Geniemon, der durch die Spalten im Erdreich wandert, dabei Nährstoffe aufnimmt und zugleich die Bodenqualität verbessert.",
+        "skill": "Gewährt sich selbst und Verbündeten Ultra-Schild in Höhe von {0} ihres jeweiligen max. Schilds."
+    },
+    "4011": {
+        "name": "Wunderbares Äquinex"
+    },
+    "4012": {
+        "name": "Leidenschaftliches Äquinex"
+    },
+    "4013": {
+        "name": "Glänzendes Äquinex"
+    },
+    "4021": {
+        "name": "Wunderbares Tröpfchen"
+    },
+    "4022": {
+        "name": "Leidenschaftliches Tröpfchen"
+    },
+    "4023": {
+        "name": "Glänzendes Tröpfchen"
+    },
+    "4031": {
+        "name": "Wunderbares Zippyro"
+    },
+    "4032": {
+        "name": "Leidenschaftliches Zippyro"
+    },
+    "4033": {
+        "name": "Glänzendes Zippyro"
+    },
+    "4041": {
+        "name": "Wunderbarer Flauschblitz"
+    },
+    "4042": {
+        "name": "Leidenschaftlicher Flauschblitz"
+    },
+    "4043": {
+        "name": "Glänzender Flauschblitz"
+    },
+    "4051": {
+        "name": "Wunderbarer Wankelpilz"
+    },
+    "4052": {
+        "name": "Leidenschaftlicher Wankelpilz"
+    },
+    "4053": {
+        "name": "Glänzender Wankelpilz"
+    },
+    "4061": {
+        "name": "Wunderbares Lumi"
+    },
+    "4062": {
+        "name": "Leidenschaftliches Lumi"
+    },
+    "4063": {
+        "name": "Glänzendes Lumi"
+    },
+    "4071": {
+        "name": "Wunderbare Brobox"
+    },
+    "4072": {
+        "name": "Leidenschaftliche Brobox"
+    },
+    "4073": {
+        "name": "Glänzende Brobox"
+    },
+    "4081": {
+        "name": "Wunderbares Perlhäschen"
+    },
+    "4082": {
+        "name": "Leidenschaftliches Perlhäschen"
+    },
+    "4083": {
+        "name": "Glänzendes Perlhäschen"
+    },
+    "4091": {
+        "name": "Wunderbarer Herr Gutenacht"
+    },
+    "4092": {
+        "name": "Leidenschaftlicher Herr Gutenacht"
+    },
+    "4093": {
+        "name": "Glänzender Herr Gutenacht"
+    },
+    "4111": {
+        "name": "Wunderbare Schwebetinten"
+    },
+    "4112": {
+        "name": "Leidenschaftliche Schwebetinten"
+    },
+    "4113": {
+        "name": "Glänzende Schwebetinten"
+    },
+    "4121": {
+        "name": "Wunderbarer Zuckerschneehase"
+    },
+    "4122": {
+        "name": "Leidenschaftlicher Zuckerschneehase"
+    },
+    "4123": {
+        "name": "Glänzender Zuckerschneehase"
+    },
+    "4131": {
+        "name": "Wunderbare Flackerflamme"
+    },
+    "4132": {
+        "name": "Leidenschaftliche Flackerflamme"
+    },
+    "4133": {
+        "name": "Glänzende Flackerflamme"
+    },
+    "4141": {
+        "name": "Wunderbares Katzizzi"
+    },
+    "4142": {
+        "name": "Leidenschaftliches Katzizzi"
+    },
+    "4143": {
+        "name": "Glänzendes Katzizzi"
+    },
+    "4151": {
+        "name": "Wunderbares Fluffgras"
+    },
+    "4152": {
+        "name": "Leidenschaftliches Fluffgras"
+    },
+    "4153": {
+        "name": "Glänzendes Fluffgras"
+    },
+    "4161": {
+        "name": "Wunderbare Kugelbiene"
+    },
+    "4162": {
+        "name": "Leidenschaftliche Kugelbiene"
+    },
+    "4163": {
+        "name": "Glänzende Kugelbiene"
+    },
+    "4211": {
+        "name": "Umbrelf"
+    },
+    "4221": {
+        "name": "Hydrelf"
+    },
+    "4231": {
+        "name": "Pyrelf"
+    },
+    "4241": {
+        "name": "Electrelf"
+    },
+    "4251": {
+        "name": "Anemelf"
+    },
+    "4261": {
+        "name": "Luminelf"
+    },
+    "4911": {
+        "name": "Wunderbare Heildrohne"
+    },
+    "4912": {
+        "name": "Leidenschaftliche Heildrohne"
+    },
+    "4913": {
+        "name": "Ätherische Heildrohne"
+    },
+    "4921": {
+        "name": "Wunderbare Magnetdrohne"
+    },
+    "4922": {
+        "name": "Leidenschaftliche Magnetdrohne"
+    },
+    "4923": {
+        "name": "Ätherische Magnetdrohne"
+    },
+    "4931": {
+        "name": "Wunderbares Geleemon"
+    },
+    "4932": {
+        "name": "Leidenschaftliches Geleemon"
+    },
+    "4933": {
+        "name": "Ätherisches Geleemon"
+    },
+    "4941": {
+        "name": "Leuchtendes Geleemon"
+    },
+    "4942": {
+        "name": "Leuchtendes Geleemon: In Frieden"
+    },
+    "4943": {
+        "name": "Leuchtendes Geleemon: Geschickt"
+    }
+}

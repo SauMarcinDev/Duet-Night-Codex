@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "Teatro inmersivo",
+        "Abyss_1": "Repertorio clásico",
+        "Abyss_2": "Repertorio inmortal",
+        "Abyss_3": "Repertorio destacado",
+        "Abyss_A": "Odisea del héroe",
+        "Abyss_B": "Regreso del héroe"
+    },
+    "ActiveGeniemon": "Geniemon activo",
+    "Allegiance": "Alianza",
+    "BirthDay": "Cumpleaños:",
+    "BirthPlace": "Lugar de nacimiento",
+    "CharacterInfo": "Info. del personaje",
+    "Gender": {
+        "name": "Género:",
+        "Female": "Femenino",
+        "Male": "Masculino"
+    },
+    "InactiveGeniemon": "Geniemon inactivo",
+    "RedemptionCode": "Código de canje",
+    "Source": "Fuentes"
+}

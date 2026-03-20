@@ -1,0 +1,51 @@
+{
+    "name": "Fina",
+    "subtitle": "Canto del Ruiseñor",
+    "skills": {
+        "1801": {
+            "Buff": "Bono de daño por acumulación",
+            "BuffTime": "Duración",
+            "Passive": "Bono de daño durante la batalla",
+            "PassiveLayer": "Acumulaciones de [Pluma Tejedora de Cuentos]",
+            "Skill01Damage": "Daño infligido en [Fiesta de Té Escandalosa]",
+            "Skill02Radius": "Radio de Efecto de [Fiesta de Té Escandalosa]",
+            "section_skill03_01": "Pluma Tejedora de Cuentos",
+            "term_Passive": "Pluma Tejedora de Cuentos",
+            "term_Skill02": "Fiesta de Té Escandalosa",
+            "term_exp_Passive": "Inflige Daño Lumino adicional.",
+            "term_exp_Skill02": "Genera un campo elemental según los [Invitados del Té Escandaloso]: [Ruiseñor] (Hydro), [Sabueso] (Pyro), [Unicornio] (Electro) y [Mariposa] (Anemo).\nAl aparecer o cambiar el elemento del campo, Fina y sus aliados obtienen daño adicional según el atributo del campo. Mientras [Fiesta de Té Escandalosa] está activa, inflige Daño Periódico elemental cada 2 s a los enemigos dentro del área."
+        },
+        "180101": {
+            "name": "\"En una tarde cálida\"",
+            "description": "Inflige Daño Lumino a los enemigos al frente y reduce su Velocidad de Movimiento.\nSi se usa durante [Fiesta de Té Escandalosa], el campo se traslada a la posición del usuario, su radio pasa a coincidir con el de [Fiesta de Té Escandalosa] y el daño infligido aumenta."
+        },
+        "180102": {
+            "name": "\"¡Es la Hora del té!\"",
+            "description": "Crea un campo de [Fiesta de Té Escandalosa] frente a Fina. Este campo consume Cordura continuamente y termina cuando llega a 0 o al mantener esta habilidad.\nDurante [Fiesta de Té Escandalosa], al pulsar de nuevo, alterna los efectos del campo en orden: [Ruiseñor], [Sabueso], [Unicornio], [Mariposa].\nSi se alterna fuera del campo, [Fiesta de Té Escandalosa] se reubica en la posición actual de Fina."
+        },
+        "180103": {
+            "name": "\"¡Los hechiceros malos odian la luz del sol!\"",
+            "description": "Otorga Daño Lumino adicional permanente durante la batalla. Al usar [\"En una tarde cálida\"], otorga 6 acumulaciones de [Pluma Tejedora de Cuentos]. Mientras [Fiesta de Té Escandalosa] está activa, obtiene 1 acumulación por segundo (máx. 30)."
+        },
+        "180104": {
+            "name": "\"Esta historia continuará...\"",
+            "description": "Al usar [\"En una tarde cálida\"], aumenta el daño propio y de los aliados según las acumulaciones de [Pluma Tejedora de Cuentos]."
+        },
+        "180191": {
+            "name": "\"¡Adelante, soldados de cartas!\"",
+            "description": "<H>[Disponible solo al desplegarse como Compañero de combate]</>\nAumenta el Daño de Arma propio y de aliados que dominen Espada o Rifle de asalto."
+        }
+    },
+    "introns": {
+        "iLvl1": "Por cada atributo de Daño elemental adicional proporcionado por [Fiesta de Té Escandalosa], aumenta la Penetración de todos los atributos en {0}.",
+        "iLvl2": "Aumenta el máximo de [Pluma Tejedora de Cuentos] a 45. Usar [\"En una tarde cálida\"] otorga 3 acumulaciones adicionales. Mientras [Fiesta de Té Escandalosa] está activa, obtiene 1 acumulación extra por segundo.",
+        "iLvl3": "[\"En una tarde cálida\"] nivel +2; [\"¡Los hechiceros malos odian la luz del sol!\"] nivel +1.",
+        "iLvl4": "Cada acumulación de [Pluma Tejedora de Cuentos] aumenta el Daño de Habilidad de Fina en {0} y su Rango de Habilidad en {1}.",
+        "iLvl5": "[\"¡Es la Hora del té!\"] nivel +2; [\"¡Los hechiceros malos odian la luz del sol!\"] nivel +1.",
+        "iLvl6": "Durante [Fiesta de Té Escandalosa], cuando Fina inflige Daño de Arma, por cada efecto adicional de atributo presente en el objetivo, la Prob. CRIT de ese ataque aumenta en {0} y el daño elemental se convierte al atributo débil del objetivo."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

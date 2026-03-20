@@ -1,0 +1,65 @@
+{
+    "name": "Kezhou",
+    "subtitle": "Deriva de la Espada",
+    "skills": {
+        "1503": {
+            "Passive2LastTime": "Duración de [El Errante Marca el Cambio]",
+            "PassiveValue": "Porcentaje de Efecto de [Intención de Espada]/[Intención de Cuerda]",
+            "PassiveValue01": "×[Intención de Espada]",
+            "PassiveValue02": "×[Intención de Cuerda]",
+            "Skill02Damage01": "Daño de [Hojas Ancestrales]",
+            "Skill02Damage01Range": "Radio de Daño de [Hojas Ancestrales]",
+            "Skill02Damage02": "Daño de Trayectoria de [Pluma Phano]",
+            "Skill02Damage02Rate": "Porcentaje de Efecto de [Pluma Phano]",
+            "Skill02Damage03": "Daño",
+            "Skill02Damage03Range": "Radio de Daño",
+            "Skill02SpCost01": "Costo de Cordura reducido de [Sables de Luz Cortan Corrientes Estrelladas]",
+            "Skill02SpCost02": "Costo de Cordura reducido de [Plumas Persiguen el Polvo en los Sueños]",
+            "Skill02SpCostClose": "Costo de Cordura",
+            "Skill02SpCostOpen": "Costo de Cordura",
+            "Skill02WeaponRange": "Aumento de Rango de ATQ de [Espada Phano]",
+            "Skill02_Claymore_RunAttack": "Daño de Ataques Normales (Espadón)",
+            "Skill02_Dualblade_RunAttack": "Daño de Ataques Normales (Hojas Dobles)",
+            "Skill02_Polearm_RunAttack": "Daño de Ataques Normales (Arma de Asta)",
+            "Skill02_Sword_RunAttack": "Daño de Ataques Normales (Espada)",
+            "Skill02_Weapon_Change": "Daño al cambiar de modo de ataque",
+            "Skill02_Weapon_Other": "Daño de Ataque Descendente/Deslizante/Cargado",
+            "section_skill02_01": "Sables de Luz Cortan Corrientes Estrelladas",
+            "section_skill02_02": "Plumas Persiguen el Polvo en los Sueños",
+            "term_Skill02": "Plumas Persiguen el Polvo en los Sueños",
+            "term_Skill02_01": "Espada Phano",
+            "term_Skill02_02": "Pluma Phano",
+            "term_exp_Skill02": "Sale de [Manifestación de Aspecto] e inflige Daño Lumino a los enemigos frontales.",
+            "term_exp_Skill02_01": "Hereda las estadísticas del arma cuerpo a cuerpo de Kezhou y aumenta su rango de ataque. [Espada Phano] posee modos: Espada, Espadón, Arma de Asta y Hojas Dobles. Tras el último golpe del Ataque Normal de [Espada Phano], cambia a un modo aleatorio y lanza todas las [Pluma Phano].",
+            "term_exp_Skill02_02": "Puede mantener hasta 7 [Pluma Phano] a la vez. Al lanzarse, cada [Pluma Phano] fija un enemigo aleatorio, orbita y se abalanza para atacar, lo que inflige Daño Lumino en trayectoria. Tras golpear 3 veces al objetivo, se disipa.\nLos objetivos alcanzados por [Pluma Phano] reciben un daño adicional equivalente a un porcentaje del Daño Periódico del efecto extra: Lumino, multiplicado por la Probabilidad de Activación del Arma Cuerpo a Cuerpo de Kezhou."
+        },
+        "150301": {
+            "name": "Deriva de la Juventud",
+            "description": "Inflige Daño Lumino en el área 3 veces y aumenta la Velocidad de Ataque de Armas a distancia de Kezhou. En [Manifestación de Aspecto], aumenta la Velocidad de Ataque de Armas cuerpo a cuerpo. Mientras dure el efecto, no sufre Aturdimiento al recibir daño."
+        },
+        "150302": {
+            "name": "Sables de Luz Cortan Corrientes Estrelladas",
+            "description": "Entra en [Manifestación de Aspecto] e invoca [Hojas Ancestrales] que caen del cielo e infligen Daño Lumino en el área.\nEn [Manifestación de Aspecto], el Arma cuerpo a cuerpo de Kezhou se convierte en [Espada Phano]. Al activar un efecto adicional con [Espada Phano], genera 1 [Pluma Phano].\nEn [Manifestación de Aspecto], esta habilidad se reemplaza por [Plumas Persiguen el Polvo en los Sueños]."
+        },
+        "150303": {
+            "name": "La vida deriva, las fuerzas se invierten",
+            "description": "Comienza con 50 puntos de [Intención de Espada] y 50 puntos de [Intención de Cuerda] (máx. 100).\n[Intención de Espada] aumenta el daño de Armas cuerpo a cuerpo y su Probabilidad de Activación, y reduce el Costo de Cordura de [Sables de Luz Cortan Corrientes Estrelladas]. Al máximo de [Intención de Espada], el consumo de Cordura se reduce 30 puntos adicionales.\n[Intención de Cuerda] aumenta el daño de Armas a distancia y su Probabilidad de Activación, y reduce el Costo de Cordura de [Plumas Persiguen el Polvo en los Sueños]. Al máximo de [Intención de Cuerda], el consumo de Cordura se reduce 30 puntos adicionales.\nEn [Manifestación de Aspecto], cada daño de Arma cuerpo a cuerpo convierte 1 punto de [Intención de Espada] en 1 punto de [Intención de Cuerda]; fuera de ese estado, cada daño de Arma a distancia convierte 1 punto de [Intención de Cuerda] en 1 punto de [Intención de Espada]."
+        },
+        "150304": {
+            "name": "El Errante Marca el Cambio",
+            "description": "Al entrar en [Manifestación de Aspecto], registra el valor actual de [Intención de Espada]. Durante un tiempo, si [Intención de Espada] cae por debajo de ese valor, los beneficios de [La vida deriva, las fuerzas se invierten] por [Intención de Espada] se calculan con el valor registrado. Se pierde al salir del estado.\nAl salir de [Manifestación de Aspecto], registra el valor actual de [Intención de Cuerda]. Durante un tiempo, si [Intención de Cuerda] cae por debajo de ese valor, los beneficios de [La vida deriva, las fuerzas se invierten] por [Intención de Cuerda] se calculan con el valor registrado. Se pierde al entrar en el estado."
+        }
+    },
+    "introns": {
+        "iLvl1": "Aumenta en {0} el porcentaje de efecto de [Intención de Espada]/[Intención de Cuerda] aplicado a [La vida deriva, las fuerzas se invierten]. Cuando hay 1/2 enemigo/s dentro de 20 metros, el punto de conversión mutua entre [Intención de Espada] e [Intención de Cuerda] aumenta a 3/2 puntos cuando Kezhou inflige daño de arma.",
+        "iLvl2": "Al activar un efecto adicional con daño, obtiene daño infligido +{0} durante {1}s y restaura {2} de Cordura. La restauración de Cordura puede ocurrir una vez cada {3} s.",
+        "iLvl3": "[Deriva de la Juventud] nivel +2; [La vida deriva, las fuerzas se invierten] nivel +1.",
+        "iLvl4": "Al usar la Habilidad Definitiva, Kezhou obtiene [Bendecido por el Viento y la Luna]: Otorga inmunidad al Aturdimiento de golpe y reduce el Daño Recibido en {0} durante {1} s.",
+        "iLvl5": "[Sables de Luz Cortan Corrientes Estrelladas] nivel +2; [La vida deriva, las fuerzas se invierten] nivel +1.",
+        "iLvl6": "Al activar un efecto adicional, Kezhou obtiene 1 acumulación de penetración de atributo +{0} durante {1}s, hasta 18 acumulaciones."
+    },
+    "profile": {
+        "allegiance": "Picos Exteriores - Errante",
+        "birthplace": "Huaxu"
+    }
+}

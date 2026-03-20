@@ -1,0 +1,46 @@
+{
+    "name": "Lisbell",
+    "subtitle": "Geduld · Launenhaftigkeit",
+    "skills": {
+        "1501": {
+            "DmgdDown": "Reduzierter erlittener SCH während [Ungeduld]",
+            "ExtraTime": "Dauer der [Ungeduld]",
+            "FullHeavyAttackDmg": "SCH des geladenen Angriffs: Stufe S",
+            "HeavyAttackCombo": "Gewährt Kombopunkte beim Laden",
+            "HeavyAttackLoopSp": "Geisteskosten beim Laden",
+            "HeavyAttackSp": "Verbraucht beim Laden kontinuierlich Geist",
+            "PassiveLevel": "× Verstärkungsstufe von [Samael]",
+            "PassiveTime": "Verstärkungsdauer von [Samael]",
+            "term_Buff01": "Ungeduld",
+            "term_exp_Buff01": "Immun gegen Trefferstarre und reduziert den erlittenen SCH."
+        },
+        "150101": {
+            "name": "Im Namen der Geduld",
+            "description": "Springt vorwärts und verursacht auf dem Weg 3-mal Lumino-Flächenschaden, hämmert dann nach unten, um weiteren Lumino-Flächenschaden zu verursachen."
+        },
+        "150102": {
+            "name": "Das war's!",
+            "description": "Wechselt die Nahkampfwaffe zu [Samael] und verursacht Lumino-SCH an Gegnern vor sich. Während [Samael] geführt wird, kann [Samael] durch den erneuten Einsatz der Fähigkeit zurückgezogen werden.\n Standardangriffe mit [Samael] können bis zu 4 Angriffe verketten.\n Beim Halten zum Aufladen von [Samael] wird fortlaufend Geist verbraucht. Während des Aufladens wird [Ungeduld] gewährt, und alle 0,5 Sek. werden Kombopunkte erzeugt.\n Wird das Halten beendet, die maximale Kombostufe erreicht oder der Geist erschöpft, wird ein geladener Angriff ausgelöst, der Gegnern im vorderen Wirkungsbereich Lumino-Flächenschaden zufügt."
+        },
+        "150103": {
+            "name": "Hmpf!",
+            "description": "Wenn die Kombostufe steigt, wird Lumino-SCH an Gegnern in der Nähe verursacht, und [Samael] wird verstärkt.\n Bei den Kombostufen C/B/A/S erhält [Samael] die entsprechenden Verstärkungsstufen 1/2/3/4. Wenn die Kombostufe sinkt, bleibt die aktuelle Verstärkungsstufe für kurze Zeit unverändert.\n Während [Samael] verstärkt wird, erhält die Resonanzwaffe die Angriffsreichweite und Auslöserate basierend auf der Verstärkungsstufe."
+        },
+        "150104": {
+            "name": "Ich kann mich nicht beruhigen!",
+            "description": "Wird der geladene Angriff von [Samael] auf Kombostufe S ausgelöst, verlängert sich die Dauer von [Ungeduld] um eine gewisse Zeit."
+        }
+    },
+    "introns": {
+        "iLvl1": "Der Einsatz von [Im Namen der Geduld] erhöht den Figur-ANG um {0} für {1} Sek.",
+        "iLvl2": "Wenn ein Bonuseffekt auslöst wird, wird 1 zusätzlicher Kombopunkt erhalten.",
+        "iLvl3": "Stufe von [Im Namen der Geduld] +2, Stufe von [Hmpf!] +1",
+        "iLvl4": "Wenn die Kombostufe steigt, werden {0} zusätzliche Kombopunkte erhalten.",
+        "iLvl5": "Stufe von [Das war's!] +2, Stufe von [Hmpf!] +1",
+        "iLvl6": "Nach dem Einsatz von [Das war's!] oder [Samael]s geladenem Angriff wird zusätzlicher Lumino-SCH um {0} für {1} Sek. erhöht."
+    },
+    "profile": {
+        "allegiance": "Die Elysische Kirche",
+        "birthplace": "Die Elysische Kirche"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "name": "Margie",
+    "subtitle": "Exploratrice Citadine",
+    "skills": {
+        "3301": {
+            "Skill01Num": "Nombre max de cibles",
+            "Skill01Radius": "Rayon de détection de la [Pelle à trésors de Margie]",
+            "Skill02Damage": "Dégâts d’explosion",
+            "Skill02Damage2": "Dégâts supplémentaires",
+            "Skill02Damage2Radius": "Zone d’effet des dégâts supplémentaires",
+            "Skill02DamageExDamage": "Dégâts d’explosion renforcés",
+            "Skill02DamageExRadius": "Rayon de l’explosion renforcée",
+            "Skill02DamageRadius": "Rayon de l’explosion",
+            "Skill02DotDamage": "Dégâts de la zone de cendres",
+            "Skill02DotDamageRadius": "Rayon de la zone de cendres",
+            "Skill02Time": "Durée de la zone de cendres",
+            "StunRadius": "Rayon de la zone d’étourdissement"
+        },
+        "330101": {
+            "name": "Pelle à trésors de Margie",
+            "description": "Attaque les ennemis devant elle, infligeant des Dégâts Pyro et les étourdit. En maintenant la compétence, l’attaque devient continue."
+        },
+        "330102": {
+            "name": "Poubelle explosive de Margie",
+            "description": "Projette 3 [Poubelles explosives de Margie] vers l’avant. Elles explosent à l’impact (ennemi ou obstacle), infligeant des Dégâts Pyro en zone, et consomment des cumuls de [Jackpot !] pour se renforcer :\n– 3 cumuls consommés : augmente la portée et les dégâts de l’explosion.\n– 6 cumuls consommés : crée une zone de cendres infligeant des Dégâts Pyro toutes les 2 s.\n– 9 cumuls consommés : inflige 2 fois des Dégâts Pyro de zone supplémentaires."
+        },
+        "330103": {
+            "name": "Sac de recyclage de Margie",
+            "description": "Lorsque vous ou vos alliés ramassez un butin, vous obtenez un cumul permanent de [Jackpot !] : augmente la Puissance de compétence, jusqu’à 20 cumuls maximum."
+        },
+        "330104": {
+            "name": "Chanson motivante de Margie",
+            "description": "Octroie un bonus d’ATQ aux autres alliés."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lorsqu’un [Jackpot !] est consommé par [Poubelle explosive de Margie], a {0} de chance de restituer les cumuls consommés.",
+        "iLvl2": "Lors de l’utilisation de [Pelle à trésors de Margie], a {0} de chances d’infliger 1 instance de dégâts supplémentaires à un ennemi aléatoire dans la zone.",
+        "iLvl3": "[Pelle à trésors de Margie] niveau +2 ; [Sac de recyclage de Margie] niveau +1.",
+        "iLvl4": "Prolonge la durée de la zone de cendres résiduelles de [Poubelle explosive de Margie] jusqu’à {0} s.",
+        "iLvl5": "[Poubelle explosive de Margie] niveau +2 ; [Sac de recyclage de Margie] niveau +1.",
+        "iLvl6": "Lorsque [Poubelle explosive de Margie] inflige des dégâts, la cible subit davantage de dégâts de Margie, augmentés de {0} pendant {1} s."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "name": "Yuming",
+    "subtitle": "Prisionero Inocente",
+    "skills": {
+        "4201": {
+            "ExThunderDamage": "Daño de [Danza de Pez y Dragón]",
+            "FallAttackDamage": "Daño de [Descenso de Luz Estelar]",
+            "FallAttackExtraRate": "Daño de [Descenso de Tormenta Estelar]",
+            "FallAttackRadius": "Radio de Daño de [Descenso de Luz Estelar] y [Descenso de Tormenta Estelar]",
+            "Skill02SummonHp": "Absorción Máxima de Daño de [Encarnación de Xuanjiao]",
+            "ThunderDamage": "Daño de [Truenos Furiosos]",
+            "ThunderDamageRadius": "Radio de Daño de [Truenos Furiosos]",
+            "term_BonusAttack": "Nubes Dracónicas",
+            "term_FallAttack": "Descenso de Luz Estelar",
+            "term_Marks": "Escama Inversa",
+            "term_Skill2Buff": "Danza de Pez y Dragón",
+            "term_Summon": "Encarnación de Xuanjiao",
+            "term_SuperFallAttack": "Descenso de Tormenta Estelar",
+            "term_exp_BonusAttack": "Genera [Truenos Furiosos] en los objetivos alcanzados por [Descenso de Luz Estelar] o [Descenso de Tormenta Estelar] e inflige Daño Electro de área. Se puede seleccionar un máximo de 5 objetivos.",
+            "term_exp_FallAttack": "Se lanza en picado a gran velocidad y causa Daño Electro de área al impactar. Este ataque se considera un Ataque Descendente de arma cuerpo a cuerpo. Usar esta habilidad en el estado [Encarnación de Xuanjiao] activa [Nubes Dracónicas].",
+            "term_exp_Marks": "Persiste, con un máximo de 6 escamas existentes simultáneamente. Las escamas se eliminan al finalizar el estado [Encarnación de Xuanjiao].",
+            "term_exp_Skill2Buff": "Al infligir Daño de Habilidad a un objetivo afectado por [Embestida Estruendosa], inflige Daño Electro adicional. Puede activarse en el mismo objetivo una vez cada 3 s.",
+            "term_exp_Summon": "Inmune al Aturdimiento por golpe. El Xuanjiao flota alrededor de [Yuming] e inflige Daño Electro a los enemigos al contacto (una vez cada 2 s por enemigo).\nEl Xuanjiao absorbe el daño de PV infligido a [Yuming]. Cuando la cantidad absorbida alcanza un porcentaje determinado de los PV Máx. de [Yuming], [Encarnación de Xuanjiao] finaliza.",
+            "term_exp_SuperFallAttack": "Consume todas las [Escamas Inversas] para otorgar un aumento de daño infligido a sí mismo y a sus aliados.\nLuego se lanza en picado a gran velocidad y causa daño de área Electro al impactar. Este ataque se considera un Ataque Descendente de arma cuerpo a cuerpo. Usar esta habilidad en el estado [Encarnación de Xuanjiao] activa [Nubes Dracónicas]."
+        },
+        "420101": {
+            "name": "Caída del Trueno Precipitosa",
+            "description": "Yuming salta por los aires y el siguiente Ataque Descendente se reemplaza con [Descenso de Luz Estelar].\nUsar esta habilidad en el estado [Encarnación de Xuanjiao] le otorga a Yuming 1 [Escama Inversa].\nCuando la cantidad de [Escama Inversa] alcanza su máximo, [Descenso de Luz Estelar] se potencia a [Descenso de Tormenta Estelar]."
+        },
+        "420102": {
+            "name": "Escamas Sombrías",
+            "description": "Inflige Daño de área Electro a los enemigos delante y entra en el estado [Encarnación de Xuanjiao].\nMientras está activo, el usuario y todos sus aliados Electro obtienen [Danza de Pez y Dragón]."
+        },
+        "420103": {
+            "name": "Ascenso Celestial",
+            "description": "Al infligir daño con un arma cuerpo a cuerpo, aplica [Embestida Estruendosa] a los enemigos, lo que reduce su Resistencia Electro.\nDurante [Encarnación de Xuanjiao, [Embestida Estruendosa] se aplica continuamente a todos los enemigos."
+        },
+        "420104": {
+            "name": "Truenos Rugientes",
+            "description": "Yuming obtiene 6 [Escama Inversa] al usar [Escamas Sombrías]."
+        },
+        "420191": {
+            "name": "Galope en Cascada",
+            "description": "<H>[Disponible solo al desplegarse como Compañero de combate]</>\nAumenta la Moral propia y de los aliados Electro."
+        }
+    },
+    "introns": {
+        "iLvl1": "Durante [Encarnación de Xuanjiao], cada [Caída del Trueno Precipitosa] otorga 1 [Escama Inversa] adicional. Usar [Descenso de Tormenta Estelar] también aumenta el Rango de Ataque del arma en {0} y el Rango de Habilidad en {1} para sí mismo y sus aliados durante {2} s.",
+        "iLvl2": "[Danza de Pez y Dragón] inflige {0} de su daño base.",
+        "iLvl3": "[Caída del Trueno Precipitosa] nivel +2; [Ascenso Celestial] nivel +1.",
+        "iLvl4": "El Ataque Descendente inflige daño adicional equivalente a {0} del Daño de Habilidad de Yuming, con un máximo de {1}.",
+        "iLvl5": "[Escamas Sombrías] nivel +2; [Ascenso Celestial] nivel +1.",
+        "iLvl6": "[Descenso de Luz Estelar] y [Descenso de Tormenta Estelar] infligen {0} más daño a los objetivos afectados por [Embestida Estruendosa]. Usar [Descenso de Tormenta Estelar] restaura la absorción de daño del [Xuanjiao] en {1}."
+    },
+    "profile": {
+        "allegiance": "Magistrado de Yingtian",
+        "birthplace": "Huaxu"
+    }
+}

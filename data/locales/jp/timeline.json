@@ -1,0 +1,165 @@
+{
+  "events": {
+    "event-ode-to-the-bloom": {
+      "title": "花時へ",
+      "description": "イベント期間中、7日間ログインして\n プレゼントを受け取る"
+    },
+    "event-under-the-apricot-petals": {
+      "title": "杏花天影"
+    },
+    "event-message-of-the-nightingale": {
+      "title": "ナイチンゲールのお便り",
+      "description": "イベント期間中、7日間ログインして\n プレゼントを受け取る"
+    },
+    "event-when-the-stone-falls": {
+      "title": "対局は待った無し"
+    },
+    "event-drift-of-youth": {
+      "title": "少年の遊",
+      "description": "イベント期間中、7日間ログインしてプレゼントを受け取る"
+    },
+    "event-celestial-accord": {
+      "title": "元亨利貞",
+      "description": "イベント期間中、7日間ログインしてプレゼントを受け取る"
+    },
+    "event-wish-for-tranquil-peace": {
+      "title": "太平の願い",
+      "description": "イベント期間中、7日間ログインしてプレゼントを受け取る"
+    },
+    "event-wish-amidst-myriad-turns": {
+      "title": "千枢百転"
+    },
+    "event-huaxu-incense-and-marvels": {
+      "title": "香り漂う華胥の大地",
+      "description": "華胥――香りが立ちこめる安らぎの大地。\n  あなたは招かれ、この地を訪れる。シリュウがあなたのために描き出した、いまだかつて見たことのない、しかし太古から存在し続けてきた儚き風景を期待して。"
+    },
+    "progression-mystic-maze": {
+      "title": "ラビリンス",
+      "subtitle": "楽土の深淵 巻一",
+      "description": "我を通じ、無限なる時の迷路へと足を踏み入れよ。"
+    },
+    "event-voyage-into-the-long-night": {
+      "title": "長き夜の出港"
+    },
+    "event-step-into-the-rainveil": {
+      "title": "雨の帳へ"
+    },
+    "event-stranger-from-afar": {
+      "title": "異郷の来訪者",
+      "description": "かつて一度だけ面識があった華胥商人シリュウが、最近アスフォデロスに滞在しているようだ。あなたは優秀な月狩り人として、彼女の仕事を手伝うよう推薦された。素材を集めて彼女に渡し、豊富な報酬を手に入れましょう。"
+    },
+    "event-friendly-games": {
+      "title": "平和な賭け事",
+      "description": "「ま、ま、待って！今回はもっと平和な方法にしようよ！たとえば……賭けをしよう！君がこれをやり遂げられたら、品物はあげるから！」\n  \n  ——頭を抱えてしゃがみ込む天下御免の大泥棒"
+    },
+    "event-roaring-drills": {
+      "title": "轟鳴演習",
+      "description": "これは精度の特訓であり、砲火の検証でもある。狙え――発射！ すべての演習目標を達成せよ。"
+    },
+    "event-guiding-luno": {
+      "title": "月照の兆し"
+    },
+    "event-bountiful-day": {
+      "title": "収穫の日",
+      "description": "イベント期間中、ノクトボイジャー手帳の関連依頼で魔の楔のドロップ率が上昇、さらに限定魔の楔依頼が追加。"
+    },
+    "event-a-rainbow-coloured-dream": {
+      "title": "ナイチンゲールと虹色の夢",
+      "description": "小さなナイチンゲールが巣を飛び立つとき、広大な空を見上げ、柔らかな草原を越えるだろう。だがそれは同時に、冷たい雨や荒れ狂う風と出会う運命でもある。\n  けれど少女はもう退くことを選ばない。彼女は魔法の筆で彩りの夢を描き、この残酷な現実の世界の中に、童話のように暖かく明るい空を見つけ出すのだ。"
+    },
+    "event-lunos-special-theatre": {
+      "title": "ルーナ特別劇場",
+      "description": "「銀燭祭り」は思いがけない出来事の連続で幕を閉じ、アイスレイク城には、新たな暗雲が立ち込める。そんな時、「光の魔王様」と自称する一人のルーナ族が立ち上がった。"
+    },
+    "event-restless-hum": {
+      "title": "ざわめく騒乱"
+    },
+    "event-tummy-full-hands-full": {
+      "title": "お腹いっぱい大作戦"
+    },
+    "event-great-chaos-of-mechapuppets": {
+      "title": "人形大乱闘",
+      "description": "昔から、まったく関係のない人物同士の強い弱いで顔を真っ赤にして言い争う人が絶えなかった。だが今は、コウショウ師匠のおかげで、もう難しい典拠を持ち出して競う必要はない。リアルを模したからくり人形が盤上で勝つか負けるか――その結果で、はっきり決着がつくのだ。"
+    },
+    "event-a-night-of-endless-wonders": {
+      "title": "千変万化の不思議な夜 ",
+      "description": "チキチキ仮装大賞が始まるよ！ぷにぷに、わちゃわちゃ――"
+    },
+    "event-atlasia-calling": {
+      "title": "アトラシア大陸を共に旅する"
+    },
+    "event-top-up-refund": {
+      "title": "チャージ還元"
+    },
+    "event-marks-in-the-sand": {
+      "title": "砂の残痕"
+    },
+    "event-when-dreams-gild-the-night": {
+      "title": "夜に紛れ込む儚い夢"
+    },
+    "event-gleam-of-flowing-waters": {
+      "title": "水色の吐息",
+      "description": "易水は俗塵を洗い流し、白波は心を静める。"
+    },
+    "event-bon-voyage": {
+      "title": "巡礼の軌跡"
+    },
+    "event-hymn-of-abundance": {
+      "title": "豊穣の賛歌"
+    },
+    "event-helix-of-bonds": {
+      "title": "つながる螺旋"
+    },
+    "event-intersecting-footprints": {
+      "title": "交差する足跡"
+    },
+    "event-curated-sealed-missive": {
+      "title": "選定の密書"
+    },
+    "event-covenant-of-avian-spirit": {
+      "title": "霊鳥の証",
+      "description": "夢に舞う霊鳥が新しい枝を運び、新たなる試練へ導く。\n 霊鳥の試練をクリアして、イベント報酬を獲得しましょう。"
+    },
+    "event-where-the-wind-rises": {
+      "title": "大風起きて蒼天へ問う"
+    },
+    "event-wishens-daring-adventures": {
+      "title": "ムユウセイ奇譚",
+      "description": "未完の想い、消えない願い……ムユウセイたちとの奇妙な冒険がはじまる。"
+    },
+    "event-starry-sojourn": {
+      "title": "スターパレード",
+      "description": "イベント期間中マルチプレイエリア累計時間で報酬獲得"
+    },
+    "event-treasure-ledger": {
+      "title": "秘宝探索の巻物"
+    },
+    "event-return-to-atlasia": {
+      "title": "アトラシアに帰る"
+    },
+    "event-traces-in-the-sand": {
+      "title": "砂の残痕"
+    },
+    "event-across-silent-mountains-along-flowing-rivers": {
+      "title": "揺るぎない心",
+      "description": "杯が交う夜宴には、声なき殺伐が次々と流れている"
+    },
+    "banner-summer-dreams-aflutter": {
+      "title": "真夏の夜の夢"
+    },
+    "banner-oceans-distant-rhythm": {
+      "title": "水平線と潮騒 "
+    },
+    "banner-nocturnal-narration": {
+      "title": "語り尽くせぬ夜の宴"
+    },
+    "progression-immersive-theatre": {
+      "title": "体験型劇場",
+      "description": "あなたは観客でもあり、主人公でもある。芝居に踏み入り、強敵と戦う勇気と、終幕の歓喜を楽しもう。"
+    },
+    "event-phoxhunter-summit": {
+      "title": "月狩り人の階段",
+      "description": "競争とは、人類の骨の奥深くに刻み込まれた本能だ。\nそれこそが、我々を成長させ、繁栄へ導き、今日まで生き延びさせてきた力にほかならない。\n規律ある競争は決して弱肉強食ではない、むしろ仲間を燃え立たせ、やがて伝説を生み出す炎なのだ。"
+    }
+  }
+}

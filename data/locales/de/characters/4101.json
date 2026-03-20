@@ -1,0 +1,49 @@
+{
+    "name": "Rhythm",
+    "subtitle": "Zum Leuchtturm",
+    "skills": {
+        "4101": {
+            "Passive_Per": "Konversionsprozentsatz",
+            "Skill02AddSpeed": "Erhöhung der Bewegungs-GES",
+            "Skill02_BuffLastTime": "Dauer der [Elektrische Ladung]",
+            "Skill02_Damage01": "Gezielter SCH",
+            "Skill02_Damage02": "SCH der [Elektrische Ladung]",
+            "Skill02_Radius01": "Effektradius",
+            "Skill02_Radius02": "Effektradius der [Positive Ladung]",
+            "section_skill02_01": "Elektro-Ausbruch",
+            "section_skill02_02": "Elektrische Ladung",
+            "term_Skill02_01": "Elektro-Ausbruch",
+            "term_Skill02_02": "Elektrische Ladung",
+            "term_exp_Skill02_01": "Erhöht die Bewegungs-GES für sich selbst und Verbündete. Verursacht jede Sekunde Elektro-SCH an 1 zufälligem Gegner in Reichweite und wechselt dabei zwischen [Positive Ladung] und [Negative Ladung]. Gegner ohne [Elektrische Ladung] werden priorisiert.",
+            "term_exp_Skill02_02": "Das Ziel mit [Positive Ladung] wählt alle 3 Sek. 1 zufälliges Ziel mit [Negative Ladung] in Reichweite aus, dann werden beide zum Mittelpunkt zwischen ihren Positionen gezogen und erleiden Elektro-SCH. Wenn keine Ziele mit [Negative Ladung] in der Umgebung sind, wird 1 zufälliges Ziel ausgewählt, um zusammen Elektro-SCH zu erleiden.\n Wenn ein mit [Elektrische Ladung] belegtes Ziel erneut mit derselben Ladung belegt wird, wird die Dauer der bestehenden [Elektrischen Ladung] aktualisiert. Es kann nicht mit der entgegengesetzten [Elektrischen Ladung] belegt werden."
+        },
+        "410101": {
+            "name": "Voltsturm",
+            "description": "Rhythm springt vorwärts und verursacht Elektro-SCH an Gegnern auf dem Weg.\n Wenn die [Elektroenergie]-Punkte mindestens 30 betragen, werden 30 Punkte verbraucht, um die Sprungs-GES und den SCH von [Voltsturm] zu erhöhen und einen Effekt zu gewähren, der den von Rhythm verursachten SCH steigert."
+        },
+        "410102": {
+            "name": "Elektro-Wirbel",
+            "description": "Verursacht Elektro-SCH an Gegnern in Reichweite und tritt in den Zustand [Elektro-Ausbruch] ein, währenddessen kontinuierlich Geist verbraucht wird. Der Zustand [Elektro-Ausbruch] endet, wenn der Geist auf 0 sinkt oder wenn die Fähigkeit erneut eingesetzt wird."
+        },
+        "410103": {
+            "name": "Taktische Stromsparung",
+            "description": "Wenn Geist verbraucht wird, wird ein Prozentsatz des verbrauchten Geists in [Elektroenergie] umgewandelt. Die Obergrenze der [Elektroenergie] entspricht dem max. Geist."
+        },
+        "410104": {
+            "name": "Akkusorgen",
+            "description": "Beim Verbrauch von [Elektroenergie] werden 50 % der verbrauchten [Elektroenergie] in Geist umgewandelt."
+        }
+    },
+    "introns": {
+        "iLvl1": "[Elektrische Ladung] verursacht Flächenschaden innerhalb eines Radius von 3 m.",
+        "iLvl2": "Wenn ein Gegner mit [Elektrischer Ladung] handlungsunfähig wird, wird seine [Elektrische Ladung] auf ein anderes zufälliges Ziel in einem Radius von 20 m übertragen.",
+        "iLvl3": "Stufe von [Voltsturm] +2, Stufe von [Taktische Stromsparung] +1.",
+        "iLvl4": "Zu Beginn des Kampfes erhält Rhythm [Elektroenergie] in Höhe von {0} ihres max. Geists.",
+        "iLvl5": "Stufe von [Elektro-Wirbel] +2, Stufe von [Taktische Stromsparung] +1.",
+        "iLvl6": "Die Anzahl der Gegner, die durch [Elektro-Ausbruch] pro Sekunde SCH erleiden, wird auf 2 erhöht."
+    },
+    "profile": {
+        "allegiance": "Die 6. Legion",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

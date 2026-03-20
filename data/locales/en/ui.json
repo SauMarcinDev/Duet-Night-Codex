@@ -1,0 +1,231 @@
+{
+  "menus": {
+    "playground": "Database Dev Playground",
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "stats": {
+    "atk": "ATK",
+    "hp": "HP",
+    "sanity": "Sanity",
+    "def": "DEF (Static)",
+    "shield": "Shield (Static)",
+    "vol": "Tolerance Limit (Vol)"
+  },
+  "labels": {
+    "loading": "Loading Dictionaries...",
+    "skillLvl": "Skill Level {level} / {max}",
+    "charLvl": "Char Lvl {level} / {max}",
+    "multiplier": "Multiplier: x{value}",
+    "expNext": "EXP for NEXT level:",
+    "levelingChar": "Leveling: Character ({name})",
+    "source": "Sources"
+  },
+  "profile": {
+    "allegiance": "Allegiance",
+    "birthplace": "Birthplace",
+    "birthday": "Birthday",
+    "characterInfo": "Character Info",
+    "gender": "Gender",
+    "genderOptions": {
+      "female": "Female",
+      "male": "Male"
+    },
+    "preferredMelee": "Preferred Melee",
+    "preferredRanged": "Preferred Ranged",
+    "traits": "Traits",
+    "characterRoles": "Character Roles"
+  },
+  "archive": {
+    "filters": {
+      "modType": "Weapon Type",
+      "suitabilityType": "Suitability",
+      "suitabilityElements": "Suitable Elements",
+      "role": "Role",
+      "element": "Element",
+      "playStyle": "Play Style",
+      "preferredMelee": "Melee Pref.",
+      "preferredRanged": "Ranged Pref.",
+      "weaponKind": "Weapon Kind",
+      "category": "Category",
+      "meleeType": "Melee",
+      "rangedType": "Ranged",
+      "attackType": "Attack Type",
+      "trackType": "Track Type",
+      "wedgeCategory": "Category",
+      "rarity": "Rarity"
+    },
+    "actions": {
+      "clearFilters": "Clear filters"
+    },
+    "help": {
+      "filterHint": "Click once to include · twice to exclude · third click or right click resets"
+    }
+  },
+  "suitabilityTypes": {
+    "character": "Character",
+    "melee": "Melee",
+    "ranged": "Ranged",
+    "meleeConsonance": "Melee Consonance",
+    "rangedConsonance": "Ranged Consonance"
+  },
+  "traits": {
+    "adventurer": {
+      "name": "Adventurer",
+      "description": "Skilled in combat"
+    },
+    "impressionBenefit": {
+      "name": "Impression: Benefit",
+      "description": "Prioritises gains and trade-offs."
+    },
+    "impressionChaos": {
+      "name": "Impression: Chaos",
+      "description": "Values spontaneity and personal freedom over order."
+    },
+    "gleaner": {
+      "name": "Gleaner",
+      "description": "Skilled in gathering resources"
+    },
+    "impressionEmpathy": {
+      "name": "Impression: Empathy",
+      "description": "Deeply sensitive and emotionally perceptive."
+    },
+    "piscator": {
+      "name": "Piscator",
+      "description": "Skilled in fishing"
+    },
+    "fortuneFavour": {
+      "name": "Fortune Favour",
+      "description": "Favoured by luck — more likely to receive unexpected gains."
+    },
+    "geologist": {
+      "name": "Geologist",
+      "description": "Skilled in mining"
+    },
+    "impressionMorality": {
+      "name": "Impression: Morality",
+      "description": "Upholds justice and integrity."
+    },
+    "tamer": {
+      "name": "Tamer",
+      "description": "Skilled in training Geniemons"
+    },
+    "keenInsight": {
+      "name": "Keen Insight",
+      "description": "Attentive to detail, increasing the chance of success."
+    },
+    "astuteMind": {
+      "name": "Astute Mind",
+      "description": "Adapts quickly and may obtain bonus rewards."
+    },
+    "impressionWisdom": {
+      "name": "Impression: Wisdom",
+      "description": "Quick-witted or highly knowledgeable in specific fields."
+    },
+    "raptAttention": {
+      "name": "Rapt Attention",
+      "description": "Handles tasks with heightened efficiency, reducing completion time."
+    }
+  },
+  "traitKeyByName": {
+    "Adventurer": "adventurer",
+    "Impression: Benefit": "impressionBenefit",
+    "Impression: Chaos": "impressionChaos",
+    "Gleaner": "gleaner",
+    "Impression: Empathy": "impressionEmpathy",
+    "Piscator": "piscator",
+    "Fortune Favour": "fortuneFavour",
+    "Geologist": "geologist",
+    "Impression: Morality": "impressionMorality",
+    "Tamer": "tamer",
+    "Keen Insight": "keenInsight",
+    "Astute Mind": "astuteMind",
+    "Impression: Wisdom": "impressionWisdom",
+    "Rapt Attention": "raptAttention"
+  },
+  "characterRoles": {
+    "DPS": {
+      "name": "DPS",
+      "description": "Specialises in high damage output."
+    },
+    "Support": {
+      "name": "Support",
+      "description": "Provides a range of buffs or utility effects."
+    },
+    "SkillDMG": {
+      "name": "Skill DMG",
+      "description": "Focuses on skill-based damage."
+    },
+    "WeaponDMG": {
+      "name": "Weapon DMG",
+      "description": "Focuses on weapon-based damage."
+    },
+    "Consonance": {
+      "name": "Consonance",
+      "description": "Excels at enabling or amplifying consonance weapon synergies."
+    },
+    "Summon": {
+      "name": "Summon",
+      "description": "Calls entities or constructs to assist in combat."
+    },
+    "CrowdControl": {
+      "name": "Crowd Control",
+      "description": "Restrains enemies or disrupts their actions."
+    },
+    "Healing": {
+      "name": "Healing",
+      "description": "Specializes in restoring HP to self or allies."
+    },
+    "Shielding": {
+      "name": "Shielding",
+      "description": "Creates protective shields to absorb incoming damage."
+    },
+    "SanityRecovery": {
+      "name": "Sanity Recovery",
+      "description": "Improves Sanity recovery for steadier combat uptime."
+    },
+    "HPScale": {
+      "name": "HP Scaling",
+      "description": "Combat performance scales primarily with Max HP."
+    },
+    "DEFScale": {
+      "name": "DEF Scaling",
+      "description": "Combat performance scales primarily with DEF."
+    },
+    "SanityScale": {
+      "name": "Sanity Scaling",
+      "description": "Combat performance scales primarily with Max Sanity."
+    }
+  },
+  "playStyles": {
+    "MainChar": "Main Character",
+    "CombatPartner": "Combat Partner",
+    "Any": "Versatile"
+  },
+  "elements": {
+    "Pyro": "Pyro",
+    "Hydro": "Hydro",
+    "Anemo": "Anemo",
+    "Electro": "Electro",
+    "Lumino": "Lumino",
+    "Umbro": "Umbro",
+    "Non": "Non-Elemental"
+  },
+  "geniemons": {
+    "categories": {
+      "Active": "Active Geniemon",
+      "Inactive": "Inactive Geniemon"
+    },
+    "labels": {
+      "location": "Location",
+      "rarity": "Rarity",
+      "ascensionLevel": "Ascension Level",
+      "activeSkill": "Active Skill",
+      "passiveSkill": "Passive Skill",
+      "traits": "Traits"
+    },
+    "locations": {
+      "Everywhere": "Everywhere"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+    "name": "Margie",
+    "subtitle": "Cityscape Roamer",
+    "skills": {
+        "3301": {
+            "Skill01Num": "Max Targets",
+            "Skill01Radius": "[Margie's Treasure Shovel] Targeting Radius",
+            "Skill02Damage": "Explosion DMG",
+            "Skill02Damage2": "Additional DMG",
+            "Skill02Damage2Radius": "Additional DMG Range",
+            "Skill02DamageExDamage": "Enhanced Explosion DMG",
+            "Skill02DamageExRadius": "Enhanced Explosion Range",
+            "Skill02DamageRadius": "Explosion Range",
+            "Skill02DotDamage": "Zealous Zone DMG",
+            "Skill02DotDamageRadius": "Zealous Zone Range",
+            "Skill02Time": "Zealous Zone Duration",
+            "StunRadius": "Stun Radius"
+        },
+        "330101": {
+            "name": "Margie's Treasure Shovel",
+            "description": "Attack enemies within range, dealing Pyro Damage and stunning them. When using this skill by holding, Margie makes a continuous attack."
+        },
+        "330102": {
+            "name": "Margie's Combustible Bin",
+            "description": "Casts 3 [Margie's Combustible Bins] forward. They immediately explode upon hitting any target or obstacle, dealing AoE Pyro Damage and consuming a certain stacks of [Jackpot!] for enhancement:\nWhen consuming 3 stacks of [Jackpot!]: Increases the explosion range and damage.\nWhen consuming 6 stacks of [Jackpot!]: Creates a Zealous Zone after the explosion, dealing Pyro Damage once every 2s to enemies within the zone.\nWhen consuming 9 stacks of [Jackpot!]: Deals additional AoE Pyro Damage 2 times after the explosion."
+        },
+        "330103": {
+            "name": "Margie's Recycling Sack",
+            "description": "When the user or allies pick up loot, the user gains 1 stack of [Jackpot!], lasting for the rest of the battle. Each stack increases Skill Intensity, up to 20 stacks."
+        },
+        "330104": {
+            "name": "Margie's Pep Song",
+            "description": "Grants ATK Increase to other allies."
+        }
+    },
+    "introns": {
+        "iLvl1": "When [Margie's Combustible Bin] consumes [Jackpot!] stacks, there's a {0} chance to regain the consumed stacks.",
+        "iLvl2": "When using [Margie's Treasure Shovel], there's a {0} chance to deal additional damage to 1 random enemy within range once.",
+        "iLvl3": "[Margie's Treasure Shovel] Level +2; [Margie's Recycling Sack] Level +1.",
+        "iLvl4": "Extends the duration of the Zealous Zone created by [Margie's Combustible Bin] to {0}s.",
+        "iLvl5": "[Margie's Combustible Bin] Level +2; [Margie's Recycling Sack] Level +1.",
+        "iLvl6": "When [Margie's Combustible Bin] deals damage, damage dealt to the target from Margie is increased by {0} for {1}s."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

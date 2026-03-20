@@ -1,0 +1,57 @@
+{
+    "name": "Yale et Oliver",
+    "subtitle": "Boum & Bang",
+    "skills": {
+        "3103": {
+            "BombDamage": "Dégâts de [P’tit Boum : signé Yale]",
+            "BuffLastTime": "Durée de [Frénésie explosive]",
+            "BuffSkillEff": "Effet de [Frénésie explosive] par cumul",
+            "DomainBuffRate": "Multiplicateur de dégâts supplémentaire par [P’tit Boum] déclenché",
+            "DomainDamage": "Dégâts d’explosion",
+            "DomainDebuff": "Réduction de la Vitesse de déplacement",
+            "DomainLifeTime": "Durée",
+            "DomainRadius": "Rayon d’effet",
+            "DomainSpRecover": "Restauration de Lucidité par [P’tit Boum] déclenché",
+            "ExBombDamage": "Dégâts de [P’tit Boum : signé Oliver]",
+            "Skill01Damage01": "Dégâts de [Rafale pourpre]",
+            "Skill01DamageRadius01": "Zone d’effet de [Rafale pourpre]",
+            "YeerFallDamage": "Dégâts de chute de [P’tit Boum]",
+            "YeerFallRange": "Rayon de chute de [P’tit Boum]",
+            "section_skill02_01": "Labo des cauchemars",
+            "term_Skill02": "Labo des cauchemars",
+            "term_Summon01": "P’tit Boum : signé Yale",
+            "term_Summon02": "P’tit Boum : signé Oliver",
+            "term_exp_Skill02": "Effets tant que [Labo des cauchemars] est actif :\n– Réduit la Vitesse de déplacement des ennemis dans la zone.\n– Les bombes [P’tit Boum] posées au sol voient leur compte à rebours figé.\n– Elles ne peuvent pas être déclenchées par d’autres bombes.\nÀ la fermeture de [Labo des cauchemars] :\n– Déclenche toutes les bombes [P’tit Boum] dans la zone.\n– Inflige des Dégâts Pyro à tous les ennemis dans la zone.\n– Pour chaque bombe déclenchée : augmente les dégâts de l’explosion finale ; restaure de la Lucidité à Yale et Oliver.",
+            "term_exp_Summon01": "Inflige un plus fort affaiblissement de la posture. Plus l’écart entre sa Puissance de compétence et sa Portée de compétence est élevé, plus la probabilité d’obtenir un [P’tit Boum : signé Yale] augmente. \nSi l’écart est supérieur ou égal à 50 %, un [P’tit Boum : signé Yale] est garanti.",
+            "term_exp_Summon02": "Inflige davantage de dégâts. Plus l’écart entre sa Portée de compétence et sa Puissance de compétence est élevé, plus la probabilité d’obtenir un [P’tit Boum : signé Oliver] augmente.\nSi l’écart est supérieur ou égal à 50 %, un [P’tit Boum : signé Oliver] est garanti."
+        },
+        "310301": {
+            "name": "P’tit Boum",
+            "description": "Lance 1 bombe appelée [P’tit Boum], qui sera soit un [P’tit Boum : signé Yale], soit un [P’tit Boum : signé Oliver].\nÀ l’atterrissage, elle explose après 2 s, infligeant des Dégâts Pyro dans une zone en croix et déclenchant toutes les autres bombes [P’tit Boum] à portée.\nJusqu’à 10 [P’tit Boum] peuvent être présents simultanément."
+        },
+        "310302": {
+            "name": "Souvenir cauchemardesque",
+            "description": "Génère une zone de [Labo des cauchemars] autour de Yale et Oliver. Réutiliser la compétence permet de fermer le [Labo des cauchemars] plus tôt."
+        },
+        "310303": {
+            "name": "Mode d’emploi : Kaboom !",
+            "description": "Lorsqu’un [P’tit Boum] est lancé depuis une hauteur d’au moins 2 mètres, il inflige des Dégâts Pyro aux ennemis proches à l’atterrissage."
+        },
+        "310304": {
+            "name": "Souvenirs détonants",
+            "description": "Chaque lancement de [P’tit Boum] confère 1 cumul de [Frénésie explosive], jusqu’à 3 cumuls.\n[Frénésie explosive] : augmente l’Efficacité de compétence."
+        }
+    },
+    "introns": {
+        "iLvl1": "Si un [P’tit Boum] est déclenché par un modèle différent, Yale et Oliver restaurent {0} de Lucidité. Si déclenché par le même modèle, ils restaurent {1} de Lucidité.",
+        "iLvl2": "Augmente la réduction de Vitesse de déplacement infligée par [Labo des cauchemars] à {0}.",
+        "iLvl3": "[P’tit Boum] niveau +2 ; [Mode d’emploi : Kaboom !] niveau +1.",
+        "iLvl4": "Lorsque [P’tit Boum] est lancé dans [Labo des cauchemars], a {0} de chance de lancer 1 [P’tit Boum] supplémentaire.",
+        "iLvl5": "[Souvenir cauchemardesque] niveau +2 ; [Mode d’emploi : Kaboom !] niveau +1.",
+        "iLvl6": "Sous [Frénésie explosive], chaque [P’tit Boum] lancé combine les deux modèles : inflige davantage de dégâts et applique un affaiblissement de la posture supérieur."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

@@ -1,0 +1,41 @@
+ID | English Name | Internal Name
+
+Umbro
+1101 | Berenica | Heitao
+1102 | Flora | Fuluo * UNRELEASED CHARACTER
+1103 | Phantasio | Tuosi
+1104 | Mr Qiu | InternalNamePlaceholder * UNRELEASED CHARACTER
+
+Lumino
+1501 | Lisbell | Baonu
+1502 | Lady Nifle | Nifu
+1503 | Kezhou | Kezhou
+1504 | Su Yi | Suyi * UNRELEASED CHARACTER
+1801 | Fina | Feina
+
+Hydro
+2101 | Rebecca | Shuimu
+2102 | Yvaine | InternalNamePlaceholder * UNRELEASED CHARACTER
+2301 | Tabethe | Zhangyu
+2401 | Fushu | Baiheng
+
+Pyro
+3101 | Lynn | Linen
+3102 | Hilda | Xier
+3103 | Yale and Oliver | Yeer
+3201 | Hellfire | Haier
+3202 | Camilla | Kami * UNRELEASED CHARACTER
+3301 | Margie | Maer
+
+Electro
+4101 | Rhythm | Lise
+4102 | Zhiliu | Zhiliu
+4201 | Yuming | Yuming
+4202 | Randy | Landi
+4301 | Sibylle | Xibi
+
+Anemo
+5101 | Truffle and Filbert | Songlu
+5102 | Outsider | Aote
+5301 | Psyche | Saiqi
+5401 | Daphne | Dafu

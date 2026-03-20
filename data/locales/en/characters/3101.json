@@ -1,0 +1,42 @@
+{
+    "name": "Lynn",
+    "subtitle": "Restless Siege",
+    "skills": {
+        "3101": {
+            "LastTime": "[Suppressing Fire] Duration",
+            "WildFireCountMax": "[Lacerated Wound] Count Cap",
+            "WildFireDamage": "[Laceration] DMG",
+            "WildFireTime": "[Laceration] Duration",
+            "term_Debuff": "Laceration",
+            "term_exp_Debuff": "When under the influence of [Laceration], every time the enemy takes ranged weapon damage from [Lynn], the [Lacerated Wound] count is increased by 1.\nWhen the [Laceration] duration ends, deals Pyro Damage equivalent to [Lacerated Wound] count × [Laceration] DMG to the enemy once."
+        },
+        "310101": {
+            "name": "Deadly Blossom",
+            "description": "Deals Pyro Damage to enemies in front and inflicts [Laceration]."
+        },
+        "310102": {
+            "name": "Gunpowder Revelry",
+            "description": "Switches the ranged weapon to [Hansel and Gretel]. In this state, Lynn can shoot and use skills, but can only move using [Deadly Blossom].\nShooting deals damage to all enemies in front, during which Lynn gains 1 stack that increases Lynn's ATK Speed every 0.2s, up to 35 stacks.\nUsing [Hansel and Gretel] continuously consumes Sanity, during which Lynn is immune to Hitstun when taking damage. When Sanity drops to 0 or the skill is used again, sheathes [Hansel and Gretel]."
+        },
+        "310103": {
+            "name": "Tactical Rapid Fire",
+            "description": "When not shooting, Lynn gains 1 stack of [Preload] per second, up to 6 stacks.\nWhen shooting, consumes all stacks of [Preload] to gain [Suppressing Fire] for a period of time.\n[Suppressing Fire]: Increases the damage based on the number of the consumed [Preload] stacks. \nCannot gain [Preload] stack during [Suppressing Fire]."
+        },
+        "310104": {
+            "name": "The Unforgivable",
+            "description": "Immediately removes [Laceration] and deals damage once the [Lacerated Wound] count reaches its maximum."
+        }
+    },
+    "introns": {
+        "iLvl1": "Grants 6 stacks of [Preload] when battle starts, and increases Morale by {0} for {1}s.",
+        "iLvl2": "During [Gunpowder Revelry], reduces Damage Taken by {0}, and decreases the interval of gaining the ATK Speed boost to 0.06s.",
+        "iLvl3": "[Deadly Blossom] Level +2; [Tactical Rapid Fire] Level +1.",
+        "iLvl4": "Increases damage dealt to targets with a HP percentage lower than {0} by {1}.",
+        "iLvl5": "[Gunpowder Revelry] Level +2; [Tactical Rapid Fire] Level +1.",
+        "iLvl6": "During [Gunpowder Revelry], when triggering Bonus Effect using [Hansel and Gretel], inflicts [Laceration] on the target(s) for {0}s."
+    },
+    "profile": {
+        "allegiance": "The 13th Legion",
+        "birthplace": "Hyperborean Empire"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "name": "Lynn",
+    "subtitle": "Ruheloser Belagerung",
+    "skills": {
+        "3101": {
+            "LastTime": "Dauer des [Unterdrückungsfeuers]",
+            "WildFireCountMax": "Obergrenze der [Aufgerissene Wunde]-Anzahl",
+            "WildFireDamage": "SCH des [Risswunde]",
+            "WildFireTime": "Dauer der [Risswunde]",
+            "term_Debuff": "Risswunde",
+            "term_exp_Debuff": "Wenn der Gegner unter dem Einfluss von [Risswunde] einen Fernkampf-SCH durch [Lynn] erleidet, wird die [Aufgerissene Wunde]-Anzahl um 1 erhöht. Wenn die Dauer von [Risswunde] endet, wird beim Gegner einmal Pyro-SCH in Höhe der [Aufgerissene Wunde]-Anzahl × [Risswunde]-SCH verursacht."
+        },
+        "310101": {
+            "name": "Tödliche Blüte",
+            "description": "Verursacht Pyro-SCH an Gegnern vor sich und fügt [Risswunde] zu."
+        },
+        "310102": {
+            "name": "Pulverrausch",
+            "description": "Wechselt die Fernkampfwaffe zu [Hansel und Gretel]. In diesem Zustand kann Lynn nur schießen und Fähigkeiten einsetzen, sich jedoch nur mithilfe von [Tödliche Blüte] bewegen.\n Schießen verursacht SCH an allen Gegnern voraus, und dabei wird Lynns Angriffs-GES alle 0,2 Sek. erhöht, bis zu 35-mal stapelbar.\n Beim Einsatz von [Hänsel und Gretel] wird kontinuierlich Geist verbraucht. Währenddessen ist Lynn beim Erleiden von SCH immun gegen Trefferstarre. Fällt der Geist unter 0 oder wird die Fähigkeit erneut eingesetzt, wird [Hänsel und Gretel] wieder in die Scheide zurückgeführt."
+        },
+        "310103": {
+            "name": "Taktisches Schnellfeuer",
+            "description": "Wenn Lynn nicht schießt, erhält sie 1 Stapelung [Vorladen] pro Sekunde, bis zu 6 Stapelungen. Wenn sie schießt, verbraucht sie alle Stapelungen [Vorladen], um für eine bestimmte Zeit [Unterdrückungsfeuer] zu erhalten. [Unterdrückungsfeuer]: Erhöht den Schaden basierend auf der Anzahl der verbrauchten [Vorladen]-Stapelungen.\n [Vorladen]-Stapelung kann während [Unterdrückungsfeuer] nicht erhalten werden."
+        },
+        "310104": {
+            "name": "Unverzeihlichkeit",
+            "description": "Entfernt sofort [Risswunde] und verursacht Schaden, sobald die [Aufgerissene Wunde]-Anzahl das Maximum erreicht."
+        }
+    },
+    "introns": {
+        "iLvl1": "Gewährt 6 Stapelungen [Vorladen] bei Kampfbeginn Erhöht die Moral um {0} für {1} Sek.",
+        "iLvl2": "Während [Pulverrausch] verringert sich der erlittene SCH um {0} und das Intervall des Erhalts der Erhöhung der Angriffs-GES verkürzt sich auf 0,06 Sek.",
+        "iLvl3": "Stufe von [Tödliche Blüte] +2; Stufe von [Taktisches Schnellfeuer] +1.",
+        "iLvl4": "Erhöht den Schaden, der an Zielen mit einem LP-Prozentsatz unter {0} verursacht wird, um {1}.",
+        "iLvl5": "Stufe von [Pulverrausch] +2; Stufe von [Taktisches Schnellfeuer] +1.",
+        "iLvl6": "Wenn während [Pulverrausch] mit [Hansel und Gretel] der Bonuseffekt ausgelöst wird, wird das Ziel für {0} Sek. mit [Risswunde] belegt."
+    },
+    "profile": {
+        "allegiance": "Die 13. Legion",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

@@ -1,0 +1,82 @@
+import { notFound } from "next/navigation";
+import { WEAPONS } from "@/data";
+import { CharacterDetailClient } from "@/components/codex/details/CharacterDetailClient";
+import { WeaponDetailClient } from "@/components/codex/details/WeaponDetailClient";
+import { GeniemonDetail, ItemDetail, WedgeDetail } from "@/components/codex/details/SimpleEntityDetail";
+import { ARCHIVE_KINDS, getArchiveEntries, getEntityByKindAndId, isArchiveKind } from "@/lib/archive";
+import { getCharacterLocaleEntry, getDictionary, getLocaleParams, isLocale } from "@/lib/i18n";
+import { Character, DemonWedge, Geniemon, Item, Weapon } from "@/types";
+
+export function generateStaticParams() {
+  return getLocaleParams().flatMap(({ locale }) =>
+    ARCHIVE_KINDS.flatMap((kind) =>
+      getArchiveEntries(kind).map((entry) => ({
+        locale,
+        kind,
+        id: entry.id,
+      }))
+    )
+  );
+}
+
+export default async function ArchiveEntityDetailPage({
+  params,
+  searchParams,
+}: Readonly<{
+  params: Promise<{ locale: string; kind: string; id: string }>;
+  searchParams: Promise<{ variant?: string }>;
+}>) {
+  const { locale, kind, id } = await params;
+  const { variant } = await searchParams;
+  if (!isLocale(locale) || !isArchiveKind(kind)) {
+    notFound();
+  }
+
+  const entity = getEntityByKindAndId(kind, id);
+  if (!entity) {
+    notFound();
+  }
+
+  let dictionary = {};
+
+  if (kind === "characters") {
+    const char = entity as Character;
+    dictionary = await getDictionary(locale, "characters", char.id);
+  } else if (kind === "weapons") {
+    const weapon = entity as Weapon;
+    const baseDictionary = await getDictionary(locale, "characters");
+    const linkedCharacter = weapon.ownerCharacterId
+      ? await getCharacterLocaleEntry(locale, weapon.ownerCharacterId)
+      : {};
+    dictionary = {
+      ...baseDictionary,
+      linkedCharacter,
+    };
+  } else if (kind === "wedges") {
+    dictionary = await getDictionary(locale, "wedges");
+  } else if (kind === "geniemons") {
+    dictionary = await getDictionary(locale, "pets");
+  } else if (kind === "items") {
+    dictionary = await getDictionary(locale, "items");
+  }
+
+  return (
+    <div className="w-full">
+      {kind === "characters" ? (
+        <CharacterDetailClient
+          character={entity as Character}
+          consonanceWeapon={
+            (entity as Character).consonanceWeapon
+              ? (WEAPONS.find((weapon) => weapon.id === (entity as Character).consonanceWeapon?.weaponId) ?? null)
+              : null
+          }
+          dictionary={dictionary}
+        />
+      ) : null}
+      {kind === "weapons" ? <WeaponDetailClient weapon={entity as Weapon} dictionary={dictionary} /> : null}
+      {kind === "geniemons" ? <GeniemonDetail entity={entity as Geniemon} dictionary={dictionary} initialVariantId={variant} /> : null}
+      {kind === "wedges" ? <WedgeDetail entity={entity as DemonWedge} dictionary={dictionary} /> : null}
+      {kind === "items" ? <ItemDetail entity={entity as Item} dictionary={dictionary} /> : null}
+    </div>
+  );
+}

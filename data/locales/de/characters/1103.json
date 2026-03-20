@@ -1,0 +1,73 @@
+{
+    "name": "Phantasio",
+    "subtitle": "Anonymer Sänger",
+    "skills": {
+        "1103": {
+            "ComboDamage1": "1-Angriff-SCH der [Wütende Klauen]",
+            "ComboDamage2": "2-Angriff-SCH der [Wütende Klauen]",
+            "ComboDamage3": "3-Angriff-SCH der [Wütende Klauen]",
+            "ComboDamage4": "4-Angriff-SCH der [Wütende Klauen]",
+            "DamageRadius": "Schadenradius der [Wütenden Klauen]",
+            "ExSpToAtk": "Erhöhung des Bonus-ANG",
+            "FallAttackDamage": "Sturzangriff-SCH der [Wütende Klauen]",
+            "LimitOff": "Obergrenze der Erhöhung des Bonus-ANG",
+            "MarkRate": "Erhöhung des SCH pro Stapelung [Adagio]",
+            "MarkRestore1": "Geisteswiederherstellung von [Fermate]",
+            "MarkRestore2": "[Immersion] gewährt durch [Fermate]",
+            "MarkSustain": "Dauer des [Adagios]",
+            "MaxAtk": "Obergrenze des ANG",
+            "RayDamage": "Strahlen-SCH von [Klagendes Heulen]",
+            "RayLength": "Strahlenlänge von [Klagendes Heulen]",
+            "Restore": "[Immersion] gewährt durch [Duett]",
+            "Skill01Damage": "SCH",
+            "Skill01Msp1": "[Immersion] gewährt durch [Rezitativ]",
+            "Skill01Msp2": "[Immersion] gewährt durch [Arie]",
+            "Skill01SkillRange": "Erhöhung der Fähigkeitsreichweite von [Presto]",
+            "Skill01SpCost": "Geisteskosten",
+            "Skill01Sustain": "Dauer des [Prestos]",
+            "Skill02Msp": "[Immersion] gewährt durch [Bestialische Wut] pro Sekunde",
+            "SpToAtk": "Erhöhung des ANG",
+            "SspCost": "Immersionskosten (pro Sekunde)",
+            "section_skill01_01": "Rezitativ",
+            "section_skill01_02": "Arie",
+            "section_skill03_01": "Auf der Bühne",
+            "section_skill03_02": "Bestialische Wut: Hingabe",
+            "term_Combo": "Duett",
+            "term_Finish": "Fermate",
+            "term_HyperForm": "Bestialische Wut: Hingabe",
+            "term_Skill01": "Arie",
+            "term_exp_Combo": "Gewährt eine gewisse Menge [Immersion]. Dieser Effekt kann nur einmal alle 0,1 Sek. ausgelöst werden.",
+            "term_exp_Finish": "Erhöht Phantasios SCH basierend auf den Stapelungen von [Adagio] des Ziels und entfernt anschließend alle [Adagio]-Stapelungen. Wenn das Ziel mit 10 Stapelungen [Adagio] belegt ist, werden Phantasios Geist wiederhergestellt und eine gewisse Menge [Immersion] gewährt. Dieser Effekt kann nur einmal pro Angriff ausgelöst werden.",
+            "term_exp_HyperForm": "Im Zustand [Bestialische Wut: Hingabe] wird ständig [Immersion] statt Geist verbraucht, um den Zustand aufrechtzuerhalten. Erhöht die Fähigkeits-GES und den ANG basierend auf dem max. Geist.\n Im Zustand [Bestialische Wut: Hingabe] wird während der Aufrechterhaltung von [Bestiengestalt] keine Immersion pro Sekunde erzeugt.",
+            "term_exp_Skill01": "Stürmt vorwärts, verursacht Umbro-SCH an Gegnern auf dem Weg und erhält [Presto]. [Presto]: Vergrößert die Fähigkeitsreichweite und gewährt Immunität gegen Trefferstarre."
+        },
+        "110301": {
+            "name": "Rezitativ",
+            "description": "Verursacht Umbro-SCH an Gegnern vor sich und belegt sie mit 5 Stapelung [Adagio], bis zu 10 Stapelungen. Die Dauer des Effekts wird mit dem Erhalt einer jeden neuen Stapelung aktualisiert.\n Im Zustand [Bestialische Wut] wird diese Fähigkeit durch [Arie] ersetzt."
+        },
+        "110302": {
+            "name": "Vorhang Auf",
+            "description": "Tritt in den Zustand [Bestialische Wut] ein und verbraucht ständig Geist – wenn der Geist auf den Wert 0 sinkt, endet der Zustand [Bestialische Wut].\n Im Zustand [Bestialische Wut] können keine Waffen benutzt werden.\n Der Nahkampfangriff wird durch [Wütende Klauen] ersetzt und es werden bis zu vier Angriffe in Folge ausgeführt, um Umbro-SCH zu verursachen. In der Luft eingesetzt führt Phantasio einen Sturzangriff aus und verursacht Umbro-SCH an Gegnern in Reichweite.\n Der Fernkampfangriff wird durch [Klagendes Heulen] ersetzt und es wird ein Energiestrahl abgefeuert, der Umbro-SCH verursacht.\n Wenn der 3-Angriff von [Wütende Klauen] und [Klagendes Heulen] SCH verursachen, wird [Duett] ausgelöst; wenn der 4-Angriff von [Wütende Klauen] und der Sturzangriff SCH verursachen, wird [Fermate] ausgelöst."
+        },
+        "110303": {
+            "name": "Auf der Bühne",
+            "description": "Im Zustand [Bestialische Wut] erhöht sich der ANG basierend auf dem max. Geist von Phantasio.\n Phantasio erhält [Immersion] durch den Einsatz von Fähigkeiten, wobei die [Immersion]-Obergrenze dem max. Geist von Phantasio entspricht. Der Einsatz von [Rezitativ] oder [Arie] gewährt eine bestimmte Menge [Immersion] – im Zustand [Bestialische Wut] wird kontinuierlich [Immersion] pro Sekunde erhalten.\n Wenn [Immersion] im Zustand [Bestialische Wut] den Maximalwert erreicht, tritt Phantasio in den Zustand [Bestialische Wut: Hingabe] ein."
+        },
+        "110304": {
+            "name": "Konzert",
+            "description": "Wenn die 3-Angriff von [Wütende Klauen] und [Klagendes Heulen] SCH verursachen, besteht eine Chance, das Ziel mit 1 Stapelung [Adagio] zu belegen."
+        }
+    },
+    "introns": {
+        "iLvl1": "Durch [Duett] erhaltene [Immersion] erhöht sich auf {0} des max. Geists.",
+        "iLvl2": "Beim Einsatz der 3-Angriff von [Wütende Klauen] und [Klagendes Heulen] verringert sich der erlittene SCH um {0} und die Chance, [Adagio] durch [Konzert] zuzufügen, erhöht sich auf 100 %.",
+        "iLvl3": "Stufe von [Rezitativ] +2, Stufe von [Auf der Bühne] +1.",
+        "iLvl4": "Wird mit dem 4-Angriff von [Wütende Klauen] oder einem Sturzangriff SCH verursacht, erhöht sich der SCH um {0}, wenn das Ziel mit 10 Stapelungen [Adagio] belegt ist.",
+        "iLvl5": "Stufe von [Vorhang Auf] +2, Stufe von [Auf der Bühne] +1.",
+        "iLvl6": "[Presto] gewährt eine zusätzliche Erhöhung der Moral um {0}. Wenn [Immersion] von [Duett] ausgelöst ist, verlängert sich die Dauer von [Presto] um 0,2 Sek."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

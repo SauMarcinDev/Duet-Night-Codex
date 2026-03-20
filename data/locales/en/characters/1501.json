@@ -1,0 +1,46 @@
+{
+    "name": "Lisbell",
+    "subtitle": "Patience·Petulance",
+    "skills": {
+        "1501": {
+            "DmgdDown": "Reduced Damage Taken under [Impatience]",
+            "ExtraTime": "[Impatience] Duration",
+            "FullHeavyAttackDmg": "Charged Attack Damage: Level S",
+            "HeavyAttackCombo": "Gains Combo Points while Charging",
+            "HeavyAttackLoopSp": "Sanity Cost While Charging",
+            "HeavyAttackSp": "Continuously Consumes Sanity while Charging",
+            "PassiveLevel": "×[Samael] Enhancement Level",
+            "PassiveTime": "[Samael] Enhancement Duration",
+            "term_Buff01": "Impatience",
+            "term_exp_Buff01": "Grants immunity to Hitstun and reduces Damage Taken."
+        },
+        "150101": {
+            "name": "In the Name of Patience",
+            "description": "Lunges forward, dealing Lumino AoE DMG 3 times along the path, then slams down to deal more Lumino AoE damage."
+        },
+        "150102": {
+            "name": "That's It!",
+            "description": "Switches the user's melee weapon to [Samael], dealing Lumino DMG to enemies ahead. While wielding [Samael], use the skill is used again to withdraw [Samael].\nNormal Attacks with [Samael] chain up to 4 hits.\nWhile wielding [Samael], hold attack to charge — Sanity is consumed over time. While charging, gains [Impatience], generating combo points every 0.5s.\nReleasing attack, reaching max Combo Level, or running out of Sanity unleashes a powerful Charged Attack, dealing Lumino AoE DMG to enemies ahead."
+        },
+        "150103": {
+            "name": "Hmph!!",
+            "description": "When Combo Level increases, deals Lumino DMG to nearby enemies and enhances [Samael].\nAt Combo Levels C/B/A/S, [Samael] gains Enhancement Lv.1/2/3/4 respectively. If Combo Level drops, the current Enhancement Level persists for a short time.\nWhile [Samael] is enhanced, the user's Consonance Weapon gains increased ATK Range and Trigger Probability based on the Enhancement Level."
+        },
+        "150104": {
+            "name": "Can't Keep My Cool!!!",
+            "description": "Unleashing [Samael]'s Charged Attack at Combo Level S extends [Impatience] duration."
+        }
+    },
+    "introns": {
+        "iLvl1": "Using [In the Name of Patience] increases Character ATK by {0} for {1}s.",
+        "iLvl2": "When damage triggers a bonus effect, gain 1 additional combo point.",
+        "iLvl3": "[In the Name of Patience] Level +2, [Hmph!!] Level +1",
+        "iLvl4": "When Combo Level increases, gains {0} additional combo points.",
+        "iLvl5": "[That's It!] Level +2, [Hmph!!] Level +1",
+        "iLvl6": "After using [That's It!] or [Samael]'s Charged Attack, gains {0} additional Lumino Damage for {1} seconds."
+    },
+    "profile": {
+        "allegiance": "The Elysian Church",
+        "birthplace": "The Elysian Church"
+    }
+}

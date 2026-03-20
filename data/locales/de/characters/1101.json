@@ -1,0 +1,43 @@
+{
+    "name": "Berenica",
+    "subtitle": "Unvermeidliche Zukunft",
+    "skills": {
+        "1101": {
+            "WaveDamage1": "1-Schwertwelle-SCH",
+            "WaveDamage2": "2-Schwertwelle-SCH",
+            "WaveDamage3": "3-Schwertwelle-SCH",
+            "WaveDamage4": "4-Schwertwelle-SCH",
+            "WaveDamage5": "5-Schwertwelle-SCH",
+            "WaveDamageOn": "Fähigkeits-SCH",
+            "WaveWidth": "Schwertwellen-Breite"
+        },
+        "110101": {
+            "name": "Letzter Schein",
+            "description": "Stürmt vorwärts und verursacht auf dem Weg 4-mal UmbroFlächenschaden."
+        },
+        "110102": {
+            "name": "Unterweltflammen",
+            "description": "Wechselt zur Nahkampfwaffe [Ymir] und setzt 1 Schwertwelle ein.\n Die Ausführung eines Standardangriffs mit [Ymir] entfesselt Schwertwellen in die Angriffsrichtung und verbraucht ständig Geist – wenn Benerica währenddessen Schaden erleidet, ist sie immun gegen Trefferstarre. Sobald der Geist unter den Wert 0 fällt oder die Fähigkeit erneut eingesetzt wird, wird [Ymir] in die Scheide gesteckt."
+        },
+        "110103": {
+            "name": "Kreisel",
+            "description": "Wird mit [letzter Schein] oder dem Schwert ein Schaden verursacht, besteht eine Chance, Geist für Berenica wiederherzustellen."
+        },
+        "110104": {
+            "name": "Nachglut",
+            "description": "Nach dem Einsatz von [Unterweltflammen] verbraucht der nächste Einsatz von [Letzter Schein] keinen Geist."
+        }
+    },
+    "introns": {
+        "iLvl1": "Beim Einsatz von Spiralsprung oder [Letzter Schein] wird Berenicas Fähigkeitseffizienz um {0} für {1} Sek. erhöht, bis zu 3-mal stapelbar.",
+        "iLvl2": "Erhöht den Schaden, den Berenica gegen Ziele verursacht, deren LP-Prozentsatz unter ihrem eigenen liegt, um {0}.",
+        "iLvl3": "Stufe von [Letzter Schein] +2; Stufe von [Kreisel] +1.",
+        "iLvl4": "Erhöht Berenicas ANG um {0} pro Kombostufe.",
+        "iLvl5": "Stufe von [Unterweltflammen] +2; Stufe von [Kreisel] +1.",
+        "iLvl6": "Im Zustand [Unterweltflammen] besteht eine Chance, dass jeder Angriff 1 zusätzliche Schwertwelle entfesselt. Die Wahrscheinlichkeit entspricht {0} der [Ymir]s Auslöserate."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Hyperboreisches Imperium"
+    }
+}

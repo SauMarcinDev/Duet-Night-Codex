@@ -1,0 +1,73 @@
+{
+    "name": "Phantasio",
+    "subtitle": "Unsung Songster",
+    "skills": {
+        "1103": {
+            "ComboDamage1": "[Furious Claws] 1-Hit DMG",
+            "ComboDamage2": "[Furious Claws] 2-Hit DMG",
+            "ComboDamage3": "[Furious Claws] 3-Hit DMG",
+            "ComboDamage4": "[Furious Claws] 4-Hit DMG",
+            "DamageRadius": "[Furious Claws] DMG Radius",
+            "ExSpToAtk": "Bonus ATK Boost",
+            "FallAttackDamage": "[Furious Claws] Plunge DMG",
+            "LimitOff": "Bonus ATK Boost Cap",
+            "MarkRate": "DMG Boost per stack of [Adagio]",
+            "MarkRestore1": "[Fermata] Sanity Recovery",
+            "MarkRestore2": "[Immersion] Granted by [Fermata]",
+            "MarkSustain": "[Adagio] Duration",
+            "MaxAtk": "ATK Boost Cap",
+            "RayDamage": "[Mournful Howl] Beam DMG",
+            "RayLength": "[Mournful Howl] Beam Length",
+            "Restore": "[Immersion] Granted by [Duo]",
+            "Skill01Damage": "Damage",
+            "Skill01Msp1": "[Immersion] Granted by [Recitativo]",
+            "Skill01Msp2": "[Immersion] Granted by [Aria]",
+            "Skill01SkillRange": "[Presto] Skill Range Boost",
+            "Skill01SpCost": "Sanity Cost",
+            "Skill01Sustain": "[Presto] Duration",
+            "Skill02Msp": "[Immersion] Granted by [Bestial Fury] per second",
+            "SpToAtk": "ATK Boost",
+            "SspCost": "Immersion Drain (per sec)",
+            "section_skill01_01": "Recitativo",
+            "section_skill01_02": "Aria",
+            "section_skill03_01": "On Stage",
+            "section_skill03_02": "Bestial Fury: Devotion",
+            "term_Combo": "Duo",
+            "term_Finish": "Fermata",
+            "term_HyperForm": "Bestial Fury: Devotion",
+            "term_Skill01": "Aria",
+            "term_exp_Combo": "Grants a certain amount of [Immersion]. This effect can only be triggered once every 0.1 seconds.",
+            "term_exp_Finish": "Increases Phantasio's damage based on the target's [Adagio] stacks, then removes all [Adagio] stacks. When there are 10 [Adagio] stacks on the target, restores Phantasio's Sanity and grants a certain amount of [Immersion]. This effect can only be triggered once every attack.",
+            "term_exp_HyperForm": "While under [Bestial Fury: Devotion], continuously drains [Immersion] instead of Sanity to maintain the state. Increases Skill Speed, and boosts ATK based on the user's Max Sanity. \nWhile active, [Bestial Fury: Devotion] prevents [Immersion] gain from sustaining Beast Form.",
+            "term_exp_Skill01": "Dashes forward, dealing Umbro Damage to enemies along the path, and gains [Presto].\n[Presto]: Increases Skill Range and grants immunity to Hitstun."
+        },
+        "110301": {
+            "name": "Recitativo",
+            "description": "Deals Umbro Damage to enemies in front and inflicts 5 stacks of [Adagio] on them, up to 10 stacks. The remaining time of the effect is refreshed with each new stack gained.\nWhen in [Bestial Fury] state, this skill is replaced with [Aria]."
+        },
+        "110302": {
+            "name": "Curtain Up",
+            "description": "Enters [Bestial Fury] state and continuously consumes Sanity; when Sanity drops to 0, [Bestial Fury] state ends.\nWeapons can not be used during [Bestial Fury] state. \nMelee Attack is replaced with [Furious Claws], performing up to four consecutive attacks to deal Umbro Damage. When used in the air, Phantasio performs Plunging Attack and deals Umbro damage to enemies within range.\nRanged Attack is replaced with [Mournful Howl], firing an energy beam to deal Umbro Damage.\nWhen the 3-hit of [Furious Claws] and [Mournful Howl] deal damage, triggers [Duo]; when the 4-hit of [Furious Claws] and the Plunging Attack deal damage, triggers [Fermata]."
+        },
+        "110303": {
+            "name": "On Stage",
+            "description": "When in [Bestial Fury] state, increases Attack based on Phantasio's Max Sanity.\nPhantasio gains [Immersion] by using skills, with the [Immersion] cap equal to Phantasio's Max Sanity. Using [Recitativo] or [Aria] gains a certain amount of [Immersion]; when in [Bestial Fury] state, continuously gains [Immersion] per second.\nWhen [Immersion] reaches its maximum in [Bestial Fury] state, Phantasio enters [Bestial Fury: Devotion] state."
+        },
+        "110304": {
+            "name": "Concerto",
+            "description": "When the 3-hit of [Furious Claws] and [Mournful Howl] deal damage, there is a chance to inflict 1 [Adagio] stack on the target."
+        }
+    },
+    "introns": {
+        "iLvl1": "[Immersion] gained from [Duo] is increased to {0} of Max Sanity.",
+        "iLvl2": "When using the 3-hit of [Furious Claws] and [Mournful Howl], decreases Damage Taken by {0} and increases the chance of inflicting [Adagio] through [Concerto] to 100%.",
+        "iLvl3": "[Recitativo] Level +2, [On Stage] Level +1.",
+        "iLvl4": "When dealing damage with the 4th hit of [Savage Claws] or a Plunging Attack, increases damage by {0} if the target has 10 stacks of [Adagio].",
+        "iLvl5": "[Curtain Up] Level +2, [On Stage] Level +1.",
+        "iLvl6": "[Presto] grants an additional {0} Morale Increase. When [Duo]'s [Immersion] is triggered, extends [Presto]'s duration by 0.2s."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

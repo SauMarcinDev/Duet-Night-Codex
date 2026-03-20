@@ -1,0 +1,51 @@
+{
+    "name": "Fina",
+    "subtitle": "Mille Contes du Rossignol",
+    "skills": {
+        "1801": {
+            "Buff": "Bonus de DGT par cumul",
+            "BuffTime": "Durée",
+            "Passive": "Bonus de DGT sur toute la durée du combat",
+            "PassiveLayer": "Cumuls de [Plume enchantée]",
+            "Skill01Damage": "Dégâts dans [Goûter endiablé]",
+            "Skill02Radius": "Rayon d’effet de [Goûter endiablé]",
+            "section_skill03_01": "Plume enchantée",
+            "term_Passive": "Plume enchantée",
+            "term_Skill02": "Goûter endiablé",
+            "term_exp_Passive": "Inflige des Dégâts Lumino supplémentaires.",
+            "term_exp_Skill02": "Crée un champ élémentaire selon le type d’[Invités du goûter] présents — [Rossignol] (Hydro), [Limier] (Pyro), [Licorne] (Électro) et [Papillon] (Anémo).\nÀ l’apparition ou lors d’un changement d’élément, vous et vos alliés gagnez un bonus de Dégâts élémentaires correspondant au champ actif.\nPendant la durée de [Goûter endiablé], le champ inflige des Dégâts élémentaires toutes les 2 s aux ennemis dans sa zone."
+        },
+        "180101": {
+            "name": "« Par une belle journée »",
+            "description": "Inflige des Dégâts Lumino aux ennemis devant vous et réduit leur Vitesse de déplacement.\nSi la compétence est utilisée pendant [Goûter endiablé], le champ est déplacé à votre position, sa portée devient celle de [Goûter endiablé], et ses dégâts sont augmentés."
+        },
+        "180102": {
+            "name": "« C’est l’heure du goûter »",
+            "description": "Crée une zone de [Goûter endiablé] devant Fina. La zone consomme continuellement de la Lucidité et se dissipe si la Lucidité atteint 0 ou si la compétence est maintenue.\nPendant [Goûter endiablé], réutiliser la compétence change l’effet actif de la zone dans l’ordre suivant : [Rossignol] → [Limier] → [Licorne] → [Papillon].\nSi la compétence est utilisée à l’extérieur de la zone, celle-ci se déplace à la position actuelle de Fina."
+        },
+        "180103": {
+            "name": "« Les méchants ont peur du soleil ! »",
+            "description": "Vous obtenez un bonus permanent de Dégâts Lumino. Lors de l’utilisation de [« Par une belle journée »], gagnez 6 cumuls de [Plume enchantée]. Pendant la durée de [Goûter endiablé], gagnez 1 cumul de [Plume enchantée] par seconde, jusqu’à 30 cumuls maximum."
+        },
+        "180104": {
+            "name": "« Ce n’est pas fini ! »",
+            "description": "Lors de l’utilisation de [« Par une belle journée »], augmente les dégâts infligés par vous et vos alliés en fonction du nombre de cumuls de [Plume enchantée]."
+        },
+        "180191": {
+            "name": "« En avant, soldats-cartes ! »",
+            "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente les dégâts d’arme de soi-même et des alliés dont l’arme de prédilection est l’Épée ou le Fusil d’assaut."
+        }
+    },
+    "introns": {
+        "iLvl1": "Pour chaque attribut de Dégâts élémentaires supplémentaires fournis par [Goûter endiablé], augmente la Pénétration (tous attributs) de {0}.",
+        "iLvl2": "Augmente le maximum de cumuls de [Plume enchantée] à 45. Lors de l’utilisation de [« Par une belle journée »], gagnez 3 cumuls supplémentaires. Pendant [Goûter endiablé], gagnez 1 cumul supplémentaire par seconde.",
+        "iLvl3": "[« Par une belle journée »] niveau +2 ; [« Les méchants ont peur du soleil ! »] niveau +1.",
+        "iLvl4": "Chaque cumul de [Plume enchantée] augmente la Puissance de compétence de {0} et la Portée de compétence de {1}.",
+        "iLvl5": "[« C’est l’heure du goûter »] niveau +2 ; [« Les méchants ont peur du soleil ! »] niveau +1.",
+        "iLvl6": "Pendant [Goûter endiablé], lorsque Fina inflige des DGT d’arme, chaque Effet supplémentaire affectant la cible augmente le Taux CRIT de cette attaque de {0} et convertit l’attribut élémentaire des dégâts en l’élément auquel la cible est vulnérable."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

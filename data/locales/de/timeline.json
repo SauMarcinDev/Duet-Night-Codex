@@ -1,0 +1,119 @@
+{
+  "events": {
+    "event-ode-to-the-bloom": {
+      "title": "Ode an die Blüte",
+      "description": "Während der Aktion 7 Tage einloggen, um Belohnungen zu erhalten"
+    },
+    "event-under-the-apricot-petals": {
+      "title": "Schatten unter Aprikosenblüten"
+    },
+    "event-message-of-the-nightingale": {
+      "title": "Botschaft der Nachtigall",
+      "description": "Während der Aktion 7 Tage einloggen, um Belohnungen zu erhalten"
+    },
+    "event-when-the-stone-falls": {
+      "title": "Wenn der Stein fällt"
+    },
+    "event-drift-of-youth": {
+      "title": "Drift der Jugend",
+      "description": "Während der Aktion 7 Tage einloggen, um Belohnungen zu erhalten"
+    },
+    "event-huaxu-incense-and-marvels": {
+      "title": "Huaxu – Räucherwerk und Wunder",
+      "description": "Huaxu – ein friedliches Land, von Duftschwaden umhüllt.\n Auf Einladung bist du hierhergekommen und erwartest das Bild, das Zhiliu für dich zeichnen will: eine Szenerie zugleich zeitlos und noch nie gesehen."
+    },
+    "progression-mystic-maze": {
+      "title": "Mystisches Labyrinth",
+      "subtitle": "Der Abgrund des Wunderlandes: Band I",
+      "description": "Lass mich dich auf die endlosen Pfade der Zeit führen."
+    },
+    "event-voyage-into-the-long-night": {
+      "title": "Aufbruch in die Lange Nacht"
+    },
+    "event-step-into-the-rainveil": {
+      "title": "Tritt in den Regenschleier"
+    },
+    "event-stranger-from-afar": {
+      "title": "Fremder aus der Ferne",
+      "description": "Die Huaxu-Händlerin Zhiliu, der du einst begegnet bist, hält sich derzeit auf der Asphodel auf. Als bewährter Phoxjäger wurdest du empfohlen, sie bei den Vorbereitungen zu unterstützen. Sammle Materialien für Zhiliu und sichere dir großzügige Belohnungen."
+    },
+    "event-friendly-games": {
+      "title": "Freundschaftsspiele",
+      "description": "H... Hey ... Hey, stopp, stopp, stopp! Dieses Mal machen wir es doch mal zivilisiert, ja?! Zum Beispiel ... wetten wir! Wenn du meine kleine Herausforderung schaffst, gehört die Beute dir!\n – Luno-Plündererin, zusammengesunken auf dem Boden, um Gnade flehend"
+    },
+    "event-roaring-drills": {
+      "title": "Dröhnende Übungen",
+      "description": "Dies ist ein Präzisionstraining, eine Feuerprobe für deine Schießfertigkeiten. Ziel anvisieren – feuern! Erreiche alle Übungsziele."
+    },
+    "event-guiding-luno": {
+      "title": "Luno-Wegweiserin"
+    },
+    "event-bountiful-day": {
+      "title": "Ertragreicher Tag",
+      "description": "Während de人Aktion werden in den Missionen des Handbuchs des Nachtfahrers die Drop-Raten für Dämonenkeile erhöht. Außerdem gibt es zeitlich begrenzte Dämonenkeil-Missionen."
+    },
+    "event-a-rainbow-coloured-dream": {
+      "title": "Ein regenbogenfarbener Traum",
+      "description": "Wenn eine junge Nachtigall aus dem Nest fliegt, sieht sie den weiten Himmel und streift über weiche Wiesen – doch sie muss sich auch kaltem Regen und tobenden Winden stellen.\n Doch das Mädchen hat beschlossen: kein Zurück mehr. Mit ihrem magischen Pinsel wird sie einen Traum in allen Farben malen und in dieser harten, unerbittlichen Welt einen Himmel finden, der für immer warm und hell ist, so wie in ihren liebsten Märchen."
+    },
+    "event-lunos-special-theatre": {
+      "title": "Lunos Spezialtheater",
+      "description": "Nach einer Reihe unerwarteter Wendungen endete das Silberkerzen-Festival, und über Icelake legte sich erneut ein Schatten.\n In diesem kritischen Moment trat die selbsternannte „Dämonenkönigin des Lichts“ auf die Bühne!"
+    },
+    "event-restless-hum": {
+      "title": "Rastloses Raunen"
+    },
+    "event-tummy-full-hands-full": {
+      "title": "Satt und Tatendrang"
+    },
+    "event-top-up-refund": {
+      "title": "Auflade-Erstattung"
+    },
+    "event-marks-in-the-sand": {
+      "title": "Spuren im Sand"
+    },
+    "event-when-dreams-gild-the-night": {
+      "title": "Wenn Träume die Nacht vergolden"
+    },
+    "event-gleam-of-flowing-waters": {
+      "title": "Glanzen des fließenden Wassers",
+      "description": "Gezeiten, die den Staub wegspülen, Wellen, die das Herz beruhigen."
+    },
+    "event-bon-voyage": {
+      "title": "Pilgerreise in die Ferne"
+    },
+    "event-hymn-of-abundance": {
+      "title": "Hymnus des Überflusses"
+    },
+    "event-helix-of-bonds": {
+      "title": "Helix der Verbindungen"
+    },
+    "event-intersecting-footprints": {
+      "title": "Sich kreuzende Fußspuren"
+    },
+    "event-curated-sealed-missive": {
+      "title": "Kuratiertes Versiegeltes Schreiben"
+    },
+    "event-covenant-of-avian-spirit": {
+      "title": "Bund des Vogelgeists",
+      "description": "Der traumhafter Vogelgeist bringt dir einen neuen Zweig – und neue Prüfungen.\n Schließe die zeitlich begrenzten Prüfungen des Vogelgeistes ab, um Belohnungen zu erhalten."
+    },
+    "event-traces-in-the-sand": {
+      "title": "Spuren im Sand"
+    },
+    "banner-summer-dreams-aflutter": {
+      "title": "Sommerträume im Flug"
+    },
+    "banner-oceans-distant-rhythm": {
+      "title": "Ozeansferne Melodie"
+    },
+    "progression-immersive-theatre": {
+      "title": "Immersives Theater",
+      "description": "Zuschauer oder Protagonist – die Wahl liegt bei dir. Betritt das Geschehen, wo Mut mächtigen Gegnern begegnet ... und der Sieg auf dich wartet."
+    },
+    "event-phoxhunter-summit": {
+      "title": "Phoxjäger-Gipfel",
+      "description": "Wettbewerb ist tief in den Knochen der Menschheit verankert — der ursprüngliche Antrieb, der unser Volk wachsen, gedeihen und bestehen ließ.\n Doch dies ist nicht das Gesetz des Dschungels. Dies ist disziplinierte Rivalität — das Feuer, das ein Team antreibt, und der Schmelztiegel, in dem Legenden geschmiedet werden."
+    }
+  }
+}

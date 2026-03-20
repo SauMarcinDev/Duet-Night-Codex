@@ -1,0 +1,51 @@
+{
+    "name": "Fushu",
+    "subtitle": "Silhouette Beneath Apricots",
+    "skills": {
+        "2401": {
+            "MaxSkill02SkillIntensity": "Skill Intensity Cap Boost",
+            "PassiveBase": "×the amount of [Yunchi]",
+            "Skill02BuffSustain": "Duration",
+            "Skill02Damage": "[Holistic Harmony] DMG",
+            "Skill02DamageRadius": "[Holistic Harmony] DMG Radius",
+            "Skill02SkillIntensityRate": "Skill Intensity Increase",
+            "section_skill02_01": "Nine-Needle Therapy",
+            "term_Skill02Buff": "Nine-Needle Therapy",
+            "term_Summon": "Summon: Yunchi",
+            "term_exp_Skill02Buff": "Increases Skill Intensity by a percentage of [Fushu]'s Skill Intensity.",
+            "term_exp_Summon": "Inherits 100% of Fushu's stats and deals Hydro Damage to the nearest 5 enemies once every second.\n[Yunchi] restores HP and Sanity for nearby teammates once every 3s."
+        },
+        "240101": {
+            "name": "Subcelestial Solace",
+            "description": "Summons 1 [Yunchi]. A maximum of 2 [Yunchi] can exist at the same time."
+        },
+        "240102": {
+            "name": "Holistic Harmony",
+            "description": "Deals Hydro Damage to nearby enemies. Grants the user an Ultra Shield and an ATK Speed Increase. Nearby allies receive an Ultra Shield and [Nine-Needle Therapy]."
+        },
+        "240103": {
+            "name": "Archaeus Revival",
+            "description": "Using a Combat or Ultimate Skill (by the user or nearby allies) grants 1 stack of Skill Speed Increase, up to 2 stacks. Remaining Time refreshes each time a new stack is gained."
+        },
+        "240104": {
+            "name": "Brimful of Vitality",
+            "description": "Increases Skill Intensity based on the number of [Yunchi] on the field."
+        },
+        "240191": {
+            "name": "Meridian Synergy",
+            "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Skill DMG for self and allies if 2 or more characters on the team share the same element."
+        }
+    },
+    "introns": {
+        "iLvl1": "When Fushu or her nearby teammates are applied with [Nine-Needle Therapy], they ignore the target's DEF by {0} when dealing Skill DMG.",
+        "iLvl2": "Increases the maximum number of [Yunchi] allowed on the field at the same time to {0}.",
+        "iLvl3": "[Subcelestial Solace] Level +2; [Archaeus Revival] Level +1.",
+        "iLvl4": "Increase the stack cap of [Archaeus Revival] to {0}, and grants {1} Morale Boost per stack.",
+        "iLvl5": "[Holistic Harmony] Level +2; [Archaeus Revival] Level +1.",
+        "iLvl6": "During the ATK Speed boost effect granted by [Holistic Harmony], Fushu's melee normal attack deals {0} additional Hydro Damage."
+    },
+    "profile": {
+        "allegiance": "Hall of Ephemerality",
+        "birthplace": "Huaxu"
+    }
+}

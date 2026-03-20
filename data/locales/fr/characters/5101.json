@@ -1,0 +1,54 @@
+{
+    "name": "Truffle et Filbert",
+    "subtitle": "Dépêchez-vous, les rations !",
+    "skills": {
+        "5101": {
+            "AtkDamage1": "Dégâts du 1ᵉʳ coup de Filbert",
+            "AtkDamage2": "Dégâts du 2ᵉ coup de Filbert",
+            "DecreasePerScd": "Perte par seconde de [Passion du travail]",
+            "FallAtkDamage": "Dégâts de l’attaque plongeante de Filbert",
+            "GoalDamage": "Dégâts d’impact",
+            "GoalDamageRadius": "Rayon des Dégâts d’impact",
+            "IncreasePerHit": "Récupération de [Passion du travail] après avoir infligé des dégâts",
+            "SpCostDot": "Coût en Lucidité par seconde",
+            "section_skill01_01": "Pas de panique, c’est Filbert !",
+            "section_skill01_02": "Filbert fonce !",
+            "term_Skill01": "Filbert fonce !",
+            "term_Skill02_Value": "Passion du travail",
+            "term_exp_Skill01": "Maintenir la compétence consomme continuellement de la Lucidité et permet à Truffle de chevaucher [Filbert] en effectuant une charge prolongée, infligeant des Dégâts Anémo aux ennemis sur sa trajectoire.\nEn percutant un obstacle, la charge s’interrompt et déclenche des Dégâts Anémo de zone au point d’impact.",
+            "term_exp_Skill02_Value": "Perd 5 points par seconde et en récupère 1 à chaque fois que Truffle inflige des dégâts en heurtant une cible. Pendant [Filbert fonce !], la [Passion du travail] ne diminue pas.\nLorsque [Passion du travail] atteint 0, Truffle met fin à la chevauchée et déclenche automatiquement [Pas de panique, c’est Filbert !]."
+        },
+        "510101": {
+            "name": "Pas de panique, c’est Filbert !",
+            "description": "Ordonne à [Filbert] de charger droit devant, infligeant des Dégâts Anémo aux ennemis sur sa route.\nLorsqu’elle percute un obstacle, déclenche une explosion de DGT Anémo de zone.\nPendant l’effet, cela soigne Truffe et ses alliés, tout en augmentant leurs dégâts infligés.\nLorsque Truffe chevauche [Filbert], cette compétence est remplacée par [Filbert fonce !]."
+        },
+        "510102": {
+            "name": "À plein régime",
+            "description": "Truffle chevauche [Filbert], gagne 100 points de [Passion du travail] et voit sa Vitesse de déplacement augmentée.\nLorsqu’elle se déplace en chevauchant, elle inflige des Dégâts Anémo aux ennemis sur sa trajectoire. Pendant la chevauchée, Truffle ne peut pas utiliser d’arme mais peut ordonner à [Filbert] d’attaquer.\nRéactiver cette compétence met fin à la chevauchée et déclenche immédiatement [Pas de panique, c’est Filbert !]."
+        },
+        "510103": {
+            "name": "Dépêchez-vous, les rations !",
+            "description": "Pour chaque seconde passée en mouvement, Truffle gagne 1 cumul de [Gros gabarit].\n[Gros gabarit] : augmente les dégâts infligés et réduit les dégâts subis, jusqu’à 10 cumuls."
+        },
+        "510104": {
+            "name": "Ravitaillement express",
+            "description": "Lorsqu’elle inflige des Dégâts de compétence, Truffle a une chance de générer 1 [Caisse de munitions]."
+        },
+        "510191": {
+            "name": "Picorer et trouver",
+            "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente la Ténacité de soi-même et des alliés si deux membres de l’équipe ou plus partagent le même attribut élémentaire."
+        }
+    },
+    "introns": {
+        "iLvl1": "Le rythme de perte de [Passion du travail] est réduit de 50 %.",
+        "iLvl2": "Lors de l’utilisation d’une compétence, Truffle confère à ses alliés un bonus d’Attaque équivalent à {0} de ses PV max, jusqu’à un maximum de {1}, pendant {2} s.",
+        "iLvl3": "[Pas de panique, c’est Filbert !] niveau +2 ; [Dépêchez-vous, les rations !] niveau +1.",
+        "iLvl4": "Le plafond de cumuls de [Gros gabarit] passe à 20. Au début de la chevauchée sur [Filbert], Truffle gagne immédiatement 20 cumuls.",
+        "iLvl5": "[À plein régime] niveau +2 ; [Dépêchez-vous, les rations !] niveau +1.",
+        "iLvl6": "En ramassant [Sel volatil stimulant], [Goutte de rosée apaisante] ou une [Caisse de munitions], Truffle gagne 1 cumul augmentant sa Puissance de compétence de {0} pendant {1} s, jusqu’à {2} cumuls."
+    },
+    "profile": {
+        "allegiance": "Église Élyséenne",
+        "birthplace": "Église Élyséenne"
+    }
+}

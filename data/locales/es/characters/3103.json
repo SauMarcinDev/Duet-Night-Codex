@@ -1,0 +1,57 @@
+{
+    "name": "Yale y Oliver",
+    "subtitle": "Krackle × Kaboom",
+    "skills": {
+        "3103": {
+            "BombDamage": "Daño de [Pequeño Bum: Creado por Yale]",
+            "BuffLastTime": "Duración de [Frenesí de Bombardeo]",
+            "BuffSkillEff": "Eficiencia de habilidad por acumulación",
+            "DomainBuffRate": "Bono de daño adicional por cada [Pequeño Bum] detonado",
+            "DomainDamage": "Daño de Explosión",
+            "DomainDebuff": "Disminución de Velocidad de Movimiento",
+            "DomainLifeTime": "Duración",
+            "DomainRadius": "Radio",
+            "DomainSpRecover": "Recuperación de Cordura por cada [Pequeño Bum] detonado",
+            "ExBombDamage": "Daño de [Pequeño Bum: Creado por Oliver]",
+            "Skill01Damage01": "Daño de [Ráfaga Carmesí]",
+            "Skill01DamageRadius01": "Rango de [Ráfaga Carmesí]",
+            "YeerFallDamage": "Daño al aterrizaje de [Pequeño Bum]",
+            "YeerFallRange": "Radio de aterrizaje de [Pequeño Bum]",
+            "section_skill02_01": "Laboratorio de Pesadilla",
+            "term_Skill02": "Laboratorio de Pesadilla",
+            "term_Summon01": "Pequeño Bum: Creado por Yale",
+            "term_Summon02": "Pequeño Bum: Creado por Oliver",
+            "term_exp_Skill02": "Al estar en el área de [Laboratorio de Pesadilla]: la Velocidad de Movimiento de los enemigos dentro del alcance disminuye. Los temporizadores de detonación de los [Pequeño Bum] en el suelo se pausan y no serán detonados por otros [Pequeño Bum].\nAl cerrar [Laboratorio de Pesadilla]: detona todos los [Pequeño Bum] dentro del alcance y el laboratorio explota, lo que inflige Daño Pyro a los enemigos dentro del alcance. Por cada [Pequeño Bum] detonado, aumenta el daño explosivo de [Laboratorio de Pesadilla] y restaura la Cordura de Yale y Oliver.",
+            "term_exp_Summon01": "Al infligir daño, causa una mayor reducción de Postura al objetivo. Cuanto mayor sea la diferencia entre el Daño de Habilidad de Yale y Oliver y el Rango de Habilidad, mayor será la probabilidad de activación de desplegar [Pequeño Bum: Creado por Yale]. Si la diferencia es superior o igual al 50%, se garantiza que será un [Pequeño Bum: Creado por Yale].",
+            "term_exp_Summon02": "Inflige mayor daño. Cuanto mayor sea la diferencia entre el Rango de Habilidad de Yale y Oliver y el Daño de Habilidad, mayor será la probabilidad de activación de desplegar [Pequeño Bum: Creado por Oliver]. Si la diferencia es superior o igual al 50%, se garantiza que será un [Pequeño Bum: Creado por Oliver]."
+        },
+        "310301": {
+            "name": "Pequeño Bum",
+            "description": "Lanza una bomba llamada [Pequeño Bum], que adopta la forma de [Pequeño Bum: Creado por Yale] o [Pequeño Bum: Creado por Oliver]. Al aterrizar, la bomba explota después de 2 s de demora, inflige Daño Pyro a los enemigos dentro de un área en forma de cruz y detona cualquier otro [Pequeño Bum] dentro del alcance. Se puede tener un máximo de 10 [Pequeño Bum] simultáneamente."
+        },
+        "310302": {
+            "name": "Recuerdos de Pesadilla",
+            "description": "Genera [Laboratorio de Pesadilla] alrededor de Yale y Oliver. Usar la habilidad de nuevo puede cerrar [Laboratorio de Pesadilla] con antelación."
+        },
+        "310303": {
+            "name": "Reglas de la Bomba",
+            "description": "Cuando se despliega un [Pequeño Bum], si está a más de 2 metros del suelo, inflige Daño Pyro a los enemigos cercanos al aterrizar."
+        },
+        "310304": {
+            "name": "Recuerdos de Bombardeo",
+            "description": "Cada vez que se despliega un [Pequeño Bum], Yale y Oliver obtienen 1 acumulación de [Frenesí de Bombardeo]: aumenta la Eficiencia de Habilidad, hasta 3 acumulaciones."
+        }
+    },
+    "introns": {
+        "iLvl1": "Si un [Pequeño Bum] es detonado por un tipo diferente de [Pequeño Bum], restaura {0} puntos de Cordura a Yale y Oliver; si es detonado por el mismo tipo, restaura {1} puntos.",
+        "iLvl2": "El efecto de reducción de Velocidad de Movimiento infligido a los enemigos en [Laboratorio de Pesadilla] aumenta a {0}.",
+        "iLvl3": "[Pequeño Bum] nivel +2; [Reglas de la Bomba] nivel +1.",
+        "iLvl4": "Al desplegar un [Pequeño Bum] en [Laboratorio de Pesadilla], hay {0} probabilidad de activación de desplegar 1 [Pequeño Bum] adicional.",
+        "iLvl5": "[Recuerdos de Pesadilla] nivel +2; [Reglas de la Bomba] nivel +1.",
+        "iLvl6": "Cuando Yale y Oliver se aplican con [Frenesí de Bombardeo], cada [Pequeño Bum] desplegado combina las características de ambos tipos e inflige mayor daño y una mayor reducción de Postura."
+    },
+    "profile": {
+        "allegiance": "No afiliado",
+        "birthplace": "Imperio Hyperboreano"
+    }
+}

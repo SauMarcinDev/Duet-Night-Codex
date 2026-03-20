@@ -1,0 +1,44 @@
+{
+    "name": "Camilla",
+    "skills": {
+        "3202": {
+            "Passive01Damage01": "SCH-Bonus der [Risswunde]",
+            "Skill01Buff01": "Erhöhung der Fähigkeits-GES pro Stapelung [Rausch]",
+            "Skill01Buff02": "Erhöhung der Startgeschwindigkeit der [Drehklinge] pro Stapelung [Rausch]",
+            "Skill01CostSp01": "Geisteskosten pro Schlag des [Burgunder-Gestöbers]",
+            "Skill02Damage01": "SCH der [Drehklinge]",
+            "Skill02LastTime": "Dauer der [Drehklinge]",
+            "Skill02Speed": "Startgeschwindigkeit der [Drehklinge]",
+            "term_Passive01": "Risswunde",
+            "term_Skill01": "Rausch",
+            "term_Skill02": "Drehklinge",
+            "term_exp_Passive01": "Jeder Waffen- und Fähigkeits-SCH, außer [Drehklingen] und [Risswunde], detoniert 2 Stapelungen [Risswunde], was zusätzlichen Elementar-SCH verursacht. Max. 20 Detonationen pro Sekunde.",
+            "term_exp_Skill01": "Erhöt Fähigkeits-GES. [Drehklingen] erhöhen ihre Geschwindigkeit und ihre Dauer wird pausiert. Erhält Immunität gegen Trefferstarre. Alle [Rausch]-Stapelungen werden entfernt, wenn [Burgunder-Gestöber] endet.",
+            "term_exp_Skill02": "Jede [Drehklinge] rotiert alle 2 Sekunden einmal um die Figur. Nach dem Abheben fliegt sie 30 m weit, bevor sie zurückkehrt. Wird sie auf dem Rückweg von Angriffen von [Burgunder-Gestöber] getroffen, wird sie auf einen zufälligen Gegner innerhalb von 20 m erneut abgefeuert. Bei jedem Abfeuern wird ihre Geschwindigkeit basierend auf den [Rausch]-Stapelungen aktualisiert. Es können maximal 8 [Drehklingen] gleichzeitig existieren."
+        },
+        "320201": {
+            "name": "Burgunder-Gestöber",
+            "description": "Entfesselt alle [Drehklingen], verursacht Pyro-SCH an Gegnern vor sich und erhält 1 Stapelung [Rausch]. Drücke wiederholt oder halte die Angriffstaste gedrückt, um ein Gestöber von Angriffen auszuführen."
+        },
+        "320202": {
+            "name": "Weinroter Walzer",
+            "description": "Verursacht Pyro-SCH an Gegnern vor sich und beschwört 8 [Drehklingen] um sich, die auf ihrem Weg Schaden an Gegnern verursachen."
+        },
+        "320203": {
+            "name": "Blut auf Wein",
+            "description": "Der von [Drehklingen] verursachte Schaden fügt dem Gegner 1 Stapelung [Risswunde] hinzu, bis zu 20 Stapelungen."
+        },
+        "320204": {
+            "name": "Blut unter Wein",
+            "description": "Das Auslösen von [Risswunde] gewährt 1 Stapelung [Beschwipstes Zeichen]. Stellt Geist wieder her, sobald 20 Stapelungen erreicht sind."
+        }
+    },
+    "introns": {
+        "iLvl1": "Der Schaden durch [Drehklingen] hat eine Chance von {0}, 1 zusätzliche Stapelung [Risswunde] zuzufügen.",
+        "iLvl2": "Angriffe durch [Burgunder-Gestöber] können eingehende Geschosse blocken. Jede Stapelung [Rausch] reduziert den erlittenen SCH um {0}.",
+        "iLvl3": "Stufe von [Burgunder-Gestöber] +2, Stufe von [Weinroter Walzer] +1.",
+        "iLvl4": "Der Schaden durch Detonation der [Risswunde] wird um {0} erhöht.",
+        "iLvl5": "Stufe von [Weinroter Walzer] +2, Stufe von [Burgunder-Gestöber] +1.",
+        "iLvl6": "Jeder Waffen- und Fähigkeits-SCH, außer [Drehklingen] und [Risswunde], detoniert 2 Stapelungen [Risswunde]."
+    }
+}

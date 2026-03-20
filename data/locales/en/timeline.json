@@ -1,0 +1,165 @@
+{
+  "events": {
+    "event-ode-to-the-bloom": {
+      "title": "Ode to the Bloom",
+      "description": "Log in for  for 7 days to claim rewards"
+    },
+    "event-under-the-apricot-petals": {
+      "title": "Under the Apricot Petals"
+    },
+    "event-message-of-the-nightingale": {
+      "title": "Message of the Nightingale",
+      "description": "Log in for  for 7 days to claim rewards"
+    },
+    "event-when-the-stone-falls": {
+      "title": "When the Stone Falls"
+    },
+    "event-drift-of-youth": {
+      "title": "Drift of Youth",
+      "description": "Log in for 7 days to claim rewards"
+    },
+    "event-celestial-accord": {
+      "title": "Celestial Accord",
+      "description": "Log in for 7 days to claim rewards"
+    },
+    "event-wish-for-tranquil-peace": {
+      "title": "Wish for Tranquil Peace",
+      "description": "Log in for 7 days to claim rewards"
+    },
+    "event-wish-amidst-myriad-turns": {
+      "title": "Wish Amidst Myriad Turns"
+    },
+    "event-huaxu-incense-and-marvels": {
+      "title": "Huaxu — Incense and Marvels",
+      "description": "Huaxu — a tranquil land wreathed in incense.\nYou arrive by invitation, awaiting the vision Zhiliu has promised to paint: a scene both timeless and unseen."
+    },
+    "progression-mystic-maze": {
+      "title": "Mystic Maze",
+      "subtitle": "The Abyss of Wonderland: Volume Ⅰ",
+      "description": "Allow me to lead you onto the endless pathways of time."
+    },
+    "event-voyage-into-the-long-night": {
+      "title": "Voyage into the Long Night"
+    },
+    "event-step-into-the-rainveil": {
+      "title": "Step into the Rainveil"
+    },
+    "event-stranger-from-afar": {
+      "title": "Stranger from Afar",
+      "description": "The merchant Zhiliu from Huaxu, whom you crossed paths with before, has settled briefly in The Asphodel. As a proven Phoxhunter, you've been recommended to help her get ready. Gather what she needs and earn generous rewards."
+    },
+    "event-friendly-games": {
+      "title": "Friendly Games",
+      "description": "\"H—H—Hey, wait, WAIT! Let's settle this nice and civil for once, alright!? Like... with a wager! Beat my little challenge and the loot's all yours!\"\n  \n— Lulu Lunoloot, curled up on the ground, begging for mercy"
+    },
+    "event-roaring-drills": {
+      "title": "Roaring Drills",
+      "description": "Precision gunnery training — a trial by fire. Aim, fire, and complete every objective to prove your mettle."
+    },
+    "event-guiding-luno": {
+      "title": "Guiding Luno"
+    },
+    "event-bountiful-day": {
+      "title": "Bountiful Day",
+      "description": "During the event, Demon Wedge drop rates are increased in Noctoyager Manual commissions. Limited-time Demon Wedge commissions are also available."
+    },
+    "event-a-rainbow-coloured-dream": {
+      "title": "A Rainbow-coloured Dream",
+      "description": "When a young nightingale leaves its nest, it sees the vast skies and sweeps across soft meadows — but also faces cold rain and raging winds.\n But the girl has made up her mind: no more turning back. With her magic brush, she'll paint a dream in every hue — and in this harsh, unforgiving world... find a sky forever warm and bright, just like the ones in her favourite fairytales."
+    },
+    "event-lunos-special-theatre": {
+      "title": "Luno's Special Theatre",
+      "description": "The Silvercandle Carnival wrapped up in a chain of unexpected twists, casting yet another shadow over Icelake.\nIn this moment of uncertainty, the self-proclaimed \"Demon King of Light\" burst onto the scene!"
+    },
+    "event-restless-hum": {
+      "title": "Restless Hum"
+    },
+    "event-tummy-full-hands-full": {
+      "title": "Tummy Full, Hands Full"
+    },
+    "event-great-chaos-of-mechapuppets": {
+      "title": "Great Chaos of Mechapuppets",
+      "description": "For as long as anyone can remember, people have argued themselves hoarse over who's stronger — even when they're from completely different worlds. Thanks to Master Gongshang, you can finally stop bickering and settle it on the board. Deploy the mechapuppets, and let the outcome speak for itself."
+    },
+    "event-a-night-of-endless-wonders": {
+      "title": "A Night of Endless Wonders",
+      "description": "Plunge into a whirlwind of messy, bouncy, giggly transformations!"
+    },
+    "event-atlasia-calling": {
+      "title": "Atlasia Calling"
+    },
+    "event-top-up-refund": {
+      "title": "Top-Up Refund"
+    },
+    "event-marks-in-the-sand": {
+      "title": "Marks in the Sand"
+    },
+    "event-when-dreams-gild-the-night": {
+      "title": "When Dreams Gild the Night"
+    },
+    "event-gleam-of-flowing-waters": {
+      "title": "Gleam of Flowing Waters",
+      "description": "Tides to wash away the dust, waves to still the heart."
+    },
+    "event-bon-voyage": {
+      "title": "Bon Voyage"
+    },
+    "event-hymn-of-abundance": {
+      "title": "Hymn of Abundance"
+    },
+    "event-helix-of-bonds": {
+      "title": "Helix of Bonds"
+    },
+    "event-intersecting-footprints": {
+      "title": "Intersecting Footprints"
+    },
+    "event-curated-sealed-missive": {
+      "title": "Curated Sealed Missive"
+    },
+    "event-covenant-of-avian-spirit": {
+      "title": "Covenant of Avian Spirit",
+      "description": "An Oneiric Avian Spirit brings you a new twig — and new trials.\nComplete the limited-time Avian Spirit Trials to earn event rewards."
+    },
+    "event-where-the-wind-rises": {
+      "title": "Where the Wind Rises"
+    },
+    "event-wishens-daring-adventures": {
+      "title": "Wishen's Daring Adventures",
+      "description": "Unfulfilled thoughts, ungranted wishes... With the arrival of these inexplicable beings, adventure stirs once more."
+    },
+    "event-starry-sojourn": {
+      "title": "Starry Sojourn",
+      "description": "Claim rewards based on your total time spent in Regional Co-op during the event"
+    },
+    "event-treasure-ledger": {
+      "title": "Treasure Ledger"
+    },
+    "event-return-to-atlasia": {
+      "title": "Return to Atlasia"
+    },
+    "event-traces-in-the-sand": {
+      "title": "Traces in the Sand"
+    },
+    "event-across-silent-mountains-along-flowing-rivers": {
+      "title": "Across Silent Mountains, Along Flowing Rivers",
+      "description": "Over wine and words, fates are drawn and fortunes unfold."
+    },
+    "banner-summer-dreams-aflutter": {
+      "title": "Summer Dreams Aflutter"
+    },
+    "banner-oceans-distant-rhythm": {
+      "title": "Ocean's Distant Rhythm"
+    },
+    "banner-nocturnal-narration": {
+      "title": "Nocturnal Narration"
+    },
+    "progression-immersive-theatre": {
+      "title": "Immersive Theatre",
+      "description": "Spectator and protagonist - the choice is yours. Step into the fray, where courage meets towering foes, and victory awaits."
+    },
+    "event-phoxhunter-summit": {
+      "title": "Phoxhunter Summit",
+      "description": "Competition is etched into the very bones of humanity — the primal drive that has pushed our kind to grow, thrive, and endure.\nBut this is not the law of the jungle. This is disciplined rivalry — the fire that fuels a team, and the forge where legends are made."
+    }
+  }
+}

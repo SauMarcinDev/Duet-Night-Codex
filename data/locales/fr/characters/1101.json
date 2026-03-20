@@ -1,0 +1,43 @@
+{
+    "name": "Berenica",
+    "subtitle": "Espoir Inébranlable",
+    "skills": {
+        "1101": {
+            "WaveDamage1": "Dégâts de la 1ʳᵉ onde tranchante",
+            "WaveDamage2": "Dégâts de la 2ᵉ onde tranchante",
+            "WaveDamage3": "Dégâts de la 3ᵉ onde tranchante",
+            "WaveDamage4": "Dégâts de la 4ᵉ onde tranchante",
+            "WaveDamage5": "Dégâts de la 5ᵉ onde tranchante",
+            "WaveDamageOn": "Dégâts de l’onde tranchante",
+            "WaveWidth": "Largeur de l’onde tranchante"
+        },
+        "110101": {
+            "name": "Lueur de l’oubli",
+            "description": "Se rue vers l’avant, infligeant 4 vagues de DGT Umbro de zone le long de la trajectoire."
+        },
+        "110102": {
+            "name": "Lame infernale",
+            "description": "Berenica substitue son arme de mêlée par [Ymir] et libère une onde tranchante.\nLors des Attaques normales effectuées avec [Ymir], elle projette des ondes tranchantes dans la direction de l’attaque.\nTant qu’elle manie [Ymir], elle ne peut pas être interrompue par les dégâts et consomme continuellement de la Lucidité.\nLorsque sa Lucidité atteint 0 ou si la compétence est réactivée, [Ymir] est rengainée."
+        },
+        "110103": {
+            "name": "Éveil silencieux",
+            "description": "Lorsqu’elle inflige des dégâts avec [Lueur de l’oubli] ou une épée, Berenica a une chance de restaurer de la Lucidité."
+        },
+        "110104": {
+            "name": "Écho ardent",
+            "description": "Après avoir utilisé [Lame infernale], la prochaine utilisation de [Lueur de l’oubli] ne consomme pas de Lucidité."
+        }
+    },
+    "introns": {
+        "iLvl1": "Après avoir utilisé Bond Cyclonique ou [Lueur de l’oubli], Berenica obtient 1 cumul qui augmente son Efficacité de compétence de {0} pendant {1} s, jusqu’à 3 cumuls.",
+        "iLvl2": "Inflige {0} de dégâts supplémentaires aux cibles dont le pourcentage de PV est inférieur aux siens.",
+        "iLvl3": "[Lueur de l’oubli] niveau +2 ; [Éveil silencieux] niveau +1.",
+        "iLvl4": "Augmente l’Attaque de Berenica de {0} par niveau de Combo.",
+        "iLvl5": "[Lame infernale] niveau +2 ; [Éveil silencieux] niveau +1.",
+        "iLvl6": "Lors de l’état [Lame infernale], chaque attaque a une chance de générer 1 onde tranchante supplémentaire.\nLa probabilité correspond à {0} de la Chance de déclenchement d’[Ymir]."
+    },
+    "profile": {
+        "allegiance": "Aucune affiliation",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

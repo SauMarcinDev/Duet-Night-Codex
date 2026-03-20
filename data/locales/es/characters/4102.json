@@ -1,0 +1,71 @@
+{
+    "name": "Zhiliu",
+    "subtitle": "Confluencia de Kairos",
+    "skills": {
+        "4102": {
+            "Skill01_Dmg01": "Daño de [Revelación Celestial: Zhen]",
+            "Skill01_Dmg02": "Daño de [Revelación Celestial: Xun]",
+            "Skill01_Range01": "Radio de Daño de [Revelación Celestial: Zhen]",
+            "Skill01_Range02": "Radio de Daño de [Revelación Celestial: Xun]",
+            "Skill01_Shield": "Escudo Ultra de [Revelación Celestial: Xun]",
+            "Skill02_Buff": "Aumento de Daño de Habilidad de [Claridad Cósmica]",
+            "Skill02_Dmg00": "Daño de [Adivinación Cielo-Tierra]",
+            "Skill02_Dmg01": "Daño de [Toque Oracular del Trueno]",
+            "Skill02_Dmg02": "Daño de [Resurgimiento Cósmico]",
+            "Skill02_Dmg03": "Daño de [Convergencia Zhen-Xun]",
+            "Skill02_Dmg04": "Daño de [Claridad Cósmica]",
+            "Skill02_Range00": "Radio de Daño de [Adivinación Cielo-Tierra]",
+            "Skill02_Range01": "Rango de Daño de [Toque Oracular del Trueno]",
+            "Skill02_Range02": "Radio de Daño de [Resurgimiento Cósmico]",
+            "Skill02_Range03": "Radio de [Armonía de los Cuatro Reinos]",
+            "Skill02_Range04": "Radio de Daño de [Convergencia Zhen-Xun]",
+            "Skill02_Range05": "Radio de Daño de [Claridad Cósmica]",
+            "Skill02_Sp00": "Costo de Cordura de [Adivinación Cielo-Tierra]",
+            "Skill02_Sp01": "Costo de Cordura de [Toque Oracular del Trueno]",
+            "Skill02_Sp02": "Costo de Cordura de [Resurgimiento Cósmico]",
+            "Skill02_Sp03": "Costo de Cordura de [Claridad Cósmica]",
+            "Skill02_Sustain02": "Duración de [Armonía de los Cuatro Reinos]",
+            "Skill02_Sustain03": "Duración de [Claridad Cósmica]",
+            "section_skill01_01": "Revelación Celestial: Zhen",
+            "section_skill01_02": "Revelación Celestial: Xun",
+            "section_skill02_00": "Adivinación Cielo-Tierra",
+            "section_skill02_01": "Toque Oracular del Trueno",
+            "section_skill02_02": "Resurgimiento Cósmico",
+            "section_skill02_03": "Claridad Cósmica",
+            "term_Skill02_01": "Toque Oracular del Trueno",
+            "term_Skill02_02": "Resurgimiento Cósmico",
+            "term_Skill02_03": "Claridad Cósmica",
+            "term_exp_Skill02_01": "Cuando tiene 2 [Talismánes: Zhen], [Adivinación Cielo-Tierra] se reemplaza por esta habilidad.\nElimina todos los [Talismánes]. Inflige Daño Electro a los enemigos en línea recta frontal.",
+            "term_exp_Skill02_02": "Al tener 1 [Talismán: Zhen] y 1 [Talismán: Xun], [Adivinación Cielo-Tierra] se reemplaza con esta habilidad.\nElimina todos los [Talismánes]. Inflige daño continuamente a los enemigos en una zona frontal y luego crea un campo de [Armonía de los Cuatro Reinos] en la ubicación dañada. Cada 3 s, selecciona hasta 5 enemigos dentro del campo para crear un [Convergencia Zhen-Xun] en su ubicación, lo que inflige Daño Electro en un área de efecto.",
+            "term_exp_Skill02_03": "Cuando tiene 2 [Talismánes: Xun], [Adivinación Cielo-Tierra] se reemplaza con esta habilidad.\nElimina todos los [Talismánes]. Inflige Daño Electro a los enemigos cercanos y aumenta el Daño de Habilidad del usuario."
+        },
+        "410201": {
+            "name": "Revelación Celestial",
+            "description": "Pulsar: Zhiliu utiliza [Revelación Celestial: Zhen], infligiendo Daño Electro a los enemigos dentro del alcance frontal, lo que otorga a Zhiliu 1 [Talismán: Zhen].\nMantener pulsado: Zhiliu utiliza [Revelación Celestial: Xun], infligiendo Daño Electro a los enemigos dentro del alcance frontal, lo que otorga a Zhiliu un Escudo Ultra y 1 [Talismán: Xun]."
+        },
+        "410202": {
+            "name": "Adivinación Cielo-Tierra",
+            "description": "Cuando posee menos de 2 [Talismánes], inflige Daño Electro a los enemigos cercanos.\nCuando posee 2 [Talismánes], esta habilidad se transforma según la combinación de [Talismán]."
+        },
+        "410203": {
+            "name": "Coalescencia de Talismánes",
+            "description": "Obtiene [Talismán] mediante [Revelación Celestial]. Puede poseer hasta 2 [Talismánes]. Cuando el número de [Talismánes] excede el límite, se eliminará el [Talismán] obtenido más temprano.\nAl consumir [Talismánes] después de usar [Toque Oracular del Trueno], [Resurgimiento Cósmico] o [Claridad Cósmica], cada [Talismán] tiene una probabilidad de conservarse según la Probabilidad de Activación de Arma cuerpo a cuerpo."
+        },
+        "410204": {
+            "name": "Generación Mutua",
+            "description": "Obtiene 1 acumulación de Moral cuando el usuario o cualquier aliado inflige Daño de Habilidad Electro (hasta 20 acumulaciones)."
+        }
+    },
+    "introns": {
+        "iLvl1": "Lanzar [Toque Oracular del Trueno] prolonga el bono de Daño de Habilidad de [Claridad Cósmica] en {0} s. Además, [Armonía de los Cuatro Reinos] activa una instancia adicional de [Convergencia Zhen-Xun], e cada una inflige un 60% del daño base.",
+        "iLvl2": "Potencia [Resurgimiento Cósmico] con efectos de activación alternativos. Pulsar: [Convergencia Zhen-Xun] ataca hasta 8 enemigos. Mantener pulsado: [Armonía de los Cuatro Reinos] persiste durante el resto de la batalla y consume {0} puntos de Cordura por segundo; termina cuando la Cordura llega a 0, o al usar una habilidad o un arma.",
+        "iLvl3": "[Revelación Celestial] nivel +2, [Coalescencia de Talismánes] nivel +1.",
+        "iLvl4": "Al usar [Revelación Celestial], aumenta el ATQ del usuario y de los aliados en {0} durante {1} s.",
+        "iLvl5": "[Adivinación Cielo-Tierra] nivel +2, [Coalescencia de Talismánes] nivel +1.",
+        "iLvl6": "Dentro del alcance de [Armonía de los Cuatro Reinos], aumenta la penetración de atributos en {0}."
+    },
+    "profile": {
+        "allegiance": "Primavera Eterna",
+        "birthplace": "Huaxu"
+    }
+}

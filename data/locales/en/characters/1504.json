@@ -1,0 +1,44 @@
+{
+    "name": "Su Yi",
+    "subtitle": "Fledgling Kite",
+    "skills": {
+        "1504": {
+            "_Skill01_SecondSpChangeScd01": "[Artificer Energy] consumed per second during Cruise",
+            "_Skill01_SecondSpChangeScd02": "[Artificer Energy] consumed per second while ascending",
+            "term_ExtraPassive_01": "Artificer Shield",
+            "term_Passive_01": "Overheat",
+            "term_Skill02_01": "Artificer Supply",
+            "term_Skill02_02": "Artificer Greatsword",
+            "term_Skill02_03": "Artificer Cannon",
+            "term_exp_ExtraPassive_01": "Automatically deploys during melee or ranged attacks. When Su Yi takes HP damage, the Shield absorbs that instance of damage. The Shield breaks after absorbing damage equal to a percentage of Su Yi's Max HP.",
+            "term_exp_Passive_01": "Each Overheat stack consumed restores Sanity and increases the damage of the Arsenal's resulting explosion.",
+            "term_exp_Skill02_01": "Provides bullets to the [Artificer Arsenal] and grants increased ATK Speed. Cleared when the Arsenal is retracted.",
+            "term_exp_Skill02_02": "Normal Attacks with the [Artificer Greatsword] consume 5 bullets from the [Artificer Arsenal] and deal Lumino DMG to enemies along the path.",
+            "term_exp_Skill02_03": "Fires an Artificer Shell forward with [Artificer Cannon] that explodes on impact, dealing AoE Lumino DMG.\nWhen equipped with Demon Wedge [Artificer Reconfiguration], instead fires a fuse-type shell that travels towards random enemies, dealing AoE Lumino DMG every 0.5 seconds along its path."
+        },
+        "150401": {
+            "name": "Cruise",
+            "description": "Enters [Cruise], gaining high-speed flight and dealing Lumino DMG to enemies along the path. This state continuously drains [Artificer Energy] and ends when Energy reaches 0 or when the skill is recast."
+        },
+        "150402": {
+            "name": "Artificer Armament",
+            "description": "Consumes all Sanity to summon the [Artificer Arsenal]. For a certain amount of Sanity consumed, grants 1 stack of [Artificer Supply], up to 10 stacks. Su Yi's melee weapon becomes the [Artificer Greatsword], and the ranged weapon becomes the [Artificer Cannon].\n While the Arsenal is active, Su Yi becomes immune to Hitstun. Recasting the skill retracts the Arsenal."
+        },
+        "150403": {
+            "name": "Artificer Kinetics",
+            "description": "Each bullet fired by the [Artificer Arsenal] grants 1 stack of [Overheat], stacking up to 400 times. Retracting the Arsenal consumes all Overheat stacks. If 200 or more stacks are consumed, the Arsenal launches forward and explodes on impact, dealing AoE Lumino DMG."
+        },
+        "150404": {
+            "name": "Offense–Defense Integration",
+            "description": "Generates an [Artificer Shield] when the [Artificer Arsenal] is summoned."
+        }
+    },
+    "introns": {
+        "iLvl1": "When the [Artificer Greatsword] or [Artificer Cannon] deals damage, triggers an additional instance of AoE Lumino DMG at the target's location. This effect can trigger once every 0.5s.",
+        "iLvl2": "[Artificer Supply] additionally increases Skill DMG.",
+        "iLvl3": "[Cruise] Level ＋2, [Artificer Kinetics] Level ＋1.",
+        "iLvl4": "Each bullet fired by the [Artificer Arsenal] restores HP to the [Artificer Shield]. While the Shield is active, damage taken is reduced.",
+        "iLvl5": "[Artificer Armament] Level ＋2, [Artificer Kinetics] Level ＋1.",
+        "iLvl6": "For 10s after casting the Ultimate, each bullet fired by the [Artificer Arsenal] restores 1 bullet, and the Overheat cap increases to 600."
+    }
+}

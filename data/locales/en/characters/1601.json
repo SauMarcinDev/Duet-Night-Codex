@@ -1,0 +1,37 @@
+{
+    "name": "{nickname}",
+    "subtitle": "{nickname}",
+    "skills": {
+        "1601": {
+            "Skill01Damage": "Swordwave DMG",
+            "Skill01Width": "Swordwave Width",
+            "section_skill02_01": "Incandescence",
+            "term_Skill02": "Incandescence",
+            "term_exp_Skill02": "Increases Weapon DMG."
+        },
+        "160101": {
+            "name": "Dawn Beyond Night",
+            "description": "Unleashes 2 Swordwaves, dealing Lumino DMG to enemies on hit and guaranteed to trigger Lumino bonus effects."
+        },
+        "160102": {
+            "name": "Flare",
+            "description": "Deals Lumino DMG to nearby enemies and grants self and allies both Ultra Shields and [Incandescence]."
+        },
+        "160103": {
+            "name": "Diffusion",
+            "description": "When a Lumino bonus effect is triggered, deals an additional Lumino AoE Damage at the target's location. This effect triggers 1 time every 0.5s."
+        },
+        "160104": {
+            "name": "Radiant Grace",
+            "description": "Using [Flare] grants Trigger Probability Increase for self and allies."
+        }
+    },
+    "introns": {
+        "iLvl1": "While under [Incandescence], [Dawn Beyond Night]'s Swordwaves deal {0} more damage.",
+        "iLvl2": "Casting [Flare] creates a [Prism] field with a 10-metre radius that lasts for {0}s. Continuously reduces the Movement Speed of enemies inside by {1}.",
+        "iLvl3": "[Dawn Beyond Night] Level +2, [Diffusion] Level +1.",
+        "iLvl4": "Using a skill grants +{0} ATK Speed for {1}s, stacking up to {2} times.",
+        "iLvl5": "[Flare] Level +2, [Diffusion] Level +1.",
+        "iLvl6": "[Incandescence] additionally grants +{0} CRIT Chance."
+    }
+}

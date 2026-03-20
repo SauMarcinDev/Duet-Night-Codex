@@ -1,0 +1,165 @@
+{
+  "events": {
+    "event-ode-to-the-bloom": {
+      "title": "致花期",
+      "description": "活動期間簽到7日領取贈禮"
+    },
+    "event-under-the-apricot-petals": {
+      "title": "杏花天影"
+    },
+    "event-message-of-the-nightingale": {
+      "title": "夜鶯來信",
+      "description": "活動期間簽到7日領取贈禮"
+    },
+    "event-when-the-stone-falls": {
+      "title": "落子無悔"
+    },
+    "event-drift-of-youth": {
+      "title": "少年遊",
+      "description": "活動期間簽到7日領取贈禮"
+    },
+    "event-celestial-accord": {
+      "title": "元亨利貞",
+      "description": "活動期間簽到7日領取贈禮"
+    },
+    "event-wish-for-tranquil-peace": {
+      "title": "清平願",
+      "description": "活動期間簽到7日領取贈禮"
+    },
+    "event-wish-amidst-myriad-turns": {
+      "title": "千樞百轉"
+    },
+    "event-huaxu-incense-and-marvels": {
+      "title": "華胥香識記",
+      "description": "華胥，一片香氣氤氳的安寧土地。\n你受邀而來，期待著止流為你描繪的，那前所未見，卻亙古已有的縹緲風景。"
+    },
+    "progression-mystic-maze": {
+      "title": "迷津",
+      "subtitle": "樂土之國的深淵 卷一",
+      "description": "經由我，步入無始無終的時間歧路。"
+    },
+    "event-voyage-into-the-long-night": {
+      "title": "長夜啟航"
+    },
+    "event-step-into-the-rainveil": {
+      "title": "步入雨幕"
+    },
+    "event-stranger-from-afar": {
+      "title": "異鄉來客",
+      "description": "與你曾有一面之緣的華胥商人止流近期停留在水仙平原。你作為出色的狩月人，被推薦幫她完成籌備工作。為止流收集材料，換取豐厚的報酬吧。"
+    },
+    "event-friendly-games": {
+      "title": "文明博弈",
+      "description": "「先先先別打，這次我們換個文明點的方式好不好！比如……打個賭吧！只要你能做到這些事，我就把東西給你！」\n  \n——抱頭蹲在地上的打打打打打劫皎皎"
+    },
+    "event-roaring-drills": {
+      "title": "轟鳴演練",
+      "description": "這是對精度的特訓，是對炮火的校驗。瞄準——開炮！達成所有演練目標吧。"
+    },
+    "event-guiding-luno": {
+      "title": "八方來皎"
+    },
+    "event-bountiful-day": {
+      "title": "收穫日",
+      "description": "活動期間，夜航手冊相關委託中的魔之楔掉落概率提升；新增限時魔之楔委託。"
+    },
+    "event-a-rainbow-coloured-dream": {
+      "title": "夜鶯飛往彩色的夢",
+      "description": "當一隻小夜鶯飛出巢穴，它會見到廣闊的天空，掠過柔軟的草地，卻也注定會迎上冰冷的雨和狂暴的風。\n 但少女已決心不再退卻，她將用魔法的畫筆描繪彩色的夢，在這依然殘酷的現實世界裡，尋得一片永遠如童話般溫暖明亮的晴天。"
+    },
+    "event-lunos-special-theatre": {
+      "title": "皎皎特別劇場",
+      "description": "銀燭狂歡節在一連串意外中結束後，冰湖城又籠罩了一層陰雲。\n在這個不大不小的危急時刻，那位自稱光之魔王的皎皎站了出來！"
+    },
+    "event-restless-hum": {
+      "title": "躁動的喧擾"
+    },
+    "event-tummy-full-hands-full": {
+      "title": "飽飽大作戰"
+    },
+    "event-great-chaos-of-mechapuppets": {
+      "title": "機傀大亂鬥",
+      "description": "自古以來，總有人因為各種毫無關係的人物誰強誰弱而爭得面紅耳赤。現在，托公尚師傅的福，人們終於不用再引經據典地比拼強弱，而是可以直接透過這些擬真機傀在棋盤上的勝負，來獲得一個定論。"
+    },
+    "event-a-night-of-endless-wonders": {
+      "title": "百變奇妙夜",
+      "description": "一起稀里糊塗亂七八糟咕咕嚕嚕變變變！"
+    },
+    "event-atlasia-calling": {
+      "title": "共遊阿特拉西亞"
+    },
+    "event-top-up-refund": {
+      "title": "充值返還"
+    },
+    "event-marks-in-the-sand": {
+      "title": "沙痕留跡"
+    },
+    "event-when-dreams-gild-the-night": {
+      "title": "綺夢入夜"
+    },
+    "event-gleam-of-flowing-waters": {
+      "title": "水色吐息",
+      "description": "易水滌塵，白浪靜心。"
+    },
+    "event-bon-voyage": {
+      "title": "遠行巡禮"
+    },
+    "event-hymn-of-abundance": {
+      "title": "豐饒讚美詩"
+    },
+    "event-helix-of-bonds": {
+      "title": "鏈接的螺旋"
+    },
+    "event-intersecting-footprints": {
+      "title": "交匯的足跡"
+    },
+    "event-curated-sealed-missive": {
+      "title": "遴選密函"
+    },
+    "event-covenant-of-avian-spirit": {
+      "title": "靈鳥之證",
+      "description": "夢中的靈鳥為你銜來新枝，帶來更多挑戰。\n通關限時靈鳥試煉，獲取活動獎勵。"
+    },
+    "event-where-the-wind-rises": {
+      "title": "大風起處問皓蒼"
+    },
+    "event-wishens-daring-adventures": {
+      "title": "無由履險奇譚",
+      "description": "未竟之念，未了的心願……伴隨著這些無由而來的生靈們，歷險悄然甦生。"
+    },
+    "event-starry-sojourn": {
+      "title": "星耀巡遊",
+      "description": "活動期間累計區域聯機在線時長領取贈禮"
+    },
+    "event-treasure-ledger": {
+      "title": "尋珍御卷"
+    },
+    "event-return-to-atlasia": {
+      "title": "重返阿特拉西亞"
+    },
+    "event-traces-in-the-sand": {
+      "title": "沙痕留跡"
+    },
+    "event-across-silent-mountains-along-flowing-rivers": {
+      "title": "山止川行",
+      "description": "觥籌交錯的夜宴，流淌著一場又一場無聲的殺伐。"
+    },
+    "banner-summer-dreams-aflutter": {
+      "title": "夏夢紛飛集"
+    },
+    "banner-oceans-distant-rhythm": {
+      "title": "潮音起天末"
+    },
+    "banner-nocturnal-narration": {
+      "title": "宴夜訴平生"
+    },
+    "progression-immersive-theatre": {
+      "title": "沉浸式戲劇",
+      "description": "你是觀眾，亦是決定故事走向的劇中人。走入你的劇目，沉浸於直面強敵的勇氣和迎接完美終局的喜悅。"
+    },
+    "event-phoxhunter-summit": {
+      "title": "狩月人之階",
+      "description": "競爭，是刻在人類骨子裡的天性，它推動著我們的族群發展壯大，延續至今。約束過的競爭並不是弱肉強食、優勝劣汰的自然法則，而是為團隊泵入活力的滾滾熱血。"
+    }
+  }
+}

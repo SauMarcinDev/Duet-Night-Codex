@@ -1,0 +1,46 @@
+{
+    "name": "Vulcera",
+    "subtitle": "Juge des Cendres",
+    "skills": {
+        "3201": {
+            "Skill01Damage": "Dégâts",
+            "Skill01DamageRadius": "Rayon de dégâts",
+            "Skill01Dot": "Dégâts sur la durée",
+            "Skill01DotRadius": "Rayon de la zone de dégâts sur la durée",
+            "Skill01Sustain": "Prolongation de la durée d’effet",
+            "Skill01Time": "Durée",
+            "section_skill01_01": "Châtiment",
+            "section_skill01_02": "Châtiment transperçant",
+            "term_Skill01": "Châtiment",
+            "term_exp_Skill01": "Inflige des Dégâts Pyro sur la durée aux ennemis proches toutes les 2 s.\nSi Vulcera subit des dégâts pendant la durée, prolonge l’effet et inflige des Dégâts Pyro supplémentaires [Châtiment transperçant] aux ennemis proches (max. 1 fois toutes les 2 s)."
+        },
+        "320101": {
+            "name": "Enfer ardent",
+            "description": "Entre en état de [Châtiment]."
+        },
+        "320102": {
+            "name": "Cage du désespoir",
+            "description": "Inflige des Dégâts Pyro aux ennemis proches et les provoque."
+        },
+        "320103": {
+            "name": "Détermination purgatrice",
+            "description": "Augmente les PV max et restaure continuellement des PV."
+        },
+        "320104": {
+            "name": "Sentence prononcée",
+            "description": "Augmente les dégâts infligés aux ennemis provoqués par Vulcera."
+        }
+    },
+    "introns": {
+        "iLvl1": "Augmente de {0} les dégâts infligés aux ennemis dans un rayon de 6 m autour de Vulcera.",
+        "iLvl2": "L’effet de régénération de PV de [Détermination purgatrice] passe à {0}.",
+        "iLvl3": "[Enfer ardent] niveau +2 ; [Détermination purgatrice] niveau +1.",
+        "iLvl4": "[Châtiment transperçant] peut désormais se déclencher toutes les 1,4 s.",
+        "iLvl5": "[Cage du désespoir] niveau +2 ; [Détermination purgatrice] niveau +1.",
+        "iLvl6": "Chaque fois que les alliés utilisent des compétences consommant de la Lucidité un total de 5 fois, déclenche automatiquement [Cage du Désespoir]. Cet effet peut se déclencher une fois toutes les {0} s."
+    },
+    "profile": {
+        "allegiance": "Prison Militaire Royale",
+        "birthplace": "Empire Hyperboréen"
+    }
+}

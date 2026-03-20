@@ -1,0 +1,165 @@
+{
+  "events": {
+    "event-ode-to-the-bloom": {
+      "title": "Ode à la floraison",
+      "description": "Connectez-vous pendant 7 jours pour recevoir des récompenses"
+    },
+    "event-under-the-apricot-petals": {
+      "title": "Sous les pétales d’abricotier"
+    },
+    "event-message-of-the-nightingale": {
+      "title": "Message du Rossignol",
+      "description": "Connectez-vous pendant 7 jours pour recevoir des récompenses"
+    },
+    "event-when-the-stone-falls": {
+      "title": "Coup irrévocable"
+    },
+    "event-drift-of-youth": {
+      "title": "Errance juvénile",
+      "description": "Connectez-vous pendant 7 jours pour recevoir des récompenses"
+    },
+    "event-celestial-accord": {
+      "title": "Présage favorable",
+      "description": "Connectez-vous pendant 7 jours pour recevoir des récompenses"
+    },
+    "event-wish-for-tranquil-peace": {
+      "title": "Vœu de Paix",
+      "description": "Connectez-vous pendant 7 jours pour recevoir des récompenses"
+    },
+    "event-wish-amidst-myriad-turns": {
+      "title": "La Danse des Mille-Serrures"
+    },
+    "event-huaxu-incense-and-marvels": {
+      "title": "Huaxu — Parfums et Merveilles",
+      "description": "Huaxu, terre paisible où flotte un parfum d’encens.\nVous y êtes convié, attendant que Zhiliu vous dévoile un paysage éthéré, à la fois immémorial et jamais vu."
+    },
+    "progression-mystic-maze": {
+      "title": "Dédale mystique",
+      "subtitle": "Abysse du Royaume Céleste – Tome I",
+      "description": "Permettez-moi de vous guider dans les sentiers sans fin du temps."
+    },
+    "event-voyage-into-the-long-night": {
+      "title": "Cap sur la longue nuit"
+    },
+    "event-step-into-the-rainveil": {
+      "title": "Sous la pluie battante"
+    },
+    "event-stranger-from-afar": {
+      "title": "Visiteuse venue d’ailleurs",
+      "description": "La marchande Zhiliu de Huaxu, que vous aviez croisée autrefois, séjourne actuellement aux Asphodèles. En tant que Chasseur de Phoxène émérite, vous avez été recommandée pour l’aider à finaliser ses préparatifs. Rassemblez les matériaux qu’elle requiert et recevez de généreuses récompenses."
+    },
+    "event-friendly-games": {
+      "title": "Jeux de l’Amitié",
+      "description": "« H-hé, attends ! ATTENDS ! Cette fois, réglons ça... poliment, d’accord !?\n  Par exemple... un pari ! Si tu réussis ce petit défi, je te donne tout le butin ! »\n  \n  — Lulu, pilleuse de loot, recroquevillée au sol, suppliant qu’on l’épargne."
+    },
+    "event-roaring-drills": {
+      "title": "Manœuvres tonitruantes",
+      "description": "Une séance d’entraînement dédiée à la précision — une mise à l’épreuve par le feu. Visez... feu ! Remplissez tous les objectifs de l’exercice."
+    },
+    "event-guiding-luno": {
+      "title": "Luno, guide des horizons"
+    },
+    "event-bountiful-day": {
+      "title": "Jour d’abondance",
+      "description": "Pendant l’événement, les Sceaux démoniaques ont un taux de butin accru dans les missions du Manuel des Vagabonds de la Nuit.\n  Des missions temporaires de Sceaux démoniaques sont également disponibles."
+    },
+    "event-a-rainbow-coloured-dream": {
+      "title": "Le Rossignol et le Rêve multicolore",
+      "description": "Quand un jeune rossignol quitte son nid, il découvre l’immensité du ciel, frôle les prairies douces... mais affronte aussi la pluie glacée et les vents furieux.\n  Pourtant, la fillette ne reculera plus : de son pinceau magique, elle peindra des rêves aux mille nuances.\n  Et dans ce monde dur et sans pitié, elle cherchera un coin de ciel éternellement clair, chaud comme dans les contes qui la font rêver."
+    },
+    "event-lunos-special-theatre": {
+      "title": "Théâtre Spécial des Luno",
+      "description": "Lorsque la Fête de la Chandelle d’Argent s’acheva dans une succession d’incidents imprévus, une nouvelle ombre s’abattit sur Givrelac.\nEn cet instant critique, encore empreint d’incertitude, celle qui se proclame le Roi Démon de la Lumière fit alors son apparition !"
+    },
+    "event-restless-hum": {
+      "title": "Tumulte agité"
+    },
+    "event-tummy-full-hands-full": {
+      "title": "Opération ventre plein"
+    },
+    "event-great-chaos-of-mechapuppets": {
+      "title": "Grand chaos des Méchapoupées",
+      "description": "Depuis toujours, les gens se disputent à en perdre la voix pour savoir qui est le plus fort, même entre figures issues de mondes sans aucun lien. Grâce à Maître Gongshang, nul besoin de citations ou de débats interminables : il suffit désormais de laisser les méchapoupées s’affronter sur l’échiquier, et d’en tirer la conclusion par la victoire ou la défaite."
+    },
+    "event-a-night-of-endless-wonders": {
+      "title": "Nuit des Mille Visages",
+      "description": "Tous ensemble, dans un joyeux chaos de transformations délirantes !"
+    },
+    "event-atlasia-calling": {
+      "title": "Voyage en Atlasia"
+    },
+    "event-top-up-refund": {
+      "title": "Remboursement de recharge"
+    },
+    "event-marks-in-the-sand": {
+      "title": "Traces dans le sable"
+    },
+    "event-when-dreams-gild-the-night": {
+      "title": "Quand les rêves se parent de nuit"
+    },
+    "event-gleam-of-flowing-waters": {
+      "title": "Souffle azuré",
+      "description": "Que les flots lavent la poussière, et que les vagues apaisent l’esprit."
+    },
+    "event-bon-voyage": {
+      "title": "Pèlerinage du long voyage"
+    },
+    "event-hymn-of-abundance": {
+      "title": "Hymne d’abondance"
+    },
+    "event-helix-of-bonds": {
+      "title": "Spirale des liens"
+    },
+    "event-intersecting-footprints": {
+      "title": "Chemins qui se croisent"
+    },
+    "event-curated-sealed-missive": {
+      "title": "Mandat scellé sélectionné"
+    },
+    "event-covenant-of-avian-spirit": {
+      "title": "Serment de l’Oiseau onirique",
+      "description": "L’Oiseau onirique vous apporte une nouvelle branche, et avec elle, de nouvelles épreuves.\nTerminez les Épreuves de l’Oiseau onirique à durée limitée pour obtenir les récompenses de l’événement."
+    },
+    "event-where-the-wind-rises": {
+      "title": "Où se lève le vent, questionner l’Azur"
+    },
+    "event-wishens-daring-adventures": {
+      "title": "Chroniques périlleuses des Wishen",
+      "description": "Pensées inachevées, vœux non exaucés... Portées par ces êtres nés du hasard, les aventures renaissent en silence."
+    },
+    "event-starry-sojourn": {
+      "title": "Croisière étoilée",
+      "description": "Obtenez des récompenses en fonction du temps total passé dans les Zones en coop pendant l’événement"
+    },
+    "event-treasure-ledger": {
+      "title": "Registre des trésors"
+    },
+    "event-return-to-atlasia": {
+      "title": "Retour à Atlasia"
+    },
+    "event-traces-in-the-sand": {
+      "title": "Traces dans le sable"
+    },
+    "event-across-silent-mountains-along-flowing-rivers": {
+      "title": "Montagnes immobiles, fleuves en marche",
+      "description": "Dans l’entrelacs des coupes et des voix, s’écoulent des affrontements muets."
+    },
+    "banner-summer-dreams-aflutter": {
+      "title": "Songes d’été"
+    },
+    "banner-oceans-distant-rhythm": {
+      "title": "Rythme lointain de l’océan"
+    },
+    "banner-nocturnal-narration": {
+      "title": "Veillée des confidences"
+    },
+    "progression-immersive-theatre": {
+      "title": "Théâtre immersif",
+      "description": "Vous êtes à la fois spectateur et acteur du récit. Entrez dans votre propre scène — là où le courage affronte les plus puissants adversaires, et où la joie d’un dénouement parfait vous attend."
+    },
+    "event-phoxhunter-summit": {
+      "title": "Sommet du Chasseur de Phoxène",
+      "description": "La compétition est gravée dans la nature humaine. Elle a porté nos peuples, les a faits grandir et perdurer jusqu’à aujourd’hui.\nMais ici, il ne s’agit pas de la loi du plus fort. C’est une rivalité maîtrisée — un feu qui insuffle l’élan au groupe et forge les légendes."
+    }
+  }
+}

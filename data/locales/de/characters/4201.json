@@ -1,0 +1,59 @@
+{
+    "name": "Yuming",
+    "subtitle": "Sündenloser Gefangener",
+    "skills": {
+        "4201": {
+            "ExThunderDamage": "SCH des [Fisch-Drachen-Tanzes]",
+            "FallAttackDamage": "SCH des [Sternenlichtabstiegs]",
+            "FallAttackExtraRate": "SCH des [Milchstraßensturzes]",
+            "FallAttackRadius": "Schadenradius des [Sternenlichtabstiegs]",
+            "Skill02SummonHp": "Max. SCH-Absorption von [Xuanjiao]",
+            "ThunderDamage": "SCH des [Tobenden Donners]",
+            "ThunderDamageRadius": "Schadenradius des [Tobenden Donners]",
+            "term_BonusAttack": "Drachenrufwolken",
+            "term_FallAttack": "Sternenlichtabstieg",
+            "term_Marks": "Widerschuppe",
+            "term_Skill2Buff": "Fisch-Drachen-Tanz",
+            "term_Summon": "Xuanjiao-Besessenheit",
+            "term_SuperFallAttack": "Milchstraßensturz",
+            "term_exp_BonusAttack": "Erzeugt [Tobende Donner] bei Zielen, die durch [Sternenlichtabstieg] oder [Milchstraßensturz] Schaden erlitten haben, und verursacht Elektro-Flächenschaden. Es werden maximal 5 Ziele ausgewählt.",
+            "term_exp_FallAttack": "Stürzt mit hoher Geschwindigkeit herab und verursacht Elektro-Flächenschaden beim Aufprall. Dieser Angriff wird als Sturzangriff mit Nahkampfwaffen angesehen. Der Einsatz dieser Fähigkeit im Zustand [Xuanjiao-Besessenheit] löst [Drachenrufwolken] aus.",
+            "term_exp_Marks": "Die Widerschuppe bleibt bestehen, wobei maximal 6 Schuppen gleichzeitig existieren. Die Schuppen werden entfernt, wenn der Zustand [Xuanjiao-Besessenheit] endet.",
+            "term_exp_Skill2Buff": "Wenn Fähigkeits-SCH bei einem Ziel verursacht wird, das mit [Donnernder Ansturm] belegt ist, wird zusätzlicher Elektro-SCH verursacht. Kann alle 3 Sek. beim gleichen Ziel ausgelöst werden.",
+            "term_exp_Summon": "Immun gegen Trefferstarre. Xuanjiao schwebt um [Yuming] herum und verursacht beim Kontakt mit Gegnern alle 2 Sekunden einmal Elektro-SCH pro Gegner.\n Xuanjiao kann den SCH, den [Yuming] erleidet, absorbieren. Wenn die absorbierte Menge einen festgelegten Prozentsatz von [Yuming]s max. LP erreicht, endet [Xuanjiao-Besessenheit].",
+            "term_exp_SuperFallAttack": "Verbraucht alle [Widerschuppen], um den verursachten SCH für sich selbst und Verbündete zu erhöhen.\n Stürzt anschließend mit hoher Geschwindigkeit herab und verursacht Elektro-Flächenschaden beim Aufprall. Dieser Angriff wird als Sturzangriff mit Nahkampfwaffen angesehen. Der Einsatz dieser Fähigkeit im Zustand [Xuanjiao-Besessenheit] löst [Drachenrufwolken] aus."
+        },
+        "420101": {
+            "name": "Stürzender Gewitterfall",
+            "description": "Yuming springt in die Luft und der nächste Sturzangriff wird durch [Sternenlichtabstieg] ersetzt.\n Der Einsatz dieser Fähigkeit im Zustand [Xuanjiao-Besessenheit] gewährt Yuming 1 [Widerschuppe].\n Wenn die [Widerschuppen]-Anzahl ihren Höchstwert erreicht, wird [Sternenlichtabstieg] zu [Milchstraßensturz] verstärkt."
+        },
+        "420102": {
+            "name": "Düsterschuppen",
+            "description": "Verursacht Elektro-SCH an Gegnern vor sich und tritt in den Zustand [Xuanjiao-Besessenheit] ein.\n Wenn aktiv, erhalten die Figur und Elektro-Verbündete [Fisch-Drachen-Tanz]."
+        },
+        "420103": {
+            "name": "Himmelsgebrüll",
+            "description": "Wenn Schaden mit einer Nahkampfwaffe verursacht wird, werden Gegner mit [Donnernder Ansturm] belegt, der ihre Elektro-Resistenz reduziert.\n Während [Xuanjiao-Besessenheit] wird [Donnernder Ansturm] automatisch auf alle Gegner angewendet."
+        },
+        "420104": {
+            "name": "Donnergrollen",
+            "description": "Yuming erhält 6 [Widerschuppen], wenn [Düsterschuppen] eingesetzt wird."
+        },
+        "420191": {
+            "name": "Galopp nach Nordwesten",
+            "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht die Moral für sich selbst und Elektro-Verbündete."
+        }
+    },
+    "introns": {
+        "iLvl1": "Während [Xuanjiao-Besessenheit] gewährt jeder [Stürzende Gewitterfall] 1 zusätzliche [Widerschuppe]. Der Einsatz von [Milchstraßensturz] erhöht außerdem die Waffenreichweite um {0} und die Fähigkeitsreichweite um {1} für sich selbst und Verbündete für {2} Sek.",
+        "iLvl2": "Der SCH des [Fisch-Drachen-Tanzes] wird auf {0} seines Basis-SCH erhöht.",
+        "iLvl3": "Stufe von [Stürzender Gewitterfall] +2; Stufe von [Himmelsgebrüll] +1.",
+        "iLvl4": "Sturzangriff verursacht zusätzlichen SCH in Höhe von {0} des Yumings Fähigkeits-SCH, bis zu {1}.",
+        "iLvl5": "Stufe von [Düsterschuppen] +2; Stufe von [Himmelsgebrüll] +1.",
+        "iLvl6": "[Sternenlichtabstieg] und [Milchstraßensturz] verursachen {0} mehr Schaden bei Zielen, die mit [Donnernder Ansturm] belegt sind. Der Einsatz von [Milchstraßensturz] stellt {1} der SCH-Absorption von [Xuanjiao] wieder her."
+    },
+    "profile": {
+        "allegiance": "Magistrat von Yingtian",
+        "birthplace": "Huaxu"
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "name": "Yuming",
+    "subtitle": "L’Éclair Entravé",
+    "skills": {
+        "4201": {
+            "DebuffRadius": "Rayon d’effet de [Fureur foudroyante]",
+            "ExThunderDamage": "Dégâts de [Fureur foudroyante]",
+            "FallAttackDamage": "Dégâts de [Fracas étoilé]",
+            "FallAttackExtraRate": "Dégâts de [Fracas astral]",
+            "FallAttackRadius": "Rayon des dégâts de [Fracas étoilé]/[Fracas astral]",
+            "Skill02SummonHp": "Absorption max. de dégâts de [Xuanjiao]",
+            "ThunderDamage": "Dégâts de [Tonnerres impétueux]",
+            "ThunderDamageRadius": "Rayon des dégâts de [Tonnerres impétueux]",
+            "term_BonusAttack": "Nuées du dragon",
+            "term_FallAttack": "Fracas étoilé",
+            "term_Marks": "Écaille inversée",
+            "term_Skill2Buff": "Fureur foudroyante",
+            "term_Summon": "Éveil de Xuanjiao",
+            "term_SuperFallAttack": "Fracas astral",
+            "term_exp_BonusAttack": "Fait apparaître des [Tonnerres impétueux] sur les cibles touchées par [Fracas étoilé] ou [Fracas astral], infligeant des DGT Électro de zone.\nMaximum : 5 cibles affectées.",
+            "term_exp_FallAttack": "Tombe en piqué à grande vitesse et inflige des Dégâts Électro de zone à l’impact.\nCette attaque est considérée comme une Attaque plongeante d’arme de mêlée.\nSous l’état [Éveil de Xuanjiao], déclenche également [Nuées du dragon].",
+            "term_exp_Marks": "Effet permanent pouvant atteindre 6 cumuls. Tous les cumuls d’[Écaille inversée] sont dissipés à la fin de l’état [Éveil de Xuanjiao].",
+            "term_exp_Skill2Buff": "Lorsqu’une cible affectée par [Fureur foudroyante] subit des dégâts infligés par [Yuming] ou par un allié Électro, elle subit une instance supplémentaire de Dégâts Électro provenant de [Yuming].\nCet effet peut être déclenché au maximum une fois toutes les 2 s par cible.",
+            "term_exp_Summon": "Ne subit pas d’interruption lors des dégâts reçus. Xuanjiao gravite autour de [Yuming].\nLorsque [Yuming] subit des dégâts affectant ses PV, Xuanjiao absorbe ces dégâts.\nUne fois qu’un certain pourcentage des PV max de [Yuming] a été absorbé, l’état [Éveil de Xuanjiao] prend fin.",
+            "term_exp_SuperFallAttack": "Consomme toutes les [Écailles inversées] et augmente les dégâts infligés par le personnage.\nSe projette ensuite au sol à grande vitesse, infligeant des Dégâts Électro de zone à l’impact.\nCette attaque est considérée comme une Attaque plongeante d’arme de mêlée.\nSous l’état [Éveil de Xuanjiao], déclenche également [Nuées du dragon]."
+        },
+        "420101": {
+            "name": "Chute foudroyante",
+            "description": "Yuming bondit dans les airs, et sa prochaine Attaque plongeante est remplacée par [Fracas étoilé].\nSi l’action est effectuée sous l’état [Éveil de Xuanjiao], Yuming obtient 1 [Écaille inversée].\nLorsque le nombre maximal d’[Écailles inversées] est atteint, [Fracas étoilé] se renforce et devient [Fracas astral]."
+        },
+        "420102": {
+            "name": "Écailles sinistres",
+            "description": "Inflige des Dégâts Électro de zone aux ennemis en face, puis entre en état [Éveil de Xuanjiao]. Tant que cet état est actif, [Fureur foudroyante] est appliqué de façon continue aux ennemis proches."
+        },
+        "420103": {
+            "name": "Effleurer les cieux",
+            "description": "Pendant l’état [Éveil de Xuanjiao], vous et vos alliés Électro bénéficiez d’une augmentation des dégâts infligés."
+        },
+        "420104": {
+            "name": "Tonnerre retentissant",
+            "description": "Lorsqu’il utilise [Écailles sinistres], Yuming gagne 6 [Écailles inversées]."
+        },
+        "420191": {
+            "name": "Galop en cascade",
+            "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente la Vigueur de soi-même et des alliés Électro."
+        }
+    },
+    "introns": {
+        "iLvl1": "Pendant l’état [Éveil de Xuanjiao], chaque [Chute foudroyante] octroie une [Écaille inversée] supplémentaire.\nL’utilisation de [Fracas astral] augmente la Portée d’attaque d’arme de {0} et la Portée de compétence de {1} pour vous et vos alliés, pendant {2} s.",
+        "iLvl2": "[Fureur foudroyante] inflige désormais {0} de ses dégâts de base.",
+        "iLvl3": "[Chute foudroyante] niveau +2 ; [Effleurer les cieux] niveau +1.",
+        "iLvl4": "Les Attaques plongeantes au corps à corps infligent des Dégâts Électro supplémentaires équivalents à {0} de la Puissance de compétence de Yuming, jusqu’à un maximum de {1}.",
+        "iLvl5": "[Écailles sinistres] niveau +2 ; [Effleurer les cieux] niveau +1.",
+        "iLvl6": "Sous l’état [Éveil de Xuanjiao], la Pénétration de tous les Attributs augmente de {0}.\nAprès avoir déclenché cumulativement {1} effets de dégâts de [Fureur foudroyante], une instance supplémentaire de dégâts de [Fureur foudroyante], équivalente à son multiplicateur initial de {2}, est infligée à toutes les cibles affectées. Cet effet ne peut être déclenché qu’une fois toutes les {3} s."
+    },
+    "profile": {
+        "allegiance": "Magistrat de Yingtian",
+        "birthplace": "Huaxu"
+    }
+}

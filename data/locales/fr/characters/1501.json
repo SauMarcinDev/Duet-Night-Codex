@@ -1,0 +1,46 @@
+{
+    "name": "Lisbell",
+    "subtitle": "Résilience · Courroux",
+    "skills": {
+        "1501": {
+            "DmgdDown": "Réduction des dégâts subis sous [Tension]",
+            "ExtraTime": "Durée de [Tension]",
+            "FullHeavyAttackDmg": "Dégâts d’attaque chargée (niveau S)",
+            "HeavyAttackCombo": "Points de combo générés pendant la charge",
+            "HeavyAttackLoopSp": "Coût en Lucidité pendant la charge",
+            "HeavyAttackSp": "Coût en Lucidité pendant la charge",
+            "PassiveLevel": "× niveau de Renforcement de [Samaël]",
+            "PassiveTime": "Durée du Renforcement de [Samaël]",
+            "term_Buff01": "Tension",
+            "term_exp_Buff01": "Confère une immunité aux interruptions et réduit les dégâts subis."
+        },
+        "150101": {
+            "name": "Au nom de la Résilience",
+            "description": "Bondit en avant et inflige 3 fois des Dégâts Lumino de zone le long de la trajectoire, puis retombe en infligeant à nouveau des Dégâts Lumino de zone."
+        },
+        "150102": {
+            "name": "J’en peux plus !",
+            "description": "Change l’arme de mêlée en [Samaël] et inflige des Dégâts Lumino aux ennemis devant. Réactiver la compétence retire [Samaël].\nLes Attaques normales avec [Samaël] enchaînent jusqu’à 4 coups.\nMaintenir l’attaque charge un coup puissant : la Lucidité est consommée pendant la charge. Pendant la charge, vous gagnez des points de combo toutes les 0,5 s et entrez en état [Tension].\nRelâcher l’attaque, atteindre le niveau de Combo maximal ou manquer de Lucidité déclenche une Attaque chargée infligeant des Dégâts Lumino de zone devant le personnage."
+        },
+        "150103": {
+            "name": "Hmpf !",
+            "description": "Lorsque le niveau de Combo augmente, inflige des Dégâts Lumino aux ennemis proches et renforce [Samaël].\nAux niveaux de Combo C/B/A/S, [Samaël] gagne un Renforcement de niveau 1/2/3/4.\nSi le niveau de Combo diminue, le Renforcement actuel persiste un court instant.\nSelon le niveau de Renforcement de [Samaël], la Portée d’attaque et la Chance de déclenchement de l’arme de Consonance augmentent."
+        },
+        "150104": {
+            "name": "Plus j’y pense, plus ça m’énerve !",
+            "description": "Après avoir utilisé l’Attaque chargée de [Samaël] au niveau de Combo S, la durée de [Tension] est prolongée."
+        }
+    },
+    "introns": {
+        "iLvl1": "Utiliser [Au nom de la Résilience] augmente l’ATQ du personnage de {0} pendant {1} s.",
+        "iLvl2": "Lorsque des dégâts déclenchent un Effet supplémentaire, gagne 1 point de combo supplémentaire.",
+        "iLvl3": "[Au nom de la Résilience] niveau +2 ; [Hmpf !] niveau +1.",
+        "iLvl4": "Lorsque le niveau de Combo augmente, obtient {0} points de combo supplémentaires.",
+        "iLvl5": "[J’en peux plus !] niveau +2 ; [Hmpf !] niveau +1.",
+        "iLvl6": "Après avoir utilisé [J’en peux plus !] ou l’Attaque chargée de [Samaël], obtient +{0} Dégâts Lumino pendant {1} s."
+    },
+    "profile": {
+        "allegiance": "Église Élyséenne",
+        "birthplace": "Église Élyséenne"
+    }
+}

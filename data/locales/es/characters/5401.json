@@ -1,0 +1,42 @@
+{
+    "name": "Daphne",
+    "subtitle": "Gracia en la Lluvia",
+    "skills": {
+        "5401": {
+            "BuffSustain": "Duración de [Fórmula de Purificación]",
+            "DebuffSustain": "Duración de [Fórmula de Decadencia]",
+            "term_Buff": "Fórmula de Purificación",
+            "term_Debuff": "Fórmula de Decadencia",
+            "term_exp_Buff": "Obtiene Daño Anemo adicional.",
+            "term_exp_Debuff": "Disminuye el ATQ y recibe Daño Periódico Anemo cada 2 s."
+        },
+        "540101": {
+            "name": "Efusión Esmeralda",
+            "description": "Obtiene el efecto [Efusión Esmeralda]. Durante la duración del efecto, el área cercano se llena de humo alquímico, restaura continuamente PV del usuario y aliados, y aplica continuamente disminución de Velocidad de Movimiento a los enemigos en el área.\nDurante [Efusión Esmeralda], obtiene 2 [Proyectiles de Azoth] por segundo."
+        },
+        "540102": {
+            "name": "Síntesis de Repulsión",
+            "description": "Proporciona curación al usuario y aliados y aplica [Fórmula de Purificación]. Inmoviliza brevemente a los enemigos cercanos y les aplica [Fórmula de Decadencia].\nObtiene [Proyectil de Azoth] según la suma total de objetivos aliados y enemigos afectados, hasta un máximo de 12."
+        },
+        "540103": {
+            "name": "Proyectil de Azoth",
+            "description": "Al poseer [Proyectil de Azoth], aumenta la Probabilidad de Activación de Arma a distancia. Puede almacenar un máximo de 30 [Proyectiles de Azoth]. Cada disparo con Arma a distancia consume 1 [Proyectil de Azoth]."
+        },
+        "540104": {
+            "name": "Lágrima Argentada",
+            "description": "Al poseer [Proyectil de Azoth], al infligir daño con arma a distancia, aplica 1 vez adicional el Daño Periódico de [Fórmula de Decadencia] del objetivo. El daño se calcula según la Probabilidad de Activación de Arma a distancia de Daphne."
+        }
+    },
+    "introns": {
+        "iLvl1": "Durante [Efusión Esmeralda], el daño infligido del usuario y aliados aumenta en {0}.",
+        "iLvl2": "Durante [Efusión Esmeralda], los [Proyectiles de Azoth] obtenidos por segundo aumentan a {0}.",
+        "iLvl3": "[Efusión Esmeralda] nivel +2; [Proyectil de Azoth] nivel +1.",
+        "iLvl4": "Por cada [Proyectil de Azoth] consumido, restaura {0} puntos de Cordura.",
+        "iLvl5": "[Síntesis de Repulsión] nivel +2; [Proyectil de Azoth] nivel +1.",
+        "iLvl6": "Cuando un objetivo con [Fórmula de Purificación] inflige daño a un objetivo con [Fórmula de Decadencia], obtiene 1 acumulación que aumenta el daño infligido en {0}, con una duración de {1} s, hasta un máximo de {2} acumulaciones. Este efecto solo puede activarse una vez por segundo."
+    },
+    "profile": {
+        "allegiance": "La 13.ª Legión",
+        "birthplace": "Imperio Hiperbóreo"
+    }
+}

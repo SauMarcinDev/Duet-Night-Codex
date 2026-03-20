@@ -1,0 +1,44 @@
+{
+    "name": "Rebecca",
+    "subtitle": "Aurelia-Affinität",
+    "skills": {
+        "2101": {
+            "DotDamage": "SCH des [Gifts der Liebe]",
+            "DotRadius": "Übertragungsradius von [Gift der Liebe]",
+            "DotSustain": "Dauer des [Gifts der Liebe]",
+            "Skill02": "Erhöhung des SCH pro Stapelung [Gift der Liebe]",
+            "term_Dot": "Gift der Liebe",
+            "term_Summon": "Beschworenes Objekt: Aurelia Aurita",
+            "term_exp_Dot": "Verursacht Hydro-SCH einmal alle 2 Sek. Wenn ein Gegner, der mit [Gift der Liebe] belegt ist, besiegt wird, überträgt er sein eigenes [Gift der Liebe] entsprechend der aktuellen Stapelzahl und der verbleibenden Dauer auf nahe Gegner.",
+            "term_exp_Summon": "Erbt 100 % von Rebeccas Attributen und fügt nahe Gegnern fortlaufend Hydro-SCH zu."
+        },
+        "210101": {
+            "name": "Aurelische Berührung",
+            "description": "Beschwört 1 [Aurelia Aurita]. Es können maximal 3 gleichzeitig existieren."
+        },
+        "210102": {
+            "name": "Ladas Liebestau",
+            "description": "Verursacht Hydro-SCH an Gegnern in der Nähe – der Schaden erhöht sich je nach Anzahl der [Gift der Liebe]-Stapelungen, mit denen die Gegner belegt sind."
+        },
+        "210103": {
+            "name": "Prüfung der wahren Liebe",
+            "description": "Wenn mit einer Nahkampfwaffe oder [Aurelia Aurita]s Angriff Schaden verursacht wird, wird das Ziel mit 1 Stapelung [Gift der Liebe] belegt, bis zu 6 Stapelungen."
+        },
+        "210104": {
+            "name": "Liebeskummer-Synergie",
+            "description": "Beim Verursachen von SCH mit Standardangriff mit Nahkampfwaffen besteht die Chance, den SCH von [Gift der Liebe] des Ziels einmal zusätzlich anzuwenden.\n Beim Verursachen von SCH mit [Ladas Liebestau] wird dieser Effekt ausgelöst."
+        }
+    },
+    "introns": {
+        "iLvl1": "Beim Auslösen des Bonuseffekts wird das Ziel mit 1 zusätzlicher Stapelung [Gift der Liebe] belegt.",
+        "iLvl2": "Erhöht die maximale Anzahl von [Aurelia Aurita], die auf dem Feld erlaubt sind, auf 5, und die Stapelung-Obergrenze von [Gift der Liebe] auf 8.",
+        "iLvl3": "Stufe von [Aurelische Berührung] +2; Stufe von [Prüfung der wahren Liebe] +1.",
+        "iLvl4": "Erleidet {0} weniger Schaden durch Ziele, die mit [Gift der Liebe] belegt sind.",
+        "iLvl5": "Stufe von [Ladas Liebestau] +2; Stufe von [Prüfung der wahren Liebe] +1.",
+        "iLvl6": "Wenn ein Ziel, das mit [Gift der Liebe] belegt ist, besiegt wird, erhöht sich Rebeccas ANG um {0} für {1} Sek., bis zu {2}‑mal stapelbar. Die Dauer des Effekts wird bei jeder neuen Stapelung aktualisiert."
+    },
+    "profile": {
+        "allegiance": "Unabhängig",
+        "birthplace": "Republik Luca"
+    }
+}

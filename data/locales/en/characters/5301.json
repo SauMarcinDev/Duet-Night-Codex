@@ -1,0 +1,53 @@
+{
+    "name": "Psyche",
+    "subtitle": "Chrysalis' Daydream",
+    "skills": {
+        "5301": {
+            "ExtraConvertRate": "Ultra Shield Conversion Percentage",
+            "ExtraHpConsume": "HP Loss per second",
+            "Skill01Damage": "[Ethereal Powder] DMG",
+            "Skill01Damage2": "[Powder Stigma] DMG",
+            "Skill01Range": "[Phantasm] Effect Radius",
+            "Skill01SpCost": "Sanity Cost",
+            "Skill01Sustain": "[Powder Stigma] Duration",
+            "SummonedDamage": "[Phantasm] DMG",
+            "SummonedSlow": "[Phantasm] SPD Decrease",
+            "section_skill01_01": "Chrysalis Dreamweave",
+            "section_skill01_02": "Phototaxis",
+            "term_Skill01": "Phototaxis",
+            "term_Skill01Mark": "Powder Stigma",
+            "term_Summon": "Phantasm",
+            "term_exp_Skill01": "Charges forward in the air and releases 16 [Ethereal Powders]. The [Ethereal Powders] automatically lock onto 1 enemy, dealing Anemo Damage and inflicting 1 stack of [Powder Stigma], up to 12 stacks.",
+            "term_exp_Skill01Mark": "When a target afflicted with [Powder Stigma] takes Ranged Weapon DMG from [Psyche], 1 stack of [Powder Stigma] is consumed to deal Anemo Damage.",
+            "term_exp_Summon": "Once created, the Phantasm continuously slows down nearby enemies. After 5 seconds, it deals Anemo Damage to nearby enemies and vanishes. \nWhen a new [Phantasm] is created, the existing [Phantasm] immediately deals Anemo Damage and vanishes."
+        },
+        "530101": {
+            "name": "Chrysalis Dreamweave",
+            "description": "Creates 1 [Phantasm] and then flashes forward. This skill can be used at any time without interrupting Psyche's current action. In [Flamboyance] state, this skill is replaced with [Phototaxis]."
+        },
+        "530102": {
+            "name": "Fluorescent Eclosion",
+            "description": "Enters [Flamboyance] state and gains the ability to fly.\nWhen in [Flamboyance] state, Psyche can only use skills and shoot. [Flamboyance] state continuously consumes Sanity, and when Sanity drops to 0 or this skill is used again, [Flamboyance] state ends.\n\nWhen Psyche's HP percentage is above 15%, [Flamboyance] state consumes HP insteand of Sanity. The consumed HP will be converted into Ultra Shield at a certain percentage."
+        },
+        "530103": {
+            "name": "Amberlight",
+            "description": "When dealing CRIT damage, Psyche gains one of the following buffs at random: ATK Boost, Skill Intensity Boost, or Resolve Boost.\nIncreases Psyche's damage for each buff she gains, up to 12 buffs."
+        },
+        "530104": {
+            "name": "Ephemeral as Dew",
+            "description": "When using [Fluorescent Eclosion], if Psyche's HP percentage is no less than 75%, gains [Ephemeral as Dew].\n[Ephemeral as Dew]: When triggering the effect of Morale/Resolve, it regards Psyche's HP percentage as 1%. This effect can only be triggered once every 120s."
+        }
+    },
+    "introns": {
+        "iLvl1": "Using [Chrysalis Dreamweave] or [Phototaxis] restores {0} of Psyche's Max HP and increases Psyche's damage by {1} for {2}s.",
+        "iLvl2": "While in [Flamboyance], fires 16 [Ethereal Powder] particles every {0}s. When [Ethereal Powder] or [Powder Stigma] deals damage, there is a {1} chance to spawn a [Phantasm] at the target's location.",
+        "iLvl3": "[Chrysalis Dreamweave] Level +2; [Amberlight] Level +1.",
+        "iLvl4": "When in [Flamboyance] state, Psyche gains [Eclosion].\n[Eclosion]: Grants immunity to Hitstun, decreases Damage Taken by {0}, and increases Auto Pick-up Range by 15.",
+        "iLvl5": "[Fluorescent Eclosion] Level +2; [Amberlight] Level +1.",
+        "iLvl6": "During [Flamboyance] state, increases Psyche's PEN stats by {0}."
+    },
+    "profile": {
+        "allegiance": "Unaffiliated",
+        "birthplace": "Hyperborean Empire"
+    }
+}

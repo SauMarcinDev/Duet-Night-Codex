@@ -1,0 +1,243 @@
+{
+    "ATK": {
+        "name": "ATK"
+    },
+    "ATK_Dark": {
+        "name": "Umbro ATK",
+        "description": "When triggering bonus effects, inflicts 1 stack that deals periodic Umbro DMG to the target for 6s and decreases the target's Stance recovery speed, up to 6 stacks."
+    },
+    "ATK_Fire": {
+        "name": "Pyro ATK",
+        "description": "When triggering Bonus Effect: Pyro, inflicts a stack that deals periodic Pyro DMG to the target for 6s, up to 6 stacks."
+    },
+    "ATK_Light": {
+        "name": "Lumino ATK",
+        "description": "When triggering bonus effects, inflicts a stack that deals periodic Lumino DMG to the target for 6s, up to 6 stacks, and refreshes the remaining duration of all bonus effects."
+    },
+    "ATK_Slash": {
+        "name": "Slash ATK",
+        "description": "When triggering Bonus Effect: Slash, the Slash Damage dealt to the target's Shield is multiplied by 2."
+    },
+    "ATK_Smash": {
+        "name": "Smash ATK",
+        "description": "When triggering Bonus Effect: Smash, the reduction to the target's Stance is multiplied by 2."
+    },
+    "ATK_Spike": {
+        "name": "Spike ATK",
+        "description": "When triggering Bonus Effect: Spike, the Spike Damage dealt to the target's HP is multiplied by 1.5."
+    },
+    "ATK_Thunder": {
+        "name": "Electro ATK",
+        "description": "When triggering Bonus Effect: Electro, inflicts a stack that deals periodic Electro DMG to the target for 6s, up to 6 stacks."
+    },
+    "ATK_Water": {
+        "name": "Hydro ATK",
+        "description": "When triggering Bonus Effect: Hydro, inflicts a stack that deals periodic Hydro DMG to the target for 6s, up to 6 stacks."
+    },
+    "ATK_Wind": {
+        "name": "Anemo ATK",
+        "description": "When triggering Bonus Effect: Anemo, inflicts a stack that deals periodic Anemo DMG to the target for 6s, up to 6 stacks."
+    },
+    "AtkUp": {
+        "name": "ATK Boost"
+    },
+    "AttackRange": {
+        "name": "ATK Range"
+    },
+    "AtkRangeUp": {
+        "name": "ATK Range"
+    },
+    "AttackRange_Bullet": {
+        "name": "Projectile Explosion Range"
+    },
+    "AttackSpeed": {
+        "name": "ATK Speed"
+    },
+    "AtkSpeedUp": {
+        "name": "ATK Speed"
+    },
+    "AttackSpeed_FallAttack": {
+        "name": "Plunging ATK Speed"
+    },
+    "AttackSpeed_HeavyAttack": {
+        "name": "Charged ATK Speed"
+    },
+    "AttackSpeed_Reload": {
+        "name": "Reload Speed"
+    },
+    "AttackSpeed_SlideAttack": {
+        "name": "Sliding Attack SPD"
+    },
+    "BulletConver": {
+        "name": "Ammo Conversion Rate",
+        "description": "The rate of ammo gained from the \"Ammo Supply Chest\" being converted into ammo for this weapon."
+    },
+    "BulletJumpVelocityModifier": {
+        "name": "Helix Leap Speed"
+    },
+    "BulletMax": {
+        "name": "Max Ammo"
+    },
+    "BulletSpeed": {
+        "name": "Projectile SPD"
+    },
+    "CRD": {
+        "name": "CRIT Damage"
+    },
+    "CrdUp": {
+        "name": "CRIT Damage"
+    },
+    "CRI": {
+        "name": "CRIT Chance",
+        "description": "When CRIT Chance exceeds 100%, it increases the CRIT Level, dealing higher CRIT Damage."
+    },
+    "CriUp": {
+        "name": "CRIT Chance",
+        "description": "When CRIT Chance exceeds 100%, it increases the CRIT Level, dealing higher CRIT Damage."
+    },
+    "ComboHoldTime": {
+        "name": "Combo Duration"
+    },
+    "DEF": {
+        "name": "DEF"
+    },
+    "DropDistance": {
+        "name": "Auto-Pickup Range"
+    },
+    "ES": {
+        "name": "Shield"
+    },
+    "MaxEs": {
+        "name": "Shield"
+    },
+    "EnmityValue": {
+        "name": "Resolve",
+        "description": "The lower the HP percentage, the higher the damage dealt."
+    },
+    "ExcelWeaponTag": {
+        "name": "Weapon",
+        "description": "When equipped with a corresponding weapon, increases the weapon's attack by 20%."
+    },
+    "FallAttackRate": {
+        "name": "Plunge DMG"
+    },
+    "Hp": {
+        "name": "HP"
+    },
+    "JumpVelocityModifier": {
+        "name": "Jump Speed"
+    },
+    "LevelLimit": {
+        "name": "Level Cap"
+    },
+    "MagazineCapacity": {
+        "name": "Mag Capacity"
+    },
+    "MaxAvoidExecuteTimes": {
+        "name": "Dodge Attempts"
+    },
+    "MaxComboCount": {
+        "name": "Max Combo"
+    },
+    "MaxHp": {
+        "name": " Max HP"
+    },
+    "MaxSp": {
+        "name": "Max Sanity"
+    },
+    "ModSlotNum": {
+        "name": "Demon Wedge Slot"
+    },
+    "ModVolume": {
+        "name": "Demon Wedge Tolerance"
+    },
+    "MultiShoot": {
+        "name": "Multishot",
+        "description": "The chance of firing 1 additional projectile when shooting, which does not consume ammo. When it exceeds 100%, there is a chance to fire more than 1 additional projectile."
+    },
+    "MultiShootUpLayer": {
+        "name": "Multishot",
+        "description": "The chance of firing 1 additional projectile when shooting, which does not consume ammo. When it exceeds 100%, there is a chance to fire more than 1 additional projectile."
+    },
+    "MultiShootModifierRate": {
+        "name": "Weapon Multishot"
+    },
+    "NormalAttackRate": {
+        "name": "Normal Attack DMG"
+    },
+    "OnceDamagedPercent": {
+        "name": "Max damage taken per hit (% of Max HP)"
+    },
+    "RayLength": {
+        "name": "Beam Length"
+    },
+    "ReloadBulletNoLoss": {
+        "name": "Chance to reload without consuming Ammo"
+    },
+    "SkillEfficiency": {
+        "name": "Skill Efficiency",
+        "description": "Affects the Sanity Cost of a skill."
+    },
+    "DamagedRate": {
+        "name": "Damage Received"
+    },
+    "HitMontageRate": {
+        "name": "Damage Taken Rate",
+        "description": "Speeds up recovery after being hit or knocked down. Higher values shorten the time you remain staggered."
+    },
+    "SkillIntensity": {
+        "name": "Skill Intensity",
+        "description": "Affects Skill DMG and the effect magnitude of buffs/debuffs."
+    },
+    "SkillRange": {
+        "name": "Skill Range",
+        "description": "Affects the range of skill effects."
+    },
+    "SkillRangeUp": {
+        "name": "Skill Range",
+        "description": "Affects the range of skill effects."
+    },
+    "SkillSustain": {
+        "name": "Skill Duration",
+        "description": "Affects the duration of skill effects."
+    },
+    "SlideAttackRate": {
+        "name": "Sliding Attack DMG"
+    },
+    "SlideFrictionModifier": {
+        "name": "Sliding Friction"
+    },
+    "Sp": {
+        "name": "Initial Sanity"
+    },
+    "SpRecoverValue": {
+        "name": "Natural Sanity Recovery Rate"
+    },
+    "StrongValue": {
+        "name": "Morale",
+        "description": "The higher the HP percentage, the higher the damage dealt."
+    },
+    "TriggerEsRate": {
+        "name": "Shield Reduce on Bonus Effect: Slash"
+    },
+    "TriggerHpRate": {
+        "name": "HP Reduce on Bonus Effect: Spike"
+    },
+    "TriggerProbModifierValue": {
+        "name": "Weapon Trigger Probability"
+    },
+    "TriggerProbability": {
+        "name": "Trigger Probability",
+        "description": "The chance of triggering Bonus Effects upon a single hit. Once triggered, if the attack deals multiple types of damage, all relevant Bonus Effects will take effect at once."
+    },
+    "TriggerProb": {
+        "name": "Trigger Probability",
+        "description": "The chance of triggering Bonus Effects upon a single hit. Once triggered, if the attack deals multiple types of damage, all relevant Bonus Effects will take effect at once."
+    },
+    "WeaponCRIModifierRate": {
+        "name": "Weapon CRIT Chance"
+    },
+    "ToleranceCap": {
+        "name": "Tolerance Cap"
+    }
+}

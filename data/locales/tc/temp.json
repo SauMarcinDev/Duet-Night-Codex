@@ -1,0 +1,23 @@
+{
+    "Abyss": {
+        "name": "沉浸式戲劇",
+        "Abyss_1": "經典劇目",
+        "Abyss_2": "不朽劇目",
+        "Abyss_3": "熱映劇目",
+        "Abyss_A": "勇者征程",
+        "Abyss_B": "勇者歸途"
+    },
+    "ActiveGeniemon": "活力魔靈",
+    "Allegiance": "勢力",
+    "BirthDay": "生日",
+    "BirthPlace": "出生地",
+    "CharacterInfo": "角色介紹",
+    "Gender": {
+        "name": "性別",
+        "Female": "女",
+        "Male": "男"
+    },
+    "InactiveGeniemon": "失活魔靈",
+    "RedemptionCode": "使用兌換碼",
+    "Source": "思緒片段來源"
+}
