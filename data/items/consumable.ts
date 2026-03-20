@@ -42,7 +42,6 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket01',
 		description: '206.description',
 		category: 'Consumable',
-		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.text_dailygoal',
@@ -67,7 +66,6 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket02',
 		description: '207.description',
 		category: 'Consumable',
-		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -92,7 +90,6 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket03',
 		description: '208.description',
 		category: 'Consumable',
-		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -117,7 +114,6 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Ticket04',
 		description: '209.description',
 		category: 'Consumable',
-		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.shop_main',
@@ -142,7 +138,6 @@ export const CONSUMABLE: Item[] = [
 		icon: 'T_Resource_Raid_Ticket',
 		description: '217.description',
 		category: 'Consumable',
-		type: 'Consume',
 		source: [
 			{
 				text: 'sources.entries.access.text_raid_dungeonreward',

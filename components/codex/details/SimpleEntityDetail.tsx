@@ -41,6 +41,7 @@ import {
   getLocalizedItemLabel,
   getLocalizedItemName,
   getLocalizedItemSources,
+  getLocalizedItemType,
 } from "@/lib/items";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -843,6 +844,7 @@ export function ItemDetail({
   const sourceLabel = getLocalizedItemLabel(dictionary, "source", "Source");
   const effectLabel = getLocalizedItemLabel(dictionary, "effect", "Effect");
   const localizedCategory = getLocalizedItemCategory(dictionary, entity.category);
+  const localizedType = entity.type ? getLocalizedItemType(dictionary, entity.type) : null;
 
   return (
     <section className="rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] p-4">
@@ -870,8 +872,8 @@ export function ItemDetail({
             />
           </div>
           <p className="mt-3 text-sm text-[var(--text-muted)]">{categoryLabel}: {localizedCategory}</p>
-          {entity.type ? (
-            <p className="text-sm text-[var(--text-muted)]">{typeLabel}: {entity.type}</p>
+          {localizedType ? (
+            <p className="text-sm text-[var(--text-muted)]">{typeLabel}: {localizedType}</p>
           ) : null}
           <p className="text-sm text-[var(--accent-gold)]">Rarity: {entity.rarity} Star</p>
           {effectText ? (

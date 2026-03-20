@@ -82,7 +82,6 @@ function getItemImageBases(fileName: string, hints?: ItemImageHints): string[] {
 
   if (
     normalizedCategory === "gesture"
-    || normalizedType === "gestureitem"
   ) {
     candidateDirectories.push("actions");
   }

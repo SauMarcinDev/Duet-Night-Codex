@@ -8,7 +8,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31001001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1001001,
@@ -22,7 +21,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31001002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1001002,
@@ -36,7 +34,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31001003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1001003,
@@ -50,7 +47,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31001004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1001004,
@@ -64,7 +60,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31001005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1001005,
@@ -78,7 +73,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31001006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1001006,
@@ -92,7 +86,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31002001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1002001,
@@ -106,7 +99,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31002002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1002002,
@@ -120,7 +112,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31002003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1002003,
@@ -134,7 +125,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31003001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1003001,
@@ -148,7 +138,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31003002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1003002,
@@ -162,7 +151,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31003003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1003003,
@@ -176,7 +164,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31003004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1003004,
@@ -190,7 +177,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004001,
@@ -204,7 +190,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004002,
@@ -218,7 +203,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004003,
@@ -232,7 +216,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004004,
@@ -246,7 +229,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004005,
@@ -260,7 +242,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004006,
@@ -274,7 +255,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004007,
@@ -288,7 +268,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31004008.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1004008,
@@ -302,7 +281,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005001,
@@ -316,7 +294,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005002,
@@ -330,7 +307,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005003,
@@ -344,7 +320,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005004,
@@ -358,7 +333,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005005,
@@ -372,7 +346,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005006,
@@ -386,7 +359,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005007,
@@ -400,7 +372,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005008.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005008,
@@ -414,7 +385,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005009.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005009,
@@ -428,7 +398,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31005010.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1005010,
@@ -442,7 +411,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006001,
@@ -456,7 +424,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006002,
@@ -470,7 +437,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006003,
@@ -484,7 +450,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006004,
@@ -498,7 +463,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006005,
@@ -512,7 +476,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006006,
@@ -526,7 +489,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006007,
@@ -540,7 +502,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006008.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006008,
@@ -554,7 +515,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006009.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006009,
@@ -568,7 +528,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31006010.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1006010,
@@ -582,7 +541,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007001,
@@ -596,7 +554,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007002,
@@ -610,7 +567,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007003,
@@ -624,7 +580,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007004,
@@ -638,7 +593,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007005,
@@ -652,7 +606,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007006,
@@ -666,7 +619,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007007,
@@ -680,7 +632,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007008.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007008,
@@ -694,7 +645,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007009.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007009,
@@ -708,7 +658,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31007010.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1007010,
@@ -722,7 +671,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31008001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1008001,
@@ -736,7 +684,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31008002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1008002,
@@ -750,7 +697,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31008003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1008003,
@@ -764,7 +710,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31008004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1008004,
@@ -778,7 +723,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009001,
@@ -792,7 +736,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009002,
@@ -806,7 +749,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009003,
@@ -820,7 +762,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009004,
@@ -834,7 +775,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009005,
@@ -848,7 +788,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009006,
@@ -862,7 +801,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009007,
@@ -876,7 +814,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31009008.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1009008,
@@ -890,7 +827,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010001,
@@ -904,7 +840,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010002,
@@ -918,7 +853,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010003,
@@ -932,7 +866,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010004,
@@ -946,7 +879,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010005,
@@ -960,7 +892,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010006,
@@ -974,7 +905,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010007,
@@ -988,7 +918,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010008.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010008,
@@ -1002,7 +931,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010009.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010009,
@@ -1016,7 +944,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010010.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010010,
@@ -1030,7 +957,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010011.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010011,
@@ -1044,7 +970,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010012.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010012,
@@ -1058,7 +983,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010013.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010013,
@@ -1072,7 +996,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010014.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010014,
@@ -1086,7 +1009,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010015.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010015,
@@ -1100,7 +1022,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010016.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010016,
@@ -1114,7 +1035,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010017.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010017,
@@ -1128,7 +1048,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010018.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010018,
@@ -1142,7 +1061,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010019.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010019,
@@ -1156,7 +1074,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31010020.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1010020,
@@ -1170,7 +1087,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011001.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011001,
@@ -1184,7 +1100,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011002.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011002,
@@ -1198,7 +1113,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011003.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011003,
@@ -1212,7 +1126,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011004.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011004,
@@ -1226,7 +1139,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011005.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011005,
@@ -1240,7 +1152,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011006.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011006,
@@ -1254,7 +1165,6 @@ export const MUSIC: Item[] = [
 		icon: 'T_Piano_Shop2',
 		description: '31011007.description',
 		category: 'Music',
-		type: 'Music',
 		effect: {
 			kind: 'UnlockBGM',
 			rawValue: 1011007,

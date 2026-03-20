@@ -8,7 +8,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Heitao',
 		description: '1011101.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1101,
@@ -22,7 +21,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Tuosi',
 		description: '1011103.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1103,
@@ -36,7 +34,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Baonu',
 		description: '1011501.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1501,
@@ -50,7 +47,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Nifu',
 		description: '1011502.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1502,
@@ -64,7 +60,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Kezhou',
 		description: '1011503.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1503,
@@ -78,7 +73,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Kezhou',
 		description: '1011504.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1503,
@@ -92,7 +86,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Nvzhu',
 		description: '1011601.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1601,
@@ -106,7 +99,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Feina',
 		description: '1011801.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 1801,
@@ -120,7 +112,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Shuimu',
 		description: '1012101.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 2101,
@@ -134,7 +125,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Shuimu',
 		description: '1012102.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 2102,
@@ -148,7 +138,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Zhangyu',
 		description: '1012301.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 2301,
@@ -162,7 +151,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Baiheng',
 		description: '1012401.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 2401,
@@ -176,7 +164,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Linen',
 		description: '1013101.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 3101,
@@ -190,7 +177,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Xier',
 		description: '1013102.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 3102,
@@ -204,7 +190,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Yeer',
 		description: '1013103.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 3103,
@@ -218,7 +203,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Haier',
 		description: '1013201.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 3201,
@@ -232,7 +216,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Kami',
 		description: '1013202.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 3202,
@@ -246,7 +229,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Maer',
 		description: '1013301.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 3301,
@@ -260,7 +242,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Lise',
 		description: '1014101.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 4101,
@@ -274,7 +255,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Zhiliu',
 		description: '1014102.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 4102,
@@ -288,7 +268,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Yuming',
 		description: '1014201.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 4201,
@@ -302,7 +281,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Landi',
 		description: '1014202.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 4202,
@@ -316,7 +294,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Xibi',
 		description: '1014301.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 4301,
@@ -330,7 +307,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Songlu',
 		description: '1015101.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 5101,
@@ -344,7 +320,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Aote',
 		description: '1015102.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 5102,
@@ -358,7 +333,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Saiqi',
 		description: '1015301.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 5301,
@@ -372,7 +346,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Dafu',
 		description: '1015401.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 5401,
@@ -386,7 +359,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Resource_CallPhantom_Empty',
 		description: '1110000.description',
 		category: 'Phantom',
-		type: 'PhantomItem_Empty',
 		effect: {
 			kind: 'CancelPhantom',
 		},
@@ -398,7 +370,6 @@ export const PHANTOM: Item[] = [
 		icon: 'T_Phantom_Nanzhu',
 		description: '101160101.description',
 		category: 'Phantom',
-		type: 'PhantomItem',
 		effect: {
 			kind: 'CallPhantom',
 			rawValue: 160101,

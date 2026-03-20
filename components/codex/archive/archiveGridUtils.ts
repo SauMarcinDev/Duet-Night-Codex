@@ -7,7 +7,7 @@ import {
   getLocalizedGeniemonVariantName,
 } from "@/lib/geniemons";
 import { getNestedTranslation } from "@/lib/i18n";
-import { getLocalizedItemCategory, getLocalizedItemNameById } from "@/lib/items";
+import { getLocalizedItemCategory, getLocalizedItemNameById, getLocalizedItemType } from "@/lib/items";
 import { getCharacterImageBases, getGenericEntityImageBases } from "@/lib/media";
 import { getNormalizedReleaseStatus } from "@/lib/release";
 import { getLocalizedWeaponType } from "@/lib/weapons";
@@ -128,9 +128,12 @@ export function getArchiveFilterOptionLabel(
     if (localizedItemCategory) return localizedItemCategory;
   }
 
+  if (groupKey === "type") {
+    return getLocalizedItemType(dictionary, option);
+  }
+
   if (
-    groupKey === "type"
-    || groupKey === "preferredMelee"
+    groupKey === "preferredMelee"
     || groupKey === "preferredRanged"
     || groupKey === "meleeType"
     || groupKey === "rangedType"
@@ -325,7 +328,8 @@ function getArchiveEntrySubtitle(
     const category = typeof entry.tags.category === "string" ? entry.tags.category : "";
     const type = typeof entry.tags.type === "string" ? entry.tags.type : "";
     const localizedCategory = category ? getLocalizedItemCategory(dictionary, category) : "";
-    return [localizedCategory, type].filter(Boolean).join(" / ");
+    const localizedType = type ? getLocalizedItemType(dictionary, type) : "";
+    return [localizedCategory, localizedType].filter(Boolean).join(" / ");
   }
 
   if (kind !== "weapons") return entry.subtitle;

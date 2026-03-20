@@ -72,6 +72,13 @@ export function getLocalizedItemCategory(
   return getNestedTranslation(dictionary ?? {}, `categories.${category}`, category) || category;
 }
 
+export function getLocalizedItemType(
+  dictionary: Record<string, unknown> | undefined,
+  type: string
+): string {
+  return getNestedTranslation(dictionary ?? {}, `types.${type}`, type) || type;
+}
+
 export function getLocalizedItemSources(
   dictionary: Record<string, unknown> | undefined,
   item: Item
