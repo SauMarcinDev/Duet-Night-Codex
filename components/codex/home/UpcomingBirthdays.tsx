@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useLayoutEffect, useState } from "react";
 import Link from "next/link";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
@@ -20,8 +21,15 @@ type UpcomingBirthdaysProps = {
   items: UpcomingBirthdayItem[];
 };
 
+const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
 export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
+  const [hasHydrated, setHasHydrated] = useState(false);
+
+  useHydratingLayoutEffect(() => {
+    setHasHydrated(true);
+  }, []);
 
   return (
     <section className="rounded-2xl border border-[var(--panel-border)] glass-panel p-5 fade-up stagger-4">
@@ -34,7 +42,9 @@ export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
 
       <div className="space-y-2.5">
         {items.map((birthday) => {
-          const titleName = showInternalNames ? birthday.internalName : birthday.localizedName;
+          const shouldShowInternalNames = hasHydrated && showInternalNames;
+          const shouldShowInternalIds = hasHydrated && showInternalIds;
+          const titleName = shouldShowInternalNames ? birthday.internalName : birthday.localizedName;
 
           return (
             <Link
@@ -65,7 +75,7 @@ export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
                       <p className="truncate text-sm font-semibold text-white transition-colors group-hover:text-[var(--accent-gold)]">
                         {titleName}
                       </p>
-                      {showInternalIds && (
+                      {shouldShowInternalIds && (
                         <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 font-mono text-[10px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
                           {birthday.id}
                         </span>

@@ -4,6 +4,7 @@ import { ServerReset } from "@/components/codex/home/ServerReset";
 import { HomeNotices } from "@/components/codex/home/HomeNotices";
 import { CurrentTime } from "@/components/codex/home/CurrentTime";
 import { UpcomingBirthdays, type UpcomingBirthdayItem } from "@/components/codex/home/UpcomingBirthdays";
+import { UIIcon } from "@/components/codex/media/UIIcon";
 import { CHARACTERS } from "@/data";
 import { getLocalizedTimelineEvents } from "@/data/timeline";
 import {
@@ -14,8 +15,7 @@ import {
   localizePath,
   Locale,
 } from "@/lib/i18n";
-
-import { UIIcon } from "@/components/codex/media/UIIcon";
+import { HOME_NAV_LINKS } from "@/components/codex/codexNavLinks";
 
 export const revalidate = 3600;
 
@@ -37,32 +37,14 @@ type UpcomingBirthday = {
 const UPCOMING_BIRTHDAY_LIMIT = 4;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 
-const QUICK_LINKS = [
-  {
-    href: "/timeline",
-    label: "Timeline",
-    description: "Game events & banner history",
-    icon: <UIIcon src="/ui/timeline.svg" />,
-    color: "from-[var(--accent-purple)] to-[var(--accent-blue)]",
-    glow: "rgba(184,85,224,0.3)",
-  },
-  {
-    href: "/archive/characters",
-    label: "Characters",
-    description: "Stats, skills & constellations",
-    icon: <UIIcon src="/ui/characters.svg" scale={1.2} />,
-    color: "from-[var(--accent-gold)] to-[#ff9060]",
-    glow: "rgba(240,192,96,0.3)",
-  },
-  {
-    href: "/archive/weapons",
-    label: "Weapons",
-    description: "All weapons & refinements",
-    icon: <UIIcon src="/ui/weapons.svg" scale={1.2} />,
-    color: "from-[var(--accent-teal)] to-[var(--accent-blue)]",
-    glow: "rgba(64,212,192,0.3)",
-  },
-];
+const QUICK_LINK_DESCRIPTIONS: Record<string, string> = {
+  "/timeline": "Game events & banner history",
+  "/archive/characters": "Stats, skills & constellations",
+  "/archive/weapons": "All weapons & refinements",
+  "/archive/geniemons": "Companions, forms & categories",
+  "/archive/wedges": "Mods, tracks & resonance tools",
+  "/archive/items": "Materials, currencies & consumables",
+};
 
 function isLeapYear(year: number): boolean {
   return year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
@@ -191,49 +173,51 @@ export default async function HomePage({
         </div>
       </section>
 
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-        {QUICK_LINKS.map((link, i) => (
-          <Link
-            key={link.href}
-            href={localizePath(locale, link.href)}
-            className={`group relative overflow-hidden rounded-2xl border border-[var(--panel-border)]
-                glass-panel p-5 card-hover fade-up stagger-${i + 1}`}
-          >
-            <div
-              className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-              style={{ background: `radial-gradient(circle at 30% 50%, ${link.glow}, transparent 70%)` }}
-            />
-
-            <div className="relative z-10 flex items-start gap-4">
+      <div className="grid grid-cols-1 gap-4 xl:grid-cols-[minmax(0,1fr)_340px] xl:items-start">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {HOME_NAV_LINKS.map((link, i) => (
+            <Link
+              key={link.href}
+              href={localizePath(locale, link.href)}
+              className={`group relative overflow-hidden rounded-2xl border border-[var(--panel-border)]
+                glass-panel p-4 card-hover fade-up stagger-${(i % 3) + 1} min-h-[104px]`}
+            >
               <div
-                className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl
-                    bg-gradient-to-br ${link.color} shadow-lg
+                className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                style={{ background: `radial-gradient(circle at 30% 50%, ${link.homeGlow}, transparent 70%)` }}
+              />
+
+              <div className="relative z-10 flex h-full items-start gap-3.5 pr-7">
+                <div
+                  className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl
+                    bg-gradient-to-br ${link.homeColor} shadow-lg
                     transition-transform duration-300 group-hover:scale-110`}
-                style={{ boxShadow: `0 4px 20px ${link.glow}` }}
-              >
-                <span className="text-white">{link.icon}</span>
+                  style={{ boxShadow: `0 4px 20px ${link.homeGlow}` }}
+                >
+                  <span className="text-white">
+                    <UIIcon src={link.iconSrc} scale={link.iconScale ?? 1} className="h-5 w-5" />
+                  </span>
+                </div>
+                <div className="min-w-0">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)] transition-colors group-hover:text-white">
+                    {link.label}
+                  </p>
+                  <p className="mt-1 text-xs leading-snug text-[var(--text-faint)]">
+                    {QUICK_LINK_DESCRIPTIONS[link.href]}
+                  </p>
+                </div>
               </div>
-              <div className="min-w-0">
-                <p className="text-sm font-bold uppercase tracking-widest text-[var(--text-muted)] group-hover:text-white transition-colors">
-                  {link.label}
-                </p>
-                <p className="text-[var(--text-faint)] text-xs mt-0.5 leading-snug">
-                  {link.description}
-                </p>
+
+              <div className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[var(--text-faint)] transition-all duration-300 group-hover:translate-x-1 group-hover:text-white">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
               </div>
-            </div>
+            </Link>
+          ))}
+        </div>
 
-            <div className="absolute right-4 top-1/2 -translate-y-1/2 text-[var(--text-faint)] transition-all duration-300 group-hover:translate-x-1 group-hover:text-white">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </div>
-          </Link>
-        ))}
-      </div>
-
-      <div className="flex justify-end">
-        <div className="w-full lg:max-w-[360px]">
+        <div className="xl:sticky xl:top-8">
           <UpcomingBirthdays items={localizedBirthdays} />
         </div>
       </div>

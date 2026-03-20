@@ -8,50 +8,7 @@ import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
 import { CodexSettingsButton } from "@/components/codex/settings/CodexSettingsButton";
 import { localizePath, stripLocaleFromPath } from "@/lib/i18n";
 import { UIIcon } from "./media/UIIcon";
-
-interface NavLink {
-  href: string;
-  label: string;
-  icon: React.ReactNode;
-}
-
-const NAV_LINKS: NavLink[] = [
-  {
-    href: "/",
-    label: "Home",
-    icon: <UIIcon src="/ui/home.svg" className="w-5 h-5" scale={1.1} />,
-  },
-  {
-    href: "/timeline",
-    label: "Timeline",
-    icon: <UIIcon src="/ui/timeline.svg" className="w-5 h-5" />,
-  },
-  {
-    href: "/archive/characters",
-    label: "Characters",
-    icon: <UIIcon src="/ui/characters.svg" className="w-5 h-5" scale={1.2} />,
-  },
-  {
-    href: "/archive/weapons",
-    label: "Weapons",
-    icon: <UIIcon src="/ui/weapons.svg" className="w-5 h-5" scale={1.2} />,
-  },
-  {
-    href: "/archive/geniemons",
-    label: "Geniemon",
-    icon: <UIIcon src="/ui/geniemons.svg" className="w-5 h-5" />,
-  },
-  {
-    href: "/archive/wedges",
-    label: "Wedges",
-    icon: <UIIcon src="/ui/wedges.svg" className="w-5 h-5" />,
-  },
-  {
-    href: "/archive/items",
-    label: "Items",
-    icon: <UIIcon src="/ui/items.svg" className="w-5 h-5" />,
-  },
-];
+import { CODEX_NAV_LINKS } from "@/components/codex/codexNavLinks";
 
 function isActive(pathname: string, href: string): boolean {
   if (href === "/") return pathname === "/";
@@ -111,7 +68,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
 
       {/* Nav links */}
       <nav className="flex flex-1 flex-col gap-1 px-2.5 overflow-hidden">
-        {NAV_LINKS.map((item) => {
+        {CODEX_NAV_LINKS.map((item) => {
           const active = isActive(normalizedPathname, item.href);
           return (
             <Link
@@ -134,7 +91,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
               <div className="flex h-11 w-[45px] min-w-[45px] items-center justify-center">
                 <div className={`transition-transform duration-200 group-hover/item:scale-110
                   ${active ? "drop-shadow-[0_0_6px_rgba(240,192,96,0.6)]" : ""}`}>
-                  {item.icon}
+                  <UIIcon src={item.iconSrc} className="w-5 h-5" scale={item.iconScale ?? 1} />
                 </div>
               </div>
 
@@ -183,7 +140,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
 
 // ─── Mobile Bottom Nav ─────────────────────────────────────────────────────────
 // Shows only first 5 links + a "More" placeholder on tiny screens
-const MOBILE_NAV_LINKS = NAV_LINKS.slice(0, 5);
+const MOBILE_NAV_LINKS = CODEX_NAV_LINKS.slice(0, 5);
 
 function MobileBottomNav({ pathname }: { pathname: string }) {
   const currentLocale = useCurrentLocale();
@@ -211,7 +168,7 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
               }`}
           >
             <div className={`transition-transform duration-200 ${active ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.5)]" : ""}`}>
-              {item.icon}
+              <UIIcon src={item.iconSrc} className="w-5 h-5" scale={item.iconScale ?? 1} />
             </div>
             <span className="text-[9px] font-semibold tracking-wide leading-none">
               {item.label}
