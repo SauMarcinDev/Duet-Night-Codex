@@ -49,7 +49,7 @@
       "weaponKind": "Tipo de arma",
       "category": "Categoria",
       "meleeType": "Mele",
-      "rangedType": "A distancia",
+      "rangedType": "Rango",
       "attackType": "Tipo de ataque",
       "trackType": "Tipo de track",
       "wedgeCategory": "Categoria",
@@ -67,7 +67,7 @@
     },
     "weaponCategories": {
       "Melee": "Mele",
-      "Ranged": "A distancia"
+      "Ranged": "Rango"
     },
     "wedgeCategories": {
       "Standard": "Estándar",
