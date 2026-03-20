@@ -1,12 +1,12 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 type Region = "Asia" | "Europe" | "America";
 
 interface ResetConfig {
-	offset: number;    // UTC offset in hours
-	resetHour: number; // Hour of daily reset (0-23, server-local)
+	offset: number;
+	resetHour: number;
 }
 
 const REGION_CONFIGS: Record<Region, ResetConfig> = {
@@ -32,12 +32,11 @@ function calcTimeLeft(now: Date, config: ResetConfig): string {
 	return `${h.toString().padStart(2, "0")}h ${m.toString().padStart(2, "0")}m ${s.toString().padStart(2, "0")}s`;
 }
 
-export function ServerReset() {
+export function ServerReset({ compact = false }: { compact?: boolean }) {
 	const [activeRegion, setActiveRegion] = useState<Region>("Asia");
-	const [timeLeft, setTimeLeft] = useState("");
 	const [serverOffset, setServerOffset] = useState(0);
+	const [nowMs, setNowMs] = useState(() => Date.now());
 
-	// Sync once with time API to correct system clock drift
 	useEffect(() => {
 		(async () => {
 			try {
@@ -50,48 +49,63 @@ export function ServerReset() {
 					setServerOffset(new Date(data.dateTime).getTime() - Date.now());
 				}
 			} catch {
-				// Silently fall back to local clock
+				// Silently fall back to local clock.
 			}
 		})();
 	}, []);
 
-	const tick = useCallback(() => {
-		const now = new Date(Date.now() + serverOffset);
-		setTimeLeft(calcTimeLeft(now, REGION_CONFIGS[activeRegion]));
-	}, [activeRegion, serverOffset]);
-
 	useEffect(() => {
-		tick();
-		const id = setInterval(tick, 1000);
+		const id = setInterval(() => {
+			setNowMs(Date.now());
+		}, 1000);
 		return () => clearInterval(id);
-	}, [tick]);
+	}, []);
+
+	const countdownText = useMemo(() => {
+		return calcTimeLeft(new Date(nowMs + serverOffset), REGION_CONFIGS[activeRegion]);
+	}, [activeRegion, nowMs, serverOffset]);
 
 	return (
-		<div>
-			<h2 className="heading-bar text-xl mb-4">Server Reset</h2>
+		<div
+			className={
+				compact
+					? "mt-3 rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] p-3 shadow-inner"
+					: ""
+			}
+		>
+			<div className={compact ? "mb-2.5 flex items-center justify-between gap-3" : "mb-4"}>
+				<h2 className={compact ? "heading-bar text-sm" : "heading-bar text-xl"}>Server Reset</h2>
+				{compact && (
+					<span className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[var(--text-faint)]">
+						Daily cycle
+					</span>
+				)}
+			</div>
 
-			{/* Region tabs */}
-			<div className="flex gap-1.5 mb-4">
+			<div className={compact ? "mb-3 flex gap-1.5" : "mb-4 flex gap-1.5"}>
 				{REGIONS.map((region) => (
 					<button
 						key={region}
+						type="button"
 						onClick={() => setActiveRegion(region)}
-						className={`tab-pill flex-1 text-center ${activeRegion === region ? "active" : ""}`}
+						className={`tab-pill flex-1 text-center ${activeRegion === region ? "active" : ""} ${compact ? "px-2 py-1 text-[11px]" : ""}`}
 					>
 						{region}
 					</button>
 				))}
 			</div>
 
-			{/* Countdown */}
-			<div className="flex flex-col items-center justify-center rounded-xl
-        border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.2)]
-        py-5 px-4 shadow-inner">
-				<p className="font-display text-5xl font-bold tabular-nums tracking-tight
-          gradient-text-gold text-glow-gold min-h-[1.2em]">
-					{timeLeft || "──:──:──"}
+			<div
+				className={`flex flex-col items-center justify-center rounded-xl border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.2)] shadow-inner ${compact ? "px-3 py-3.5" : "px-4 py-5"}`}
+			>
+				<p
+					className={`min-h-[1.2em] font-display font-bold tabular-nums tracking-tight gradient-text-gold text-glow-gold ${compact ? "text-3xl md:text-4xl" : "text-5xl"}`}
+				>
+					{countdownText}
 				</p>
-				<p className="mt-1.5 text-[10px] font-semibold uppercase tracking-widest text-[var(--text-faint)]">
+				<p
+					className={`font-semibold uppercase tracking-widest text-[var(--text-faint)] ${compact ? "mt-1 text-[9px]" : "mt-1.5 text-[10px]"}`}
+				>
 					until {activeRegion} daily reset
 				</p>
 			</div>

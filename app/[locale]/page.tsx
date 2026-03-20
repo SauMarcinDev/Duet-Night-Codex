@@ -182,6 +182,7 @@ export default async function HomePage({
             </p>
 
             <CurrentTime />
+            <ServerReset compact />
           </div>
 
           <div className="stagger-2 fade-up">
@@ -231,12 +232,10 @@ export default async function HomePage({
         ))}
       </div>
 
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_360px]">
-        <section className="rounded-2xl border border-[var(--panel-border)] glass-panel p-5 fade-up stagger-3">
-          <ServerReset />
-        </section>
-
-        <UpcomingBirthdays items={localizedBirthdays} />
+      <div className="flex justify-end">
+        <div className="w-full lg:max-w-[360px]">
+          <UpcomingBirthdays items={localizedBirthdays} />
+        </div>
       </div>
     </div>
   );
