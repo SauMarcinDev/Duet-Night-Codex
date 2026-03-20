@@ -60,6 +60,18 @@
     },
     "help": {
       "filterHint": "Un clic inclut · deux clics excluent · troisième clic ou clic droit réinitialise"
+    },
+    "weaponKinds": {
+      "Standard": "Standard",
+      "Consonance": "Consonance"
+    },
+    "weaponCategories": {
+      "Melee": "Mêlée",
+      "Ranged": "Distance"
+    },
+    "wedgeCategories": {
+      "Standard": "Standard",
+      "Core": "Central"
     }
   },
   "suitabilityTypes": {

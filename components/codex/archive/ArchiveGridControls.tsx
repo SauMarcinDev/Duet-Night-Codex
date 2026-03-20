@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { ArchiveKind, FilterGroup, getKindLabel } from "@/lib/archive";
 import { FilterState, SortDirection, SortKey } from "@/lib/codex-persistence";
+import { parseArchiveRarity } from "@/lib/archiveLocalization";
 import { getNestedTranslation } from "@/lib/i18n";
 import { getElementAssetKey } from "@/lib/elements";
 import { getWedgeTrackAssetKey } from "@/lib/wedges";
@@ -69,6 +70,21 @@ function ArchiveFilterOptionIcon({
   const isWeaponFamily = isWeaponType || groupKey === "modType";
   const isGeniemonCategory = kind === "geniemons" && groupKey === "category";
   const weaponIconLookupKey = getWeaponIconLookupKey(option);
+
+  if (groupKey === "rarity" && parseArchiveRarity(option)) {
+    return (
+      <svg
+        aria-hidden="true"
+        width="13"
+        height="13"
+        viewBox="0 0 24 24"
+        className={`${iconOpacityClass} transition-opacity`}
+        fill="currentColor"
+      >
+        <path d="M12 2.8l2.7 5.48 6.05.88-4.38 4.28 1.03 6.03L12 16.6l-5.4 2.87 1.03-6.03L3.25 9.16l6.05-.88L12 2.8z" />
+      </svg>
+    );
+  }
 
   if (isElement) {
     return (
@@ -181,7 +197,7 @@ function ArchiveFilterGroupRow({
         {group.options.map((option) => {
           const mode = filterState[group.key]?.[option] ?? "neutral";
           const isAvailable = filterAvailability[group.key]?.[option] ?? true;
-          const localizedFilterOptionLabel = getArchiveFilterOptionLabel(group.key, option, dictionary, useTrackShapeAsName);
+          const localizedFilterOptionLabel = getArchiveFilterOptionLabel(group.key, option, kind, dictionary, useTrackShapeAsName);
 
           const modeClass = mode === "include"
             ? "border-[rgba(80,220,140,0.5)] bg-[rgba(80,220,140,0.12)] text-white shadow-[0_0_10px_rgba(80,220,140,0.18)]"

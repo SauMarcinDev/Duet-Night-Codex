@@ -60,6 +60,18 @@
     },
     "help": {
       "filterHint": "한 번 클릭해 포함 · 두 번 클릭해 제외 · 세 번째 클릭 또는 우클릭으로 초기화"
+    },
+    "weaponKinds": {
+      "Standard": "표준",
+      "Consonance": "공명"
+    },
+    "weaponCategories": {
+      "Melee": "근접",
+      "Ranged": "원거리"
+    },
+    "wedgeCategories": {
+      "Standard": "표준",
+      "Core": "중앙"
     }
   },
   "suitabilityTypes": {

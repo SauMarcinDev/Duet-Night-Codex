@@ -21,6 +21,7 @@ import { getNormalizedReleaseStatus } from "@/lib/release";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import { getNestedTranslation } from "@/lib/i18n";
 import { getElementAssetKey, getLocalizedElementName } from "@/lib/elements";
+import { getLocalizedArchiveWedgeCategory } from "@/lib/archiveLocalization";
 import {
 	formatSignedWedgeValue,
 	formatWedgeValue,
@@ -667,7 +668,7 @@ export function WedgeDetail({
 
                   {entity.category === "Core" && (
                     <span className="rounded border border-[rgba(240,192,96,0.32)] bg-[rgba(240,192,96,0.14)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f3c975] backdrop-blur-sm">
-                      Core
+                      {getLocalizedArchiveWedgeCategory(dictionary, entity.category)}
                     </span>
                   )}
                 </div>

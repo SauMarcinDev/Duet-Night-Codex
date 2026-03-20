@@ -60,6 +60,18 @@
     },
     "help": {
       "filterHint": "1回クリックで含める・2回で除外・3回目または右クリックでリセット"
+    },
+    "weaponKinds": {
+      "Standard": "標準",
+      "Consonance": "共鳴"
+    },
+    "weaponCategories": {
+      "Melee": "近接",
+      "Ranged": "遠隔"
+    },
+    "wedgeCategories": {
+      "Standard": "標準",
+      "Core": "中核"
     }
   },
   "suitabilityTypes": {

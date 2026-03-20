@@ -23,6 +23,7 @@ import {
 } from "@/components/codex/archive/archiveGridUtils";
 import { getCharacterImageFormats } from "@/lib/media";
 import { localizePath } from "@/lib/i18n";
+import { getLocalizedArchiveWeaponCategory } from "@/lib/archiveLocalization";
 import {
   getLocalizedGeniemonBaseName,
   getLocalizedGeniemonVariantName,
@@ -344,6 +345,7 @@ function WeaponArchiveSections({
       {["Melee", "Ranged"].map((cat, index) => {
         const catEntries = entriesByCategory[cat as keyof typeof entriesByCategory];
         if (catEntries.length === 0) return null;
+        const localizedCategory = getLocalizedArchiveWeaponCategory(dictionary, cat);
 
         return (
           <div key={cat} className="flex flex-col gap-6">
@@ -353,7 +355,7 @@ function WeaponArchiveSections({
             <div className="relative flex items-center gap-4">
               <div className="h-8 w-1.5 rounded-full bg-gradient-to-b from-[var(--accent-gold)] to-[var(--accent-purple)]" />
               <h2 className="font-display text-2xl font-bold uppercase italic tracking-tight text-white/95 md:text-3xl">
-                {cat} <span className="font-light not-italic opacity-50">Weapons</span>
+                {localizedCategory} <span className="font-light not-italic opacity-50">Weapons</span>
               </h2>
               <span className="mb-1 rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-bold text-white/40">
                 {catEntries.length}

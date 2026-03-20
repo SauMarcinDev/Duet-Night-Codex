@@ -60,6 +60,18 @@
     },
     "help": {
       "filterHint": "Click once to include · twice to exclude · third click or right click resets"
+    },
+    "weaponKinds": {
+      "Standard": "Standard",
+      "Consonance": "Consonance"
+    },
+    "weaponCategories": {
+      "Melee": "Melee",
+      "Ranged": "Ranged"
+    },
+    "wedgeCategories": {
+      "Standard": "Standard",
+      "Core": "Core"
     }
   },
   "suitabilityTypes": {

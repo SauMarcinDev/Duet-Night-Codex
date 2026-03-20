@@ -60,6 +60,18 @@
     },
     "help": {
       "filterHint": "Ein Klick schließt ein · zwei Klicks schließen aus · dritter Klick oder Rechtsklick setzt zurück"
+    },
+    "weaponKinds": {
+      "Standard": "Standard",
+      "Consonance": "Konsonanz"
+    },
+    "weaponCategories": {
+      "Melee": "Nahkampf",
+      "Ranged": "Fernkampf"
+    },
+    "wedgeCategories": {
+      "Standard": "Standard",
+      "Core": "Zentral"
     }
   },
   "suitabilityTypes": {

@@ -60,6 +60,18 @@
     },
     "help": {
       "filterHint": "單擊加入 · 雙擊排除 · 第三次點擊或右鍵重置"
+    },
+    "weaponKinds": {
+      "Standard": "標準",
+      "Consonance": "共鳴"
+    },
+    "weaponCategories": {
+      "Melee": "近戰",
+      "Ranged": "遠程"
+    },
+    "wedgeCategories": {
+      "Standard": "標準",
+      "Core": "中央"
     }
   },
   "suitabilityTypes": {

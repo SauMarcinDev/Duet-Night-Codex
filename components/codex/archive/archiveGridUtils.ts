@@ -1,4 +1,10 @@
 import { ArchiveKind, ArchiveListEntry, FilterGroup } from "@/lib/archive";
+import {
+  getArchiveRarityLabel,
+  getLocalizedArchiveWeaponCategory,
+  getLocalizedArchiveWeaponKind,
+  getLocalizedArchiveWedgeCategory,
+} from "@/lib/archiveLocalization";
 import { getLocalizedCharacterRoleName } from "@/lib/characters";
 import { getElementAssetKey, getLocalizedElementName } from "@/lib/elements";
 import {
@@ -83,6 +89,7 @@ function getLocalizedAttackType(dictionary: Dictionary | undefined, attackType: 
 export function getArchiveFilterOptionLabel(
   groupKey: string,
   option: string,
+  kind: ArchiveKind,
   dictionary: Dictionary | undefined,
   useTrackShapeAsName = false,
 ): string {
@@ -122,14 +129,29 @@ export function getArchiveFilterOptionLabel(
   }
 
   if (groupKey === "category") {
+    if (kind === "weapons") {
+      return getLocalizedArchiveWeaponCategory(dictionary, option);
+    }
     const localizedCategory = getNestedTranslation(dictionary ?? {}, `ui.geniemons.categories.${option}`);
     if (localizedCategory) return localizedCategory;
     const localizedItemCategory = getNestedTranslation(dictionary ?? {}, `categories.${option}`);
     if (localizedItemCategory) return localizedItemCategory;
   }
 
+  if (groupKey === "weaponKind") {
+    return getLocalizedArchiveWeaponKind(dictionary, option);
+  }
+
+  if (groupKey === "wedgeCategory") {
+    return getLocalizedArchiveWedgeCategory(dictionary, option);
+  }
+
   if (groupKey === "type") {
     return getLocalizedItemType(dictionary, option);
+  }
+
+  if (groupKey === "rarity") {
+    return getArchiveRarityLabel(option);
   }
 
   if (
@@ -318,8 +340,11 @@ function getArchiveEntrySubtitle(
     const localizedModType = modType
       ? getLocalizedWedgeModType(dictionary, modType as WedgeModType) || modType
       : "";
+    const localizedWedgeCategory = wedgeCategory === "Core"
+      ? getLocalizedArchiveWedgeCategory(dictionary, wedgeCategory)
+      : "";
 
-    return [localizedSuitability, localizedModType, wedgeCategory === "Core" ? "Core" : ""]
+    return [localizedSuitability, localizedModType, localizedWedgeCategory]
       .filter(Boolean)
       .join(" / ");
   }
@@ -342,9 +367,14 @@ function getArchiveEntrySubtitle(
       : "";
   const attackType = typeof entry.tags.attackType === "string" ? entry.tags.attackType : "";
   const weaponKind = typeof entry.tags.weaponKind === "string" ? entry.tags.weaponKind : "";
+  const localizedCategory = category ? getLocalizedArchiveWeaponCategory(dictionary, category) : "";
   const localizedType = rawType ? (getLocalizedWeaponType(dictionary, rawType) || rawType) : "";
+  const localizedAttackType = attackType ? getLocalizedAttackType(dictionary, attackType) : "";
+  const localizedWeaponKind = weaponKind === "Consonance"
+    ? getLocalizedArchiveWeaponKind(dictionary, weaponKind)
+    : "";
 
-  return [category, localizedType, attackType, weaponKind === "Consonance" ? "Consonance" : ""]
+  return [localizedCategory, localizedType, localizedAttackType, localizedWeaponKind]
     .filter(Boolean)
     .join(" / ");
 }

@@ -292,7 +292,7 @@ function toListEntry(kind: ArchiveKind, entity: ArchiveEntity): ArchiveListEntry
       tags: {
         element: pet.element,
         category: pet.category,
-        rarity: `${pet.rarity} Star`,
+        rarity: String(pet.rarity),
         internalName: pet.internalName,
       },
     };
@@ -324,7 +324,7 @@ function toListEntry(kind: ArchiveKind, entity: ArchiveEntity): ArchiveListEntry
 		        wedgeCategory: wedge.category,
 		        suitabilityType: wedge.suitability.type,
 	        suitabilityElements: wedge.suitability.elements?.map((element) => String(element)),
-	        rarity: `${wedge.rarity} Star`,
+	        rarity: String(wedge.rarity),
       },
     };
   }
@@ -341,7 +341,7 @@ function toListEntry(kind: ArchiveKind, entity: ArchiveEntity): ArchiveListEntry
     tags: {
       category: item.category,
       type: item.type,
-      rarity: `${item.rarity} Star`,
+      rarity: String(item.rarity),
     },
   };
 }
