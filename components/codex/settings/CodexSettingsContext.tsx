@@ -1,11 +1,16 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useState } from "react";
+import {
+  DEFAULT_CODEX_SETTINGS,
+  parsePersistedCodexSettings,
+  PersistedCodexSettings,
+  SETTINGS_STORAGE_KEY,
+} from "@/lib/codex-persistence";
 
-const SETTINGS_STORAGE_KEY = "dnacodex.settings.v1";
 const MIN_DECIMALS = 0;
 const MAX_DECIMALS = 4;
-const DEFAULT_DECIMALS = 2;
+const DEFAULT_DECIMALS = DEFAULT_CODEX_SETTINGS.skillAttributeDecimals;
 
 type CodexSettingsContextValue = {
   skillAttributeDecimals: number;
@@ -30,34 +35,55 @@ type CodexSettingsContextValue = {
   setHighContrast: (value: boolean) => void;
   compactCards: boolean;
   setCompactCards: (value: boolean) => void;
+  hasLoadedSettings: boolean;
 };
 
 const CodexSettingsContext = createContext<CodexSettingsContextValue | null>(null);
+const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 function clampDecimals(value: number): number {
   if (!Number.isFinite(value)) return DEFAULT_DECIMALS;
   return Math.min(MAX_DECIMALS, Math.max(MIN_DECIMALS, Math.round(value)));
 }
 
-export function CodexSettingsProvider({ children }: { children: React.ReactNode }) {
-  const [skillAttributeDecimals, setSkillAttributeDecimalsState] = useState(DEFAULT_DECIMALS);
-  const [applyWeaponSkillEffectsByDefault, setApplyWeaponSkillEffectsByDefault] = useState(true);
-  const [showUnreleasedContent, setShowUnreleasedContent] = useState(false);
-  const [showInternalIds, setShowInternalIds] = useState(false);
-  const [showInternalNames, setShowInternalNames] = useState(false);
-  const [showWedgesSimpleName, setShowWedgesSimpleName] = useState(false);
-  const [useTrackShapeAsName, setUseTrackShapeAsName] = useState(false);
-  const [useVividRarityTheme, setUseVividRarityTheme] = useState(false);
-  const [highContrast, setHighContrast] = useState(false);
-  const [compactCards, setCompactCards] = useState(false);
-  const [hasLoadedSettings, setHasLoadedSettings] = useState(false);
+function getInitialCodexSettings(initialSettings?: PersistedCodexSettings): PersistedCodexSettings {
+  const fallbackSettings = initialSettings ?? DEFAULT_CODEX_SETTINGS;
+  if (typeof window === "undefined") return fallbackSettings;
+
+  try {
+    const raw = window.localStorage.getItem(SETTINGS_STORAGE_KEY);
+    return raw ? parsePersistedCodexSettings(JSON.parse(raw)) : fallbackSettings;
+  } catch {
+    return fallbackSettings;
+  }
+}
+
+export function CodexSettingsProvider({
+  children,
+  initialSettings,
+}: {
+  children: React.ReactNode;
+  initialSettings?: PersistedCodexSettings;
+}) {
+  const resolvedInitialSettings = getInitialCodexSettings(initialSettings);
+  const [skillAttributeDecimals, setSkillAttributeDecimalsState] = useState(resolvedInitialSettings.skillAttributeDecimals);
+  const [applyWeaponSkillEffectsByDefault, setApplyWeaponSkillEffectsByDefault] = useState(resolvedInitialSettings.applyWeaponSkillEffectsByDefault);
+  const [showUnreleasedContent, setShowUnreleasedContent] = useState(resolvedInitialSettings.showUnreleasedContent);
+  const [showInternalIds, setShowInternalIds] = useState(resolvedInitialSettings.showInternalIds);
+  const [showInternalNames, setShowInternalNames] = useState(resolvedInitialSettings.showInternalNames);
+  const [showWedgesSimpleName, setShowWedgesSimpleName] = useState(resolvedInitialSettings.showWedgesSimpleName);
+  const [useTrackShapeAsName, setUseTrackShapeAsName] = useState(resolvedInitialSettings.useTrackShapeAsName);
+  const [useVividRarityTheme, setUseVividRarityTheme] = useState(resolvedInitialSettings.useVividRarityTheme);
+  const [highContrast, setHighContrast] = useState(resolvedInitialSettings.highContrast);
+  const [compactCards, setCompactCards] = useState(resolvedInitialSettings.compactCards);
+  const [hasLoadedSettings, setHasLoadedSettings] = useState(typeof window !== "undefined");
 
   const setSkillAttributeDecimals = (value: number) => {
     const nextValue = clampDecimals(value);
     setSkillAttributeDecimalsState(nextValue);
   };
 
-  useEffect(() => {
+  useHydratingLayoutEffect(() => {
     try {
       const raw = window.localStorage.getItem(SETTINGS_STORAGE_KEY);
       if (!raw) {
@@ -65,49 +91,18 @@ export function CodexSettingsProvider({ children }: { children: React.ReactNode 
         return;
       }
 
-      const parsedSettings = JSON.parse(raw) as {
-        skillAttributeDecimals?: number;
-        applyWeaponSkillEffectsByDefault?: boolean;
-        showUnreleasedContent?: boolean;
-        showInternalIds?: boolean;
-        showInternalNames?: boolean;
-        showWedgesSimpleName?: boolean;
-        useTrackShapeAsName?: boolean;
-        useVividRarityTheme?: boolean;
-        highContrast?: boolean;
-        compactCards?: boolean;
-      };
+      const parsedSettings = parsePersistedCodexSettings(JSON.parse(raw));
 
-      if (parsedSettings.skillAttributeDecimals !== undefined) {
-        setSkillAttributeDecimalsState(clampDecimals(parsedSettings.skillAttributeDecimals));
-      }
-      if (typeof parsedSettings.applyWeaponSkillEffectsByDefault === "boolean") {
-        setApplyWeaponSkillEffectsByDefault(parsedSettings.applyWeaponSkillEffectsByDefault);
-      }
-      if (typeof parsedSettings.showUnreleasedContent === "boolean") {
-        setShowUnreleasedContent(parsedSettings.showUnreleasedContent);
-      }
-      if (typeof parsedSettings.showInternalIds === "boolean") {
-        setShowInternalIds(parsedSettings.showInternalIds);
-      }
-      if (typeof parsedSettings.showInternalNames === "boolean") {
-        setShowInternalNames(parsedSettings.showInternalNames);
-      }
-      if (typeof parsedSettings.showWedgesSimpleName === "boolean") {
-        setShowWedgesSimpleName(parsedSettings.showWedgesSimpleName);
-      }
-      if (typeof parsedSettings.useTrackShapeAsName === "boolean") {
-        setUseTrackShapeAsName(parsedSettings.useTrackShapeAsName);
-      }
-      if (typeof parsedSettings.useVividRarityTheme === "boolean") {
-        setUseVividRarityTheme(parsedSettings.useVividRarityTheme);
-      }
-      if (typeof parsedSettings.highContrast === "boolean") {
-        setHighContrast(parsedSettings.highContrast);
-      }
-      if (typeof parsedSettings.compactCards === "boolean") {
-        setCompactCards(parsedSettings.compactCards);
-      }
+      setSkillAttributeDecimalsState(clampDecimals(parsedSettings.skillAttributeDecimals));
+      setApplyWeaponSkillEffectsByDefault(parsedSettings.applyWeaponSkillEffectsByDefault);
+      setShowUnreleasedContent(parsedSettings.showUnreleasedContent);
+      setShowInternalIds(parsedSettings.showInternalIds);
+      setShowInternalNames(parsedSettings.showInternalNames);
+      setShowWedgesSimpleName(parsedSettings.showWedgesSimpleName);
+      setUseTrackShapeAsName(parsedSettings.useTrackShapeAsName);
+      setUseVividRarityTheme(parsedSettings.useVividRarityTheme);
+      setHighContrast(parsedSettings.highContrast);
+      setCompactCards(parsedSettings.compactCards);
     } catch {
       // Ignore malformed persisted settings and keep defaults.
     } finally {
@@ -119,21 +114,20 @@ export function CodexSettingsProvider({ children }: { children: React.ReactNode 
     if (!hasLoadedSettings) return;
 
     try {
-      window.localStorage.setItem(
-        SETTINGS_STORAGE_KEY,
-        JSON.stringify({
-          skillAttributeDecimals,
-          applyWeaponSkillEffectsByDefault,
-          showUnreleasedContent,
-          showInternalIds,
-          showInternalNames,
-          showWedgesSimpleName,
-          useTrackShapeAsName,
-          useVividRarityTheme,
-          highContrast,
-          compactCards,
-        })
-      );
+      const persistedSettings: PersistedCodexSettings = {
+        skillAttributeDecimals,
+        applyWeaponSkillEffectsByDefault,
+        showUnreleasedContent,
+        showInternalIds,
+        showInternalNames,
+        showWedgesSimpleName,
+        useTrackShapeAsName,
+        useVividRarityTheme,
+        highContrast,
+        compactCards,
+      };
+
+      window.localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify(persistedSettings));
     } catch {
       // Ignore persistence errors (e.g. private mode or storage quota).
     }
@@ -163,8 +157,9 @@ export function CodexSettingsProvider({ children }: { children: React.ReactNode 
       setHighContrast,
       compactCards,
       setCompactCards,
+      hasLoadedSettings,
     }),
-    [applyWeaponSkillEffectsByDefault, compactCards, highContrast, showInternalIds, showInternalNames, showUnreleasedContent, showWedgesSimpleName, skillAttributeDecimals, useTrackShapeAsName, useVividRarityTheme]
+    [applyWeaponSkillEffectsByDefault, compactCards, hasLoadedSettings, highContrast, showInternalIds, showInternalNames, showUnreleasedContent, showWedgesSimpleName, skillAttributeDecimals, useTrackShapeAsName, useVividRarityTheme]
   );
 
   return <CodexSettingsContext.Provider value={value}>{children}</CodexSettingsContext.Provider>;

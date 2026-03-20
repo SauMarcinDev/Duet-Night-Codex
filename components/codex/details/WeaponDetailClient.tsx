@@ -13,7 +13,7 @@ import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { createTranslator, getNestedTranslation, localizePath } from "@/lib/i18n";
 import { getLocalizedWeaponType } from "@/lib/weapons";
-import { WEAPON_ICON_MAP } from "@/components/codex/ArchiveGridClient";
+import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { getWeaponMultipliers } from "@/data/weapons/_multipliers";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";

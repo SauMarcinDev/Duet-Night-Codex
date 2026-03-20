@@ -1,16 +1,18 @@
 "use client";
 
-import { ReactNode, useEffect, useMemo, useRef, useState } from "react";
+import { ReactNode, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 
 type VirtualizedCardGridProps<T> = {
   items: T[];
   gridClassName: string;
   getItemKey: (item: T, index: number) => string;
   renderItem: (item: T, index: number) => ReactNode;
+  renderMeasurementItem?: (item: T, index: number) => ReactNode;
   overscanRows?: number;
   rowGapPx?: number;
   virtualizationThreshold?: number;
   measurementCacheKey?: string;
+  estimatedRowHeight?: number;
   debugLabel?: string;
   debug?: boolean;
 };
@@ -19,6 +21,7 @@ const DEFAULT_OVERSCAN_ROWS = 5;
 const DEFAULT_ROW_GAP_PX = 12;
 const DEFAULT_VIRTUALIZATION_THRESHOLD = 120;
 const rowHeightCache = new Map<string, number>();
+const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 function isWindowTarget(target: HTMLElement | Window): target is Window {
   return target === window;
@@ -80,10 +83,12 @@ export function VirtualizedCardGrid<T>({
   gridClassName,
   getItemKey,
   renderItem,
+  renderMeasurementItem,
   overscanRows = DEFAULT_OVERSCAN_ROWS,
   rowGapPx = DEFAULT_ROW_GAP_PX,
   virtualizationThreshold = DEFAULT_VIRTUALIZATION_THRESHOLD,
   measurementCacheKey,
+  estimatedRowHeight = 0,
   debugLabel,
   debug = false,
 }: VirtualizedCardGridProps<T>) {
@@ -95,6 +100,7 @@ export function VirtualizedCardGrid<T>({
   const [viewportWidth, setViewportWidth] = useState<number | null>(null);
   const [scrollTop, setScrollTop] = useState(0);
   const [viewportHeight, setViewportHeight] = useState(0);
+  const [containerTop, setContainerTop] = useState(0);
   const [measuredRowHeight, setMeasuredRowHeight] = useState(0);
   const [scrollParent, setScrollParent] = useState<HTMLElement | Window | null>(null);
 
@@ -106,16 +112,18 @@ export function VirtualizedCardGrid<T>({
   const shouldVirtualize = isClientReady && scrollParent !== null && viewportWidth !== null && items.length >= virtualizationThreshold;
   const sampleItems = useMemo(() => items.slice(0, Math.min(items.length, columnCount)), [columnCount, items]);
   const totalRows = Math.ceil(items.length / columnCount);
-  const rowStride = measuredRowHeight > 0 ? measuredRowHeight + rowGapPx : 0;
-  const totalHeight = totalRows > 0 && measuredRowHeight > 0
-    ? (totalRows * measuredRowHeight) + ((totalRows - 1) * rowGapPx)
+  const cachedRowHeight = rowHeightCache.get(resolvedMeasurementCacheKey) ?? 0;
+  const effectiveRowHeight = measuredRowHeight > 0 ? measuredRowHeight : (cachedRowHeight || estimatedRowHeight);
+  const rowStride = effectiveRowHeight > 0 ? effectiveRowHeight + rowGapPx : 0;
+  const totalHeight = totalRows > 0 && effectiveRowHeight > 0
+    ? (totalRows * effectiveRowHeight) + ((totalRows - 1) * rowGapPx)
     : 0;
 
-  useEffect(() => {
+  useHydratingLayoutEffect(() => {
     setScrollParent(getScrollableParent(containerRef.current));
   }, []);
 
-  useEffect(() => {
+  useHydratingLayoutEffect(() => {
     if (!scrollParent) return;
     const currentScrollParent = scrollParent;
 
@@ -125,10 +133,12 @@ export function VirtualizedCardGrid<T>({
     }
 
     function updateViewport() {
+      const container = containerRef.current;
       setIsClientReady(true);
       setViewportWidth(window.innerWidth);
       setScrollTop(getScrollTop(currentScrollParent));
       setViewportHeight(getViewportHeight(currentScrollParent));
+      setContainerTop(container ? getContainerTop(container, currentScrollParent) : 0);
     }
 
     function scheduleUpdate() {
@@ -175,13 +185,17 @@ export function VirtualizedCardGrid<T>({
     };
   }, [scrollParent]);
 
-  useEffect(() => {
+  useHydratingLayoutEffect(() => {
     if (!shouldVirtualize) return;
-    const cachedRowHeight = rowHeightCache.get(resolvedMeasurementCacheKey) ?? 0;
-    if (cachedRowHeight > 0) {
-      setMeasuredRowHeight((current) => current === cachedRowHeight ? current : cachedRowHeight);
+    const node = measureRowRef.current;
+    if (!node) return;
+
+    const nextHeight = Math.ceil(node.getBoundingClientRect().height);
+    if (nextHeight > 0) {
+      rowHeightCache.set(resolvedMeasurementCacheKey, nextHeight);
+      setMeasuredRowHeight((current) => current === nextHeight ? current : nextHeight);
     }
-  }, [resolvedMeasurementCacheKey, shouldVirtualize]);
+  }, [resolvedMeasurementCacheKey, sampleItems, shouldVirtualize]);
 
   useEffect(() => {
     if (!shouldVirtualize) return;
@@ -222,11 +236,11 @@ export function VirtualizedCardGrid<T>({
                 ? (isWindowTarget(scrollParent) ? "window" : `${scrollParent.tagName.toLowerCase()}.${scrollParent.className}`)
                 : "null",
               viewportWidth: viewportWidth ?? -1,
-              viewportHeight,
-              scrollTop,
-              columnCount,
-              measuredRowHeight,
-              cachedRowHeight: rowHeightCache.get(resolvedMeasurementCacheKey) ?? 0,
+	              viewportHeight,
+	              scrollTop,
+	              columnCount,
+	              measuredRowHeight: effectiveRowHeight,
+	              cachedRowHeight,
               rowStride,
               totalRows,
               totalHeight,
@@ -248,9 +262,6 @@ export function VirtualizedCardGrid<T>({
     );
   }
 
-  const containerTop = containerRef.current && scrollParent
-    ? getContainerTop(containerRef.current, scrollParent)
-    : 0;
   const firstVisibleRow = rowStride > 0
     ? Math.floor((scrollTop - containerTop) / rowStride)
     : 0;
@@ -269,11 +280,11 @@ export function VirtualizedCardGrid<T>({
       ? (isWindowTarget(scrollParent) ? "window" : `${scrollParent.tagName.toLowerCase()}.${scrollParent.className}`)
       : "null",
     viewportWidth: viewportWidth ?? -1,
-    viewportHeight,
-    scrollTop,
-    columnCount,
-    measuredRowHeight,
-    cachedRowHeight: rowHeightCache.get(resolvedMeasurementCacheKey) ?? 0,
+	    viewportHeight,
+	    scrollTop,
+	    columnCount,
+	    measuredRowHeight: effectiveRowHeight,
+	    cachedRowHeight,
     rowStride,
     totalRows,
     totalHeight,
@@ -319,15 +330,15 @@ export function VirtualizedCardGrid<T>({
         <div ref={measureRowRef} className={gridClassName}>
           {sampleItems.map((item, index) => (
             <div key={`measure-${getItemKey(item, index)}`}>
-              {renderItem(item, index)}
+              {(renderMeasurementItem ?? renderItem)(item, index)}
             </div>
           ))}
         </div>
       </div>
-      {measuredRowHeight > 0 ? (
-        <div style={{ height: totalHeight }}>
-          {visibleRows}
-        </div>
+	      {effectiveRowHeight > 0 ? (
+	        <div style={{ height: totalHeight }}>
+	          {visibleRows}
+	        </div>
       ) : (
         <div className={gridClassName}>
           {items.map((item, index) => (

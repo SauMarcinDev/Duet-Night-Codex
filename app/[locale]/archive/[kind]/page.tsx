@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { ArchiveGridClient } from "@/components/codex/ArchiveGridClient";
+import { ArchiveGridSlot } from "@/components/codex/ArchiveGridSlot";
 import { CHARACTERS } from "@/data";
 import { ARCHIVE_KINDS, getArchiveEntries, getFilterGroups, isArchiveKind } from "@/lib/archive";
 import { getCharacterLocaleEntry, getDictionary, getLocaleParams, isLocale } from "@/lib/i18n";
@@ -55,5 +55,5 @@ export default async function ArchiveKindPage({
           ? await getDictionary(locale, "characters")
           : {};
 
-  return <ArchiveGridClient key={`${locale}-${kind}`} kind={kind} entries={entries} filterGroups={filterGroups} dictionary={dictionary} />;
+  return <ArchiveGridSlot key={`${locale}-${kind}`} kind={kind} entries={entries} filterGroups={filterGroups} dictionary={dictionary} />;
 }

@@ -1,7 +1,7 @@
 import { Character } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { getCharacterImageBases } from "@/lib/media";
-import { ROLE_ICON_MAP, WEAPON_ICON_MAP } from "@/components/codex/ArchiveGridClient";
+import { ROLE_ICON_MAP, WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";

@@ -11,7 +11,7 @@ import { getGenericEntityImageBases } from "@/lib/media";
 import { getNestedTranslation, localizePath } from "@/lib/i18n";
 import { getLocalizedWeaponType } from "@/lib/weapons";
 import { Character, Weapon } from "@/types";
-import { WEAPON_ICON_MAP } from "@/components/codex/ArchiveGridClient";
+import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
 
