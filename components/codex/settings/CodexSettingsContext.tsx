@@ -46,26 +46,23 @@ function clampDecimals(value: number): number {
   return Math.min(MAX_DECIMALS, Math.max(MIN_DECIMALS, Math.round(value)));
 }
 
-function getInitialCodexSettings(initialSettings?: PersistedCodexSettings): PersistedCodexSettings {
-  const fallbackSettings = initialSettings ?? DEFAULT_CODEX_SETTINGS;
-  if (typeof window === "undefined") return fallbackSettings;
+function getInitialCodexSettings(): PersistedCodexSettings {
+  if (typeof window === "undefined") return DEFAULT_CODEX_SETTINGS;
 
   try {
     const raw = window.localStorage.getItem(SETTINGS_STORAGE_KEY);
-    return raw ? parsePersistedCodexSettings(JSON.parse(raw)) : fallbackSettings;
+    return raw ? parsePersistedCodexSettings(JSON.parse(raw)) : DEFAULT_CODEX_SETTINGS;
   } catch {
-    return fallbackSettings;
+    return DEFAULT_CODEX_SETTINGS;
   }
 }
 
 export function CodexSettingsProvider({
   children,
-  initialSettings,
 }: {
   children: React.ReactNode;
-  initialSettings?: PersistedCodexSettings;
 }) {
-  const resolvedInitialSettings = getInitialCodexSettings(initialSettings);
+  const resolvedInitialSettings = getInitialCodexSettings();
   const [skillAttributeDecimals, setSkillAttributeDecimalsState] = useState(resolvedInitialSettings.skillAttributeDecimals);
   const [applyWeaponSkillEffectsByDefault, setApplyWeaponSkillEffectsByDefault] = useState(resolvedInitialSettings.applyWeaponSkillEffectsByDefault);
   const [showUnreleasedContent, setShowUnreleasedContent] = useState(resolvedInitialSettings.showUnreleasedContent);

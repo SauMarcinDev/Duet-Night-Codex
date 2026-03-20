@@ -28,10 +28,7 @@ export type PersistedCodexSettings = {
 };
 
 export const SETTINGS_STORAGE_KEY = "dnacodex.settings.v1";
-export const SETTINGS_COOKIE_KEY = "dnacodex-settings";
 export const ARCHIVE_STATE_STORAGE_PREFIX = "archive-grid-state:v1";
-export const ARCHIVE_STATE_COOKIE_PREFIX = "dnacodex-archive";
-export const CLIENT_PERSIST_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
 
 export const DEFAULT_CODEX_SETTINGS: PersistedCodexSettings = {
   skillAttributeDecimals: 2,
@@ -88,10 +85,6 @@ export function getArchiveStateStorageKey(kind: ArchiveKind): string {
   return `${ARCHIVE_STATE_STORAGE_PREFIX}:${kind}`;
 }
 
-export function getArchiveStateCookieKey(kind: ArchiveKind): string {
-  return `${ARCHIVE_STATE_COOKIE_PREFIX}-${kind}`;
-}
-
 export function parsePersistedArchiveState(value: unknown): PersistedArchiveState {
   if (!value || typeof value !== "object") {
     return DEFAULT_ARCHIVE_STATE;
@@ -136,26 +129,4 @@ export function parsePersistedCodexSettings(value: unknown): PersistedCodexSetti
     highContrast: sanitizeBoolean(parsed.highContrast, DEFAULT_CODEX_SETTINGS.highContrast),
     compactCards: sanitizeBoolean(parsed.compactCards, DEFAULT_CODEX_SETTINGS.compactCards),
   };
-}
-
-export function parsePersistedJsonCookie<T>(rawCookieValue: string | undefined, parser: (value: unknown) => T): T | null {
-  if (!rawCookieValue) return null;
-
-  try {
-    const decoded = decodeURIComponent(rawCookieValue);
-    return parser(JSON.parse(decoded));
-  } catch {
-    return null;
-  }
-}
-
-export function writeClientCookie(name: string, value: unknown): void {
-  if (typeof document === "undefined") return;
-
-  document.cookie = [
-    `${name}=${encodeURIComponent(JSON.stringify(value))}`,
-    `Max-Age=${CLIENT_PERSIST_COOKIE_MAX_AGE}`,
-    "Path=/",
-    "SameSite=Lax",
-  ].join("; ");
 }

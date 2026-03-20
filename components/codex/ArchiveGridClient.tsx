@@ -16,7 +16,6 @@ import { ArchiveGridControls } from "@/components/codex/archive/ArchiveGridContr
 import { useArchiveGridData } from "@/components/codex/archive/useArchiveGridData";
 import {
   getArchiveStateStorageKey,
-  PersistedArchiveState,
   SortDirection,
   SortKey,
   FilterState,
@@ -30,13 +29,11 @@ export function ArchiveGridClient({
   entries,
   filterGroups,
   dictionary,
-  initialState,
 }: {
   kind: ArchiveKind;
   entries: ArchiveListEntry[];
   filterGroups: FilterGroup[];
   dictionary?: Dictionary;
-  initialState?: PersistedArchiveState;
 }) {
   const {
     showUnreleasedContent,
@@ -45,11 +42,11 @@ export function ArchiveGridClient({
     useTrackShapeAsName,
     hasLoadedSettings,
   } = useCodexSettings();
-  const [search, setSearch] = useState(() => getInitialArchiveState(kind, initialState).search);
-  const [filterState, setFilterState] = useState<FilterState>(() => getInitialArchiveState(kind, initialState).filterState);
-  const [isFilterOpen, setIsFilterOpen] = useState(() => getInitialArchiveState(kind, initialState).isFilterOpen);
-  const [sortKey, setSortKey] = useState<SortKey>(() => getInitialArchiveState(kind, initialState).sortKey);
-  const [sortDirection, setSortDirection] = useState<SortDirection>(() => getInitialArchiveState(kind, initialState).sortDirection);
+  const [search, setSearch] = useState(() => getInitialArchiveState(kind).search);
+  const [filterState, setFilterState] = useState<FilterState>(() => getInitialArchiveState(kind).filterState);
+  const [isFilterOpen, setIsFilterOpen] = useState(() => getInitialArchiveState(kind).isFilterOpen);
+  const [sortKey, setSortKey] = useState<SortKey>(() => getInitialArchiveState(kind).sortKey);
+  const [sortDirection, setSortDirection] = useState<SortDirection>(() => getInitialArchiveState(kind).sortDirection);
   const [hasHydrated, setHasHydrated] = useState(false);
   const sectionRef = useRef<HTMLElement | null>(null);
 
@@ -58,7 +55,7 @@ export function ArchiveGridClient({
   }, []);
 
   useEffect(() => {
-    const persistedState: PersistedArchiveState = {
+    const persistedState = {
       search,
       filterState,
       isFilterOpen,

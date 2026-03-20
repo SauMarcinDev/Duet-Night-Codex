@@ -2,7 +2,6 @@
 
 import dynamic from "next/dynamic";
 import { ArchiveKind, ArchiveListEntry, FilterGroup } from "@/lib/archive";
-import { PersistedArchiveState } from "@/lib/codex-persistence";
 import { ArchiveGridClient } from "@/components/codex/ArchiveGridClient";
 import { ArchiveGridSkeleton } from "@/components/codex/ArchiveGridSkeleton";
 
@@ -29,13 +28,11 @@ export function ArchiveGridSlot({
   entries,
   filterGroups,
   dictionary,
-  initialState,
 }: {
   kind: ArchiveKind;
   entries: ArchiveListEntry[];
   filterGroups: FilterGroup[];
   dictionary?: Dictionary;
-  initialState?: PersistedArchiveState;
 }) {
   if (kind === "wedges" || kind === "items") {
     const ClientOnlyGrid = kind === "wedges" ? ClientOnlyWedgeGrid : ClientOnlyItemGrid;
@@ -46,7 +43,6 @@ export function ArchiveGridSlot({
         entries={entries}
         filterGroups={filterGroups}
         dictionary={dictionary}
-        initialState={initialState}
       />
     );
   }
@@ -58,7 +54,6 @@ export function ArchiveGridSlot({
       entries={entries}
       filterGroups={filterGroups}
       dictionary={dictionary}
-      initialState={initialState}
     />
   );
 }

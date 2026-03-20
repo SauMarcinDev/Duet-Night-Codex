@@ -18,10 +18,10 @@ import {
   getLocalizedWedgeTrackName,
 } from "@/lib/wedges";
 import {
+  DEFAULT_ARCHIVE_STATE,
   FilterState,
   getArchiveStateStorageKey,
   parsePersistedArchiveState,
-  PersistedArchiveState,
   SortDirection,
   SortKey,
   TriState,
@@ -510,15 +510,14 @@ export function getElegantRarityCardBackground(rarity?: number): string {
   }
 }
 
-export function getInitialArchiveState(kind: ArchiveKind, initialState?: PersistedArchiveState): PersistedArchiveState {
-  const fallbackState = parsePersistedArchiveState(initialState);
-  if (typeof window === "undefined") return fallbackState;
+export function getInitialArchiveState(kind: ArchiveKind) {
+  if (typeof window === "undefined") return DEFAULT_ARCHIVE_STATE;
 
   try {
     const rawState = window.localStorage.getItem(getArchiveStateStorageKey(kind));
-    return rawState ? parsePersistedArchiveState(JSON.parse(rawState)) : fallbackState;
+    return rawState ? parsePersistedArchiveState(JSON.parse(rawState)) : DEFAULT_ARCHIVE_STATE;
   } catch {
-    return fallbackState;
+    return DEFAULT_ARCHIVE_STATE;
   }
 }
 
