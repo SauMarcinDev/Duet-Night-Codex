@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
 import { CHARACTERS } from "@/data";
 import { getLevelData } from "@/data/shared/GameLevelData";
-import { Character, SmeltValues, Weapon, WeaponAttribute } from "@/types";
+import { Character, SmeltValues, Weapon, AllGameAttribute } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { getCharacterImageBases, getGenericEntityImageBases } from "@/lib/media";
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
@@ -187,19 +187,19 @@ export function WeaponDetailClient({
 
     if (!nextSkillDesc) return "";
 
-	    weapon.skill.params.forEach((param, index) => {
-	      const formattedValue = `${skillParamValues[index]}${param.isPercentage ? "%" : ""}`;
-	      nextSkillDesc = nextSkillDesc.split(`{${index}}`).join(formattedValue);
-	    });
+    weapon.skill.params.forEach((param, index) => {
+      const formattedValue = `${skillParamValues[index]}${param.isPercentage ? "%" : ""}`;
+      nextSkillDesc = nextSkillDesc.split(`{${index}}`).join(formattedValue);
+    });
 
     return nextSkillDesc;
   }, [descKey, dictionary, isConsonanceWeapon, skillParamValues, weapon.skill.description, weapon.skill.params]);
 
   const skillStatModifiers = useMemo(() => {
     if (isConsonanceWeapon) {
-      return {} as Partial<Record<WeaponAttribute, StatModifierBucket>>;
+      return {} as Partial<Record<AllGameAttribute, StatModifierBucket>>;
     }
-    const nextModifiers: Partial<Record<WeaponAttribute, StatModifierBucket>> = {};
+    const nextModifiers: Partial<Record<AllGameAttribute, StatModifierBucket>> = {};
 
     weapon.skill.params.forEach((param, index) => {
       if (!param.basedOn) return;
@@ -233,7 +233,7 @@ export function WeaponDetailClient({
     const nextGrid: StatsGridItem[] = [];
 
     const pushStat = (
-      attribute: WeaponAttribute,
+      attribute: AllGameAttribute,
       label: string,
       baseValue: number,
       options?: { suffix?: string }
@@ -251,31 +251,31 @@ export function WeaponDetailClient({
       });
     };
 
-	    pushStat("CritChance", t("attributes.CritRate") || "Crit Rate", weapon.stats.critChance, { suffix: "%" });
-	    pushStat("CritDamage", t("attributes.CritDamage") || "Crit DMG", weapon.stats.critDamage, { suffix: "%" });
-	    pushStat("ATKSpeed", t("attributes.AtkSpeed") || "ATK Speed", weapon.stats.atkSpeed);
-	    pushStat("TriggerProb", t("attributes.TriggerProb") || "Trigger Prob.", weapon.stats.triggerProb, { suffix: "%" });
+    pushStat("CritChance", t("attributes.CritRate") || "Crit Rate", weapon.stats.critChance, { suffix: "%" });
+    pushStat("CritDamage", t("attributes.CritDamage") || "Crit DMG", weapon.stats.critDamage, { suffix: "%" });
+    pushStat("ATKSpeed", t("attributes.AtkSpeed") || "ATK Speed", weapon.stats.atkSpeed);
+    pushStat("TriggerProb", t("attributes.TriggerProb") || "Trigger Prob.", weapon.stats.triggerProb, { suffix: "%" });
 
-	    if ("atkRange" in weapon.stats) {
-	      const meleeStats = weapon.stats;
-	      const baseAtkRange = meleeStats.atkRange ?? 0;
-	      const adjustedAtkRange = applyStatModifier(
-	        baseAtkRange,
-	        skillStatModifiers.ATKRange,
-	        shouldApplySkillEffects
-	      );
+    if ("atkRange" in weapon.stats) {
+      const meleeStats = weapon.stats;
+      const baseAtkRange = meleeStats.atkRange ?? 0;
+      const adjustedAtkRange = applyStatModifier(
+        baseAtkRange,
+        skillStatModifiers.ATKRange,
+        shouldApplySkillEffects
+      );
 
-	      if (baseAtkRange > 0 || adjustedAtkRange > 0) {
-	        pushStat(
-	          "ATKRange",
-	          t("attributes.AttackRange") || "ATK Range",
-	          baseAtkRange
-	        );
-	      }
-	    }
+      if (baseAtkRange > 0 || adjustedAtkRange > 0) {
+        pushStat(
+          "ATKRange",
+          t("attributes.AttackRange") || "ATK Range",
+          baseAtkRange
+        );
+      }
+    }
 
-	    if ("multishot" in weapon.stats) {
-	      const rangedStats = weapon.stats;
+    if ("multishot" in weapon.stats) {
+      const rangedStats = weapon.stats;
       if (rangedStats.magCapacity != null) {
         pushStat("MagCapacity", t("attributes.MagCapacity") || "Mag Capacity", rangedStats.magCapacity);
       }
@@ -392,7 +392,7 @@ export function WeaponDetailClient({
               </div>
             </div>
 
-	            {isConsonanceWeapon ? (
+            {isConsonanceWeapon ? (
               <div className="rounded-xl border border-[rgba(240,192,96,0.18)] bg-[rgba(44,29,14,0.45)] p-4 shadow-lg backdrop-blur-md">
                 <h2 className="mb-3 flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-white">
                   <div className="h-3.5 w-1 rounded-full bg-[var(--accent-gold)]" />
@@ -549,11 +549,11 @@ export function WeaponDetailClient({
                           </div>
                         )
                         : renderStatTooltipContent(
-                            t(`attributes.ATK_${weapon.attackType}`) || `ATK_${weapon.attackType}`,
-                            formatStatNumber(atkRaw, skillAttributeDecimals),
-                            atkDisplay,
-                            formatModifierText(skillStatModifiers.ATK, skillAttributeDecimals)
-                          )}
+                          t(`attributes.ATK_${weapon.attackType}`) || `ATK_${weapon.attackType}`,
+                          formatStatNumber(atkRaw, skillAttributeDecimals),
+                          atkDisplay,
+                          formatModifierText(skillStatModifiers.ATK, skillAttributeDecimals)
+                        )}
                     >
                       <div className="relative col-span-1 flex cursor-help flex-col gap-0.5 rounded-lg border border-[rgba(240,192,96,0.18)] bg-[rgba(203,132,46,0.08)] px-3 py-2 pr-8" style={{ boxShadow: "inset 0 0 0 1px rgba(203,132,46,0.12)" }}>
                         <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{t(`attributes.ATK_${weapon.attackType}`) || `ATK_${weapon.attackType}`}</span>

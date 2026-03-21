@@ -344,14 +344,14 @@
       "Profile": "プロフィール",
       "Talent": "タレント",
       "Consonance": "コンソナンス",
-      "Introns": "Intron",
+      "Introns": "オリジン",
       "Ascension": "覚醒"
     },
     "panels": {
       "profile": "キャラクタープロフィール",
       "stats": "ステータス概要",
       "skillTraining": "スキルトレーニング",
-      "introns": "Intron"
+      "introns": "オリジン"
     },
     "sync": {
       "profile": "プロフィールデータベースを同期中...",
@@ -362,7 +362,15 @@
       "totalCumulativeExp": "累計EXP"
     },
     "introns": {
-      "level": "Intron {level}"
+      "level": "オリジン Lv. {level}",
+      "levels": {
+        "1": "1stルート",
+        "2": "2ndルート",
+        "3": "3rdルート",
+        "4": "4thルート",
+        "5": "5thルート",
+        "6": "6thルート"
+      }
     },
     "skillTraining": {
       "extraEffect": "追加効果",
@@ -406,6 +414,52 @@
         "soon": "このエントリはまだ遊べませんが、実装は間近です。予定日: {date}。",
         "new": "このエントリは過去40日以内に実装されました。実装日: {date}。"
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "攻撃力",
+      "boost": "攻撃力アップ"
+    },
+    "HP": {
+      "name": "最大HP",
+      "boost": "最大HPアップ"
+    },
+    "DEF": {
+      "name": "防御力",
+      "boost": "防御力アップ"
+    },
+    "SkillIntensity": {
+      "name": "スキル威力",
+      "boost": "スキル威力アップ"
+    },
+    "SkillRange": {
+      "name": "スキル範囲",
+      "boost": "スキル範囲アップ"
+    },
+    "SkillDuration": {
+      "name": "スキル耐久",
+      "boost": "スキル耐久アップ"
+    },
+    "SkillEfficiency": {
+      "name": "スキル効率",
+      "boost": "スキル効率アップ"
+    },
+    "Morale": {
+      "name": "高揚",
+      "boost": "高揚アップ"
+    },
+    "Resolve": {
+      "name": "背水",
+      "boost": "背水アップ"
+    },
+    "CritChance": {
+      "name": "武器クリティカル率",
+      "boost": "武器クリティカル率アップ"
+    },
+    "Multishot": {
+      "name": "多重射撃",
+      "boost": "多重射撃アップ"
     }
   }
 }

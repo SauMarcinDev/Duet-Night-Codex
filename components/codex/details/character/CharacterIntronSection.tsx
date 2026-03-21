@@ -65,10 +65,10 @@ export function CharacterIntronSection({
 										/>
 									</div>
 									<h3 className="text-md font-bold text-white uppercase tracking-wider">
-										{t(`introns.iLvl${level}.name`) || (
-                      (t("ui.characterDetail.introns.level") || "Intron Level {level}")
-                        .replace("{level}", String(level))
-                    )}
+										{t(`introns.iLvl${level}.name`) ||
+											t(`ui.characterDetail.introns.levels.${level}`) ||
+											(t("ui.characterDetail.introns.level") || "Intron Level {level}")
+												.replace("{level}", String(level))}
 									</h3>
 								</div>
 								<div className="text-sm leading-relaxed text-[rgba(255,255,255,0.75)] pt-1">

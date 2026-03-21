@@ -344,14 +344,14 @@
       "Profile": "프로필",
       "Talent": "특성",
       "Consonance": "컨소넌스",
-      "Introns": "Intron",
+      "Introns": "근원",
       "Ascension": "승급"
     },
     "panels": {
       "profile": "캐릭터 프로필",
       "stats": "스탯 및 개요",
       "skillTraining": "스킬 트레이닝",
-      "introns": "Intron"
+      "introns": "근원"
     },
     "sync": {
       "profile": "프로필 데이터베이스 동기화 중...",
@@ -362,7 +362,15 @@
       "totalCumulativeExp": "총 누적 EXP"
     },
     "introns": {
-      "level": "Intron {level}"
+      "level": "근원 {level}",
+      "levels": {
+        "1": "제1근원",
+        "2": "제2근원",
+        "3": "제3근원",
+        "4": "제4근원",
+        "5": "제5근원",
+        "6": "제6근원"
+      }
     },
     "skillTraining": {
       "extraEffect": "추가 효과",
@@ -406,6 +414,52 @@
         "soon": "이 항목은 아직 플레이할 수 없지만 출시가 가까워졌습니다. 예정일: {date}.",
         "new": "이 항목은 최근 40일 이내에 출시되었습니다. 출시일: {date}."
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "공격",
+      "boost": "공격 상승"
+    },
+    "HP": {
+      "name": "최대 HP",
+      "boost": "최대 HP 상승"
+    },
+    "DEF": {
+      "name": "방어",
+      "boost": "방어 상승"
+    },
+    "SkillIntensity": {
+      "name": "스킬 위력",
+      "boost": "스킬 위력 상승"
+    },
+    "SkillRange": {
+      "name": "스킬 범위",
+      "boost": "스킬 범위 상승"
+    },
+    "SkillDuration": {
+      "name": "스킬 지속",
+      "boost": "스킬 지속 상승"
+    },
+    "SkillEfficiency": {
+      "name": "스킬 효율",
+      "boost": "스킬 효율 상승"
+    },
+    "Morale": {
+      "name": "격양",
+      "boost": "격양 상승"
+    },
+    "Resolve": {
+      "name": "필사",
+      "boost": "필사 상승"
+    },
+    "CritChance": {
+      "name": "무기 크리티컬 확률",
+      "boost": "무기 크리티컬 확률 상승"
+    },
+    "Multishot": {
+      "name": "다중 사격",
+      "boost": "다중 사격 상승"
     }
   }
 }

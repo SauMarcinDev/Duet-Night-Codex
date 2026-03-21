@@ -35,7 +35,7 @@ export type GameAttribute =
 	| GameBaseAttribute
 	| GameAdvancedAttribute;
 
-export type WeaponAttribute =
+export type AllGameAttribute =
 	| GameBaseAttribute
 	| GameAdvancedAttribute
 	| "CritChance"
@@ -64,7 +64,7 @@ export type SmeltValues = {
 	value: number | { base: number, incremental: number } | [number, number, number, number, number, number];
 	isPercentage?: boolean;
 	suffix?: string | TranslationKey;
-	basedOn?: WeaponAttribute;
+	basedOn?: AllGameAttribute;
 };
 //[GENIEMONS] Base, Ascension 1, Ascension 2, Ascension 3
 export type AscensionValues =

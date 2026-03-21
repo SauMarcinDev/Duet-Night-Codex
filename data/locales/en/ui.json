@@ -344,14 +344,14 @@
       "Profile": "Profile",
       "Talent": "Talent",
       "Consonance": "Consonance",
-      "Introns": "Introns",
+      "Introns": "Intron",
       "Ascension": "Ascension"
     },
     "panels": {
       "profile": "Character Profile",
       "stats": "Stats & Overview",
       "skillTraining": "Skill Training",
-      "introns": "Introns"
+      "introns": "Intron"
     },
     "sync": {
       "profile": "Profile Database Synchronizing...",
@@ -362,7 +362,15 @@
       "totalCumulativeExp": "Total Cumulative EXP"
     },
     "introns": {
-      "level": "Intron Level {level}"
+      "level": "Intron Level {level}",
+      "levels": {
+        "1": "Intron I",
+        "2": "Intron II",
+        "3": "Intron III",
+        "4": "Intron IV",
+        "5": "Intron V",
+        "6": "Intron VI"
+      }
     },
     "skillTraining": {
       "extraEffect": "Extra Effect",
@@ -406,6 +414,52 @@
         "soon": "This entry is not playable yet, but its release is close. Planned date: {date}.",
         "new": "This entry was released within the last 40 days. Release date: {date}."
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "ATK",
+      "boost": "ATK Boost"
+    },
+    "HP": {
+      "name": "Max HP",
+      "boost": "Max HP Boost"
+    },
+    "DEF": {
+      "name": "DEF",
+      "boost": "DEF Boost"
+    },
+    "SkillIntensity": {
+      "name": "Skill Intensity",
+      "boost": "Skill Intensity Boost"
+    },
+    "SkillRange": {
+      "name": "Skill Range",
+      "boost": "Skill Range Boost"
+    },
+    "SkillDuration": {
+      "name": "Skill Duration",
+      "boost": "Skill Duration Boost"
+    },
+    "SkillEfficiency": {
+      "name": "Skill Efficiency",
+      "boost": "Skill Efficiency Boost"
+    },
+    "Morale": {
+      "name": "Morale",
+      "boost": "Morale Boost"
+    },
+    "Resolve": {
+      "name": "Resolve",
+      "boost": "Resolve Boost"
+    },
+    "CritChance": {
+      "name": "Weapon CRIT Chance",
+      "boost": "Weapon CRIT Chance Boost"
+    },
+    "Multishot": {
+      "name": "Multishot",
+      "boost": "Multishot Boost"
     }
   }
 }

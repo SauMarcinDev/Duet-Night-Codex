@@ -344,14 +344,14 @@
       "Profile": "檔案",
       "Talent": "天賦",
       "Consonance": "共鳴",
-      "Introns": "Intron",
+      "Introns": "溯源",
       "Ascension": "覺醒"
     },
     "panels": {
       "profile": "角色檔案",
       "stats": "屬性與概覽",
       "skillTraining": "技能訓練",
-      "introns": "Intron"
+      "introns": "溯源"
     },
     "sync": {
       "profile": "正在同步角色檔案資料庫...",
@@ -362,7 +362,15 @@
       "totalCumulativeExp": "累計 EXP"
     },
     "introns": {
-      "level": "Intron {level}"
+      "level": "第{level}根源",
+      "levels": {
+        "1": "第一根源",
+        "2": "第二根源",
+        "3": "第三根源",
+        "4": "第四根源",
+        "5": "第五根源",
+        "6": "第六根源"
+      }
     },
     "skillTraining": {
       "extraEffect": "額外效果",
@@ -406,6 +414,52 @@
         "soon": "此條目暫時仍無法遊玩，但距離上線已經很近。預計日期：{date}。",
         "new": "此條目在過去 40 天內剛剛上線。上線日期：{date}。"
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "攻擊",
+      "boost": "攻擊提高"
+    },
+    "HP": {
+      "name": "最大生命",
+      "boost": "最大生命提高"
+    },
+    "DEF": {
+      "name": "防禦",
+      "boost": "防禦提高"
+    },
+    "SkillIntensity": {
+      "name": "技能威力",
+      "boost": "技能威力提高"
+    },
+    "SkillRange": {
+      "name": "技能範圍",
+      "boost": "技能範圍提高"
+    },
+    "SkillDuration": {
+      "name": "技能耐久",
+      "boost": "技能耐久提高"
+    },
+    "SkillEfficiency": {
+      "name": "技能效益",
+      "boost": "技能效益提高"
+    },
+    "Morale": {
+      "name": "昂揚",
+      "boost": "昂揚提高"
+    },
+    "Resolve": {
+      "name": "背水",
+      "boost": "背水提高"
+    },
+    "CritChance": {
+      "name": "武器暴擊率",
+      "boost": "武器暴擊率提高"
+    },
+    "Multishot": {
+      "name": "多重射擊",
+      "boost": "多重射擊提高"
     }
   }
 }

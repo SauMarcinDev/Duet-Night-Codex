@@ -362,7 +362,15 @@
       "totalCumulativeExp": "Gesamte kumulative EXP"
     },
     "introns": {
-      "level": "Intron Stufe {level}"
+      "level": "Intron-Stufe {level}",
+      "levels": {
+        "1": "Intron I",
+        "2": "Intron II",
+        "3": "Intron III",
+        "4": "Intron IV",
+        "5": "Intron V",
+        "6": "Intron VI"
+      }
     },
     "skillTraining": {
       "extraEffect": "Zusatzeffekt",
@@ -406,6 +414,52 @@
         "soon": "Dieser Eintrag ist noch nicht spielbar, aber die Veröffentlichung steht kurz bevor. Geplantes Datum: {date}.",
         "new": "Dieser Eintrag wurde innerhalb der letzten 40 Tage veröffentlicht. Veröffentlichungsdatum: {date}."
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "ANG",
+      "boost": "Erhöhung des ANG"
+    },
+    "HP": {
+      "name": "Max. LP",
+      "boost": "Erhöhung der max. LP"
+    },
+    "DEF": {
+      "name": "VTD",
+      "boost": "Erhöhung der VTD"
+    },
+    "SkillIntensity": {
+      "name": "Fähigkeits-SCH",
+      "boost": "Erhöhung des Fähigkeits-SCH"
+    },
+    "SkillRange": {
+      "name": "Fähigkeitsreichweite",
+      "boost": "Erhöhung der Fähigkeitsreichweite"
+    },
+    "SkillDuration": {
+      "name": "Fähigkeitsdauer",
+      "boost": "Erhöhung der Fähigkeitsdauer"
+    },
+    "SkillEfficiency": {
+      "name": "Fähigkeitseffizienz",
+      "boost": "Erhöhung der Fähigkeitseffizienz"
+    },
+    "Morale": {
+      "name": "Moral",
+      "boost": "Erhöhung der Moral"
+    },
+    "Resolve": {
+      "name": "Entschlossenheit",
+      "boost": "Erhöhung der Entschlossenheit"
+    },
+    "CritChance": {
+      "name": "KRIT-Rate der Waffen",
+      "boost": "Erhöhung der KRIT-Rate der Waffen"
+    },
+    "Multishot": {
+      "name": "Mehrfachschussrate",
+      "boost": "Erhöhung der Mehrfachschussrate"
     }
   }
 }

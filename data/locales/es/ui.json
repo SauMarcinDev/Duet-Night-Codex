@@ -362,7 +362,15 @@
       "totalCumulativeExp": "EXP acumulada total"
     },
     "introns": {
-      "level": "Intron nivel {level}"
+      "level": "Intron nivel {level}",
+      "levels": {
+        "1": "Intron I",
+        "2": "Intron II",
+        "3": "Intron III",
+        "4": "Intron IV",
+        "5": "Intron V",
+        "6": "Intron VI"
+      }
     },
     "skillTraining": {
       "extraEffect": "Efecto extra",
@@ -406,6 +414,52 @@
         "soon": "Esta entrada todavía no es jugable, pero su lanzamiento está cerca. Fecha prevista: {date}.",
         "new": "Esta entrada se lanzó en los últimos 40 días. Fecha de lanzamiento: {date}."
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "ATQ",
+      "boost": "Aumento de ATQ"
+    },
+    "HP": {
+      "name": "PV Máx.",
+      "boost": "Aumento de PV Máx."
+    },
+    "DEF": {
+      "name": "DEF",
+      "boost": "Aumento de DEF"
+    },
+    "SkillIntensity": {
+      "name": "Daño de Habilidad",
+      "boost": "Aumento de Daño de Habilidad"
+    },
+    "SkillRange": {
+      "name": "Rango de Habilidad",
+      "boost": "Aumento de Rango de Habilidad"
+    },
+    "SkillDuration": {
+      "name": "Duración de Habilidad",
+      "boost": "Aumento de Duración de Habilidad"
+    },
+    "SkillEfficiency": {
+      "name": "Eficiencia de Habilidad",
+      "boost": "Aumento de Eficiencia de Habilidad"
+    },
+    "Morale": {
+      "name": "Moral",
+      "boost": "Aumento de Moral"
+    },
+    "Resolve": {
+      "name": "Tenacidad",
+      "boost": "Aumento de Tenacidad"
+    },
+    "CritChance": {
+      "name": "Prob. CRIT de Arma",
+      "boost": "Aumento de Prob. CRIT de Arma"
+    },
+    "Multishot": {
+      "name": "Multidisparo",
+      "boost": "Aumento de Multidisparo"
     }
   }
 }

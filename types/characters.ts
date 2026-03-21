@@ -1,4 +1,4 @@
-import { Element, MeleeWeaponType, RangedWeaponType, AllWeaponType, TranslationKey, GameAttribute, ReleaseMetadata } from "./shared";
+import { Element, MeleeWeaponType, RangedWeaponType, AllWeaponType, TranslationKey, GameAttribute, ReleaseMetadata, AllGameAttribute } from "./shared";
 
 export type CharacterRole =
 	| "DPS"
@@ -136,6 +136,7 @@ export interface DescriptionSection {
 export type LocalizableValue = string | TranslationKey | (string | TranslationKey)[];
 
 interface BaseAttribute {
+	stat?: GameAttribute | AllGameAttribute;
 	label: LocalizableValue;
 	isPercentage?: boolean;
 	isMultiplying?: boolean; // Whether the attribute is a multiplier (e.g., "DMG x1.5")
@@ -160,9 +161,9 @@ interface StaticAttribute extends BaseAttribute {
 // Common fields every node has
 interface BaseNode {
 	id: number;
-	name: string | TranslationKey;
+	name: LocalizableValue;
 	icon: string;
-	description: string | TranslationKey;// Skill Info Tab
+	description: LocalizableValue;// Skill Info Tab
 	descriptionSections?: DescriptionSection[]; // Additional description blocks (e.g., multiple formula sections)
 	skillFlags?: SkillFlag[]; // e.g., ["HighDamage", "AOE"]
 }

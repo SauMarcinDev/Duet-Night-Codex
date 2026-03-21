@@ -96,7 +96,7 @@ type RenderableAttribute = {
   extraSuffix?: LocalizableValue;
 };
 
-function resolveTranslation(t: Translator, value: string | string[] | undefined): string {
+function resolveTranslation(t: Translator, value: LocalizableValue | undefined): string {
   if (!value) return "";
   if (Array.isArray(value)) {
     return value.map((item) => t(String(item)) || String(item)).join("");
@@ -247,10 +247,10 @@ export function CharacterSkillTrainingSection({
 
                         <div className="pointer-events-none absolute bottom-full right-1/2 z-50 mb-3 hidden w-40 translate-x-1/2 rounded border border-[rgba(255,255,255,0.15)] bg-black/95 p-3 text-center text-[11px] shadow-[0_4px_25px_rgba(0,0,0,0.8)] group-hover/node:block">
                           <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
-                            {t(String(boost?.name)) || String(boost?.name)}
+                            {resolveTranslation(t, boost?.name)}
                           </p>
                           <p className="italic leading-tight text-[var(--text-muted)]">
-                            {t(String(boost?.description)) || String(boost?.description)}
+                            {resolveTranslation(t, boost?.description)}
                           </p>
                         </div>
                       </div>

@@ -318,19 +318,19 @@
   "timeline": {
     "page": {
       "title": "Chronologie",
-      "description": "Suivez les \u00e9v\u00e9nements en cours, les banni\u00e8res \u00e0 venir et les r\u00e9initialisations de progression importantes."
+      "description": "Suivez les événements en cours, les bannières à venir et les réinitialisations de progression importantes."
     },
     "categories": {
-      "Patches": "Mises \u00e0 jour",
-      "Banners": "Banni\u00e8res",
-      "Events": "\u00c9v\u00e9nements",
+      "Patches": "Mises à jour",
+      "Banners": "Bannières",
+      "Events": "Événements",
       "Progression": "Progression",
       "Other": "Autre"
     },
     "categoriesCompact": {
       "Patches": "Patch",
-      "Banners": "Banni\u00e8re",
-      "Events": "\u00c9v\u00e9n.",
+      "Banners": "Bannière",
+      "Events": "Évén.",
       "Progression": "Progr.",
       "Other": "Autre"
     },
@@ -362,7 +362,15 @@
       "totalCumulativeExp": "EXP cumulée totale"
     },
     "introns": {
-      "level": "Intron niveau {level}"
+      "level": "Niveau d’Intron {level}",
+      "levels": {
+        "1": "Intron I",
+        "2": "Intron II",
+        "3": "Intron III",
+        "4": "Intron IV",
+        "5": "Intron V",
+        "6": "Intron VI"
+      }
     },
     "skillTraining": {
       "extraEffect": "Effet supplémentaire",
@@ -406,6 +414,52 @@
         "soon": "Cette entrée n'est pas encore jouable, mais sa sortie est proche. Date prévue : {date}.",
         "new": "Cette entrée a été publiée au cours des 40 derniers jours. Date de sortie : {date}."
       }
+    }
+  },
+  "attributes": {
+    "ATK": {
+      "name": "ATQ",
+      "boost": "Augmentation d’ATQ"
+    },
+    "HP": {
+      "name": "PV max",
+      "boost": "Augmentation des PV max"
+    },
+    "DEF": {
+      "name": "DÉF",
+      "boost": "Augmentation de DÉF"
+    },
+    "SkillIntensity": {
+      "name": "Puissance de compétence",
+      "boost": "Augmentation de la Puissance de compétence"
+    },
+    "SkillRange": {
+      "name": "Portée de compétence",
+      "boost": "Augmentation de la Portée de compétence"
+    },
+    "SkillDuration": {
+      "name": "Durée de compétence",
+      "boost": "Augmentation de la Durée de compétence"
+    },
+    "SkillEfficiency": {
+      "name": "Efficacité de compétence",
+      "boost": "Augmentation de l’Efficacité de compétence"
+    },
+    "Morale": {
+      "name": "Vigueur",
+      "boost": "Augmentation de Vigueur"
+    },
+    "Resolve": {
+      "name": "Ténacité",
+      "boost": "Augmentation de Ténacité"
+    },
+    "CritChance": {
+      "name": "Taux CRIT (Arme)",
+      "boost": "Augmentation du Taux CRIT (Arme)"
+    },
+    "Multishot": {
+      "name": "Tir multiple",
+      "boost": "Augmentation de Tir multiple"
     }
   }
 }
