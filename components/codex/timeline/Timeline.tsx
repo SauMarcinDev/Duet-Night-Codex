@@ -62,6 +62,9 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 	const scrollViewportRef = useRef<HTMLDivElement | null>(null);
 	const [scrollViewportWidth, setScrollViewportWidth] = useState(0);
 	const scrollAnimationFrameRef = useRef<number | null>(null);
+	const scrollTrackingFrameRef = useRef<number | null>(null);
+	const lastTrackedScrollLeftRef = useRef(0);
+	const stableScrollFramesRef = useRef(0);
 	const [isMobileViewport, setIsMobileViewport] = useState(false);
 	const dayWidth = isMobileViewport ? MOBILE_DAY_WIDTH : DESKTOP_DAY_WIDTH;
 	const laneLabelWidth = isMobileViewport ? MOBILE_LANE_LABEL_WIDTH : DESKTOP_LANE_LABEL_WIDTH;
@@ -98,7 +101,46 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 		const updateScrollVariable = () => {
 			element.style.setProperty("--timeline-scroll-left", `${element.scrollLeft}px`);
 		};
+
+		const stopMobileScrollTracking = () => {
+			if (scrollTrackingFrameRef.current !== null) {
+				window.cancelAnimationFrame(scrollTrackingFrameRef.current);
+				scrollTrackingFrameRef.current = null;
+			}
+		};
+
+		const trackMobileScroll = () => {
+			const currentScrollLeft = element.scrollLeft;
+			updateScrollVariable();
+
+			if (Math.abs(currentScrollLeft - lastTrackedScrollLeftRef.current) < 0.5) {
+				stableScrollFramesRef.current += 1;
+			} else {
+				stableScrollFramesRef.current = 0;
+			}
+
+			lastTrackedScrollLeftRef.current = currentScrollLeft;
+
+			if (stableScrollFramesRef.current >= 3) {
+				scrollTrackingFrameRef.current = null;
+				return;
+			}
+
+			scrollTrackingFrameRef.current = window.requestAnimationFrame(trackMobileScroll);
+		};
+
 		const requestScrollVariableUpdate = () => {
+			if (isMobileViewport) {
+				updateScrollVariable();
+				lastTrackedScrollLeftRef.current = element.scrollLeft;
+				stableScrollFramesRef.current = 0;
+
+				if (scrollTrackingFrameRef.current === null) {
+					scrollTrackingFrameRef.current = window.requestAnimationFrame(trackMobileScroll);
+				}
+				return;
+			}
+
 			if (scrollAnimationFrameRef.current !== null) return;
 			scrollAnimationFrameRef.current = window.requestAnimationFrame(() => {
 				updateScrollVariable();
@@ -120,8 +162,9 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 				window.cancelAnimationFrame(scrollAnimationFrameRef.current);
 				scrollAnimationFrameRef.current = null;
 			}
+			stopMobileScrollTracking();
 		};
-	}, []);
+	}, [isMobileViewport]);
 
 	// Determine the date range (start of current month)
 	const currentMonthStart = useMemo(() => {
