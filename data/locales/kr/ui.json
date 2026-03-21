@@ -338,5 +338,74 @@
     "active": "진행 중",
     "link": "링크",
     "emptyLane": "현재 활성화된 {category} 항목이 없습니다"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "프로필",
+      "Talent": "특성",
+      "Consonance": "컨소넌스",
+      "Introns": "Intron",
+      "Ascension": "승급"
+    },
+    "panels": {
+      "profile": "캐릭터 프로필",
+      "stats": "스탯 및 개요",
+      "skillTraining": "스킬 트레이닝",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "프로필 데이터베이스 동기화 중...",
+      "ascension": "승급 재료 동기화 중..."
+    },
+    "stats": {
+      "stepExp": "단계 EXP",
+      "totalCumulativeExp": "총 누적 EXP"
+    },
+    "introns": {
+      "level": "Intron {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "추가 효과",
+      "teamSynergy": "팀 시너지",
+      "systemCoreSynchronized": "시스템 코어 동기화됨"
+    },
+    "consonance": {
+      "heading": "컨소넌스 무기",
+      "preferenceBonus": "선호 보너스",
+      "preferenceDescription": "캐릭터 무기 선호가 이 컨소넌스 무기에 ATK +20%를 적용합니다.",
+      "bonusAdded": "추가된 보너스: +{value}",
+      "syncedNote": "캐릭터 레벨과 동기화됩니다. 별도로 교체하거나 강화할 수 없습니다.",
+      "weaponPreference": "무기 선호",
+      "preferenceSummary": "{name}은(는) 이 무기 유형과 맞아 ATK +20%를 얻을 수 있습니다.",
+      "enablePreferenceBonus": "선호 ATK 보너스 활성화",
+      "disablePreferenceBonus": "선호 ATK 보너스 비활성화",
+      "applyPreference": "선호 적용",
+      "toggleOn": "켜기",
+      "toggleOff": "끄기",
+      "openWeaponDetail": "전체 무기 상세 열기",
+      "baseStats": "기본 스탯",
+      "preferenceAtkBadge": "선호 +20% ATK",
+      "description": "설명",
+      "descriptionPending": "설명 준비 중"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "미출시",
+      "soon": "곧 출시",
+      "new": "신규"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "경고 - 미출시 콘텐츠",
+        "soon": "안내 - 곧 등장",
+        "new": "안내 - 최근 출시"
+      },
+      "description": {
+        "unreleased": "이 항목은 아직 출시되지 않았습니다. 출시 전에 데이터가 변경될 수 있습니다. 예정일: {date}.",
+        "soon": "이 항목은 아직 플레이할 수 없지만 출시가 가까워졌습니다. 예정일: {date}.",
+        "new": "이 항목은 최근 40일 이내에 출시되었습니다. 출시일: {date}."
+      }
+    }
   }
 }

@@ -338,5 +338,74 @@
     "active": "Active",
     "link": "Link",
     "emptyLane": "No active {category}"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "Profile",
+      "Talent": "Talent",
+      "Consonance": "Consonance",
+      "Introns": "Introns",
+      "Ascension": "Ascension"
+    },
+    "panels": {
+      "profile": "Character Profile",
+      "stats": "Stats & Overview",
+      "skillTraining": "Skill Training",
+      "introns": "Introns"
+    },
+    "sync": {
+      "profile": "Profile Database Synchronizing...",
+      "ascension": "Ascension Materials Synchronizing..."
+    },
+    "stats": {
+      "stepExp": "Step EXP",
+      "totalCumulativeExp": "Total Cumulative EXP"
+    },
+    "introns": {
+      "level": "Intron Level {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "Extra Effect",
+      "teamSynergy": "Team Synergy",
+      "systemCoreSynchronized": "System Core Synchronized"
+    },
+    "consonance": {
+      "heading": "Consonance Weapon",
+      "preferenceBonus": "Preference Bonus",
+      "preferenceDescription": "Character weapon preference applies +20% ATK to this Consonance Weapon.",
+      "bonusAdded": "Bonus added: +{value}",
+      "syncedNote": "Synced to character level. Cannot be swapped or enhanced separately.",
+      "weaponPreference": "Weapon Preference",
+      "preferenceSummary": "{name} matches this weapon type and can gain +20% ATK.",
+      "enablePreferenceBonus": "Enable preference ATK bonus",
+      "disablePreferenceBonus": "Disable preference ATK bonus",
+      "applyPreference": "Apply Preference",
+      "toggleOn": "On",
+      "toggleOff": "Off",
+      "openWeaponDetail": "Open Full Weapon Detail",
+      "baseStats": "Base Stats",
+      "preferenceAtkBadge": "Preference +20% ATK",
+      "description": "Description",
+      "descriptionPending": "Description pending"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "Unreleased",
+      "soon": "Soon",
+      "new": "New"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "Warning - Unreleased content",
+        "soon": "Notice - Coming soon",
+        "new": "Notice - Recently released"
+      },
+      "description": {
+        "unreleased": "This entry is not live yet. Data may still change before release. Planned date: {date}.",
+        "soon": "This entry is not playable yet, but its release is close. Planned date: {date}.",
+        "new": "This entry was released within the last 40 days. Release date: {date}."
+      }
+    }
   }
 }

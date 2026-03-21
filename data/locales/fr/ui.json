@@ -318,19 +318,19 @@
   "timeline": {
     "page": {
       "title": "Chronologie",
-      "description": "Suivez les ?v?nements en cours, les banni?res ? venir et les r?initialisations de progression importantes."
+      "description": "Suivez les \u00e9v\u00e9nements en cours, les banni\u00e8res \u00e0 venir et les r\u00e9initialisations de progression importantes."
     },
     "categories": {
-      "Patches": "Mises ? jour",
-      "Banners": "Banni?res",
-      "Events": "?v?nements",
+      "Patches": "Mises \u00e0 jour",
+      "Banners": "Banni\u00e8res",
+      "Events": "\u00c9v\u00e9nements",
       "Progression": "Progression",
       "Other": "Autre"
     },
     "categoriesCompact": {
       "Patches": "Patch",
-      "Banners": "Banni?re",
-      "Events": "?v?n.",
+      "Banners": "Banni\u00e8re",
+      "Events": "\u00c9v\u00e9n.",
       "Progression": "Progr.",
       "Other": "Autre"
     },
@@ -338,5 +338,74 @@
     "active": "Actif",
     "link": "Lien",
     "emptyLane": "Aucun {category} actif"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "Profil",
+      "Talent": "Talent",
+      "Consonance": "Consonance",
+      "Introns": "Intron",
+      "Ascension": "Ascension"
+    },
+    "panels": {
+      "profile": "Profil du personnage",
+      "stats": "Stats et aperçu",
+      "skillTraining": "Entraînement des compétences",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "Synchronisation de la base de données du profil...",
+      "ascension": "Synchronisation des matériaux d'ascension..."
+    },
+    "stats": {
+      "stepExp": "EXP par palier",
+      "totalCumulativeExp": "EXP cumulée totale"
+    },
+    "introns": {
+      "level": "Intron niveau {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "Effet supplémentaire",
+      "teamSynergy": "Synergie d'équipe",
+      "systemCoreSynchronized": "Cœur du système synchronisé"
+    },
+    "consonance": {
+      "heading": "Arme de consonance",
+      "preferenceBonus": "Bonus de préférence",
+      "preferenceDescription": "La préférence d'arme du personnage applique +20 % d'ATQ à cette arme de consonance.",
+      "bonusAdded": "Bonus ajouté : +{value}",
+      "syncedNote": "Synchronisée avec le niveau du personnage. Ne peut pas être échangée ni améliorée séparément.",
+      "weaponPreference": "Préférence d'arme",
+      "preferenceSummary": "{name} correspond à ce type d'arme et peut gagner +20 % d'ATQ.",
+      "enablePreferenceBonus": "Activer le bonus d'ATQ de préférence",
+      "disablePreferenceBonus": "Désactiver le bonus d'ATQ de préférence",
+      "applyPreference": "Appliquer la préférence",
+      "toggleOn": "Oui",
+      "toggleOff": "Non",
+      "openWeaponDetail": "Ouvrir la fiche complète de l'arme",
+      "baseStats": "Stats de base",
+      "preferenceAtkBadge": "Préférence +20 % ATQ",
+      "description": "Description",
+      "descriptionPending": "Description en attente"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "Non publié",
+      "soon": "Bientôt",
+      "new": "Nouveau"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "Alerte - Contenu non publié",
+        "soon": "Info - Bientôt disponible",
+        "new": "Info - Récemment publié"
+      },
+      "description": {
+        "unreleased": "Cette entrée n'est pas encore disponible. Les données peuvent encore changer avant la sortie. Date prévue : {date}.",
+        "soon": "Cette entrée n'est pas encore jouable, mais sa sortie est proche. Date prévue : {date}.",
+        "new": "Cette entrée a été publiée au cours des 40 derniers jours. Date de sortie : {date}."
+      }
+    }
   }
 }

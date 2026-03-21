@@ -338,5 +338,74 @@
     "active": "Activo",
     "link": "Enlace",
     "emptyLane": "No hay {category} activos"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "Perfil",
+      "Talent": "Talento",
+      "Consonance": "Consonancia",
+      "Introns": "Intron",
+      "Ascension": "Ascensión"
+    },
+    "panels": {
+      "profile": "Perfil del personaje",
+      "stats": "Estadísticas y resumen",
+      "skillTraining": "Entrenamiento de habilidades",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "Sincronizando base de datos del perfil...",
+      "ascension": "Sincronizando materiales de ascensión..."
+    },
+    "stats": {
+      "stepExp": "EXP por nivel",
+      "totalCumulativeExp": "EXP acumulada total"
+    },
+    "introns": {
+      "level": "Intron nivel {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "Efecto extra",
+      "teamSynergy": "Sinergia de equipo",
+      "systemCoreSynchronized": "Núcleo del sistema sincronizado"
+    },
+    "consonance": {
+      "heading": "Arma de consonancia",
+      "preferenceBonus": "Bono de preferencia",
+      "preferenceDescription": "La preferencia de arma del personaje aplica +20% de ATQ a esta arma de consonancia.",
+      "bonusAdded": "Bono añadido: +{value}",
+      "syncedNote": "Se sincroniza con el nivel del personaje. No puede intercambiarse ni mejorarse por separado.",
+      "weaponPreference": "Preferencia de arma",
+      "preferenceSummary": "{name} coincide con este tipo de arma y puede ganar +20% de ATQ.",
+      "enablePreferenceBonus": "Activar bono de ATQ por preferencia",
+      "disablePreferenceBonus": "Desactivar bono de ATQ por preferencia",
+      "applyPreference": "Aplicar preferencia",
+      "toggleOn": "Sí",
+      "toggleOff": "No",
+      "openWeaponDetail": "Abrir detalle completo del arma",
+      "baseStats": "Estadísticas base",
+      "preferenceAtkBadge": "Preferencia +20% ATQ",
+      "description": "Descripción",
+      "descriptionPending": "Descripción pendiente"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "Sin lanzar",
+      "soon": "Pronto",
+      "new": "Nuevo"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "Aviso - Contenido sin lanzar",
+        "soon": "Aviso - Próximamente",
+        "new": "Aviso - Lanzado recientemente"
+      },
+      "description": {
+        "unreleased": "Esta entrada aún no está disponible. Los datos pueden cambiar antes del lanzamiento. Fecha prevista: {date}.",
+        "soon": "Esta entrada todavía no es jugable, pero su lanzamiento está cerca. Fecha prevista: {date}.",
+        "new": "Esta entrada se lanzó en los últimos 40 días. Fecha de lanzamiento: {date}."
+      }
+    }
   }
 }

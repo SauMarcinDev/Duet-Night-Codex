@@ -15,6 +15,7 @@ type CharacterSidebarPanelProps = {
   t: Translator;
   miniSplashBases: string[];
   profileTabs: string[];
+  tabLabelKeys: Record<string, string>;
   activeTab: string;
   setActiveTab: (tab: string) => void;
 };
@@ -24,6 +25,7 @@ export function CharacterSidebarPanel({
   t,
   miniSplashBases,
   profileTabs,
+  tabLabelKeys,
   activeTab,
   setActiveTab,
 }: CharacterSidebarPanelProps) {
@@ -38,7 +40,7 @@ export function CharacterSidebarPanel({
   const localizedElement = t(`ui.elements.${character.element}`) || character.element;
 
   return (
-    <CollapsiblePanel title="Character Profile">
+    <CollapsiblePanel title={t("ui.characterDetail.panels.profile") || "Character Profile"}>
       <div className="space-y-4">
         <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md">
           <div className="flex items-start gap-3 md:items-center md:gap-4">
@@ -161,7 +163,7 @@ export function CharacterSidebarPanel({
         </div>
 
         <nav className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(30,25,50,0.4)] p-1.5 backdrop-blur-md">
-          {profileTabs.map((tab) => (
+              {profileTabs.map((tab) => (
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
@@ -170,7 +172,7 @@ export function CharacterSidebarPanel({
                 : "text-[var(--text-muted)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white"
                 }`}
             >
-              {tab}
+              {t(tabLabelKeys[tab] || "") || tab}
             </button>
           ))}
         </nav>

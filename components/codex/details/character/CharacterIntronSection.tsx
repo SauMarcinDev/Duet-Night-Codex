@@ -24,9 +24,11 @@ export function CharacterIntronSection({
 	if (introns.length === 0) return null;
 
 	return (
-		<CollapsiblePanel title="Introns" className="relative z-10 mt-8 w-full">
+		<CollapsiblePanel title={t("ui.characterDetail.panels.introns") || "Introns"} className="relative z-10 mt-8 w-full">
 			<div className="rounded-xl border border-[var(--panel-border)] bg-[rgba(25,18,45,0.75)] p-5 backdrop-blur-md">
-				<h2 className="heading-bar text-2xl mb-4">Introns</h2>
+				<h2 className="heading-bar text-2xl mb-4">
+          {t("ui.characterDetail.panels.introns") || "Introns"}
+        </h2>
 				<div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2 lg:grid-cols-3">
 					{introns.map(({ level, intron }) => {
 						const params: Record<string, string | number> = {};
@@ -63,7 +65,10 @@ export function CharacterIntronSection({
 										/>
 									</div>
 									<h3 className="text-md font-bold text-white uppercase tracking-wider">
-										{t(`introns.iLvl${level}.name`) || `Intron Level ${level}`}
+										{t(`introns.iLvl${level}.name`) || (
+                      (t("ui.characterDetail.introns.level") || "Intron Level {level}")
+                        .replace("{level}", String(level))
+                    )}
 									</h3>
 								</div>
 								<div className="text-sm leading-relaxed text-[rgba(255,255,255,0.75)] pt-1">

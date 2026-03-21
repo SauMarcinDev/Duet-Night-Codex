@@ -221,9 +221,11 @@ export function CharacterSkillTrainingSection({
   ];
 
   return (
-    <CollapsiblePanel title="Skill Training" className="relative z-10 mt-8 w-full">
+    <CollapsiblePanel title={t("ui.characterDetail.panels.skillTraining") || "Skill Training"} className="relative z-10 mt-8 w-full">
       <div className="rounded-xl border border-[var(--panel-border)] bg-[rgba(25,18,45,0.75)] p-5 backdrop-blur-md">
-        <h2 className="heading-bar text-2xl mb-4">Skill Training</h2>
+        <h2 className="heading-bar text-2xl mb-4">
+          {t("ui.characterDetail.panels.skillTraining") || "Skill Training"}
+        </h2>
         <div className="mt-4 grid grid-cols-1 items-start gap-6 xl:grid-cols-3">
           {skillNodes.map((node) => {
             const skill = node.skill;
@@ -416,7 +418,9 @@ export function CharacterSkillTrainingSection({
                                   </div>
                                 </div>
                                 <p className="shrink-0 pt-0.5 text-right text-[10px] font-bold uppercase tracking-widest text-[var(--accent-gold)] opacity-80">
-                                  {idx === 0 ? "Extra Effect" : "Team Synergy"}
+                                  {idx === 0
+                                    ? t("ui.characterDetail.skillTraining.extraEffect") || "Extra Effect"
+                                    : t("ui.characterDetail.skillTraining.teamSynergy") || "Team Synergy"}
                                 </p>
                               </div>
                               <div className="text-sm italic leading-relaxed text-[rgba(255,255,255,0.65)]">
@@ -469,16 +473,16 @@ export function CharacterSkillTrainingSection({
                                     }
 
                                     const { attr, attrIdx } = item;
-                                    return (
-                                      <div
-                                        key={attrIdx}
-                                        className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[12px] last:border-b-0 last:pb-0"
-                                      >
-                                        <span className="pr-2 text-[var(--text-muted)]">
-                                          {resolveTranslation(t, (attr as any).label as string | string[])}
-                                        </span>
-                                        <span className="font-mono font-bold text-white">
-                                          {renderAttributeValue(attr, attr.value, attr.extraValue, t, skillAttributeDecimals)}
+	                                    return (
+	                                      <div
+	                                        key={attrIdx}
+	                                        className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[12px] last:border-b-0 last:pb-0"
+	                                      >
+	                                        <span className="pr-2 text-[var(--text-muted)]">
+	                                          {resolveTranslation(t, (attr.label ?? "") as string | string[])}
+	                                        </span>
+	                                        <span className="font-mono font-bold text-white">
+	                                          {renderAttributeValue(attr, attr.value, attr.extraValue, t, skillAttributeDecimals)}
                                         </span>
                                       </div>
                                     );
@@ -507,7 +511,7 @@ export function CharacterSkillTrainingSection({
                     ) : (
                       <div className="rounded-lg border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.01)] py-6 text-center">
                         <p className="text-[10px] uppercase tracking-tighter text-[var(--text-muted)] opacity-40">
-                          System Core Synchronized
+                          {t("ui.characterDetail.skillTraining.systemCoreSynchronized") || "System Core Synchronized"}
                         </p>
                       </div>
                     )}

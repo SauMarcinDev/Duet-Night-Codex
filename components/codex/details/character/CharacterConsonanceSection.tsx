@@ -44,6 +44,8 @@ export function CharacterConsonanceSection({
   const name = getNestedTranslation(dictionary, `weapon.${weapon.id}.name`) || (typeof weapon.name === "string" ? weapon.name : `Weapon ${weapon.id}`);
   const description = getNestedTranslation(dictionary, `weapon.${weapon.id}.description`) || "";
   const localizedWeaponType = getLocalizedWeaponType(dictionary, weapon.type) || weapon.type;
+  const localizedAttackType = t(`ui.archive.weaponCategories.${weapon.attackType}`) || weapon.attackType;
+  const localizedCharacterName = t("name") || character.internalName;
   const imageBases = [
     ...getGenericEntityImageBases("weapons", weapon.image),
     ...getGenericEntityImageBases("weapons", weapon.icon),
@@ -59,20 +61,21 @@ export function CharacterConsonanceSection({
     () => (
       <div className="space-y-1.5">
         <p className="text-[10px] font-black uppercase tracking-[0.14em] text-[var(--accent-gold)]">
-          Preference Bonus
+          {t("ui.characterDetail.consonance.preferenceBonus") || "Preference Bonus"}
         </p>
         <p className="text-sm font-bold leading-snug text-white">
           {formatValue(baseAtk, atkFractionDigits)} {"->"} {formatValue(finalAtk, atkFractionDigits)}
         </p>
         <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.88)]">
-          Character weapon preference applies +20% ATK to this Consonance Weapon.
+          {t("ui.characterDetail.consonance.preferenceDescription") || "Character weapon preference applies +20% ATK to this Consonance Weapon."}
         </p>
         <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.74)]">
-          Bonus added: +{formatValue(preferenceBonus, atkFractionDigits)}
+          {(t("ui.characterDetail.consonance.bonusAdded") || "Bonus added: +{value}")
+            .replace("{value}", formatValue(preferenceBonus, atkFractionDigits))}
         </p>
       </div>
     ),
-    [atkFractionDigits, baseAtk, finalAtk, preferenceBonus]
+    [atkFractionDigits, baseAtk, finalAtk, preferenceBonus, t]
   );
 
   const statCards = [
@@ -143,7 +146,7 @@ export function CharacterConsonanceSection({
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--accent-gold)]">
-                  Consonance Weapon
+                  {t("ui.characterDetail.consonance.heading") || "Consonance Weapon"}
                 </p>
                 <h2 className="mt-1 font-display text-3xl font-bold text-white">{name}</h2>
               </div>
@@ -169,7 +172,7 @@ export function CharacterConsonanceSection({
 	                {localizedWeaponType}
               </span>
               <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.05)] px-2 py-1">
-                {weapon.attackType}
+                {localizedAttackType}
               </span>
             </div>
 
@@ -184,17 +187,19 @@ export function CharacterConsonanceSection({
 
             <div className="mt-4 space-y-3 rounded-xl border border-[rgba(240,192,96,0.16)] bg-[rgba(240,192,96,0.06)] p-3">
               <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[rgba(255,255,255,0.7)]">
-                Synced to character level. Cannot be swapped or enhanced separately.
+                {t("ui.characterDetail.consonance.syncedNote") || "Synced to character level. Cannot be swapped or enhanced separately."}
               </p>
               {matchesPreference && (
                 <div className="rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.16)] p-3">
                   <div className="flex items-center justify-between gap-3">
                     <div>
                       <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgba(255,255,255,0.55)]">
-                        Weapon Preference
+                        {t("ui.characterDetail.consonance.weaponPreference") || "Weapon Preference"}
                       </p>
                       <p className="mt-1 text-xs font-semibold text-[rgba(255,255,255,0.84)]">
-                        {character.internalName} matches this weapon type and can gain +20% ATK.
+                        {t("ui.characterDetail.consonance.preferenceSummary", {
+                          name: localizedCharacterName,
+                        }) || `${localizedCharacterName} matches this weapon type and can gain +20% ATK.`}
                       </p>
                     </div>
                     <button
@@ -209,9 +214,11 @@ export function CharacterConsonanceSection({
                         boxShadow: applyPreference ? "0 0 12px rgba(203,132,46,0.12)" : "none",
                         color: "white",
                       }}
-                      title={applyPreference ? "Disable preference ATK bonus" : "Enable preference ATK bonus"}
+                      title={applyPreference
+                        ? (t("ui.characterDetail.consonance.disablePreferenceBonus") || "Disable preference ATK bonus")
+                        : (t("ui.characterDetail.consonance.enablePreferenceBonus") || "Enable preference ATK bonus")}
                     >
-                      <span>Apply Preference</span>
+                      <span>{t("ui.characterDetail.consonance.applyPreference") || "Apply Preference"}</span>
                       <span
                         className="inline-flex min-w-[28px] items-center justify-center rounded px-1.5 py-0.5 text-[9px] font-black uppercase tracking-[0.12em]"
                         style={{
@@ -219,7 +226,9 @@ export function CharacterConsonanceSection({
                           background: applyPreference ? "rgba(255,214,112,0.95)" : "rgba(255,255,255,0.08)",
                         }}
                       >
-                        {applyPreference ? "On" : "Off"}
+                        {applyPreference
+                          ? (t("ui.characterDetail.consonance.toggleOn") || "On")
+                          : (t("ui.characterDetail.consonance.toggleOff") || "Off")}
                       </span>
                     </button>
                   </div>
@@ -229,7 +238,7 @@ export function CharacterConsonanceSection({
                 href={localizePath(currentLocale, `/archive/weapons/${weapon.id}`)}
                 className="inline-flex items-center rounded-lg border border-[rgba(240,192,96,0.24)] bg-[rgba(240,192,96,0.12)] px-3 py-2 text-xs font-bold uppercase tracking-[0.14em] text-[var(--accent-gold)] transition-colors hover:bg-[rgba(240,192,96,0.18)]"
               >
-                Open Full Weapon Detail
+                {t("ui.characterDetail.consonance.openWeaponDetail") || "Open Full Weapon Detail"}
               </Link>
             </div>
           </div>
@@ -239,11 +248,11 @@ export function CharacterConsonanceSection({
           <div className="rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(20,14,35,0.72)] p-4">
             <div className="mb-3 flex items-center justify-between gap-3">
               <h3 className="text-sm font-bold uppercase tracking-[0.16em] text-white">
-                Base Stats
+                {t("ui.characterDetail.consonance.baseStats") || "Base Stats"}
               </h3>
               {matchesPreference && (
                 <span className="rounded border border-[rgba(240,192,96,0.18)] bg-[rgba(240,192,96,0.08)] px-2 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[rgba(255,220,148,0.88)]">
-                  Preference +20% ATK
+                  {t("ui.characterDetail.consonance.preferenceAtkBadge") || "Preference +20% ATK"}
                 </span>
               )}
             </div>
@@ -285,10 +294,12 @@ export function CharacterConsonanceSection({
 
           <div className="rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(20,14,35,0.72)] p-4">
             <h3 className="mb-3 text-sm font-bold uppercase tracking-[0.16em] text-white">
-              Description
+              {t("ui.characterDetail.consonance.description") || "Description"}
             </h3>
             <div className="rounded-lg border border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.22)] px-4 py-3 text-[13px] leading-relaxed text-[rgba(255,255,255,0.85)]">
-              {description ? <FormattedText text={description} /> : <span className="italic opacity-50">Description pending</span>}
+              {description
+                ? <FormattedText text={description} />
+                : <span className="italic opacity-50">{t("ui.characterDetail.consonance.descriptionPending") || "Description pending"}</span>}
             </div>
           </div>
         </div>

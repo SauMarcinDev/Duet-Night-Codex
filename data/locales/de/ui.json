@@ -338,5 +338,74 @@
     "active": "Aktiv",
     "link": "Link",
     "emptyLane": "Keine aktiven {category}"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "Profil",
+      "Talent": "Talent",
+      "Consonance": "Konsonanz",
+      "Introns": "Intron",
+      "Ascension": "Aufstieg"
+    },
+    "panels": {
+      "profile": "Charakterprofil",
+      "stats": "Werte & Übersicht",
+      "skillTraining": "Fähigkeitstraining",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "Profildatenbank wird synchronisiert...",
+      "ascension": "Aufstiegsmaterialien werden synchronisiert..."
+    },
+    "stats": {
+      "stepExp": "EXP pro Stufe",
+      "totalCumulativeExp": "Gesamte kumulative EXP"
+    },
+    "introns": {
+      "level": "Intron Stufe {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "Zusatzeffekt",
+      "teamSynergy": "Team-Synergie",
+      "systemCoreSynchronized": "Systemkern synchronisiert"
+    },
+    "consonance": {
+      "heading": "Konsonanzwaffe",
+      "preferenceBonus": "Präferenzbonus",
+      "preferenceDescription": "Die Waffenpräferenz des Charakters verleiht dieser Konsonanzwaffe +20 % ANG.",
+      "bonusAdded": "Bonus hinzugefügt: +{value}",
+      "syncedNote": "Mit der Charakterstufe synchronisiert. Kann nicht separat getauscht oder verbessert werden.",
+      "weaponPreference": "Waffenpräferenz",
+      "preferenceSummary": "{name} passt zu diesem Waffentyp und kann +20 % ANG erhalten.",
+      "enablePreferenceBonus": "Präferenz-ANG-Bonus aktivieren",
+      "disablePreferenceBonus": "Präferenz-ANG-Bonus deaktivieren",
+      "applyPreference": "Präferenz anwenden",
+      "toggleOn": "An",
+      "toggleOff": "Aus",
+      "openWeaponDetail": "Vollständige Waffendetails öffnen",
+      "baseStats": "Basiswerte",
+      "preferenceAtkBadge": "Präferenz +20 % ANG",
+      "description": "Beschreibung",
+      "descriptionPending": "Beschreibung ausstehend"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "Unveröffentlicht",
+      "soon": "Bald",
+      "new": "Neu"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "Warnung - Unveröffentlichter Inhalt",
+        "soon": "Hinweis - Erscheint bald",
+        "new": "Hinweis - Kürzlich veröffentlicht"
+      },
+      "description": {
+        "unreleased": "Dieser Eintrag ist noch nicht verfügbar. Die Daten können sich vor der Veröffentlichung noch ändern. Geplantes Datum: {date}.",
+        "soon": "Dieser Eintrag ist noch nicht spielbar, aber die Veröffentlichung steht kurz bevor. Geplantes Datum: {date}.",
+        "new": "Dieser Eintrag wurde innerhalb der letzten 40 Tage veröffentlicht. Veröffentlichungsdatum: {date}."
+      }
+    }
   }
 }

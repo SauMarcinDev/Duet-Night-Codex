@@ -276,5 +276,74 @@
     "active": "进行中",
     "link": "链接",
     "emptyLane": "当前没有{category}内容"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "档案",
+      "Talent": "天赋",
+      "Consonance": "共鸣",
+      "Introns": "Intron",
+      "Ascension": "觉醒"
+    },
+    "panels": {
+      "profile": "角色档案",
+      "stats": "属性与概览",
+      "skillTraining": "技能训练",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "正在同步角色档案数据库...",
+      "ascension": "正在同步觉醒材料..."
+    },
+    "stats": {
+      "stepExp": "单级 EXP",
+      "totalCumulativeExp": "累计 EXP"
+    },
+    "introns": {
+      "level": "Intron {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "额外效果",
+      "teamSynergy": "队伍协同",
+      "systemCoreSynchronized": "系统核心已同步"
+    },
+    "consonance": {
+      "heading": "共鸣武器",
+      "preferenceBonus": "偏好加成",
+      "preferenceDescription": "角色的武器偏好会为该共鸣武器提供 +20% ATK。",
+      "bonusAdded": "已添加加成: +{value}",
+      "syncedNote": "与角色等级同步，无法单独替换或强化。",
+      "weaponPreference": "武器偏好",
+      "preferenceSummary": "{name}符合该武器类型，可获得 +20% ATK。",
+      "enablePreferenceBonus": "启用偏好 ATK 加成",
+      "disablePreferenceBonus": "禁用偏好 ATK 加成",
+      "applyPreference": "应用偏好",
+      "toggleOn": "开",
+      "toggleOff": "关",
+      "openWeaponDetail": "打开完整武器详情",
+      "baseStats": "基础属性",
+      "preferenceAtkBadge": "偏好 +20% ATK",
+      "description": "描述",
+      "descriptionPending": "描述待补充"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "未实装",
+      "soon": "即将登场",
+      "new": "新上线"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "警告 - 未实装内容",
+        "soon": "提示 - 即将登场",
+        "new": "提示 - 最近上线"
+      },
+      "description": {
+        "unreleased": "该条目尚未实装，正式上线前数据仍可能发生变动。预计日期：{date}。",
+        "soon": "该条目暂时还不可游玩，但距离上线已经很近。预计日期：{date}。",
+        "new": "该条目在过去 40 天内刚刚上线。上线日期：{date}。"
+      }
+    }
   }
 }

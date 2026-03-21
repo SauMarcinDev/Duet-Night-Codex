@@ -338,5 +338,74 @@
     "active": "進行中",
     "link": "連結",
     "emptyLane": "目前沒有{category}內容"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "檔案",
+      "Talent": "天賦",
+      "Consonance": "共鳴",
+      "Introns": "Intron",
+      "Ascension": "覺醒"
+    },
+    "panels": {
+      "profile": "角色檔案",
+      "stats": "屬性與概覽",
+      "skillTraining": "技能訓練",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "正在同步角色檔案資料庫...",
+      "ascension": "正在同步覺醒材料..."
+    },
+    "stats": {
+      "stepExp": "單級 EXP",
+      "totalCumulativeExp": "累計 EXP"
+    },
+    "introns": {
+      "level": "Intron {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "額外效果",
+      "teamSynergy": "隊伍協同",
+      "systemCoreSynchronized": "系統核心已同步"
+    },
+    "consonance": {
+      "heading": "共鳴武器",
+      "preferenceBonus": "偏好加成",
+      "preferenceDescription": "角色的武器偏好會為這把共鳴武器提供 +20% ATK。",
+      "bonusAdded": "已加入加成：+{value}",
+      "syncedNote": "與角色等級同步，無法單獨替換或強化。",
+      "weaponPreference": "武器偏好",
+      "preferenceSummary": "{name}符合此武器類型，可獲得 +20% ATK。",
+      "enablePreferenceBonus": "啟用偏好 ATK 加成",
+      "disablePreferenceBonus": "停用偏好 ATK 加成",
+      "applyPreference": "套用偏好",
+      "toggleOn": "開",
+      "toggleOff": "關",
+      "openWeaponDetail": "打開完整武器詳情",
+      "baseStats": "基礎屬性",
+      "preferenceAtkBadge": "偏好 +20% ATK",
+      "description": "描述",
+      "descriptionPending": "描述待補充"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "未實裝",
+      "soon": "即將登場",
+      "new": "新上線"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "警告 - 未實裝內容",
+        "soon": "提示 - 即將登場",
+        "new": "提示 - 最近上線"
+      },
+      "description": {
+        "unreleased": "此條目尚未實裝，正式上線前資料仍可能變動。預計日期：{date}。",
+        "soon": "此條目暫時仍無法遊玩，但距離上線已經很近。預計日期：{date}。",
+        "new": "此條目在過去 40 天內剛剛上線。上線日期：{date}。"
+      }
+    }
   }
 }

@@ -1,6 +1,8 @@
 "use client";
 
 import { CSSProperties } from "react";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
+import { getNestedTranslation } from "@/lib/i18n";
 import { ReleaseBadgeKind } from "@/lib/release";
 
 type ReleaseVisuals = {
@@ -106,6 +108,7 @@ function getReleaseVisuals(badgeKind: ReleaseBadgeKind): ReleaseVisuals | null {
 
 export function ReleaseCornerBadge({ badgeKind }: { badgeKind: ReleaseBadgeKind }) {
   const visuals = getReleaseVisuals(badgeKind);
+  const uiDictionary = useUiDictionary();
   if (!visuals) return null;
 
   return (
@@ -114,7 +117,7 @@ export function ReleaseCornerBadge({ badgeKind }: { badgeKind: ReleaseBadgeKind 
         className="inline-flex items-center whitespace-nowrap rounded-md border px-1.5 py-0.5 text-[8px] font-black uppercase tracking-[0.14em] backdrop-blur-sm"
         style={visuals.badgeStyle}
       >
-        {visuals.label}
+        {getNestedTranslation(uiDictionary, `ui.release.badges.${badgeKind}`, visuals.label)}
       </span>
     </div>
   );
@@ -128,20 +131,48 @@ export function ReleaseNoticeBanner({
   releaseDate: string;
 }) {
   const visuals = getReleaseVisuals(badgeKind);
+  const uiDictionary = useUiDictionary();
   if (!visuals) return null;
 
   const title =
     badgeKind === "unreleased"
-      ? "Warning — Unreleased content"
+      ? (
+        getNestedTranslation(uiDictionary, "ui.release.banner.title.unreleased", "Warning - Unreleased content")
+        || "Warning - Unreleased content"
+      )
       : badgeKind === "soon"
-        ? "Notice — Coming soon"
-        : "Notice — Recently released";
+        ? (
+          getNestedTranslation(uiDictionary, "ui.release.banner.title.soon", "Notice - Coming soon")
+          || "Notice - Coming soon"
+        )
+        : (
+          getNestedTranslation(uiDictionary, "ui.release.banner.title.new", "Notice - Recently released")
+          || "Notice - Recently released"
+        );
   const description =
     badgeKind === "unreleased"
-      ? `This entry is not live yet. Data may still change before release. Planned date: ${releaseDate}.`
+      ? (
+        getNestedTranslation(
+          uiDictionary,
+          "ui.release.banner.description.unreleased",
+          "This entry is not live yet. Data may still change before release. Planned date: {date}."
+        ) || "This entry is not live yet. Data may still change before release. Planned date: {date}."
+      ).replace("{date}", releaseDate)
       : badgeKind === "soon"
-        ? `This entry is not playable yet, but its release is close. Planned date: ${releaseDate}.`
-        : `This entry was released within the last 40 days. Release date: ${releaseDate}.`;
+        ? (
+          getNestedTranslation(
+            uiDictionary,
+            "ui.release.banner.description.soon",
+            "This entry is not playable yet, but its release is close. Planned date: {date}."
+          ) || "This entry is not playable yet, but its release is close. Planned date: {date}."
+        ).replace("{date}", releaseDate)
+        : (
+          getNestedTranslation(
+            uiDictionary,
+            "ui.release.banner.description.new",
+            "This entry was released within the last 40 days. Release date: {date}."
+          ) || "This entry was released within the last 40 days. Release date: {date}."
+        ).replace("{date}", releaseDate);
 
   return (
     <div className="mb-4 overflow-hidden rounded-[14px] border" style={visuals.bannerStyle}>

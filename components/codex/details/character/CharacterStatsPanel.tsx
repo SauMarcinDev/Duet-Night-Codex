@@ -43,7 +43,7 @@ export function CharacterStatsPanel({
     || getWeaponTypeFallbackLabel(character.preferredRanged);
 
   return (
-    <CollapsiblePanel title="Stats & Overview">
+    <CollapsiblePanel title={t("ui.characterDetail.panels.stats") || "Stats & Overview"}>
       <div className="space-y-4">
         <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md shadow-2xl">
           <div className="mb-4 flex items-center justify-between">
@@ -69,12 +69,14 @@ export function CharacterStatsPanel({
 
           <div className="mt-4 flex flex-col gap-1.5 rounded-md bg-[rgba(0,0,0,0.3)] border border-[rgba(255,255,255,0.05)] p-3">
             <div className="flex justify-between items-center text-sm">
-              <span className="text-[var(--text-muted)]">Step EXP</span>
+              <span className="text-[var(--text-muted)]">
+                {t("ui.characterDetail.stats.stepExp") || "Step EXP"}
+              </span>
               <span className="font-mono text-white">{stepExp.toLocaleString()}</span>
             </div>
             <div className="flex justify-between items-center text-sm border-t border-[rgba(255,255,255,0.1)] pt-1.5 mt-1">
               <span className="text-[var(--accent-gold)] font-semibold uppercase text-[10px] tracking-widest">
-                Total Cumulative EXP
+                {t("ui.characterDetail.stats.totalCumulativeExp") || "Total Cumulative EXP"}
               </span>
               <span className="font-mono text-white font-bold">{totalExp.toLocaleString()}</span>
             </div>

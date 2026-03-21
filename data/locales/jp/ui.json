@@ -338,5 +338,74 @@
     "active": "開催中",
     "link": "リンク",
     "emptyLane": "現在{category}はありません"
+  },
+  "characterDetail": {
+    "tabs": {
+      "Profile": "プロフィール",
+      "Talent": "タレント",
+      "Consonance": "コンソナンス",
+      "Introns": "Intron",
+      "Ascension": "覚醒"
+    },
+    "panels": {
+      "profile": "キャラクタープロフィール",
+      "stats": "ステータス概要",
+      "skillTraining": "スキルトレーニング",
+      "introns": "Intron"
+    },
+    "sync": {
+      "profile": "プロフィールデータベースを同期中...",
+      "ascension": "覚醒素材を同期中..."
+    },
+    "stats": {
+      "stepExp": "段階EXP",
+      "totalCumulativeExp": "累計EXP"
+    },
+    "introns": {
+      "level": "Intron {level}"
+    },
+    "skillTraining": {
+      "extraEffect": "追加効果",
+      "teamSynergy": "チームシナジー",
+      "systemCoreSynchronized": "システムコア同期済み"
+    },
+    "consonance": {
+      "heading": "コンソナンス武器",
+      "preferenceBonus": "適性ボーナス",
+      "preferenceDescription": "キャラクターの武器適性により、このコンソナンス武器にATK+20%が適用されます。",
+      "bonusAdded": "追加ボーナス: +{value}",
+      "syncedNote": "キャラクターレベルと同期します。個別に交換や強化はできません。",
+      "weaponPreference": "武器適性",
+      "preferenceSummary": "{name}はこの武器タイプに適性があり、ATK+20%を獲得できます。",
+      "enablePreferenceBonus": "適性ATKボーナスを有効化",
+      "disablePreferenceBonus": "適性ATKボーナスを無効化",
+      "applyPreference": "適性を適用",
+      "toggleOn": "オン",
+      "toggleOff": "オフ",
+      "openWeaponDetail": "武器詳細を開く",
+      "baseStats": "基礎ステータス",
+      "preferenceAtkBadge": "適性 +20% ATK",
+      "description": "説明",
+      "descriptionPending": "説明準備中"
+    }
+  },
+  "release": {
+    "badges": {
+      "unreleased": "未実装",
+      "soon": "近日",
+      "new": "新着"
+    },
+    "banner": {
+      "title": {
+        "unreleased": "警告 - 未実装コンテンツ",
+        "soon": "お知らせ - 近日登場",
+        "new": "お知らせ - 最近実装"
+      },
+      "description": {
+        "unreleased": "このエントリはまだ未実装です。データは実装前に変更される可能性があります。予定日: {date}。",
+        "soon": "このエントリはまだ遊べませんが、実装は間近です。予定日: {date}。",
+        "new": "このエントリは過去40日以内に実装されました。実装日: {date}。"
+      }
+    }
   }
 }

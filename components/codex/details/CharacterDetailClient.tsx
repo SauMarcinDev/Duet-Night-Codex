@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Character, Weapon } from "@/types";
 import { getLevelData, CHAR_EXP_TABLE } from "@/data/shared/GameLevelData";
 import { SmartImage } from "@/components/codex/media/SmartImage";
@@ -25,6 +25,13 @@ const ELEMENT_ATK_MAP: Record<string, string> = {
 };
 
 const PROFILE_TABS = ["Profile", "Talent", "Introns", "Ascension"];
+const TAB_LABEL_KEYS: Record<string, string> = {
+  Profile: "ui.characterDetail.tabs.Profile",
+  Talent: "ui.characterDetail.tabs.Talent",
+  Consonance: "ui.characterDetail.tabs.Consonance",
+  Introns: "ui.characterDetail.tabs.Introns",
+  Ascension: "ui.characterDetail.tabs.Ascension",
+};
 
 export function CharacterDetailClient({
   character,
@@ -39,7 +46,7 @@ export function CharacterDetailClient({
   const { skillAttributeDecimals } = useCodexSettings();
   const [activeTab, setActiveTab] = useState("Talent");
   const [level, setLevel] = useState(80);
-  const [now] = useState<Date>(() => new Date());
+  const [now, setNow] = useState<Date | null>(null);
   const [skillLevels, setSkillLevels] = useState<Record<number, number>>({
     [character.characterSkillTree.combatLine.combatSkill.id]: 10,
     [character.characterSkillTree.ultimateLine.ultimateSkill.id]: 10,
@@ -81,6 +88,16 @@ export function CharacterDetailClient({
     [character, now]
   );
 
+  useEffect(() => {
+    const frameId = window.requestAnimationFrame(() => {
+      setNow(new Date());
+    });
+
+    return () => {
+      window.cancelAnimationFrame(frameId);
+    };
+  }, []);
+
   const handleSkillLevelChange = (id: number, val: number) => {
     setSkillLevels((prev) => ({ ...prev, [id]: val }));
   };
@@ -108,6 +125,7 @@ export function CharacterDetailClient({
             t={t}
             miniSplashBases={miniSplashBases}
             profileTabs={profileTabs}
+            tabLabelKeys={TAB_LABEL_KEYS}
             activeTab={activeTab}
             setActiveTab={setActiveTab}
         />
@@ -153,13 +171,17 @@ export function CharacterDetailClient({
 
       {activeTab === "Profile" && (
         <div className="rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-12 text-center mt-8 w-full backdrop-blur-md">
-          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">Profile Database Synchronizing...</p>
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">
+            {t("ui.characterDetail.sync.profile") || "Profile Database Synchronizing..."}
+          </p>
         </div>
       )}
 
       {activeTab === "Ascension" && (
         <div className="rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-12 text-center mt-8 w-full backdrop-blur-md">
-          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">Ascension Materials Synchronizing...</p>
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">
+            {t("ui.characterDetail.sync.ascension") || "Ascension Materials Synchronizing..."}
+          </p>
         </div>
       )}
       </section>
