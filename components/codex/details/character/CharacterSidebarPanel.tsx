@@ -128,13 +128,13 @@ export function CharacterSidebarPanel({
                 tooltipClassName="w-56"
               >
                 <div className="group/role relative flex items-center gap-3 rounded-lg bg-[rgba(255,255,255,0.03)] p-2.5 border border-[rgba(255,255,255,0.08)] transition-all hover:bg-[rgba(255,255,255,0.06)] hover:border-[rgba(255,255,255,0.15)] shadow-inner">
-                  <div className="flex h-8 w-8 items-center justify-center rounded bg-[rgba(232,228,216,0.15)] backdrop-blur-sm group-hover/role:bg-[rgba(232,228,216,0.25)] transition-colors">
+                  <div className="flex h-8 w-8 items-center justify-center">
                     <SmartImage
                       bases={[`/common/role_type/${ROLE_ICON_MAP[role]}`]}
                       alt={`${role} icon`}
                       width={24}
                       height={24}
-                      className="h-5 w-5 drop-shadow-[0_0_5px_rgba(255,255,255,0.3)] invert brightness-200"
+                      className="h-5 w-5"
                       formats={["svg"]}
                     />
                   </div>
@@ -195,14 +195,14 @@ function WeaponPreferenceBadge({
       </p>
       <div className="flex items-center gap-2 rounded-md border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2 py-1.5">
         {WEAPON_ICON_MAP[weaponType] && (
-          <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded bg-[rgba(232,228,216,0.15)] backdrop-blur-sm">
+          <div className="flex h-7 w-7 shrink-0 items-center justify-center">
             <SmartImage
               bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weaponType]}`]}
               alt={value}
               width={22}
               height={18}
               formats={["svg"]}
-              className="h-4.5 w-4.5 opacity-80 invert brightness-200"
+              className="h-4.5 w-4.5"
             />
           </div>
         )}
