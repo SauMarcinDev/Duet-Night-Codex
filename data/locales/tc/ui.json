@@ -58,7 +58,7 @@
     },
     "actions": {
       "clearFilters": "清除篩選",
-      "searchPlaceholder": "搜尋資料庫…",
+      "searchPlaceholder": "搜尋資料庫...",
       "filters": "篩選",
       "sortBy": "排序方式",
       "asc": "升序",
@@ -89,6 +89,11 @@
     },
     "empty": {
       "noMatches": "沒有條目符合目前的篩選條件"
+    },
+    "sortOptions": {
+      "name": "名稱",
+      "id": "ID",
+      "internalName": "內部名稱"
     }
   },
   "suitabilityTypes": {

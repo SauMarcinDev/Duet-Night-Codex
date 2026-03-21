@@ -58,7 +58,7 @@
     },
     "actions": {
       "clearFilters": "Limpiar filtros",
-      "searchPlaceholder": "Buscar en la base de datos?",
+      "searchPlaceholder": "Buscar en la base de datos...",
       "filters": "Filtros",
       "sortBy": "Ordenar por",
       "asc": "Asc",
@@ -89,6 +89,11 @@
     },
     "empty": {
       "noMatches": "Ninguna entrada coincide con los filtros actuales"
+    },
+    "sortOptions": {
+      "name": "Nombre",
+      "id": "ID",
+      "internalName": "Nombre interno"
     }
   },
   "suitabilityTypes": {

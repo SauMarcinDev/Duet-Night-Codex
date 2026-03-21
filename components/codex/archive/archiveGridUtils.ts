@@ -253,23 +253,33 @@ export function getEntryFilterValue(entry: ArchiveListEntry, filterKey: string):
 export function getAvailableSortOptions(
   entries: ArchiveListEntry[],
   filterGroups: FilterGroup[],
+  dictionary: Dictionary | undefined,
   showInternalIds: boolean,
   showInternalNames: boolean
 ): SortOption[] {
-  const options: SortOption[] = [{ value: "name", label: "Name" }];
+  const options: SortOption[] = [{
+    value: "name",
+    label: getNestedTranslation(dictionary ?? {}, "ui.archive.sortOptions.name", "Name") || "Name",
+  }];
 
   if (showInternalIds) {
-    options.push({ value: "id", label: "ID" });
+    options.push({
+      value: "id",
+      label: getNestedTranslation(dictionary ?? {}, "ui.archive.sortOptions.id", "ID") || "ID",
+    });
   }
 
   if (showInternalNames && entries.some((entry) => typeof entry.tags.internalName === "string")) {
-    options.push({ value: "internalName", label: "Internal Name" });
+    options.push({
+      value: "internalName",
+      label: getNestedTranslation(dictionary ?? {}, "ui.archive.sortOptions.internalName", "Internal Name") || "Internal Name",
+    });
   }
 
   for (const group of filterGroups) {
     options.push({
       value: `tag:${group.key}`,
-      label: group.label,
+      label: getNestedTranslation(dictionary ?? {}, `ui.archive.filters.${group.key}`, group.label) || group.label,
     });
   }
 
@@ -277,7 +287,7 @@ export function getAvailableSortOptions(
 }
 
 export function getSortLabel(sortKey: SortKey, sortOptions: SortOption[]): string {
-  return sortOptions.find((option) => option.value === sortKey)?.label || "Name";
+  return sortOptions.find((option) => option.value === sortKey)?.label || sortOptions[0]?.label || "Name";
 }
 
 function getCharacterArchiveName(entry: ArchiveListEntry, dictionary: Dictionary | undefined): string {

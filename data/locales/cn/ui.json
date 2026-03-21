@@ -58,7 +58,7 @@
     },
     "actions": {
       "clearFilters": "清除筛选",
-      "searchPlaceholder": "搜索数据库…",
+      "searchPlaceholder": "搜索数据库...",
       "filters": "筛选",
       "sortBy": "排序方式",
       "asc": "升序",
@@ -89,6 +89,11 @@
     },
     "empty": {
       "noMatches": "没有条目符合当前筛选条件"
+    },
+    "sortOptions": {
+      "name": "名称",
+      "id": "ID",
+      "internalName": "内部名称"
     }
   },
   "suitabilityTypes": {

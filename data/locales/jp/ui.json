@@ -58,7 +58,7 @@
     },
     "actions": {
       "clearFilters": "フィルターをクリア",
-      "searchPlaceholder": "データベースを検索…",
+      "searchPlaceholder": "データベースを検索...",
       "filters": "フィルター",
       "sortBy": "並び替え",
       "asc": "昇順",
@@ -89,6 +89,11 @@
     },
     "empty": {
       "noMatches": "現在のフィルターに一致する項目はありません"
+    },
+    "sortOptions": {
+      "name": "名前",
+      "id": "ID",
+      "internalName": "内部名"
     }
   },
   "suitabilityTypes": {

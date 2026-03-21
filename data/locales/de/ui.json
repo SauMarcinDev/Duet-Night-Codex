@@ -58,7 +58,7 @@
     },
     "actions": {
       "clearFilters": "Filter zurücksetzen",
-      "searchPlaceholder": "Datenbank durchsuchen?",
+      "searchPlaceholder": "Datenbank durchsuchen...",
       "filters": "Filter",
       "sortBy": "Sortieren nach",
       "asc": "Auf",
@@ -89,6 +89,11 @@
     },
     "empty": {
       "noMatches": "Keine Eintr?ge entsprechen den aktuellen Filtern"
+    },
+    "sortOptions": {
+      "name": "Name",
+      "id": "ID",
+      "internalName": "Interner Name"
     }
   },
   "suitabilityTypes": {

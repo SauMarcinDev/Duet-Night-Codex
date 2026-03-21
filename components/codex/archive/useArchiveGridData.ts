@@ -70,8 +70,8 @@ export function useArchiveGridData({
   const deferredFilterState = useDeferredValue(filterState);
 
   const sortOptions = useMemo(
-    () => getAvailableSortOptions(entries, filterGroups, showInternalIds, showInternalNames),
-    [entries, filterGroups, showInternalIds, showInternalNames]
+    () => getAvailableSortOptions(entries, filterGroups, dictionary, showInternalIds, showInternalNames),
+    [dictionary, entries, filterGroups, showInternalIds, showInternalNames]
   );
   const activeSortKey = sortOptions.some((option) => option.value === sortKey) ? sortKey : sortOptions[0]?.value ?? "name";
 

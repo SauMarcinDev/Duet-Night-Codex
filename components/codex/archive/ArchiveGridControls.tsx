@@ -45,6 +45,28 @@ type ArchiveGridControlsProps = {
   onToggleFiltersOpen: () => void;
 };
 
+function SortDirectionIcon({ direction }: { direction: SortDirection }) {
+  return (
+    <svg
+      aria-hidden="true"
+      width="13"
+      height="13"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="shrink-0"
+    >
+      <path d="M12 5v14" />
+      {direction === "asc"
+        ? <path d="m7 10 5-5 5 5" />
+        : <path d="m7 14 5 5 5-5" />}
+    </svg>
+  );
+}
+
 function ArchiveFilterOptionIcon({
   iconOpacityClass,
   kind,
@@ -340,7 +362,7 @@ export function ArchiveGridControls({
             <input
               value={search}
               onChange={(event) => onSearchChange(event.target.value)}
-              placeholder="Search database…"
+              placeholder={getNestedTranslation(dictionary ?? {}, "ui.archive.actions.searchPlaceholder", "Search database...") ?? "Search database..."}
               className="input-field py-2.5 pl-10 pr-4 text-sm"
             />
             <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[rgba(255,255,255,0.3)]">
@@ -423,8 +445,15 @@ export function ArchiveGridControls({
               <button
                 type="button"
                 onClick={onSortDirectionToggle}
-                className="rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:border-[rgba(255,255,255,0.22)]"
+                aria-label={(sortDirection === "asc"
+                  ? getNestedTranslation(dictionary ?? {}, "ui.archive.actions.asc", "Ascending")
+                  : getNestedTranslation(dictionary ?? {}, "ui.archive.actions.desc", "Descending")) ?? undefined}
+                title={(sortDirection === "asc"
+                  ? getNestedTranslation(dictionary ?? {}, "ui.archive.actions.asc", "Ascending")
+                  : getNestedTranslation(dictionary ?? {}, "ui.archive.actions.desc", "Descending")) ?? undefined}
+                className="inline-flex items-center gap-1.5 rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:border-[rgba(255,255,255,0.22)]"
               >
+                <SortDirectionIcon direction={sortDirection} />
                 {sortDirection === "asc"
                   ? getNestedTranslation(dictionary ?? {}, "ui.archive.actions.asc", "Asc")
                   : getNestedTranslation(dictionary ?? {}, "ui.archive.actions.desc", "Desc")}
