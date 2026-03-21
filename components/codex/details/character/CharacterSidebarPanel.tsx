@@ -94,32 +94,6 @@ export function CharacterSidebarPanel({
             <span className="rounded bg-[rgba(154,143,208,0.2)] px-2 py-0.5 text-[rgba(154,143,208,1)] border border-[rgba(154,143,208,0.3)]">
               {t(`ui.playStyles.${character.bestPlayStyle}`) || character.bestPlayStyle}
             </span>
-            <span className="flex items-center gap-1 rounded bg-[rgba(255,255,255,0.05)] px-2 py-0.5 text-[var(--text-muted)] border border-[rgba(255,255,255,0.1)]">
-              {WEAPON_ICON_MAP[character.preferredMelee] && (
-                <SmartImage
-                  bases={[`/common/weapon_type/${WEAPON_ICON_MAP[character.preferredMelee]}`]}
-                  alt={preferredMeleeLabel}
-                  width={14}
-                  height={14}
-                  formats={["svg"]}
-                  className="opacity-70"
-                />
-              )}
-              {preferredMeleeLabel}
-            </span>
-            <span className="flex items-center gap-1 rounded bg-[rgba(255,255,255,0.05)] px-2 py-0.5 text-[var(--text-muted)] border border-[rgba(255,255,255,0.1)]">
-              {WEAPON_ICON_MAP[character.preferredRanged] && (
-                <SmartImage
-                  bases={[`/common/weapon_type/${WEAPON_ICON_MAP[character.preferredRanged]}`]}
-                  alt={preferredRangedLabel}
-                  width={14}
-                  height={14}
-                  formats={["svg"]}
-                  className="opacity-70"
-                />
-              )}
-              {preferredRangedLabel}
-            </span>
           </p>
 
           <div className="mt-3 overflow-hidden rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.25)] xl:hidden">
@@ -170,6 +144,19 @@ export function CharacterSidebarPanel({
                 </div>
               </FloatingTooltip>
             ))}
+
+            <div className="mt-1 grid grid-cols-1 gap-2">
+              <WeaponPreferenceBadge
+                label={t("ui.profile.preferredMelee") || "Preferred Melee"}
+                value={preferredMeleeLabel}
+                weaponType={character.preferredMelee}
+              />
+              <WeaponPreferenceBadge
+                label={t("ui.profile.preferredRanged") || "Preferred Ranged"}
+                value={preferredRangedLabel}
+                weaponType={character.preferredRanged}
+              />
+            </div>
           </div>
         </div>
 
@@ -189,5 +176,40 @@ export function CharacterSidebarPanel({
         </nav>
       </div>
     </CollapsiblePanel>
+  );
+}
+
+function WeaponPreferenceBadge({
+  label,
+  value,
+  weaponType,
+}: {
+  label: string;
+  value: string;
+  weaponType: keyof typeof WEAPON_ICON_MAP;
+}) {
+  return (
+    <div className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] px-2.5 py-2 shadow-inner">
+      <p className="mb-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+        {label}
+      </p>
+      <div className="flex items-center gap-2 rounded-md border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2 py-1.5">
+        {WEAPON_ICON_MAP[weaponType] && (
+          <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded bg-[rgba(232,228,216,0.15)] backdrop-blur-sm">
+            <SmartImage
+              bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weaponType]}`]}
+              alt={value}
+              width={18}
+              height={18}
+              formats={["svg"]}
+              className="h-4.5 w-4.5 opacity-80 invert brightness-200"
+            />
+          </div>
+        )}
+        <span className="min-w-0 text-sm font-bold uppercase leading-tight tracking-[0.08em] text-white break-words">
+          {value}
+        </span>
+      </div>
+    </div>
   );
 }

@@ -4,7 +4,6 @@ import { SmartImage } from "@/components/codex/media/SmartImage";
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
-import { getWeaponTypeFallbackLabel, getWeaponTypeTranslationKey } from "@/lib/weapons";
 import { getTraitAssetBases, getTraitMeta } from "@/lib/traits";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
@@ -40,11 +39,6 @@ export function CharacterStatsPanel({
   elementAtkLabel,
   atkFractionDigits,
 }: CharacterStatsPanelProps) {
-  const preferredMeleeLabel = t(getWeaponTypeTranslationKey(character.preferredMelee) || "")
-    || getWeaponTypeFallbackLabel(character.preferredMelee);
-  const preferredRangedLabel = t(getWeaponTypeTranslationKey(character.preferredRanged) || "")
-    || getWeaponTypeFallbackLabel(character.preferredRanged);
-
   return (
     <CollapsiblePanel title={t("ui.characterDetail.panels.stats") || "Stats & Overview"}>
       <div className="space-y-4">
@@ -88,8 +82,6 @@ export function CharacterStatsPanel({
 
         <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md">
           <div className="grid grid-cols-2 gap-2">
-            <InfoCard label={t("ui.profile.preferredMelee") || "Preferred Melee"} value={preferredMeleeLabel} />
-            <InfoCard label={t("ui.profile.preferredRanged") || "Preferred Ranged"} value={preferredRangedLabel} />
             <InfoCard
               label={t("ui.profile.allegiance") || "Allegiance"}
               value={t(character.profileStats.allegiance) || character.profileStats.allegiance}
@@ -98,7 +90,7 @@ export function CharacterStatsPanel({
               label={t("ui.profile.birthplace") || "Birthplace"}
               value={t(character.profileStats.birthplace) || character.profileStats.birthplace}
             />
-            <div className="col-span-2">
+            <div className="col-span-2 sm:col-span-1">
               <InfoCard
                 label={t("ui.profile.birthday") || "Birthday"}
                 value={character.profileStats.birthday}
