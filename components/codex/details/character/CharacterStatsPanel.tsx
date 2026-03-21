@@ -116,7 +116,8 @@ export function CharacterStatsPanel({
                   <FloatingTooltip
                     key={`${trait}-${index}`}
                     disabled={!localizedDescription}
-                    tooltipClassName="w-56"
+                    tooltipClassName="w-56 text-center"
+                    preferredPlacement="top"
                     content={
                       <>
                         <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-[var(--accent-gold)]">
