@@ -24,10 +24,10 @@ const ELEMENT_ATK_MAP: Record<string, string> = {
   Umbro: "ATK_Dark.name",
 };
 
-const PROFILE_TABS = ["Profile", "Talent", "Introns", "Ascension"];
+const PROFILE_TABS = ["Profile", "Skills", "Introns", "Ascension"];
 const TAB_LABEL_KEYS: Record<string, string> = {
   Profile: "ui.characterDetail.tabs.Profile",
-  Talent: "ui.characterDetail.tabs.Talent",
+  Skills: "ui.characterDetail.tabs.Skills",
   Consonance: "ui.characterDetail.tabs.Consonance",
   Introns: "ui.characterDetail.tabs.Introns",
   Ascension: "ui.characterDetail.tabs.Ascension",
@@ -44,7 +44,7 @@ export function CharacterDetailClient({
 }) {
   const t = createTranslator(dictionary);
   const { skillAttributeDecimals } = useCodexSettings();
-  const [activeTab, setActiveTab] = useState("Talent");
+  const [activeTab, setActiveTab] = useState("Skills");
   const [level, setLevel] = useState(80);
   const [now, setNow] = useState<Date | null>(null);
   const [skillLevels, setSkillLevels] = useState<Record<number, number>>({
@@ -67,7 +67,7 @@ export function CharacterDetailClient({
   );
   const profileTabs = useMemo(
     () => (character.consonanceWeapon && consonanceWeapon
-      ? ["Profile", "Talent", "Consonance", "Introns", "Ascension"]
+      ? ["Profile", "Skills", "Consonance", "Introns", "Ascension"]
       : PROFILE_TABS),
     [character.consonanceWeapon, consonanceWeapon]
   );
@@ -145,7 +145,7 @@ export function CharacterDetailClient({
         />
       </div>
 
-      {activeTab === "Talent" && (
+      {activeTab === "Skills" && (
         <CharacterSkillTrainingSection
           character={character}
           t={t}
