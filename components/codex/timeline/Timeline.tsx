@@ -306,10 +306,10 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 
 						{/* Current Time Line */}
 						<div
-							className="pointer-events-none absolute bottom-0 top-0 z-20 w-[2px] bg-[rgba(255,255,255,0.8)] shadow-[0_0_15px_rgba(255,255,255,0.5)]"
+							className="pointer-events-none absolute bottom-0 top-0 z-40 w-[2px] bg-[rgba(255,255,255,0.8)] shadow-[0_0_15px_rgba(255,255,255,0.5)]"
 							style={{ left: nowPosition }}
 						>
-							<div className="absolute top-[6px] left-1/2 -translate-x-1/2 rounded-full bg-white px-1.5 py-0.5 text-[8px] font-bold text-[#1a162d] shadow-lg">
+							<div className="absolute top-[0px] left-1/2 -translate-x-1/2 rounded-full bg-white px-1.5 py-0.5 text-[8px] font-bold text-[#1a162d] shadow-lg">
 								NOW
 							</div>
 						</div>
