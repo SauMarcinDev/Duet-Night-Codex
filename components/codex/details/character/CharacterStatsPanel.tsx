@@ -96,7 +96,7 @@ export function CharacterStatsPanel({
               label={t("ui.profile.birthplace") || "Birthplace"}
               value={t(character.profileStats.birthplace) || character.profileStats.birthplace}
             />
-            <div className="col-span-2 sm:col-span-1">
+            <div>
               <InfoCard
                 label={t("ui.profile.birthday") || "Birthday"}
                 value={character.profileStats.birthday}
@@ -203,13 +203,13 @@ function InfoCard({
   valuePrefix?: ReactNode;
 }) {
   return (
-    <div className="rounded-md border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] px-2.5 py-2">
+    <div className="min-w-0 rounded-md border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] px-2.5 py-2">
       <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">
         {label}
       </p>
       <div className="flex min-w-0 items-center gap-2">
         {valuePrefix}
-        <p className="truncate text-sm font-semibold text-white">
+        <p className="min-w-0 truncate text-sm font-semibold text-white">
           {value}
         </p>
       </div>
