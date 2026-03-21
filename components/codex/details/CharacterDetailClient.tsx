@@ -105,7 +105,7 @@ export function CharacterDetailClient({
   return (
     <>
       <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
-      <section className="relative min-h-[calc(100vh-70px)] overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] p-4">
+      <section className="relative min-h-[calc(100vh-70px)] overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] px-1.5 pb-1.5 pt-0 sm:p-4">
       {/* Splash art — locked to a fixed viewport-height window so it never moves when panels below expand */}
       <div className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden overflow-hidden xl:flex" style={{ height: "calc(100vh - 70px)" }}>
         <div className="relative h-full w-full">
@@ -119,7 +119,7 @@ export function CharacterDetailClient({
         </div>
       </div>
 
-      <div className="relative z-10 grid grid-cols-1 items-start gap-4 xl:grid-cols-[300px_1fr_400px]">
+      <div className="relative z-10 grid grid-cols-1 items-start gap-2 sm:gap-4 xl:grid-cols-[300px_1fr_400px]">
           <CharacterSidebarPanel
             character={character}
             t={t}
@@ -170,7 +170,7 @@ export function CharacterDetailClient({
       )}
 
       {activeTab === "Profile" && (
-        <div className="rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-12 text-center mt-8 w-full backdrop-blur-md">
+        <div className="mt-6 w-full rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-6 text-center backdrop-blur-md sm:mt-8 sm:p-12">
           <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">
             {t("ui.characterDetail.sync.profile") || "Profile Database Synchronizing..."}
           </p>
@@ -178,7 +178,7 @@ export function CharacterDetailClient({
       )}
 
       {activeTab === "Ascension" && (
-        <div className="rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-12 text-center mt-8 w-full backdrop-blur-md">
+        <div className="mt-6 w-full rounded-xl border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(25,18,45,0.75)] p-6 text-center backdrop-blur-md sm:mt-8 sm:p-12">
           <p className="text-sm uppercase tracking-wider text-[var(--text-muted)] opacity-60">
             {t("ui.characterDetail.sync.ascension") || "Ascension Materials Synchronizing..."}
           </p>

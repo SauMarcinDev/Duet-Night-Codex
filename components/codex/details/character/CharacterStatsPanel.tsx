@@ -42,9 +42,9 @@ export function CharacterStatsPanel({
 }: CharacterStatsPanelProps) {
   return (
     <CollapsiblePanel title={t("ui.characterDetail.panels.stats") || "Stats & Overview"}>
-      <div className="space-y-4">
-        <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md shadow-2xl">
-          <div className="mb-4 flex items-center justify-between">
+      <div className="space-y-2 sm:space-y-4">
+        <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-2.5 sm:p-4 backdrop-blur-md shadow-2xl">
+          <div className="mb-3 flex items-center justify-between sm:mb-4">
             <span className="text-2xl font-bold bg-gradient-to-r from-[var(--accent-gold)] to-white bg-clip-text text-transparent">
               Lv. {level}
             </span>
@@ -52,7 +52,7 @@ export function CharacterStatsPanel({
 
           <DetailSlider min={1} max={80} value={level} onChange={onLevelChange} />
 
-          <div className="mt-5 space-y-2">
+          <div className="mt-4 space-y-1.5 sm:mt-5 sm:space-y-2">
             <StatRow
               label={elementAtkLabel}
               value={currentStats.atk}
@@ -65,7 +65,7 @@ export function CharacterStatsPanel({
             <StatRow label={t("MaxSp.name") || "Max Sanity"} value={currentStats.sanity} stat="sanity" />
           </div>
 
-          <div className="mt-4 flex flex-col gap-1.5 rounded-md bg-[rgba(0,0,0,0.3)] border border-[rgba(255,255,255,0.05)] p-3">
+          <div className="mt-3 flex flex-col gap-1.5 rounded-md border border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.3)] p-2.5 sm:mt-4 sm:p-3">
             <div className="flex justify-between items-center text-sm">
               <span className="text-[var(--text-muted)]">
                 {t("ui.characterDetail.stats.stepExp") || "Step EXP"}
@@ -81,8 +81,8 @@ export function CharacterStatsPanel({
           </div>
         </div>
 
-        <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md">
-          <div className="grid grid-cols-2 gap-2">
+        <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-2.5 sm:p-4 backdrop-blur-md">
+          <div className="grid grid-cols-2 gap-1.5 sm:gap-2">
             <InfoCard
               label={t("ui.profile.gender") || "Gender"}
               value={t(`ui.profile.genderOptions.${character.profileStats.gender.toLowerCase()}`) || character.profileStats.gender}
@@ -104,11 +104,11 @@ export function CharacterStatsPanel({
             </div>
           </div>
 
-          <div className="mt-3 border-t border-[rgba(255,255,255,0.08)] pt-2.5">
+          <div className="mt-2.5 border-t border-[rgba(255,255,255,0.08)] pt-2 sm:mt-3 sm:pt-2.5">
             <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
               {t("ui.profile.traits") || "Traits"}
             </span>
-            <div className="grid grid-cols-3 gap-1.5">
+            <div className="grid grid-cols-3 gap-1 sm:gap-1.5">
               {character.profileStats.traits?.slice(0, 3).map((trait, index) => {
                 const traitMeta = getTraitMeta(trait);
                 const localizedTrait = traitMeta

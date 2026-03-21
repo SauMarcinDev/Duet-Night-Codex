@@ -52,21 +52,21 @@ export function CharacterSidebarPanel({
 
   return (
     <CollapsiblePanel title={t("ui.characterDetail.panels.profile") || "Character Profile"}>
-      <div className="space-y-4">
-        <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md">
-          <div className="flex items-start gap-3 md:items-center md:gap-4">
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.2)] bg-[rgba(0,0,0,0.4)] backdrop-blur-md shadow-lg">
+      <div className="space-y-2 sm:space-y-4">
+        <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] px-2.5 pb-2.5 pt-1.5 sm:p-4 backdrop-blur-md">
+          <div className="flex items-start gap-2.5 md:items-center md:gap-4">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.2)] bg-[rgba(0,0,0,0.4)] backdrop-blur-md shadow-lg sm:h-14 sm:w-14">
               <SmartImage
                 bases={[`/common/elements/${getElementAssetKey(character.element)}`]}
                 alt={`${localizedElement} icon`}
-                className="h-10 w-10 drop-shadow-[0_0_8px_rgba(255,255,255,0.6)]"
+                className="h-8 w-8 drop-shadow-[0_0_8px_rgba(255,255,255,0.6)] sm:h-10 sm:w-10"
                 formats={["webp"]}
                 fallback={null}
               />
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
-                <p className="min-w-0 text-3xl md:text-4xl font-bold text-white tracking-tight leading-none">
+                <p className="min-w-0 text-[2rem] font-bold leading-none tracking-tight text-white md:text-4xl">
                   {titleName}
                 </p>
                 {shouldShowInternalIds && (
@@ -75,11 +75,11 @@ export function CharacterSidebarPanel({
                   </span>
                 )}
               </div>
-              <p className="mt-1 text-base text-[var(--accent-gold)] font-bold uppercase tracking-widest opacity-90">
+              <p className="mt-1 text-sm font-bold uppercase tracking-[0.18em] text-[var(--accent-gold)] opacity-90 sm:text-base sm:tracking-widest">
                 {t("subtitle") || roles.map((role) => t(`ui.characterRoles.${role}.name`) || role).join(" / ")}
               </p>
             </div>
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-[rgba(255,255,255,0.2)] bg-[rgba(0,0,0,0.45)] shadow-lg xl:hidden">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-[rgba(255,255,255,0.2)] bg-[rgba(0,0,0,0.45)] shadow-lg xl:hidden sm:h-14 sm:w-14">
               <SmartImage
                 bases={getCharacterImageBases(character.internalName, character.images.icon)}
                 alt={`${character.internalName} icon`}
@@ -90,13 +90,13 @@ export function CharacterSidebarPanel({
             </div>
           </div>
 
-          <p className="mt-3 flex flex-wrap gap-2 text-sm">
+          <p className="mt-2.5 flex flex-wrap gap-2 text-sm sm:mt-3">
             <span className="rounded bg-[rgba(154,143,208,0.2)] px-2 py-0.5 text-[rgba(154,143,208,1)] border border-[rgba(154,143,208,0.3)]">
               {t(`ui.playStyles.${character.bestPlayStyle}`) || character.bestPlayStyle}
             </span>
           </p>
 
-          <div className="mt-3 overflow-hidden rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.25)] xl:hidden">
+          <div className="mt-2.5 overflow-hidden rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.25)] xl:hidden sm:mt-3">
             <SmartImage
               bases={miniSplashBases}
               alt={`${character.internalName} mini splash`}
@@ -107,7 +107,7 @@ export function CharacterSidebarPanel({
             />
           </div>
 
-          <div className="mt-4 flex flex-col gap-2">
+          <div className="mt-3 flex flex-col gap-2 sm:mt-4">
             <span className="mb-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--text-muted)] leading-none">
               {t("ui.profile.characterRoles") || "Character Roles"}
             </span>
@@ -127,18 +127,18 @@ export function CharacterSidebarPanel({
                 }
                 tooltipClassName="w-56"
               >
-                <div className="group/role relative flex items-center gap-3 rounded-lg bg-[rgba(255,255,255,0.03)] p-2.5 border border-[rgba(255,255,255,0.08)] transition-all hover:bg-[rgba(255,255,255,0.06)] hover:border-[rgba(255,255,255,0.15)] shadow-inner">
-                  <div className="flex h-8 w-8 items-center justify-center">
+                <div className="group/role relative flex items-center gap-2.5 rounded-lg border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] p-2 shadow-inner transition-all hover:border-[rgba(255,255,255,0.15)] hover:bg-[rgba(255,255,255,0.06)] sm:p-2.5">
+                  <div className="flex h-7 w-7 items-center justify-center sm:h-8 sm:w-8">
                     <SmartImage
                       bases={[`/common/role_type/${ROLE_ICON_MAP[role]}`]}
                       alt={`${role} icon`}
                       width={24}
                       height={24}
-                      className="h-5 w-5"
+                      className="h-4.5 w-4.5 sm:h-5 sm:w-5"
                       formats={["svg"]}
                     />
                   </div>
-                  <span className="text-sm font-bold text-white uppercase tracking-wider leading-none">
+                  <span className="text-sm font-bold uppercase leading-none tracking-[0.12em] text-white sm:tracking-wider">
                     {t(`ui.characterRoles.${role}.name`) || role}
                   </span>
                 </div>
@@ -160,12 +160,12 @@ export function CharacterSidebarPanel({
           </div>
         </div>
 
-        <nav className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(30,25,50,0.4)] p-1.5 backdrop-blur-md">
+        <nav className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(30,25,50,0.4)] p-1 backdrop-blur-md sm:p-1.5">
           {profileTabs.map((tab) => (
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
-              className={`w-full mb-1 flex items-center rounded-md px-3 py-1.5 text-sm font-semibold transition-all duration-200 ${activeTab === tab
+              className={`mb-1 flex w-full items-center rounded-md px-3 py-1.5 text-sm font-semibold transition-all duration-200 ${activeTab === tab
                 ? "bg-[rgba(154,143,208,0.25)] text-white border border-[rgba(154,143,208,0.3)] shadow-sm"
                 : "text-[var(--text-muted)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white"
                 }`}
@@ -189,20 +189,20 @@ function WeaponPreferenceBadge({
   weaponType: keyof typeof WEAPON_ICON_MAP;
 }) {
   return (
-    <div className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] pt-2 shadow-inner">
-      <p className="mb-1 px-2.5 text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+    <div className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] pt-1.5 shadow-inner sm:pt-2">
+      <p className="mb-1 px-2 text-[9px] font-bold uppercase tracking-[0.16em] text-[var(--text-muted)] sm:px-2.5 sm:tracking-[0.18em]">
         {label}
       </p>
-      <div className="flex items-center gap-2 rounded-b-lg border-t border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2.5 py-2">
+      <div className="flex items-center gap-2 rounded-b-lg border-t border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2 py-1.5 sm:px-2.5 sm:py-2">
         {WEAPON_ICON_MAP[weaponType] && (
-          <div className="flex h-7 w-7 shrink-0 items-center justify-center">
+          <div className="flex h-6 w-6 shrink-0 items-center justify-center sm:h-7 sm:w-7">
             <SmartImage
               bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weaponType]}`]}
               alt={value}
               width={18}
               height={18}
               formats={["svg"]}
-              className="h-6 w-6"
+              className="h-5 w-5 sm:h-6 sm:w-6"
             />
           </div>
         )}

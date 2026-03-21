@@ -61,7 +61,7 @@ export default async function ArchiveEntityDetailPage({
   }
 
   return (
-    <div className="w-full">
+    <div className="-mx-4 w-auto sm:mx-0 sm:w-full">
       {kind === "characters" ? (
         <CharacterDetailClient
           character={entity as Character}

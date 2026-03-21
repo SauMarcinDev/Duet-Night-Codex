@@ -268,12 +268,12 @@ export function CharacterSkillTrainingSection({
   ];
 
   return (
-    <CollapsiblePanel title={t("ui.characterDetail.panels.skillTraining") || "Skill Training"} className="relative z-10 mt-8 w-full">
-      <div className="rounded-xl border border-[var(--panel-border)] bg-[rgba(25,18,45,0.75)] p-5 backdrop-blur-md">
-        <h2 className="heading-bar text-2xl mb-4">
+    <CollapsiblePanel title={t("ui.characterDetail.panels.skillTraining") || "Skill Training"} className="relative z-10 mt-4 w-full sm:mt-8">
+      <div className="rounded-xl border border-[var(--panel-border)] bg-[rgba(25,18,45,0.75)] p-2.5 sm:p-5 backdrop-blur-md">
+        <h2 className="heading-bar mb-3 text-xl sm:mb-4 sm:text-2xl">
           {t("ui.characterDetail.panels.skillTraining") || "Skill Training"}
         </h2>
-        <div className="mt-4 grid grid-cols-1 items-start gap-6 xl:grid-cols-3">
+        <div className="mt-2.5 grid grid-cols-1 items-start gap-4 sm:mt-4 sm:gap-6 xl:grid-cols-3">
           {skillNodes.map((node) => {
             const skill = node.skill;
             const currentSkillLvl = skillLevels[skill.id] || 10;
@@ -281,11 +281,11 @@ export function CharacterSkillTrainingSection({
             return (
               <div key={skill.id} className="group relative flex flex-col">
                 {node.statBoosts && (
-                  <div className="absolute -top-5 right-4 z-30 flex gap-3">
+                  <div className="absolute -top-4 right-2 z-30 flex gap-2 sm:-top-5 sm:right-4 sm:gap-3">
                     {node.statBoosts.map((boost, idx) => (
                       <div
                         key={idx}
-                        className="group/node relative flex h-[40px] w-[40px] cursor-help items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] transition-all duration-200 hover:scale-110 hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)]"
+                        className="group/node relative flex h-9 w-9 cursor-help items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] transition-all duration-200 hover:scale-110 hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)] sm:h-[40px] sm:w-[40px]"
                       >
                         <span className="text-[11px] font-bold tracking-tighter text-[rgba(255,255,255,0.9)] transition-colors group-hover/node:text-[var(--accent-gold)]">
                           +{boost?.attributes?.[0]?.value}
@@ -305,15 +305,15 @@ export function CharacterSkillTrainingSection({
                   </div>
                 )}
 
-                <article className="relative z-10 flex flex-col overflow-hidden rounded-xl border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.03)] p-4 shadow-lg transition-all group-hover:border-[rgba(255,255,255,0.2)] group-hover:bg-[rgba(255,255,255,0.06)]">
+                <article className="relative z-10 flex flex-col overflow-hidden rounded-xl border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.03)] p-2.5 shadow-lg transition-all group-hover:border-[rgba(255,255,255,0.2)] group-hover:bg-[rgba(255,255,255,0.06)] sm:p-4">
                   <div
                     className={`pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full blur-3xl opacity-10 transition-opacity group-hover:opacity-20 ${node.isPassive ? "bg-[#a0a0ff]" : "bg-[var(--accent-gold)]"
                       }`}
                   />
 
-                  <div className="mb-4 flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <div className="h-14 w-14 overflow-hidden rounded-xl border border-[rgba(255,255,255,0.15)] bg-[rgba(0,0,0,0.3)] shadow-lg transition-colors group-hover:border-[var(--accent-gold)]">
+                  <div className="mb-2.5 flex items-center justify-between sm:mb-4">
+                    <div className="flex items-start gap-2.5 sm:items-center sm:gap-3">
+                      <div className="h-12 w-12 overflow-hidden rounded-xl border border-[rgba(255,255,255,0.15)] bg-[rgba(0,0,0,0.3)] shadow-lg transition-colors group-hover:border-[var(--accent-gold)] sm:h-14 sm:w-14">
                         <SmartImage
                           bases={getCharacterImageBases(character.internalName, skill.icon)}
                           alt={`${skill.id} icon`}
@@ -324,7 +324,7 @@ export function CharacterSkillTrainingSection({
                       </div>
                       <div>
                         <div className="flex flex-wrap items-center gap-2">
-                          <p className="text-2xl font-bold leading-tight text-white">
+                          <p className="text-xl font-bold leading-tight text-white sm:text-2xl">
                             {t(String(skill.name)) ||
                               t(`skills.${skill.id}.name`) ||
                               String(skill.name)}
@@ -352,7 +352,7 @@ export function CharacterSkillTrainingSection({
                     </div>
                   </div>
 
-                  <div className="mb-4">
+                  <div className="mb-2.5 sm:mb-4">
                     <DetailSlider
                       min={1}
                       max={12}
@@ -362,8 +362,8 @@ export function CharacterSkillTrainingSection({
                     />
                   </div>
 
-                  <div className="mb-4">
-                    <div className="relative z-20 border-l-2 border-[rgba(255,255,255,0.1)] pl-3 text-md italic leading-relaxed">
+                  <div className="mb-2.5 sm:mb-4">
+                    <div className="relative z-20 border-l-2 border-[rgba(255,255,255,0.1)] pl-2.5 text-sm italic leading-relaxed sm:pl-3 sm:text-md">
                       <div className="text-[rgba(255,255,255,0.8)]">
                         <FormattedText
                           text={
@@ -388,7 +388,7 @@ export function CharacterSkillTrainingSection({
                     </div>
                   </div>
 
-                  <div className="mb-4 flex flex-col gap-1.5 rounded-lg border border-[rgba(255,255,255,0.03)] bg-[rgba(0,0,0,0.2)] p-2.5 shadow-inner">
+                  <div className="mb-2.5 flex flex-col gap-1 rounded-lg border border-[rgba(255,255,255,0.03)] bg-[rgba(0,0,0,0.2)] p-1.5 shadow-inner sm:mb-4 sm:gap-1.5 sm:p-2.5">
                     {groupAttributesByName(skill.attributes || []).map((item, groupIdx) => {
                       if (item.type === "group") {
                         return (
@@ -406,10 +406,10 @@ export function CharacterSkillTrainingSection({
                                     key={attrIdx}
                                     className="flex justify-between border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
                                   >
-                                    <span className="mr-2 truncate text-sm text-[var(--text-muted)]">
+                                    <span className="mr-2 truncate text-[13px] text-[var(--text-muted)] sm:text-sm">
                                       {resolveTranslation(t, attr.label as string | string[])}
                                     </span>
-                                    <span className="text-sm font-mono font-bold text-white">
+                                    <span className="text-[13px] font-mono font-bold text-white sm:text-sm">
                                       {renderAttributeValue(attr, val, extraVal, t, skillAttributeDecimals)}
                                     </span>
                                   </div>
@@ -429,10 +429,10 @@ export function CharacterSkillTrainingSection({
                           key={attrIdx}
                           className="flex justify-between border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
                         >
-                          <span className="mr-2 truncate text-sm text-[var(--text-muted)]">
+                          <span className="mr-2 truncate text-[13px] text-[var(--text-muted)] sm:text-sm">
                             {resolveTranslation(t, attr.label as string | string[])}
                           </span>
-                          <span className="text-sm font-mono font-bold text-white">
+                          <span className="text-[13px] font-mono font-bold text-white sm:text-sm">
                             {renderAttributeValue(attr, val, extraVal, t, skillAttributeDecimals)}
                           </span>
                         </div>
@@ -442,11 +442,11 @@ export function CharacterSkillTrainingSection({
 
                   <div className="mt-auto">
                     {node.aux ? (
-                      <div className="grid grid-cols-1 gap-2 border-t border-[rgba(255,255,255,0.05)] pt-3">
+                      <div className="grid grid-cols-1 gap-2 border-t border-[rgba(255,255,255,0.05)] pt-2.5 sm:pt-3">
                         {node.aux.map((auxNode, idx) => (
                           <div
                             key={idx}
-                            className="rounded border border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.03)] p-3 transition-colors hover:bg-[rgba(255,255,255,0.05)]"
+                            className="rounded border border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.03)] p-2 transition-colors hover:bg-[rgba(255,255,255,0.05)] sm:p-3"
                           >
                             <div className="min-w-0">
                               <div className="mb-1 flex items-start justify-between gap-3">
