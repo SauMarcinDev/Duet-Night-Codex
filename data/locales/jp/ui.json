@@ -57,10 +57,17 @@
       "rarity": "レア度"
     },
     "actions": {
-      "clearFilters": "フィルターをクリア"
+      "clearFilters": "フィルターをクリア",
+      "searchPlaceholder": "データベースを検索…",
+      "filters": "フィルター",
+      "sortBy": "並び替え",
+      "asc": "昇順",
+      "desc": "降順",
+      "resetAllFilters": "すべてのフィルターをリセット"
     },
     "help": {
-      "filterHint": "1回クリックで含める・2回で除外・3回目または右クリックでリセット"
+      "filterHint": "1回クリックで含める・2回で除外・3回目または右クリックでリセット",
+      "noMatchingEntries": "現在のフィルターに一致する項目はありません"
     },
     "weaponKinds": {
       "Standard": "標準",
@@ -73,6 +80,15 @@
     "wedgeCategories": {
       "Standard": "標準",
       "Core": "中核"
+    },
+    "summary": {
+      "shown": "{count}件表示"
+    },
+    "labels": {
+      "current": "現在"
+    },
+    "empty": {
+      "noMatches": "現在のフィルターに一致する項目はありません"
     }
   },
   "suitabilityTypes": {

@@ -57,10 +57,17 @@
       "rarity": "Seltenheit"
     },
     "actions": {
-      "clearFilters": "Filter zurücksetzen"
+      "clearFilters": "Filter zurücksetzen",
+      "searchPlaceholder": "Datenbank durchsuchen?",
+      "filters": "Filter",
+      "sortBy": "Sortieren nach",
+      "asc": "Auf",
+      "desc": "Ab",
+      "resetAllFilters": "Alle Filter zur?cksetzen"
     },
     "help": {
-      "filterHint": "Ein Klick schließt ein · zwei Klicks schließen aus · dritter Klick oder Rechtsklick setzt zurück"
+      "filterHint": "Ein Klick schließt ein · zwei Klicks schließen aus · dritter Klick oder Rechtsklick setzt zurück",
+      "noMatchingEntries": "Keine passenden Eintr?ge mit den aktuellen Filtern"
     },
     "weaponKinds": {
       "Standard": "Standard",
@@ -73,6 +80,15 @@
     "wedgeCategories": {
       "Standard": "Standard",
       "Core": "Zentral"
+    },
+    "summary": {
+      "shown": "{count} angezeigt"
+    },
+    "labels": {
+      "current": "Aktuell"
+    },
+    "empty": {
+      "noMatches": "Keine Eintr?ge entsprechen den aktuellen Filtern"
     }
   },
   "suitabilityTypes": {

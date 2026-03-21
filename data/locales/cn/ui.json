@@ -57,10 +57,17 @@
       "rarity": "稀有度"
     },
     "actions": {
-      "clearFilters": "清除筛选"
+      "clearFilters": "清除筛选",
+      "searchPlaceholder": "搜索数据库…",
+      "filters": "筛选",
+      "sortBy": "排序方式",
+      "asc": "升序",
+      "desc": "降序",
+      "resetAllFilters": "重置所有筛选"
     },
     "help": {
-      "filterHint": "单击加入 · 双击排除 · 第三次点击或右键重置"
+      "filterHint": "单击加入 · 双击排除 · 第三次点击或右键重置",
+      "noMatchingEntries": "当前筛选条件下没有匹配条目"
     },
     "weaponKinds": {
       "Standard": "标准",
@@ -73,6 +80,15 @@
     "wedgeCategories": {
       "Standard": "标准",
       "Core": "中央"
+    },
+    "summary": {
+      "shown": "已显示 {count} 项"
+    },
+    "labels": {
+      "current": "当前"
+    },
+    "empty": {
+      "noMatches": "没有条目符合当前筛选条件"
     }
   },
   "suitabilityTypes": {

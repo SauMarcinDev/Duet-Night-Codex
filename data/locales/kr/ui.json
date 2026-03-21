@@ -57,10 +57,17 @@
       "rarity": "희귀도"
     },
     "actions": {
-      "clearFilters": "필터 초기화"
+      "clearFilters": "필터 초기화",
+      "searchPlaceholder": "데이터베이스 검색…",
+      "filters": "필터",
+      "sortBy": "정렬 기준",
+      "asc": "오름차순",
+      "desc": "내림차순",
+      "resetAllFilters": "모든 필터 초기화"
     },
     "help": {
-      "filterHint": "한 번 클릭해 포함 · 두 번 클릭해 제외 · 세 번째 클릭 또는 우클릭으로 초기화"
+      "filterHint": "한 번 클릭해 포함 · 두 번 클릭해 제외 · 세 번째 클릭 또는 우클릭으로 초기화",
+      "noMatchingEntries": "현재 필터와 일치하는 항목이 없습니다"
     },
     "weaponKinds": {
       "Standard": "표준",
@@ -73,6 +80,15 @@
     "wedgeCategories": {
       "Standard": "표준",
       "Core": "중앙"
+    },
+    "summary": {
+      "shown": "{count}개 표시"
+    },
+    "labels": {
+      "current": "현재"
+    },
+    "empty": {
+      "noMatches": "현재 필터와 일치하는 항목이 없습니다"
     }
   },
   "suitabilityTypes": {

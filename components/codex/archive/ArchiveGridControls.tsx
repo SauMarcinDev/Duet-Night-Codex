@@ -222,7 +222,9 @@ function ArchiveFilterGroupRow({
                 event.preventDefault();
                 onClearFilter(group.key, option);
               }}
-              title={!isAvailable && mode === "neutral" ? "No matching entries with current filters" : undefined}
+              title={!isAvailable && mode === "neutral"
+                ? (getNestedTranslation(dictionary ?? {}, "ui.archive.help.noMatchingEntries", "No matching entries with current filters") ?? "No matching entries with current filters")
+                : undefined}
               className={`flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-all duration-150 ${modeClass} ${availabilityClass}`}
             >
               <ArchiveFilterOptionIcon
@@ -329,8 +331,7 @@ export function ArchiveGridControls({
             <span className="gradient-text-gold">{getKindLabel(kind)}</span>
           </h1>
           <p className="mt-1 text-sm text-[var(--text-faint)]">
-            {resultCount} {getKindLabel(kind).toLowerCase()}
-            {resultCount !== 1 ? "s" : ""} shown
+            {getNestedTranslation(dictionary ?? {}, "ui.archive.summary.shown", "{count} shown")?.replace("{count}", String(resultCount))}
           </p>
         </div>
 
@@ -358,7 +359,7 @@ export function ArchiveGridControls({
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
             </svg>
-            Filters
+            {getNestedTranslation(dictionary ?? {}, "ui.archive.actions.filters", "Filters")}
           </button>
         </div>
       </div>
@@ -400,7 +401,9 @@ export function ArchiveGridControls({
                   aria-haspopup="listbox"
                   aria-expanded={isSortMenuOpen}
                 >
-                  <span className="text-[rgba(255,255,255,0.55)]">Sort by</span>
+                  <span className="text-[rgba(255,255,255,0.55)]">
+                    {getNestedTranslation(dictionary ?? {}, "ui.archive.actions.sortBy", "Sort by")}
+                  </span>
                   <span>{getSortLabel(activeSortKey, sortOptions)}</span>
                   <svg
                     width="12"
@@ -422,7 +425,9 @@ export function ArchiveGridControls({
                 onClick={onSortDirectionToggle}
                 className="rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:border-[rgba(255,255,255,0.22)]"
               >
-                {sortDirection === "asc" ? "Asc" : "Desc"}
+                {sortDirection === "asc"
+                  ? getNestedTranslation(dictionary ?? {}, "ui.archive.actions.asc", "Asc")
+                  : getNestedTranslation(dictionary ?? {}, "ui.archive.actions.desc", "Desc")}
               </button>
             </div>
           </div>
@@ -462,7 +467,9 @@ export function ArchiveGridControls({
                     }`}
                 >
                   <span>{option.label}</span>
-                  {isSelected ? <span className="text-[var(--accent-gold)]">Current</span> : null}
+                  {isSelected
+                    ? <span className="text-[var(--accent-gold)]">{getNestedTranslation(dictionary ?? {}, "ui.archive.labels.current", "Current")}</span>
+                    : null}
                 </button>
               );
             })}

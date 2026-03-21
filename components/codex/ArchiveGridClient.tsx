@@ -20,6 +20,7 @@ import {
   SortKey,
   FilterState,
 } from "@/lib/codex-persistence";
+import { getNestedTranslation } from "@/lib/i18n";
 
 const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
@@ -186,12 +187,14 @@ export function ArchiveGridClient({
                 stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
               </svg>
-              <p className="text-lg font-light">No entries matched the current filters</p>
+              <p className="text-lg font-light">
+                  {getNestedTranslation(dictionary ?? {}, "ui.archive.empty.noMatches", "No entries matched the current filters")}
+                </p>
               <button
                 onClick={clearAllFilters}
                 className="mt-4 text-sm font-semibold text-[var(--accent-gold)] underline underline-offset-4 opacity-70 hover:opacity-100 transition-opacity"
               >
-                Reset all filters
+                {getNestedTranslation(dictionary ?? {}, "ui.archive.actions.resetAllFilters", "Reset all filters")}
               </button>
             </div>
           ) : kind === "weapons" ? (

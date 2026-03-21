@@ -57,10 +57,17 @@
       "rarity": "Rarity"
     },
     "actions": {
-      "clearFilters": "Clear filters"
+      "clearFilters": "Clear filters",
+      "searchPlaceholder": "Search database?",
+      "filters": "Filters",
+      "sortBy": "Sort by",
+      "asc": "Asc",
+      "desc": "Desc",
+      "resetAllFilters": "Reset all filters"
     },
     "help": {
-      "filterHint": "Click once to include · twice to exclude · third click or right click resets"
+      "filterHint": "Click once to include · twice to exclude · third click or right click resets",
+      "noMatchingEntries": "No matching entries with current filters"
     },
     "weaponKinds": {
       "Standard": "Standard",
@@ -73,6 +80,15 @@
     "wedgeCategories": {
       "Standard": "Standard",
       "Core": "Core"
+    },
+    "summary": {
+      "shown": "{count} shown"
+    },
+    "labels": {
+      "current": "Current"
+    },
+    "empty": {
+      "noMatches": "No entries matched the current filters"
     }
   },
   "suitabilityTypes": {

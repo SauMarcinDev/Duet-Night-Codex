@@ -57,10 +57,17 @@
       "rarity": "稀有度"
     },
     "actions": {
-      "clearFilters": "清除篩選"
+      "clearFilters": "清除篩選",
+      "searchPlaceholder": "搜尋資料庫…",
+      "filters": "篩選",
+      "sortBy": "排序方式",
+      "asc": "升序",
+      "desc": "降序",
+      "resetAllFilters": "重設所有篩選"
     },
     "help": {
-      "filterHint": "單擊加入 · 雙擊排除 · 第三次點擊或右鍵重置"
+      "filterHint": "單擊加入 · 雙擊排除 · 第三次點擊或右鍵重置",
+      "noMatchingEntries": "目前的篩選條件下沒有匹配條目"
     },
     "weaponKinds": {
       "Standard": "標準",
@@ -73,6 +80,15 @@
     "wedgeCategories": {
       "Standard": "標準",
       "Core": "中央"
+    },
+    "summary": {
+      "shown": "已顯示 {count} 項"
+    },
+    "labels": {
+      "current": "目前"
+    },
+    "empty": {
+      "noMatches": "沒有條目符合目前的篩選條件"
     }
   },
   "suitabilityTypes": {
