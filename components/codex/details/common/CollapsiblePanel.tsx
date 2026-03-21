@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const MinimizeIcon = ({ className }: { className?: string }) => (
 	<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -30,8 +30,27 @@ export function CollapsiblePanel({
 	className?: string;
 }) {
 	const [isMinimized, setIsMinimized] = useState(false);
+	const [isMobile, setIsMobile] = useState(false);
 
-	if (isMinimized) {
+	useEffect(() => {
+		const mediaQuery = window.matchMedia("(max-width: 639px)");
+		const updateIsMobile = () => {
+			const nextIsMobile = mediaQuery.matches;
+			setIsMobile(nextIsMobile);
+			if (nextIsMobile) {
+				setIsMinimized(false);
+			}
+		};
+
+		updateIsMobile();
+		mediaQuery.addEventListener("change", updateIsMobile);
+
+		return () => {
+			mediaQuery.removeEventListener("change", updateIsMobile);
+		};
+	}, []);
+
+	if (!isMobile && isMinimized) {
 		return (
 			<div className={`flex flex-col items-start ${className}`}>
 				<button
@@ -52,13 +71,15 @@ export function CollapsiblePanel({
 
 	return (
 		<div className={`relative group/panel w-full ${className}`}>
-			<button
-				onClick={() => setIsMinimized(true)}
-				className="absolute -top-3 -right-3 z-[100] flex h-8 w-8 items-center justify-center rounded-full border border-[rgba(255,255,255,0.2)] bg-[rgba(25,18,45,0.95)] text-[rgba(255,255,255,0.8)] shadow-lg backdrop-blur-md transition-all hover:scale-110 hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] opacity-0 group-hover/panel:opacity-100 pointer-events-none group-hover/panel:pointer-events-auto"
-				title={`Minimize ${title}`}
-			>
-				<MinimizeIcon className="h-4 w-4" />
-			</button>
+			{!isMobile && (
+				<button
+					onClick={() => setIsMinimized(true)}
+					className="absolute -top-3 -right-3 z-[100] flex h-8 w-8 items-center justify-center rounded-full border border-[rgba(255,255,255,0.2)] bg-[rgba(25,18,45,0.95)] text-[rgba(255,255,255,0.8)] shadow-lg backdrop-blur-md transition-all hover:scale-110 hover:border-[var(--accent-gold)] hover:text-[var(--accent-gold)] opacity-0 group-hover/panel:opacity-100 pointer-events-none group-hover/panel:pointer-events-auto"
+					title={`Minimize ${title}`}
+				>
+					<MinimizeIcon className="h-4 w-4" />
+				</button>
+			)}
 			{children}
 		</div>
 	);

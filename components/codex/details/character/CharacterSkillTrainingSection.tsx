@@ -442,11 +442,11 @@ export function CharacterSkillTrainingSection({
 
                   <div className="mt-auto">
                     {node.aux ? (
-                      <div className="grid grid-cols-1 gap-2 border-t border-[rgba(255,255,255,0.05)] pt-2.5 sm:pt-3">
+                      <div className="grid grid-cols-1 gap-2 pt-2.5 sm:border-t sm:border-[rgba(255,255,255,0.05)] sm:pt-3">
                         {node.aux.map((auxNode, idx) => (
                           <div
                             key={idx}
-                            className="rounded border border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.03)] p-2 transition-colors hover:bg-[rgba(255,255,255,0.05)] sm:p-3"
+                            className="bg-[rgba(255,255,255,0.025)] p-2 transition-colors hover:bg-[rgba(255,255,255,0.05)] sm:rounded sm:border sm:border-[rgba(255,255,255,0.05)] sm:bg-[rgba(255,255,255,0.03)] sm:p-3"
                           >
                             <div className="min-w-0">
                               <div className="mb-1 flex items-start justify-between gap-3">
@@ -492,7 +492,7 @@ export function CharacterSkillTrainingSection({
                                 ))}
                               </div>
                               {auxNode?.attributes && auxNode.attributes.length > 0 && (
-                                <div className="mt-2 flex flex-col gap-1 rounded-md border border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.2)] p-2">
+                                <div className="mt-2 flex flex-col gap-1 bg-[rgba(0,0,0,0.16)] p-1.5 sm:rounded-md sm:border sm:border-[rgba(255,255,255,0.05)] sm:bg-[rgba(0,0,0,0.2)] sm:p-2">
                                   {groupAttributesByName(auxNode.attributes).map((item, groupIdx) => {
                                     if (item.type === "group") {
                                       return (
@@ -541,7 +541,7 @@ export function CharacterSkillTrainingSection({
                         ))}
                       </div>
                     ) : skill.video ? (
-                      <div className="relative overflow-hidden rounded-lg border border-[rgba(255,255,255,0.1)] bg-black aspect-[5/2]">
+                      <div className="relative aspect-[5/2] overflow-hidden bg-black sm:rounded-lg sm:border sm:border-[rgba(255,255,255,0.1)]">
                         <video
                           loop
                           muted
@@ -556,7 +556,7 @@ export function CharacterSkillTrainingSection({
                         </video>
                       </div>
                     ) : (
-                      <div className="rounded-lg border border-dashed border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.01)] py-6 text-center">
+                      <div className="bg-[rgba(255,255,255,0.01)] py-6 text-center sm:rounded-lg sm:border sm:border-dashed sm:border-[rgba(255,255,255,0.05)]">
                         <p className="text-[10px] uppercase tracking-tighter text-[var(--text-muted)] opacity-40">
                           {t("ui.characterDetail.skillTraining.systemCoreSynchronized") || "System Core Synchronized"}
                         </p>
