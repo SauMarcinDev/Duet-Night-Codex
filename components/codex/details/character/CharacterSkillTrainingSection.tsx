@@ -296,7 +296,7 @@ export function CharacterSkillTrainingSection({
                           <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
                             {resolveTranslation(t, boost?.name)}
                           </p>
-                          <p className="italic leading-tight text-[var(--text-muted)]">
+                          <p className="italic leading-tight text-[var(--accent-gold)]">
                             {resolveTranslation(t, boost?.description)}
                           </p>
                         </div>

@@ -161,7 +161,7 @@ export function CharacterSidebarPanel({
         </div>
 
         <nav className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(30,25,50,0.4)] p-1.5 backdrop-blur-md">
-              {profileTabs.map((tab) => (
+          {profileTabs.map((tab) => (
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
@@ -199,7 +199,7 @@ function WeaponPreferenceBadge({
             <SmartImage
               bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weaponType]}`]}
               alt={value}
-              width={18}
+              width={22}
               height={18}
               formats={["svg"]}
               className="h-4.5 w-4.5 opacity-80 invert brightness-200"
