@@ -52,7 +52,7 @@
       "meleeType": "近接",
       "rangedType": "遠隔",
       "attackType": "攻撃タイプ",
-      "trackType": "トラック",
+      "trackType": "ルーン",
       "wedgeCategory": "カテゴリ",
       "rarity": "レア度"
     },
@@ -292,7 +292,7 @@
         "description": "アーカイブグリッドのタイトルから、ウェッジの系統やグループ接頭辞を非表示にします。"
       },
       "useTrackShapeAsName": {
-        "label": "軌道形状を名称として使う",
+        "label": "ルーン形状を名称として使う",
         "description": "強襲、生存、異能、特化の代わりに 炎、月、菱、円 を表示します。"
       },
       "useVividRarityTheme": {
@@ -372,7 +372,7 @@
         "characters": "ステータス、スキル、オリジン",
         "weapons": "全武器と精錬情報",
         "geniemons": "仲間、スキル、特性",
-        "wedges": "魔の楔、系統、フィルター",
+        "wedges": "魔の楔、ルーン、フィルター",
         "items": "素材、消耗品、コレクション"
       }
     },

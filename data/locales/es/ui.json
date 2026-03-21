@@ -52,7 +52,7 @@
       "meleeType": "Mele",
       "rangedType": "Rango",
       "attackType": "Tipo de ataque",
-      "trackType": "Tipo de track",
+      "trackType": "Afinidad",
       "wedgeCategory": "Categoria",
       "rarity": "Rareza"
     },
@@ -292,7 +292,7 @@
         "description": "Oculta los prefijos de familia o grupo en los títulos de la cuadrícula de archive de cuñas."
       },
       "useTrackShapeAsName": {
-        "label": "Usar forma de pista como nombre",
+        "label": "Usar forma de afinidad como nombre",
         "description": "Muestra Llama, Luna, Diamante y Círculo en lugar de Asalto, Supervivencia, Habilidad y Especialización."
       },
       "useVividRarityTheme": {
@@ -372,7 +372,7 @@
         "characters": "Estadísticas, habilidades e Intron",
         "weapons": "Todas las armas y refinamientos",
         "geniemons": "Compañeros, habilidades y rasgos",
-        "wedges": "Cuñas demoníacas, tracks y filtros",
+        "wedges": "Cuñas demoníacas, afinidades y filtros",
         "items": "Materiales, consumibles y coleccionables"
       }
     },

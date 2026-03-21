@@ -52,7 +52,7 @@
       "meleeType": "Nah",
       "rangedType": "Fern",
       "attackType": "Angriffstyp",
-      "trackType": "Track-Typ",
+      "trackType": "Spur",
       "wedgeCategory": "Kategorie",
       "rarity": "Seltenheit"
     },
@@ -292,7 +292,7 @@
         "description": "Blendet Familien- oder Gruppenpräfixe in Titeln des Archivrasters aus."
       },
       "useTrackShapeAsName": {
-        "label": "Spurform als Namen verwenden",
+        "label": "Spur-Symbol als Namen verwenden",
         "description": "Zeigt Flamme, Mond, Diamant und Kreis statt Angriff, Erhalt, Fähigkeit und Spezialisierung an."
       },
       "useVividRarityTheme": {
@@ -372,7 +372,7 @@
         "characters": "Werte, Fähigkeiten und Intron",
         "weapons": "Alle Waffen und Veredelungen",
         "geniemons": "Begleiter, Fähigkeiten und Merkmale",
-        "wedges": "Dämonenkeile, Pfade und Filter",
+        "wedges": "Dämonenkeile, Spuren und Filter",
         "items": "Materialien, Verbrauchsgüter und Sammlerstücke"
       }
     },

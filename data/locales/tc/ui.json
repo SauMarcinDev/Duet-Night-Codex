@@ -52,7 +52,7 @@
       "meleeType": "近戰",
       "rangedType": "遠程",
       "attackType": "攻擊類型",
-      "trackType": "軌道類型",
+      "trackType": "趨向",
       "wedgeCategory": "類別",
       "rarity": "稀有度"
     },
@@ -292,7 +292,7 @@
         "description": "隱藏檔案網格標題中的魔楔家族或群組前綴。"
       },
       "useTrackShapeAsName": {
-        "label": "使用軌跡形狀名稱",
+        "label": "使用趨向形狀名稱",
         "description": "將 強襲趨向、維生趨向、異能趨向、特化趨向 顯示為 焰、月、菱、圓。"
       },
       "useVividRarityTheme": {
@@ -372,7 +372,7 @@
         "characters": "屬性、技能與溯源",
         "weapons": "全部武器與精煉",
         "geniemons": "同伴、技能與特性",
-        "wedges": "魔之楔、軌道與篩選",
+        "wedges": "魔之楔、趨向與篩選",
         "items": "材料、消耗品與收藏品"
       }
     },

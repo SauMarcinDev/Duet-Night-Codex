@@ -52,7 +52,7 @@
       "meleeType": "근접",
       "rangedType": "원거리",
       "attackType": "공격 타입",
-      "trackType": "트랙 타입",
+      "trackType": "성향",
       "wedgeCategory": "카테고리",
       "rarity": "희귀도"
     },
@@ -292,7 +292,7 @@
         "description": "아카이브 그리드 제목에서 웨지 계열 또는 그룹 접두사를 숨깁니다."
       },
       "useTrackShapeAsName": {
-        "label": "트랙 도형 이름 사용",
+        "label": "성향 도형 이름 사용",
         "description": "공격 성향, 유지 성향, 이능 성향, 특화 성향 대신 화염, 월, 마름모, 원을 표시합니다."
       },
       "useVividRarityTheme": {
@@ -372,7 +372,7 @@
         "characters": "스탯, 스킬, 근원",
         "weapons": "모든 무기와 제련",
         "geniemons": "동료, 스킬, 특성",
-        "wedges": "악마의 쐐기, 트랙, 필터",
+        "wedges": "악마의 쐐기, 성향, 필터",
         "items": "재료, 소비 아이템, 수집품"
       }
     },

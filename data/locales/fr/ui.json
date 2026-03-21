@@ -52,7 +52,7 @@
       "meleeType": "Mêlée",
       "rangedType": "Distance",
       "attackType": "Type d'attaque",
-      "trackType": "Type de track",
+      "trackType": "Affinité",
       "wedgeCategory": "Catégorie",
       "rarity": "Rareté"
     },
@@ -292,7 +292,7 @@
         "description": "Masque les préfixes de famille ou de groupe dans les titres de la grille d'archive."
       },
       "useTrackShapeAsName": {
-        "label": "Utiliser la forme de piste comme nom",
+        "label": "Utiliser la forme d’affinité comme nom",
         "description": "Affiche Flamme, Lune, Diamant et Cercle à la place de Assaut, Survie, Aptitude et Spécialisation."
       },
       "useVividRarityTheme": {
@@ -372,7 +372,7 @@
         "characters": "Stats, compétences et Intron",
         "weapons": "Toutes les armes et raffinements",
         "geniemons": "Compagnons, compétences et traits",
-        "wedges": "Sceaux démoniaques, pistes et filtres",
+        "wedges": "Sceaux démoniaques, affinités et filtres",
         "items": "Matériaux, consommables et objets à collectionner"
       }
     },
