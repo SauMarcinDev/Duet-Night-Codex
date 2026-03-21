@@ -19,7 +19,8 @@
     "multiplier": "배율: x{value}",
     "expNext": "다음 레벨 필요 EXP:",
     "levelingChar": "육성 중: 캐릭터 ({name})",
-    "source": "아이디어 조각 출처"
+    "source": "아이디어 조각 출처",
+    "all": "전체"
   },
   "profile": {
     "allegiance": "세력",

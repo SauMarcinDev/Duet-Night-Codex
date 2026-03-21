@@ -32,6 +32,7 @@ export type CharacterTraits =
 	| "Astute Mind"
 
 export type PlayStyle = "MainChar" | "CombatPartner" | "Any";
+export type WeaponPreferenceValue<T extends string> = T | T[] | "All";
 export const PLAY_STYLE_DATA: Record<PlayStyle, { label: string; description: string }> = {
 	MainChar: {
 		label: "Main Character",
@@ -71,8 +72,8 @@ export interface Character extends ReleaseMetadata {
 	}
 	roles: CharacterRole | CharacterRole[];
 	bestPlayStyle: PlayStyle;
-	preferredMelee: MeleeWeaponType;
-	preferredRanged: RangedWeaponType;
+	preferredMelee: WeaponPreferenceValue<MeleeWeaponType>;
+	preferredRanged: WeaponPreferenceValue<RangedWeaponType>;
 	consonanceWeapon?: {
 		weaponId: number;
 	}

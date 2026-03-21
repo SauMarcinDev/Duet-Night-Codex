@@ -19,7 +19,8 @@
     "multiplier": "Multiplicateur : x{value}",
     "expNext": "EXP pour le niveau SUIVANT :",
     "levelingChar": "Montée en niveau : personnage ({name})",
-    "source": "Sources des Fragments de pensée"
+    "source": "Sources des Fragments de pensée",
+    "all": "Tous"
   },
   "profile": {
     "allegiance": "Affiliation",

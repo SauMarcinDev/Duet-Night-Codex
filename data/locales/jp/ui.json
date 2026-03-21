@@ -19,7 +19,8 @@
     "multiplier": "倍率: x{value}",
     "expNext": "次のレベルに必要なEXP:",
     "levelingChar": "育成中: キャラクター ({name})",
-    "source": "想いの欠片の出所"
+    "source": "想いの欠片の出所",
+    "all": "すべて"
   },
   "profile": {
     "allegiance": "勢力",

@@ -9,7 +9,7 @@ import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { getGenericEntityImageBases } from "@/lib/media";
 import { getNestedTranslation, localizePath } from "@/lib/i18n";
-import { getLocalizedWeaponType } from "@/lib/weapons";
+import { getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
 import { Character, Weapon } from "@/types";
 import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 
@@ -51,7 +51,8 @@ export function CharacterConsonanceSection({
     ...getGenericEntityImageBases("weapons", weapon.icon),
   ];
   const matchesPreference =
-    weapon.type === character.preferredMelee || weapon.type === character.preferredRanged;
+    matchesWeaponPreference(character.preferredMelee, weapon.type)
+    || matchesWeaponPreference(character.preferredRanged, weapon.type);
   const baseAtk = weapon.stats.atk * levelData.mult;
   const preferenceBonus = matchesPreference && applyPreference ? baseAtk * 0.2 : 0;
   const finalAtk = baseAtk + preferenceBonus;

@@ -225,8 +225,8 @@ export const KEZHOU: Character = {
 	},
 	roles: ["DPS", "WeaponDMG"],
 	bestPlayStyle: "MainChar",
-	preferredMelee: "Sword", //TODO: Add support for multiple preferred weapons
-	preferredRanged: "Bow", //TODO: Add support for multiple preferred weapons
+	preferredMelee: "All",
+	preferredRanged: "All",
 	baseStats: {
 		atk: 25,
 		hp: 135,

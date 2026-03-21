@@ -17,6 +17,7 @@ import { getLocalizedItemCategory, getLocalizedItemNameById, getLocalizedItemTyp
 import { getCharacterImageBases, getGenericEntityImageBases } from "@/lib/media";
 import { getNormalizedReleaseStatus } from "@/lib/release";
 import { getLocalizedWeaponType } from "@/lib/weapons";
+import { ALL_WEAPON_PREFERENCE } from "@/lib/weapons";
 import {
   getLocalizedWedgeModType,
   getLocalizedWedgeName,
@@ -160,6 +161,9 @@ export function getArchiveFilterOptionLabel(
     || groupKey === "meleeType"
     || groupKey === "rangedType"
   ) {
+    if (option === ALL_WEAPON_PREFERENCE) {
+      return getNestedTranslation(dictionary ?? {}, "ui.labels.all", "All") || "All";
+    }
     return getLocalizedWeaponType(dictionary, option) || option;
   }
 

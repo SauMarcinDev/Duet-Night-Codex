@@ -6,7 +6,10 @@ import { ROLE_ICON_MAP, WEAPON_ICON_MAP } from "@/components/codex/archive/archi
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
-import { getWeaponTypeFallbackLabel, getWeaponTypeTranslationKey } from "@/lib/weapons";
+import {
+  ALL_WEAPON_PREFERENCE,
+  normalizeWeaponPreference,
+} from "@/lib/weapons";
 import { getElementAssetKey } from "@/lib/elements";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
@@ -22,6 +25,19 @@ type CharacterSidebarPanelProps = {
 };
 
 const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
+function getPreferenceLabel(
+  preference: Character["preferredMelee"] | Character["preferredRanged"],
+  t: Translator,
+): string {
+  if (preference === ALL_WEAPON_PREFERENCE) {
+    return t("ui.labels.all") || "All";
+  }
+
+  return normalizeWeaponPreference(preference)
+    .map((type) => t(`weaponTypes.${String(type).toLowerCase()}`) || String(type))
+    .join(" / ");
+}
 
 export function CharacterSidebarPanel({
   character,
@@ -44,10 +60,8 @@ export function CharacterSidebarPanel({
   const roles = Array.isArray(character.roles) ? character.roles : [character.roles];
   const localizedName = t("name") || character.internalName;
   const titleName = shouldShowInternalNames ? character.internalName : localizedName;
-  const preferredMeleeLabel = t(getWeaponTypeTranslationKey(character.preferredMelee) || "")
-    || getWeaponTypeFallbackLabel(character.preferredMelee);
-  const preferredRangedLabel = t(getWeaponTypeTranslationKey(character.preferredRanged) || "")
-    || getWeaponTypeFallbackLabel(character.preferredRanged);
+  const preferredMeleeLabel = getPreferenceLabel(character.preferredMelee, t);
+  const preferredRangedLabel = getPreferenceLabel(character.preferredRanged, t);
   const localizedElement = t(`ui.elements.${character.element}`) || character.element;
 
   return (
@@ -186,18 +200,23 @@ function WeaponPreferenceBadge({
 }: {
   label: string;
   value: string;
-  weaponType: keyof typeof WEAPON_ICON_MAP;
+  weaponType: Character["preferredMelee"] | Character["preferredRanged"];
 }) {
+  const normalizedTypes = normalizeWeaponPreference(weaponType);
+  const iconType = weaponType === ALL_WEAPON_PREFERENCE || normalizedTypes.length !== 1
+    ? null
+    : normalizedTypes[0];
+
   return (
     <div className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] pt-1.5 shadow-inner sm:pt-2">
       <p className="mb-1 px-2 text-[9px] font-bold uppercase tracking-[0.16em] text-[var(--text-muted)] sm:px-2.5 sm:tracking-[0.18em]">
         {label}
       </p>
       <div className="flex items-center gap-2 rounded-b-lg border-t border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2 py-1.5 sm:px-2.5 sm:py-2">
-        {WEAPON_ICON_MAP[weaponType] && (
+        {iconType && WEAPON_ICON_MAP[iconType] && (
           <div className="flex h-6 w-6 shrink-0 items-center justify-center sm:h-7 sm:w-7">
             <SmartImage
-              bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weaponType]}`]}
+              bases={[`/common/weapon_type/${WEAPON_ICON_MAP[iconType]}`]}
               alt={value}
               width={18}
               height={18}

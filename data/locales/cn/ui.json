@@ -19,7 +19,8 @@
     "multiplier": "倍率：x{value}",
     "expNext": "下一级所需 EXP：",
     "levelingChar": "养成中：角色（{name}）",
-    "source": "思绪片段来源"
+    "source": "思绪片段来源",
+    "all": "全部"
   },
   "profile": {
     "allegiance": "势力",

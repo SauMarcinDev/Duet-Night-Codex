@@ -19,7 +19,8 @@
     "multiplier": "Multiplier: x{value}",
     "expNext": "EXP for NEXT level:",
     "levelingChar": "Leveling: Character ({name})",
-    "source": "Sources"
+    "source": "Sources",
+    "all": "All"
   },
   "profile": {
     "allegiance": "Allegiance",

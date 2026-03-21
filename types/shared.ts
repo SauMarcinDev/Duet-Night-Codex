@@ -57,6 +57,8 @@ export type Rarity = 1 | 2 | 3 | 4 | 5;
 export type MeleeWeaponType = "Sword" | "Claymore" | "Dualblade" | "Katana" | "Polearm" | "Swordwhip";
 export type RangedWeaponType = "Crossbow" | "Pistol" | "Machinegun" | "Bow" | "Shotgun" | "Cannon";
 export type AllWeaponType = MeleeWeaponType | RangedWeaponType;
+export const MELEE_WEAPON_TYPES: readonly MeleeWeaponType[] = ["Sword", "Claymore", "Dualblade", "Katana", "Polearm", "Swordwhip"];
+export const RANGED_WEAPON_TYPES: readonly RangedWeaponType[] = ["Crossbow", "Pistol", "Machinegun", "Bow", "Shotgun", "Cannon"];
 //export type WeaponCategory = "Melee" | "Ranged";
 export type AttackType = "Slash" | "Spike" | "Smash";
 //[WEAPONS] Base, Smelt 1, Smelt 2, Smelt 3, Smelt 4, Smelt 5

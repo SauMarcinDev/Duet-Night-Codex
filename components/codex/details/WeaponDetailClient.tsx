@@ -12,7 +12,7 @@ import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { createTranslator, getNestedTranslation, localizePath } from "@/lib/i18n";
-import { getLocalizedWeaponType } from "@/lib/weapons";
+import { getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
 import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { getWeaponMultipliers } from "@/data/weapons/_multipliers";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
@@ -165,7 +165,10 @@ export function WeaponDetailClient({
   const matchesPreference = Boolean(
     isConsonanceWeapon
     && ownerCharacter
-    && (weapon.type === ownerCharacter.preferredMelee || weapon.type === ownerCharacter.preferredRanged)
+    && (
+      matchesWeaponPreference(ownerCharacter.preferredMelee, weapon.type)
+      || matchesWeaponPreference(ownerCharacter.preferredRanged, weapon.type)
+    )
   );
   const weaponImageBases = useMemo(
     () => [

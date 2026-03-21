@@ -1,5 +1,12 @@
 import { getNestedTranslation } from "@/lib/i18n";
-import { AllWeaponType } from "@/types";
+import {
+	AllWeaponType,
+	MELEE_WEAPON_TYPES,
+	MeleeWeaponType,
+	RANGED_WEAPON_TYPES,
+	RangedWeaponType,
+	WeaponPreferenceValue,
+} from "@/types";
 
 type Dictionary = Record<string, unknown>;
 
@@ -17,6 +24,8 @@ export const WEAPON_TYPE_LOCALE_KEY_BY_TYPE: Partial<Record<AllWeaponType, strin
 	Shotgun: "weaponTypes.shotgun",
 	Cannon: "weaponTypes.cannon",
 };
+
+export const ALL_WEAPON_PREFERENCE = "All" as const;
 
 export function getWeaponTypeTranslationKey(type: string): string | null {
 	return WEAPON_TYPE_LOCALE_KEY_BY_TYPE[type as AllWeaponType] || null;
@@ -45,9 +54,66 @@ export function getLocalizedWeaponType(
 	dictionary: Dictionary | undefined,
 	type: string | undefined,
 ): string | null {
+	if (type === ALL_WEAPON_PREFERENCE) {
+		return getNestedTranslation(dictionary ?? {}, "ui.labels.all", "All") || "All";
+	}
 	if (!type) return null;
 	const key = getWeaponTypeTranslationKey(type);
 	const fallback = getWeaponTypeFallbackLabel(type);
 	if (!key) return fallback;
 	return getNestedTranslation(dictionary ?? {}, key, fallback) || fallback;
+}
+
+export function isAllWeaponPreference<T extends string>(
+	preference: WeaponPreferenceValue<T> | undefined,
+): preference is "All" {
+	return preference === ALL_WEAPON_PREFERENCE;
+}
+
+export function normalizeWeaponPreference<T extends string>(
+	preference: WeaponPreferenceValue<T> | undefined,
+): T[] {
+	if (!preference || isAllWeaponPreference(preference)) return [];
+	return Array.isArray(preference) ? preference : [preference];
+}
+
+export function getExpandedWeaponPreferenceValues<T extends string>(
+	preference: WeaponPreferenceValue<T> | undefined,
+	allTypes: readonly T[],
+): string[] {
+	if (!preference) return [];
+	if (isAllWeaponPreference(preference)) {
+		return [ALL_WEAPON_PREFERENCE, ...allTypes];
+	}
+	return normalizeWeaponPreference(preference);
+}
+
+export function matchesWeaponPreference<T extends string>(
+	preference: WeaponPreferenceValue<T> | undefined,
+	type: T,
+): boolean {
+	if (!preference) return false;
+	if (isAllWeaponPreference(preference)) return true;
+	return normalizeWeaponPreference(preference).includes(type);
+}
+
+export function getLocalizedWeaponPreferenceLabel<T extends string>(
+	dictionary: Dictionary | undefined,
+	preference: WeaponPreferenceValue<T> | undefined,
+): string {
+	if (!preference) return "";
+	if (isAllWeaponPreference(preference)) {
+		return getNestedTranslation(dictionary ?? {}, "ui.labels.all", "All") || "All";
+	}
+	return normalizeWeaponPreference(preference)
+		.map((type) => getLocalizedWeaponType(dictionary, type) || String(type))
+		.join(" / ");
+}
+
+export function getPreferredMeleeFilterValues(preference: WeaponPreferenceValue<MeleeWeaponType> | undefined): string[] {
+	return getExpandedWeaponPreferenceValues(preference, MELEE_WEAPON_TYPES);
+}
+
+export function getPreferredRangedFilterValues(preference: WeaponPreferenceValue<RangedWeaponType> | undefined): string[] {
+	return getExpandedWeaponPreferenceValues(preference, RANGED_WEAPON_TYPES);
 }

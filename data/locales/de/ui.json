@@ -19,7 +19,8 @@
     "multiplier": "Multiplikator: x{value}",
     "expNext": "EXP für die NÄCHSTE Stufe:",
     "levelingChar": "Aufwertung: Charakter ({name})",
-    "source": "Quelle"
+    "source": "Quelle",
+    "all": "Alle"
   },
   "profile": {
     "allegiance": "Zugehörigkeit",

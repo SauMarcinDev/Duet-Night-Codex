@@ -19,7 +19,8 @@
     "multiplier": "Multiplicador: x{value}",
     "expNext": "EXP para PRÓXIMO nivel:",
     "levelingChar": "Subiendo de Nivel: Personaje ({name})",
-    "source": "Fuentes"
+    "source": "Fuentes",
+    "all": "Todos"
   },
   "profile": {
     "allegiance": "Alianza",

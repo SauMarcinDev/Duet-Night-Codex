@@ -12,6 +12,8 @@ import {
   Weapon,
   WEDGE_TRACK_ORDER,
 } from "@/types";
+import { MELEE_WEAPON_TYPES, RANGED_WEAPON_TYPES } from "@/types";
+import { getPreferredMeleeFilterValues, getPreferredRangedFilterValues } from "@/lib/weapons";
 
 export const ARCHIVE_KINDS = ["characters", "weapons", "geniemons", "wedges", "items"] as const;
 export type ArchiveKind = (typeof ARCHIVE_KINDS)[number];
@@ -50,6 +52,8 @@ type ArchiveEntity = Character | Weapon | Geniemon | DemonWedge | Item;
 const FILTER_OPTION_ORDER: Partial<Record<string, string[]>> = {
   trackType: WEDGE_TRACK_ORDER,
   suitabilityType: ["Character", "Melee", "Ranged", "MeleeConsonance", "RangedConsonance"],
+  preferredMelee: ["All", ...MELEE_WEAPON_TYPES],
+  preferredRanged: ["All", ...RANGED_WEAPON_TYPES],
 };
 
 export function isArchiveKind(value: string): value is ArchiveKind {
@@ -236,8 +240,8 @@ function toListEntry(kind: ArchiveKind, entity: ArchiveEntity): ArchiveListEntry
         element: character.element,
         role: roles.map(String),
         playStyle: character.bestPlayStyle,
-        preferredMelee: character.preferredMelee,
-        preferredRanged: character.preferredRanged,
+        preferredMelee: getPreferredMeleeFilterValues(character.preferredMelee),
+        preferredRanged: getPreferredRangedFilterValues(character.preferredRanged),
         internalName: character.internalName,
       },
     };
