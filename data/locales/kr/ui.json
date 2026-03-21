@@ -259,6 +259,78 @@
   "languageSelector": {
     "title": "언어 선택"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "정밀도: {value}"
+    },
+    "dialog": {
+      "title": "Codex 설정",
+      "subtitle": "데이터를 표시하고 탐색하는 방식을 원하는 대로 조정합니다.",
+      "closeAriaLabel": "설정 닫기",
+      "ariaLabel": "설정"
+    },
+    "sections": {
+      "display": "표시",
+      "accessibility": "접근성",
+      "developer": "개발자"
+    },
+    "precision": {
+      "label": "숫자 정밀도",
+      "description": "스킬 수치와 기본 공격력에 표시할 소수 자릿수의 최대값입니다."
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "무기 스킬 효과 적용",
+        "description": "무기 상세 페이지에서 스킬 기반 능력치 보정을 기본으로 적용합니다."
+      },
+      "compactDetailCards": {
+        "label": "상세 카드 압축 표시",
+        "description": "캐릭터와 무기 정보 카드를 더 촘촘하게 표시합니다."
+      },
+      "showWedgesSimpleName": {
+        "label": "웨지 간단 이름 표시",
+        "description": "아카이브 그리드 제목에서 웨지 계열 또는 그룹 접두사를 숨깁니다."
+      },
+      "useTrackShapeAsName": {
+        "label": "트랙 도형 이름 사용",
+        "description": "공격 성향, 유지 성향, 이능 성향, 특화 성향 대신 화염, 월, 마름모, 원을 표시합니다."
+      },
+      "useVividRarityTheme": {
+        "label": "선명한 희귀도 테마 사용",
+        "description": "희귀도 기반 아카이브 카드의 배경색을 더 선명한 테마로 바꿉니다."
+      },
+      "highContrastMode": {
+        "label": "고대비 모드",
+        "description": "가독성을 위해 텍스트와 테두리 대비를 높입니다."
+      },
+      "showInternalIds": {
+        "label": "내부 ID 표시",
+        "description": "원본 파일에서 사용되는 원시 데이터 ID를 표시합니다."
+      },
+      "showInternalNames": {
+        "label": "내부 이름 표시",
+        "description": "가능한 경우 파일 기반 내부 이름을 기본 제목으로 사용합니다."
+      },
+      "showUnreleasedContent": {
+        "label": "미출시 콘텐츠 표시",
+        "description": "데이터는 불완전하거나 부정확할 수 있으며, 예고 없이 언제든 변경될 수 있습니다."
+      }
+    },
+    "unreleased": {
+      "header": "경고 - 미출시 콘텐츠",
+      "activeNotice": "이제 미출시 콘텐츠가 보입니다. 일부 항목은 임시 값을 표시하거나 완전히 누락될 수 있습니다."
+    },
+    "badges": {
+      "soon": "곧"
+    },
+    "footer": {
+      "placeholderNote": "\"{badge}\"로 표시된 설정은 임시 항목이며 향후 업데이트에서 변경될 수 있습니다."
+    },
+    "actions": {
+      "decreasePrecision": "정밀도 낮추기",
+      "increasePrecision": "정밀도 높이기"
+    }
+  },
   "home": {
     "hero": {
       "badge": "커뮤니티 코덱스",

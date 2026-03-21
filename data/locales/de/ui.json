@@ -259,6 +259,78 @@
   "languageSelector": {
     "title": "Sprache wählen"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "Präzision: {value}"
+    },
+    "dialog": {
+      "title": "Codex-Einstellungen",
+      "subtitle": "Passe an, wie Daten angezeigt und durchsucht werden.",
+      "closeAriaLabel": "Einstellungen schließen",
+      "ariaLabel": "Einstellungen"
+    },
+    "sections": {
+      "display": "Anzeige",
+      "accessibility": "Barrierefreiheit",
+      "developer": "Entwickler"
+    },
+    "precision": {
+      "label": "Zahlenpräzision",
+      "description": "Maximale Anzahl an Dezimalstellen für Fertigkeitswerte und Basis-ANG."
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "Waffenskill-Effekte anwenden",
+        "description": "Verwendet skillbasierte Statusmodifikatoren standardmäßig auf Waffen-Detailseiten."
+      },
+      "compactDetailCards": {
+        "label": "Kompakte Detailkarten",
+        "description": "Verdichtet die Informationskarten von Charakteren und Waffen."
+      },
+      "showWedgesSimpleName": {
+        "label": "Einfache Wedge-Namen anzeigen",
+        "description": "Blendet Familien- oder Gruppenpräfixe in Titeln des Archivrasters aus."
+      },
+      "useTrackShapeAsName": {
+        "label": "Spurform als Namen verwenden",
+        "description": "Zeigt Flamme, Mond, Diamant und Kreis statt Angriff, Erhalt, Fähigkeit und Spezialisierung an."
+      },
+      "useVividRarityTheme": {
+        "label": "Kräftiges Seltenheitsthema verwenden",
+        "description": "Wechselt seltenheitsbasierte Archivkarten zu einem lebendigeren Hintergrundfarbthema."
+      },
+      "highContrastMode": {
+        "label": "Hoher Kontrast",
+        "description": "Erhöht den Kontrast von Text und Rahmen für bessere Lesbarkeit."
+      },
+      "showInternalIds": {
+        "label": "Interne IDs anzeigen",
+        "description": "Zeigt rohe Daten-IDs aus den Quelldateien an."
+      },
+      "showInternalNames": {
+        "label": "Interne Namen anzeigen",
+        "description": "Verwendet dateibasierte interne Namen, wenn verfügbar, als Haupttitel."
+      },
+      "showUnreleasedContent": {
+        "label": "Unveröffentlichte Inhalte anzeigen",
+        "description": "Daten können unvollständig, ungenau oder jederzeit ohne Vorankündigung geändert werden."
+      }
+    },
+    "unreleased": {
+      "header": "Warnung - Unveröffentlichte Inhalte",
+      "activeNotice": "Unveröffentlichte Inhalte sind jetzt sichtbar. Einige Einträge können Platzhalterwerte zeigen oder ganz fehlen."
+    },
+    "badges": {
+      "soon": "Bald"
+    },
+    "footer": {
+      "placeholderNote": "Mit \"{badge}\" markierte Einstellungen sind Platzhalter und können sich in zukünftigen Updates ändern."
+    },
+    "actions": {
+      "decreasePrecision": "Präzision verringern",
+      "increasePrecision": "Präzision erhöhen"
+    }
+  },
   "home": {
     "hero": {
       "badge": "Community-Kodex",

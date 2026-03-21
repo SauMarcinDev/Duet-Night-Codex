@@ -259,6 +259,78 @@
   "languageSelector": {
     "title": "言語を選択"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "精度: {value}"
+    },
+    "dialog": {
+      "title": "Codex設定",
+      "subtitle": "データの表示方法や閲覧方法をカスタマイズします。",
+      "closeAriaLabel": "設定を閉じる",
+      "ariaLabel": "設定"
+    },
+    "sections": {
+      "display": "表示",
+      "accessibility": "アクセシビリティ",
+      "developer": "開発者"
+    },
+    "precision": {
+      "label": "数値精度",
+      "description": "スキル値と基礎攻撃力に表示する小数桁数の上限。"
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "武器スキル効果を適用",
+        "description": "武器詳細ページで、スキル由来のステータス補正を初期状態で適用します。"
+      },
+      "compactDetailCards": {
+        "label": "詳細カードをコンパクト表示",
+        "description": "キャラクターと武器の情報カードをよりコンパクトに表示します。"
+      },
+      "showWedgesSimpleName": {
+        "label": "ウェッジの簡易名を表示",
+        "description": "アーカイブグリッドのタイトルから、ウェッジの系統やグループ接頭辞を非表示にします。"
+      },
+      "useTrackShapeAsName": {
+        "label": "軌道形状を名称として使う",
+        "description": "強襲、生存、異能、特化の代わりに 炎、月、菱、円 を表示します。"
+      },
+      "useVividRarityTheme": {
+        "label": "鮮やかなレアリティテーマを使う",
+        "description": "レアリティベースのアーカイブカードの背景色を、より鮮やかなテーマに切り替えます。"
+      },
+      "highContrastMode": {
+        "label": "高コントラストモード",
+        "description": "可読性向上のため、テキストと枠線のコントラストを強めます。"
+      },
+      "showInternalIds": {
+        "label": "内部IDを表示",
+        "description": "ソースファイルで使われている生データIDを表示します。"
+      },
+      "showInternalNames": {
+        "label": "内部名を表示",
+        "description": "利用可能な場合、ファイルベースの内部名をメインタイトルとして使用します。"
+      },
+      "showUnreleasedContent": {
+        "label": "未公開コンテンツを表示",
+        "description": "データは不完全だったり不正確だったり、予告なく変更される場合があります。"
+      }
+    },
+    "unreleased": {
+      "header": "警告 - 未公開コンテンツ",
+      "activeNotice": "未公開コンテンツが表示されるようになりました。一部の項目は仮の値を表示したり、完全に欠けている場合があります。"
+    },
+    "badges": {
+      "soon": "近日"
+    },
+    "footer": {
+      "placeholderNote": "「{badge}」と表示された設定は仮の項目であり、今後の更新で変更される場合があります。"
+    },
+    "actions": {
+      "decreasePrecision": "精度を下げる",
+      "increasePrecision": "精度を上げる"
+    }
+  },
   "home": {
     "hero": {
       "badge": "コミュニティコーデックス",

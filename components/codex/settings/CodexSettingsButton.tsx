@@ -2,7 +2,9 @@
 
 import { createPortal } from "react-dom";
 import { useEffect, useRef, useState } from "react";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
+import { createTranslator } from "@/lib/i18n";
 
 // ── Inline SVG icons ────────────────────────────────────────────────────────
 
@@ -196,6 +198,8 @@ export function CodexSettingsButton() {
   const [isOpen, setIsOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
+  const uiDictionary = useUiDictionary();
+  const t = createTranslator(uiDictionary);
   const {
     skillAttributeDecimals,
     setSkillAttributeDecimals,
@@ -220,6 +224,14 @@ export function CodexSettingsButton() {
     compactCards,
     setCompactCards,
   } = useCodexSettings();
+
+  const tt = (key: string, fallback: string, params?: Record<string, string | number>) =>
+    t(key, params) ?? fallback;
+  const settingsLabel = tt("ui.menus.settings", "Settings");
+  const precisionSummary = tt("ui.codexSettings.button.precisionSummary", `Precision: ${skillAttributeDecimals}`, {
+    value: skillAttributeDecimals,
+  });
+  const soonBadge = tt("ui.codexSettings.badges.soon", "Soon");
 
   // Placeholder-only states (not persisted — intentionally local)
   useEffect(() => {
@@ -272,16 +284,16 @@ export function CodexSettingsButton() {
 
         <div className="ml-3 flex min-w-0 flex-1 flex-col overflow-hidden text-left opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100">
           <span className="truncate text-xs font-bold uppercase tracking-wider text-white">
-            Settings
+            {settingsLabel}
           </span>
           <span className="truncate text-[10px] text-[var(--text-faint)]">
-            Precision: {skillAttributeDecimals}
+            {precisionSummary}
           </span>
         </div>
 
         {!isOpen && (
           <div className="pointer-events-none absolute left-[65px] z-[100] whitespace-nowrap rounded-md bg-[rgba(0,0,0,0.85)] px-3 py-1.5 text-xs font-bold text-white opacity-0 shadow-2xl backdrop-blur-md outline outline-1 outline-[rgba(255,255,255,0.1)] transition-all group-hover/settings:translate-x-1 group-hover/settings:opacity-100 group-hover/sidebar:hidden">
-            Settings
+            {settingsLabel}
           </div>
         )}
       </button>
@@ -298,7 +310,7 @@ export function CodexSettingsButton() {
               className="absolute inset-0 z-0"
               style={{ backgroundColor: "rgba(5, 4, 18, 0.82)", backdropFilter: "blur(4px)" }}
               onClick={() => setIsOpen(false)}
-              aria-label="Close settings"
+              aria-label={tt("ui.codexSettings.dialog.closeAriaLabel", "Close settings")}
             />
 
             {/* Panel */}
@@ -306,7 +318,7 @@ export function CodexSettingsButton() {
               ref={panelRef}
               role="dialog"
               aria-modal="true"
-              aria-label="Settings"
+              aria-label={tt("ui.codexSettings.dialog.ariaLabel", "Settings")}
               style={{
                 position: "relative",
                 zIndex: 2147483647,
@@ -348,10 +360,10 @@ export function CodexSettingsButton() {
                     </div>
                     <div>
                       <h3 style={{ margin: 0, fontSize: "15px", fontWeight: 700, color: "white", lineHeight: 1.2 }}>
-                        Codex Settings
+                        {tt("ui.codexSettings.dialog.title", "Codex Settings")}
                       </h3>
                       <p style={{ margin: "3px 0 0", fontSize: "11px", color: "rgba(180,165,210,0.75)", lineHeight: 1.3 }}>
-                        Customize how data is displayed and explored.
+                        {tt("ui.codexSettings.dialog.subtitle", "Customize how data is displayed and explored.")}
                       </p>
                     </div>
                   </div>
@@ -391,7 +403,7 @@ export function CodexSettingsButton() {
 
                 {/* ── DISPLAY section ── */}
                 <div>
-                  <SectionHeader icon={<IconDisplay />} label="Display" />
+                  <SectionHeader icon={<IconDisplay />} label={tt("ui.codexSettings.sections.display", "Display")} />
 
                   {/* Number precision */}
                   <div style={{
@@ -403,9 +415,11 @@ export function CodexSettingsButton() {
                   }}>
                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "10px" }}>
                       <div>
-                        <p style={{ margin: 0, fontSize: "12px", fontWeight: 600, color: "white" }}>Number precision</p>
+                        <p style={{ margin: 0, fontSize: "12px", fontWeight: 600, color: "white" }}>
+                          {tt("ui.codexSettings.precision.label", "Number precision")}
+                        </p>
                         <p style={{ margin: "2px 0 0", fontSize: "10px", color: "rgba(180,165,210,0.7)", lineHeight: 1.4 }}>
-                          Max decimal places for skill values &amp; base ATK.
+                          {tt("ui.codexSettings.precision.description", "Max decimal places for skill values and base ATK.")}
                         </p>
                       </div>
                       <span style={{
@@ -430,6 +444,7 @@ export function CodexSettingsButton() {
                       <button
                         onClick={() => setSkillAttributeDecimals(skillAttributeDecimals - 1)}
                         disabled={skillAttributeDecimals <= minSkillAttributeDecimals}
+                        aria-label={tt("ui.codexSettings.actions.decreasePrecision", "Decrease precision")}
                         style={{
                           width: "28px",
                           height: "28px",
@@ -445,7 +460,7 @@ export function CodexSettingsButton() {
                           flexShrink: 0,
                         }}
                       >
-                        −
+                        -
                       </button>
 
 	                      <div
@@ -488,6 +503,7 @@ export function CodexSettingsButton() {
                       <button
                         onClick={() => setSkillAttributeDecimals(skillAttributeDecimals + 1)}
                         disabled={skillAttributeDecimals >= maxSkillAttributeDecimals}
+                        aria-label={tt("ui.codexSettings.actions.increasePrecision", "Increase precision")}
                         style={{
                           width: "28px",
                           height: "28px",
@@ -508,69 +524,69 @@ export function CodexSettingsButton() {
                     </div>
                   </div>
 
-	                  <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-	                    <ToggleRow
-	                      label="Apply weapon skill effects"
-	                      description="Use skill-based stat modifiers by default on weapon detail pages."
-	                      value={applyWeaponSkillEffectsByDefault}
-	                      onChange={setApplyWeaponSkillEffectsByDefault}
-	                    />
-	                    <ToggleRow
-	                      label="Compact detail cards"
-	                      description="Condense character and weapon info cards."
-	                      value={compactCards}
-	                      onChange={setCompactCards}
-	                      badge="soon"
-	                    />
-	                  </div>
+		                  <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+		                    <ToggleRow
+		                      label={tt("ui.codexSettings.toggles.applyWeaponSkillEffects.label", "Apply weapon skill effects")}
+		                      description={tt("ui.codexSettings.toggles.applyWeaponSkillEffects.description", "Use skill-based stat modifiers by default on weapon detail pages.")}
+		                      value={applyWeaponSkillEffectsByDefault}
+		                      onChange={setApplyWeaponSkillEffectsByDefault}
+		                    />
+		                    <ToggleRow
+		                      label={tt("ui.codexSettings.toggles.compactDetailCards.label", "Compact detail cards")}
+		                      description={tt("ui.codexSettings.toggles.compactDetailCards.description", "Condense character and weapon info cards.")}
+		                      value={compactCards}
+		                      onChange={setCompactCards}
+		                      badge={soonBadge}
+		                    />
+		                  </div>
                 </div>
 
                 {/* ── ACCESSIBILITY section ── */}
                 <div>
-                  <SectionHeader icon={<IconAccessibility />} label="Accessibility" />
-                  <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-                    <ToggleRow
-                      label="Show wedges simple name"
-                      description="Hide wedge family or group prefixes in archive grid titles."
-                      value={showWedgesSimpleName}
-                      onChange={setShowWedgesSimpleName}
-                    />
-                    <ToggleRow
-                      label="Use track shape as name"
-                      description="Display Flame, Moon, Diamond, and Circle instead of Assault, Sustain, Ability, and Specialisation."
-                      value={useTrackShapeAsName}
-                      onChange={setUseTrackShapeAsName}
-                    />
-                    <ToggleRow
-                      label="Use vivid rarity theme"
-                      description="Apply the colorful geniemons rarity palette to all rarity-based archive cards."
-                      value={useVividRarityTheme}
-                      onChange={setUseVividRarityTheme}
-                    />
+	                  <SectionHeader icon={<IconAccessibility />} label={tt("ui.codexSettings.sections.accessibility", "Accessibility")} />
+	                  <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
 	                    <ToggleRow
-	                      label="High contrast mode"
-	                      description="Increase text and border contrast for readability."
-	                      value={highContrast}
-	                      onChange={setHighContrast}
+	                      label={tt("ui.codexSettings.toggles.showWedgesSimpleName.label", "Show wedges simple name")}
+	                      description={tt("ui.codexSettings.toggles.showWedgesSimpleName.description", "Hide wedge family or group prefixes in archive grid titles.")}
+	                      value={showWedgesSimpleName}
+	                      onChange={setShowWedgesSimpleName}
 	                    />
+	                    <ToggleRow
+	                      label={tt("ui.codexSettings.toggles.useTrackShapeAsName.label", "Use track shape as name")}
+	                      description={tt("ui.codexSettings.toggles.useTrackShapeAsName.description", "Display Flame, Moon, Diamond, and Circle instead of Assault, Sustain, Ability, and Specialisation.")}
+	                      value={useTrackShapeAsName}
+	                      onChange={setUseTrackShapeAsName}
+	                    />
+	                    <ToggleRow
+	                      label={tt("ui.codexSettings.toggles.useVividRarityTheme.label", "Use vivid rarity theme")}
+	                      description={tt("ui.codexSettings.toggles.useVividRarityTheme.description", "Apply the colorful geniemons rarity palette to all rarity-based archive cards.")}
+	                      value={useVividRarityTheme}
+	                      onChange={setUseVividRarityTheme}
+	                    />
+		                    <ToggleRow
+		                      label={tt("ui.codexSettings.toggles.highContrastMode.label", "High contrast mode")}
+		                      description={tt("ui.codexSettings.toggles.highContrastMode.description", "Increase text and border contrast for readability.")}
+		                      value={highContrast}
+		                      onChange={setHighContrast}
+		                    />
 	                  </div>
                 </div>
 
                 {/* ── DEVELOPER section ── */}
                 <div>
-                  <SectionHeader icon={<IconDev />} label="Developer" />
-                  <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-                    <ToggleRow
-                      label="Show internal IDs"
-                      description="Display raw data IDs used in the source files."
-                      value={showInternalIds}
-                      onChange={setShowInternalIds}
-                    />
-                    <ToggleRow
-                      label="Show internal names"
-                      description="Use file-based internal names as the primary title where available."
-                      value={showInternalNames}
-                      onChange={setShowInternalNames}
+	                  <SectionHeader icon={<IconDev />} label={tt("ui.codexSettings.sections.developer", "Developer")} />
+	                  <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+	                    <ToggleRow
+	                      label={tt("ui.codexSettings.toggles.showInternalIds.label", "Show internal IDs")}
+	                      description={tt("ui.codexSettings.toggles.showInternalIds.description", "Display raw data IDs used in the source files.")}
+	                      value={showInternalIds}
+	                      onChange={setShowInternalIds}
+	                    />
+	                    <ToggleRow
+	                      label={tt("ui.codexSettings.toggles.showInternalNames.label", "Show internal names")}
+	                      description={tt("ui.codexSettings.toggles.showInternalNames.description", "Use file-based internal names as the primary title where available.")}
+	                      value={showInternalNames}
+	                      onChange={setShowInternalNames}
                     />
                   </div>
                 </div>
@@ -602,17 +618,17 @@ export function CodexSettingsButton() {
                       textTransform: "uppercase",
                       color: "rgba(255,120,120,0.92)",
                     }}>
-                      Warning — Unreleased content
+                      {tt("ui.codexSettings.unreleased.header", "Warning - Unreleased content")}
                     </span>
                   </div>
 
                   <div style={{ padding: "12px 14px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "16px" }}>
                     <div>
                       <p style={{ margin: 0, fontSize: "12px", fontWeight: 600, color: "rgba(255,210,210,0.95)" }}>
-                        Show unreleased content
+                        {tt("ui.codexSettings.toggles.showUnreleasedContent.label", "Show unreleased content")}
                       </p>
                       <p style={{ margin: "4px 0 0", fontSize: "10px", color: "rgba(255,185,185,0.7)", lineHeight: 1.45 }}>
-                        Data may be incomplete, inaccurate, or subject to change at any time without notice.
+                        {tt("ui.codexSettings.toggles.showUnreleasedContent.description", "Data may be incomplete, inaccurate, or subject to change at any time without notice.")}
                       </p>
                     </div>
 
@@ -657,7 +673,7 @@ export function CodexSettingsButton() {
                       border: "1px solid rgba(220,60,60,0.3)",
                     }}>
                       <p style={{ margin: 0, fontSize: "10px", color: "rgba(255,170,170,0.9)", lineHeight: 1.5 }}>
-                        ⚠️ Unreleased content is now visible. Some entries may display placeholder values or be missing entirely.
+                        {tt("ui.codexSettings.unreleased.activeNotice", "Unreleased content is now visible. Some entries may display placeholder values or be missing entirely.")}
                       </p>
                     </div>
                   )}
@@ -671,7 +687,7 @@ export function CodexSettingsButton() {
                   textAlign: "center",
                   lineHeight: 1.5,
                 }}>
-                  Settings marked <span style={{ color: "rgba(200,150,255,0.7)", fontWeight: 600 }}>soon</span> are placeholders — stay tuned for updates.
+                  {tt("ui.codexSettings.footer.placeholderNote", "Settings marked \"Soon\" are placeholders and may change in future updates.", { badge: soonBadge })}
                 </p>
               </div>
             </div>

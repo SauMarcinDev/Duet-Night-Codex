@@ -255,6 +255,78 @@
   "languageSelector": {
     "title": "选择语言"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "精度：{value}"
+    },
+    "dialog": {
+      "title": "Codex 设置",
+      "subtitle": "自定义数据的显示与浏览方式。",
+      "closeAriaLabel": "关闭设置",
+      "ariaLabel": "设置"
+    },
+    "sections": {
+      "display": "显示",
+      "accessibility": "无障碍",
+      "developer": "开发者"
+    },
+    "precision": {
+      "label": "数值精度",
+      "description": "技能数值与基础攻击力显示的小数位上限。"
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "应用武器技能效果",
+        "description": "默认在武器详情页中启用基于技能的属性修正。"
+      },
+      "compactDetailCards": {
+        "label": "紧凑详情卡片",
+        "description": "压缩角色与武器信息卡片的布局。"
+      },
+      "showWedgesSimpleName": {
+        "label": "显示魔楔简名",
+        "description": "隐藏档案网格标题中的魔楔家族或组别前缀。"
+      },
+      "useTrackShapeAsName": {
+        "label": "使用轨迹形状名称",
+        "description": "将 强袭趋向、维生趋向、异能趋向、特化趋向 显示为 焰、月、菱、圆。"
+      },
+      "useVividRarityTheme": {
+        "label": "使用鲜明稀有度主题",
+        "description": "将基于稀有度的档案卡片背景色切换为更鲜明的主题。"
+      },
+      "highContrastMode": {
+        "label": "高对比模式",
+        "description": "提高文字与边框对比度以增强可读性。"
+      },
+      "showInternalIds": {
+        "label": "显示内部 ID",
+        "description": "显示源文件中使用的原始数据 ID。"
+      },
+      "showInternalNames": {
+        "label": "显示内部名称",
+        "description": "在可用时优先使用基于文件的内部名称作为主标题。"
+      },
+      "showUnreleasedContent": {
+        "label": "显示未公开内容",
+        "description": "数据可能不完整、不准确，或随时在不另行通知的情况下发生变化。"
+      }
+    },
+    "unreleased": {
+      "header": "警告 - 未公开内容",
+      "activeNotice": "未公开内容现已可见。部分条目可能显示占位值，或完全缺失。"
+    },
+    "badges": {
+      "soon": "即将"
+    },
+    "footer": {
+      "placeholderNote": "标记为“{badge}”的设置目前只是占位项，后续更新中可能会发生变化。"
+    },
+    "actions": {
+      "decreasePrecision": "降低精度",
+      "increasePrecision": "提高精度"
+    }
+  },
   "home": {
     "hero": {
       "badge": "社区图鉴",

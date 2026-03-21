@@ -259,6 +259,78 @@
   "languageSelector": {
     "title": "Choisir la langue"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "Précision : {value}"
+    },
+    "dialog": {
+      "title": "Paramètres du Codex",
+      "subtitle": "Personnalisez la façon dont les données sont affichées et explorées.",
+      "closeAriaLabel": "Fermer les paramètres",
+      "ariaLabel": "Paramètres"
+    },
+    "sections": {
+      "display": "Affichage",
+      "accessibility": "Accessibilité",
+      "developer": "Développeur"
+    },
+    "precision": {
+      "label": "Précision numérique",
+      "description": "Nombre maximal de décimales pour les valeurs de compétence et l'ATQ de base."
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "Appliquer les effets des compétences d'arme",
+        "description": "Utilise par défaut les modificateurs de statistiques liés aux compétences sur les pages de détail des armes."
+      },
+      "compactDetailCards": {
+        "label": "Cartes de détail compactes",
+        "description": "Condense les cartes d'information des personnages et des armes."
+      },
+      "showWedgesSimpleName": {
+        "label": "Afficher le nom simple des wedges",
+        "description": "Masque les préfixes de famille ou de groupe dans les titres de la grille d'archive."
+      },
+      "useTrackShapeAsName": {
+        "label": "Utiliser la forme de piste comme nom",
+        "description": "Affiche Flamme, Lune, Diamant et Cercle à la place de Assaut, Survie, Aptitude et Spécialisation."
+      },
+      "useVividRarityTheme": {
+        "label": "Utiliser le thème de rareté vif",
+        "description": "Fait passer les cartes d'archive basées sur la rareté à un thème de fond plus vif."
+      },
+      "highContrastMode": {
+        "label": "Mode contraste élevé",
+        "description": "Augmente le contraste du texte et des bordures pour une meilleure lisibilité."
+      },
+      "showInternalIds": {
+        "label": "Afficher les IDs internes",
+        "description": "Affiche les IDs de données brutes utilisées dans les fichiers source."
+      },
+      "showInternalNames": {
+        "label": "Afficher les noms internes",
+        "description": "Utilise les noms internes issus des fichiers comme titre principal lorsqu'ils sont disponibles."
+      },
+      "showUnreleasedContent": {
+        "label": "Afficher le contenu non publié",
+        "description": "Les données peuvent être incomplètes, inexactes ou changer à tout moment sans préavis."
+      }
+    },
+    "unreleased": {
+      "header": "Avertissement - Contenu non publié",
+      "activeNotice": "Le contenu non publié est maintenant visible. Certaines entrées peuvent afficher des valeurs provisoires ou être totalement absentes."
+    },
+    "badges": {
+      "soon": "Bientôt"
+    },
+    "footer": {
+      "placeholderNote": "Les paramètres marqués \"{badge}\" sont provisoires et peuvent changer lors de futures mises à jour."
+    },
+    "actions": {
+      "decreasePrecision": "Réduire la précision",
+      "increasePrecision": "Augmenter la précision"
+    }
+  },
   "home": {
     "hero": {
       "badge": "Codex communautaire",

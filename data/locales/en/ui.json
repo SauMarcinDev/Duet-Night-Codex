@@ -259,6 +259,78 @@
   "languageSelector": {
     "title": "Select Language"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "Precision: {value}"
+    },
+    "dialog": {
+      "title": "Codex Settings",
+      "subtitle": "Customize how data is displayed and explored.",
+      "closeAriaLabel": "Close settings",
+      "ariaLabel": "Settings"
+    },
+    "sections": {
+      "display": "Display",
+      "accessibility": "Accessibility",
+      "developer": "Developer"
+    },
+    "precision": {
+      "label": "Number precision",
+      "description": "Max decimal places for skill values and base ATK."
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "Apply weapon skill effects",
+        "description": "Use skill-based stat modifiers by default on weapon detail pages."
+      },
+      "compactDetailCards": {
+        "label": "Compact detail cards",
+        "description": "Condense character and weapon info cards."
+      },
+      "showWedgesSimpleName": {
+        "label": "Show wedges simple name",
+        "description": "Hide wedge family or group prefixes in archive grid titles."
+      },
+      "useTrackShapeAsName": {
+        "label": "Use track shape as name",
+        "description": "Display Flame, Moon, Diamond, and Circle instead of Assault, Sustain, Ability, and Specialisation."
+      },
+      "useVividRarityTheme": {
+        "label": "Use vivid rarity theme",
+        "description": "Switch rarity-based archive cards to a more vivid background color theme."
+      },
+      "highContrastMode": {
+        "label": "High contrast mode",
+        "description": "Increase text and border contrast for readability."
+      },
+      "showInternalIds": {
+        "label": "Show internal IDs",
+        "description": "Display raw data IDs used in the source files."
+      },
+      "showInternalNames": {
+        "label": "Show internal names",
+        "description": "Use file-based internal names as the primary title where available."
+      },
+      "showUnreleasedContent": {
+        "label": "Show unreleased content",
+        "description": "Data may be incomplete, inaccurate, or subject to change at any time without notice."
+      }
+    },
+    "unreleased": {
+      "header": "Warning - Unreleased content",
+      "activeNotice": "Unreleased content is now visible. Some entries may display placeholder values or be missing entirely."
+    },
+    "badges": {
+      "soon": "Soon"
+    },
+    "footer": {
+      "placeholderNote": "Settings marked \"{badge}\" are placeholders and may change in future updates."
+    },
+    "actions": {
+      "decreasePrecision": "Decrease precision",
+      "increasePrecision": "Increase precision"
+    }
+  },
   "home": {
     "hero": {
       "badge": "Community Codex",

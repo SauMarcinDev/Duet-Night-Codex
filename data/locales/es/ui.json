@@ -259,6 +259,78 @@
   "languageSelector": {
     "title": "Seleccionar idioma"
   },
+  "codexSettings": {
+    "button": {
+      "precisionSummary": "Precisión: {value}"
+    },
+    "dialog": {
+      "title": "Ajustes del Codex",
+      "subtitle": "Personaliza cómo se muestran y se exploran los datos.",
+      "closeAriaLabel": "Cerrar ajustes",
+      "ariaLabel": "Ajustes"
+    },
+    "sections": {
+      "display": "Visualización",
+      "accessibility": "Accesibilidad",
+      "developer": "Desarrollador"
+    },
+    "precision": {
+      "label": "Precisión numérica",
+      "description": "Número máximo de decimales para valores de habilidad y ATQ base."
+    },
+    "toggles": {
+      "applyWeaponSkillEffects": {
+        "label": "Aplicar efectos de habilidades de arma",
+        "description": "Usar por defecto los modificadores de estadísticas basados en habilidades en las páginas de detalle de armas."
+      },
+      "compactDetailCards": {
+        "label": "Tarjetas de detalle compactas",
+        "description": "Compacta las tarjetas de información de personajes y armas."
+      },
+      "showWedgesSimpleName": {
+        "label": "Mostrar nombre simple de cuñas",
+        "description": "Oculta los prefijos de familia o grupo en los títulos de la cuadrícula de archive de cuñas."
+      },
+      "useTrackShapeAsName": {
+        "label": "Usar forma de pista como nombre",
+        "description": "Muestra Llama, Luna, Diamante y Círculo en lugar de Asalto, Supervivencia, Habilidad y Especialización."
+      },
+      "useVividRarityTheme": {
+        "label": "Usar tema de rareza vívido",
+        "description": "Cambia las cartas del archive basadas en rareza a un tema de color de fondo más vívido."
+      },
+      "highContrastMode": {
+        "label": "Modo de alto contraste",
+        "description": "Aumenta el contraste del texto y los bordes para mejorar la legibilidad."
+      },
+      "showInternalIds": {
+        "label": "Mostrar IDs internas",
+        "description": "Muestra los IDs de datos en bruto usados en los archivos fuente."
+      },
+      "showInternalNames": {
+        "label": "Mostrar nombres internos",
+        "description": "Usa los nombres internos basados en archivos como título principal cuando estén disponibles."
+      },
+      "showUnreleasedContent": {
+        "label": "Mostrar contenido no publicado",
+        "description": "Los datos pueden estar incompletos, ser inexactos o cambiar en cualquier momento sin previo aviso."
+      }
+    },
+    "unreleased": {
+      "header": "Advertencia - Contenido no publicado",
+      "activeNotice": "El contenido no publicado ya es visible. Algunas entradas pueden mostrar valores provisionales o faltar por completo."
+    },
+    "badges": {
+      "soon": "Pronto"
+    },
+    "footer": {
+      "placeholderNote": "Los ajustes marcados como \"{badge}\" son provisionales y pueden cambiar en futuras actualizaciones."
+    },
+    "actions": {
+      "decreasePrecision": "Reducir precisión",
+      "increasePrecision": "Aumentar precisión"
+    }
+  },
   "home": {
     "hero": {
       "badge": "Codex comunitario",
