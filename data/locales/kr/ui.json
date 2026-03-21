@@ -461,5 +461,17 @@
       "name": "다중 사격",
       "boost": "다중 사격 상승"
     }
+  },
+  "skillIcons": {
+    "DMG": "대미지",
+    "DEF": "방어",
+    "Buff": "버프",
+    "HighEx": "고성능 폭탄",
+    "Healing": "치료",
+    "Passive": "패시브",
+    "PhantomSupport": "협력",
+    "Rapid": "속사탄",
+    "Summon": "소환",
+    "Support": "지원"
   }
 }

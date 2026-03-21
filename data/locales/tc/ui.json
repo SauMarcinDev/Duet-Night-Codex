@@ -461,5 +461,17 @@
       "name": "多重射擊",
       "boost": "多重射擊提高"
     }
+  },
+  "skillIcons": {
+    "DMG": "傷害",
+    "DEF": "防禦",
+    "Buff": "增益",
+    "HighEx": "高爆彈",
+    "Healing": "治療",
+    "Passive": "被動",
+    "PhantomSupport": "協戰",
+    "Rapid": "速射彈",
+    "Summon": "召喚",
+    "Support": "支援"
   }
 }

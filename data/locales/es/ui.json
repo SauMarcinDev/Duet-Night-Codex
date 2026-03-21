@@ -461,5 +461,17 @@
       "name": "Multidisparo",
       "boost": "Aumento de Multidisparo"
     }
+  },
+  "skillIcons": {
+    "DMG": "Daño",
+    "DEF": "DEF",
+    "Buff": "Mejora",
+    "HighEx": "Proyectiles de Alta Explosividad",
+    "Healing": "Curación",
+    "Passive": "Pasivo",
+    "PhantomSupport": "Soporte",
+    "Rapid": "Disparos de Alta Cadencia",
+    "Summon": "Invocación",
+    "Support": "Apoyo"
   }
 }

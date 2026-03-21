@@ -12,6 +12,27 @@ import { useCodexSettings } from "@/components/codex/settings/CodexSettingsConte
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
 
+const SKILL_ICON_KEY_BY_VARIANT: Record<string, string> = {
+  dmg: "DMG",
+  damage: "DMG",
+  def: "DEF",
+  defence: "DEF",
+  defense: "DEF",
+  buff: "Buff",
+  enhance: "Buff",
+  highex: "HighEx",
+  fire: "HighEx",
+  healing: "Healing",
+  heal: "Healing",
+  passive: "Passive",
+  phantom: "PhantomSupport",
+  phantomsupport: "PhantomSupport",
+  rapid: "Rapid",
+  rapidfire: "Rapid",
+  summon: "Summon",
+  support: "Support",
+};
+
 type CharacterSkillTrainingSectionProps = {
   character: Character;
   t: Translator;
@@ -102,6 +123,22 @@ function resolveTranslation(t: Translator, value: LocalizableValue | undefined):
     return value.map((item) => t(String(item)) || String(item)).join("");
   }
   return t(String(value)) || String(value);
+}
+
+function normalizeSkillIconCategory(value: string): string {
+  return value.toLowerCase().replace(/[^a-z0-9]+/g, "");
+}
+
+function resolveSkillIconLabel(t: Translator, category: string): string {
+  const directMatch = t(`ui.skillIcons.${category}`);
+  if (directMatch) return directMatch;
+
+  const normalizedKey = SKILL_ICON_KEY_BY_VARIANT[normalizeSkillIconCategory(category)];
+  if (normalizedKey) {
+    return t(`ui.skillIcons.${normalizedKey}`) || category;
+  }
+
+  return category;
 }
 
 function renderAttributeValue(
@@ -295,7 +332,7 @@ export function CharacterSkillTrainingSection({
                               : "text-[var(--accent-gold)] border-[rgba(184,158,103,0.2)] bg-[rgba(184,158,103,0.1)]"
                               }`}
                           >
-                            {skill.category}
+                            {resolveSkillIconLabel(t, skill.category)}
                           </span>
                           <span className="text-sm font-mono font-bold text-white opacity-80">
                             Lv. {currentSkillLvl}

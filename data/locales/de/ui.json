@@ -461,5 +461,17 @@
       "name": "Mehrfachschussrate",
       "boost": "Erhöhung der Mehrfachschussrate"
     }
+  },
+  "skillIcons": {
+    "DMG": "SCH",
+    "DEF": "VTD",
+    "Buff": "Buff",
+    "HighEx": "Hochexplosivgeschosse",
+    "Healing": "Heilung",
+    "Passive": "Passiv",
+    "PhantomSupport": "Unterstützung",
+    "Rapid": "Schnellfeuergeschosse",
+    "Summon": "Beschwörung",
+    "Support": "Unterstützung"
   }
 }

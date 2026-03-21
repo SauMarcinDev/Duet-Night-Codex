@@ -461,5 +461,17 @@
       "name": "Tir multiple",
       "boost": "Augmentation de Tir multiple"
     }
+  },
+  "skillIcons": {
+    "DMG": "Dégâts",
+    "DEF": "DÉF",
+    "Buff": "Bonus",
+    "HighEx": "Obus explosifs",
+    "Healing": "Soin",
+    "Passive": "Passive",
+    "PhantomSupport": "Support",
+    "Rapid": "Obus à tir rapide",
+    "Summon": "Invocation",
+    "Support": "Soutien"
   }
 }

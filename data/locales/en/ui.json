@@ -461,5 +461,17 @@
       "name": "Multishot",
       "boost": "Multishot Boost"
     }
+  },
+  "skillIcons": {
+    "DMG": "DMG",
+    "DEF": "DEF",
+    "Buff": "Buff",
+    "HighEx": "High-Ex",
+    "Healing": "Healing",
+    "Passive": "Passive",
+    "PhantomSupport": "Support",
+    "Rapid": "Rapid",
+    "Summon": "Summon",
+    "Support": "Support"
   }
 }
