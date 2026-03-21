@@ -273,7 +273,7 @@ export function CharacterSkillTrainingSection({
         <h2 className="heading-bar mb-3 text-xl sm:mb-4 sm:text-2xl">
           {t("ui.characterDetail.panels.skillTraining") || "Skill Training"}
         </h2>
-        <div className="mt-2.5 grid grid-cols-1 items-start gap-4 sm:mt-4 sm:gap-6 xl:grid-cols-3">
+        <div className="mt-2.5 grid grid-cols-1 items-start gap-5 sm:mt-4 sm:gap-6 xl:grid-cols-3">
           {skillNodes.map((node) => {
             const skill = node.skill;
             const currentSkillLvl = skillLevels[skill.id] || 10;
@@ -312,8 +312,8 @@ export function CharacterSkillTrainingSection({
                   />
 
                   <div className="mb-2.5 flex items-center justify-between sm:mb-4">
-                    <div className="flex items-start gap-2.5 sm:items-center sm:gap-3">
-                      <div className="h-12 w-12 overflow-hidden rounded-xl border border-[rgba(255,255,255,0.15)] bg-[rgba(0,0,0,0.3)] shadow-lg transition-colors group-hover:border-[var(--accent-gold)] sm:h-14 sm:w-14">
+                    <div className="flex min-w-0 items-start gap-2.5 sm:items-center sm:gap-3">
+                      <div className="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-[rgba(255,255,255,0.15)] bg-[rgba(0,0,0,0.3)] shadow-lg transition-colors group-hover:border-[var(--accent-gold)] sm:h-14 sm:w-14">
                         <SmartImage
                           bases={getCharacterImageBases(character.internalName, skill.icon)}
                           alt={`${skill.id} icon`}
@@ -322,9 +322,9 @@ export function CharacterSkillTrainingSection({
                           fallback={null}
                         />
                       </div>
-                      <div>
+                      <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-2">
-                          <p className="text-xl font-bold leading-tight text-white sm:text-2xl">
+                          <p className="min-w-0 text-lg font-bold leading-snug text-white sm:text-2xl">
                             {t(String(skill.name)) ||
                               t(`skills.${skill.id}.name`) ||
                               String(skill.name)}
