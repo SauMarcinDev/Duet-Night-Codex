@@ -1,6 +1,6 @@
 {
   "menus": {
-    "playground": "Terrain de Jeu de Développement",
+    "playground": "Zone de test développeur",
     "home": "Accueil",
     "settings": "Paramètres"
   },
@@ -13,12 +13,12 @@
     "vol": "Limite de Tolérance (Vol)"
   },
   "labels": {
-    "loading": "Chargement des Dictionnaires...",
-    "skillLvl": "Niveau de Compétence {level} / {max}",
-    "charLvl": "Niv Perso {level} / {max}",
+    "loading": "Chargement des dictionnaires...",
+    "skillLvl": "Niveau de compétence {level} / {max}",
+    "charLvl": "Niv. perso {level} / {max}",
     "multiplier": "Multiplicateur : x{value}",
     "expNext": "EXP pour le niveau SUIVANT :",
-    "levelingChar": "Mise à Niveau : Personnage ({name})",
+    "levelingChar": "Montée en niveau : personnage ({name})",
     "source": "Sources des Fragments de pensée"
   },
   "profile": {
@@ -238,6 +238,81 @@
     },
     "locations": {
       "Everywhere": "Partout"
+    }
+  },
+  "navigation": {
+    "links": {
+      "home": "Accueil",
+      "timeline": "Chronologie",
+      "characters": "Personnages",
+      "weapons": "Armes",
+      "geniemons": "Géniemon",
+      "wedges": "Sceaux",
+      "items": "Objets"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "Codex communautaire",
+    "version": "Version"
+  },
+  "languageSelector": {
+    "title": "Choisir la langue"
+  },
+  "home": {
+    "hero": {
+      "badge": "Codex communautaire",
+      "subtitle": "Votre guide open source de Duet Night Abyss : personnages, armes, chronologies et tout le reste."
+    },
+    "currentTime": {
+      "description": "Bienvenue, voyageur. Explorez les kits de personnages, les armes, les chronologies et les outils de progression.",
+      "syncedUtc": "UTC synchronisé"
+    },
+    "serverReset": {
+      "heading": "Réinitialisation du serveur",
+      "dailyCycle": "Cycle quotidien",
+      "regions": {
+        "Asia": "Asie",
+        "Europe": "Europe",
+        "America": "Amérique"
+      },
+      "countdownLabel": "jusqu'à la réinitialisation quotidienne de {region}"
+    },
+    "notices": {
+      "heading": "Annonces",
+      "tabs": {
+        "Banners": "Bannières",
+        "Events": "Événements",
+        "Patches": "Mises à jour",
+        "Progression": "Progression",
+        "Other": "Autre"
+      },
+      "status": {
+        "past": "Passé",
+        "current": "En cours",
+        "upcoming": "À venir"
+      },
+      "empty": "Aucun {tab} actif pour le moment."
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "Événements du jeu et historique des bannières",
+        "characters": "Stats, compétences et Intron",
+        "weapons": "Toutes les armes et raffinements",
+        "geniemons": "Compagnons, compétences et traits",
+        "wedges": "Sceaux démoniaques, pistes et filtres",
+        "items": "Matériaux, consommables et objets à collectionner"
+      }
+    },
+    "birthdays": {
+      "heading": "Anniversaires à venir",
+      "liveData": "Données en direct",
+      "portraitSuffix": "portrait",
+      "empty": "Aucune donnée d'anniversaire n'est encore disponible.",
+      "relative": {
+        "today": "Aujourd'hui",
+        "tomorrow": "Demain",
+        "inDays": "Dans {days} j"
+      }
     }
   }
 }

@@ -1,7 +1,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { formatTimelineDisplayDate, parseTimelineInput } from "@/data/timeline/utils";
+import { getNestedTranslation } from "@/lib/i18n";
 import { TimelineEvent } from "@/types/timeline";
 
 type NoticeTab = "Banners" | "Events" | "Patches" | "Progression" | "Other";
@@ -15,6 +17,7 @@ interface HomeNoticesProps {
 export function HomeNotices({ events }: HomeNoticesProps) {
 	const [activeTab, setActiveTab] = useState<NoticeTab>("Banners");
 	const now = new Date();
+  const uiDictionary = useUiDictionary();
 
 	const filteredNotices = useMemo(() => {
 		const now = new Date();
@@ -61,7 +64,9 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 
 	return (
 		<div>
-			<h2 className="heading-bar mb-4 text-xl">Notices</h2>
+			<h2 className="heading-bar mb-4 text-xl">
+        {getNestedTranslation(uiDictionary, "ui.home.notices.heading", "Notices")}
+      </h2>
 
 			<div className="mb-3 flex gap-1.5">
 				{TABS.map((tab) => (
@@ -70,7 +75,7 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 						onClick={() => setActiveTab(tab)}
 						className={`tab-pill ${activeTab === tab ? "active" : ""}`}
 					>
-						{tab}
+						{getNestedTranslation(uiDictionary, `ui.home.notices.tabs.${tab}`, tab)}
 					</button>
 				))}
 			</div>
@@ -81,7 +86,11 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 						const parsedEnd = parseTimelineInput(notice.endDate, "endOfDay").date;
 						const isPast = parsedEnd.getTime() < now.getTime();
 						const isCurrent = parsedStart.getTime() <= now.getTime() && parsedEnd.getTime() >= now.getTime();
-						const statusLabel = isPast ? "Past" : isCurrent ? "Current" : "Upcoming";
+						const statusLabel = isPast
+              ? getNestedTranslation(uiDictionary, "ui.home.notices.status.past", "Past")
+              : isCurrent
+                ? getNestedTranslation(uiDictionary, "ui.home.notices.status.current", "Current")
+                : getNestedTranslation(uiDictionary, "ui.home.notices.status.upcoming", "Upcoming");
 						const statusClasses = isPast
 							? "border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.05)] text-[rgba(255,255,255,0.55)]"
 							: isCurrent
@@ -132,7 +141,13 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 
 				{filteredNotices.length === 0 && (
 					<p className="pt-2 text-sm italic text-[var(--text-faint)]">
-						No active {activeTab.toLowerCase()} at this time.
+						{(
+              getNestedTranslation(uiDictionary, "ui.home.notices.empty", "No active {tab} at this time.")
+              || "No active {tab} at this time."
+            ).replace(
+              "{tab}",
+              (getNestedTranslation(uiDictionary, `ui.home.notices.tabs.${activeTab}`, activeTab) || activeTab).toLowerCase()
+            )}
 					</p>
 				)}
 			</div>

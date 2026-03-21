@@ -239,5 +239,80 @@
     "locations": {
       "Everywhere": "Everywhere"
     }
+  },
+  "navigation": {
+    "links": {
+      "home": "Home",
+      "timeline": "Timeline",
+      "characters": "Characters",
+      "weapons": "Weapons",
+      "geniemons": "Geniemon",
+      "wedges": "Wedges",
+      "items": "Items"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "Community Codex",
+    "version": "Version"
+  },
+  "languageSelector": {
+    "title": "Select Language"
+  },
+  "home": {
+    "hero": {
+      "badge": "Community Codex",
+      "subtitle": "Your open-source guide to Duet Night Abyss - characters, weapons, timelines, and everything in between."
+    },
+    "currentTime": {
+      "description": "Welcome, traveler. Explore character kits, weapons, timelines, and growth tools.",
+      "syncedUtc": "Synced UTC"
+    },
+    "serverReset": {
+      "heading": "Server Reset",
+      "dailyCycle": "Daily cycle",
+      "regions": {
+        "Asia": "Asia",
+        "Europe": "Europe",
+        "America": "America"
+      },
+      "countdownLabel": "until {region} daily reset"
+    },
+    "notices": {
+      "heading": "Notices",
+      "tabs": {
+        "Banners": "Banners",
+        "Events": "Events",
+        "Patches": "Patches",
+        "Progression": "Progression",
+        "Other": "Other"
+      },
+      "status": {
+        "past": "Past",
+        "current": "Current",
+        "upcoming": "Upcoming"
+      },
+      "empty": "No active {tab} at this time."
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "Game events and banner history",
+        "characters": "Stats, skills and Intron",
+        "weapons": "All weapons and refinements",
+        "geniemons": "Companions, skills and traits",
+        "wedges": "Demon wedges, tracks and filters",
+        "items": "Materials, consumables and collectibles"
+      }
+    },
+    "birthdays": {
+      "heading": "Upcoming Birthdays",
+      "liveData": "Live data",
+      "portraitSuffix": "portrait",
+      "empty": "No birthday data is available yet.",
+      "relative": {
+        "today": "Today",
+        "tomorrow": "Tomorrow",
+        "inDays": "In {days}d"
+      }
+    }
   }
 }

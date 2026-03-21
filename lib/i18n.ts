@@ -4,13 +4,13 @@ export const LOCALE_STORAGE_KEY = "dnacodex.locale";
 
 export const LOCALES: Array<{ code: Locale; name: string; flag: string }> = [
   { code: "en", name: "English", flag: "US" },
-  { code: "es", name: "Spanish", flag: "ES" },
-  { code: "fr", name: "French", flag: "FR" },
-  { code: "de", name: "German", flag: "DE" },
-  { code: "jp", name: "Japanese", flag: "JP" },
-  { code: "kr", name: "Korean", flag: "KR" },
-  { code: "cn", name: "Chinese (Simplified)", flag: "CN" },
-  { code: "tc", name: "Chinese (Traditional)", flag: "TC" },
+  { code: "es", name: "Español", flag: "ES" },
+  { code: "fr", name: "Français", flag: "FR" },
+  { code: "de", name: "Deutsch", flag: "DE" },
+  { code: "jp", name: "日本語", flag: "JP" },
+  { code: "kr", name: "한국어", flag: "KR" },
+  { code: "cn", name: "简体中文", flag: "CN" },
+  { code: "tc", name: "繁體中文", flag: "TC" },
 ];
 
 export const DEFAULT_LOCALE: Locale = "en";

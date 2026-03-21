@@ -5,8 +5,9 @@ import { usePathname } from "next/navigation";
 import { Suspense } from "react";
 import { LanguageSelector } from "./LanguageSelector";
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { CodexSettingsButton } from "@/components/codex/settings/CodexSettingsButton";
-import { localizePath, stripLocaleFromPath } from "@/lib/i18n";
+import { getNestedTranslation, localizePath, stripLocaleFromPath } from "@/lib/i18n";
 import { UIIcon } from "./media/UIIcon";
 import { CODEX_NAV_LINKS } from "@/components/codex/codexNavLinks";
 
@@ -31,6 +32,7 @@ function LanguageSelectorFallback() {
 // ─── Desktop Sidebar ───────────────────────────────────────────────────────────
 function DesktopSidebar({ pathname }: { pathname: string }) {
   const currentLocale = useCurrentLocale();
+  const uiDictionary = useUiDictionary();
   const normalizedPathname = stripLocaleFromPath(pathname);
 
   return (
@@ -57,7 +59,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
               DUET CODEX
             </span>
             <span className="whitespace-nowrap text-[10px] text-[var(--text-faint)] tracking-widest uppercase">
-              Community Wiki
+              {getNestedTranslation(uiDictionary, "ui.sidebar.communityWiki", "Community Wiki")}
             </span>
           </div>
         </Link>
@@ -98,7 +100,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
               {/* Label */}
               <span className="whitespace-nowrap text-sm font-semibold tracking-wide
                 opacity-0 transition-opacity duration-200 group-hover/sidebar:opacity-100">
-                {item.label}
+                {getNestedTranslation(uiDictionary, item.labelKey, item.label)}
               </span>
 
               {/* Tooltip (collapsed only) */}
@@ -109,7 +111,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
                 transition-all duration-150
                 group-hover/item:opacity-100 group-hover/item:translate-x-1
                 group-hover/sidebar:hidden">
-                {item.label}
+                {getNestedTranslation(uiDictionary, item.labelKey, item.label)}
               </div>
             </Link>
           );
@@ -129,7 +131,7 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
         <div className="mx-2.5 border-t border-[rgba(255,255,255,0.05)] pt-3 pb-3">
           <div className="h-4 overflow-hidden pl-2">
             <span className="block whitespace-nowrap text-[10px] uppercase tracking-widest text-[var(--text-faint)] opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100">
-              Version Alpha 0.1.0
+              {getNestedTranslation(uiDictionary, "ui.sidebar.version", "Version")} 0.1.0
             </span>
           </div>
         </div>
@@ -144,6 +146,7 @@ const MOBILE_NAV_LINKS = CODEX_NAV_LINKS.slice(0, 5);
 
 function MobileBottomNav({ pathname }: { pathname: string }) {
   const currentLocale = useCurrentLocale();
+  const uiDictionary = useUiDictionary();
   const normalizedPathname = stripLocaleFromPath(pathname);
 
   return (
@@ -171,7 +174,7 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
               <UIIcon src={item.iconSrc} className="w-5 h-5" scale={item.iconScale ?? 1} />
             </div>
             <span className="text-[9px] font-semibold tracking-wide leading-none">
-              {item.label}
+              {getNestedTranslation(uiDictionary, item.labelKey, item.label)}
             </span>
             {active && (
               <div className="absolute bottom-1.5 h-1 w-1 rounded-full bg-[var(--accent-gold)]" />

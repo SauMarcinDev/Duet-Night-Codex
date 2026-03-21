@@ -3,8 +3,10 @@
 import { useEffect, useLayoutEffect, useState } from "react";
 import Link from "next/link";
 import { SmartImage } from "@/components/codex/media/SmartImage";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import { getCharacterImageBases } from "@/lib/media";
+import { getNestedTranslation } from "@/lib/i18n";
 
 export type UpcomingBirthdayItem = {
   id: number;
@@ -25,6 +27,7 @@ const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : use
 
 export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
+  const uiDictionary = useUiDictionary();
   const [hasHydrated, setHasHydrated] = useState(false);
 
   useHydratingLayoutEffect(() => {
@@ -34,9 +37,11 @@ export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
   return (
     <section className="rounded-2xl border border-[var(--panel-border)] glass-panel p-5 fade-up stagger-4">
       <div className="mb-4 flex items-center justify-between gap-3">
-        <h2 className="heading-bar text-lg">Upcoming Birthdays</h2>
+        <h2 className="heading-bar text-lg">
+          {getNestedTranslation(uiDictionary, "ui.home.birthdays.heading", "Upcoming Birthdays")}
+        </h2>
         <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[var(--text-faint)]">
-          Live data
+          {getNestedTranslation(uiDictionary, "ui.home.birthdays.liveData", "Live data")}
         </span>
       </div>
 
@@ -58,7 +63,7 @@ export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
               <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.04)]">
                 <SmartImage
                   bases={getCharacterImageBases(birthday.internalName, birthday.image)}
-                  alt={`${titleName} portrait`}
+                  alt={`${titleName} ${getNestedTranslation(uiDictionary, "ui.home.birthdays.portraitSuffix", "portrait")}`}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   fallback={
                     <span className="px-2 text-center text-[10px] text-[var(--text-muted)]">
@@ -102,7 +107,7 @@ export function UpcomingBirthdays({ items }: UpcomingBirthdaysProps) {
 
         {items.length === 0 && (
           <p className="rounded-xl border border-dashed border-[rgba(255,255,255,0.1)] px-4 py-5 text-sm text-[var(--text-muted)]">
-            No birthday data is available yet.
+            {getNestedTranslation(uiDictionary, "ui.home.birthdays.empty", "No birthday data is available yet.")}
           </p>
         )}
       </div>

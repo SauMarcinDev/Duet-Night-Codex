@@ -1,24 +1,24 @@
 {
   "menus": {
-    "playground": "Database Dev Playground",
-    "home": "Home",
-    "settings": "Settings"
+    "playground": "開発用プレイグラウンド",
+    "home": "ホーム",
+    "settings": "設定"
   },
   "stats": {
     "atk": "ATK",
     "hp": "HP",
-    "sanity": "Sanity",
-    "def": "DEF (Static)",
-    "shield": "Shield (Static)",
-    "vol": "Tolerance Limit (Vol)"
+    "sanity": "正気値",
+    "def": "防御 (固定)",
+    "shield": "シールド (固定)",
+    "vol": "耐性上限 (Vol)"
   },
   "labels": {
-    "loading": "Loading Dictionaries...",
-    "skillLvl": "Skill Level {level} / {max}",
-    "charLvl": "Char Lvl {level} / {max}",
-    "multiplier": "Multiplier: x{value}",
-    "expNext": "EXP for NEXT level:",
-    "levelingChar": "Leveling: Character ({name})",
+    "loading": "辞書を読み込み中...",
+    "skillLvl": "スキルLv {level} / {max}",
+    "charLvl": "キャラLv {level} / {max}",
+    "multiplier": "倍率: x{value}",
+    "expNext": "次のレベルに必要なEXP:",
+    "levelingChar": "育成中: キャラクター ({name})",
     "source": "想いの欠片の出所"
   },
   "profile": {
@@ -238,6 +238,81 @@
     },
     "locations": {
       "Everywhere": "全域"
+    }
+  },
+  "navigation": {
+    "links": {
+      "home": "ホーム",
+      "timeline": "タイムライン",
+      "characters": "キャラクター",
+      "weapons": "武器",
+      "geniemons": "ジェネモン",
+      "wedges": "魔の楔",
+      "items": "アイテム"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "コミュニティコーデックス",
+    "version": "バージョン"
+  },
+  "languageSelector": {
+    "title": "言語を選択"
+  },
+  "home": {
+    "hero": {
+      "badge": "コミュニティコーデックス",
+      "subtitle": "Duet Night Abyssのキャラクター、武器、タイムラインなどをまとめたオープンソースガイド。"
+    },
+    "currentTime": {
+      "description": "キャラクター性能、武器、タイムライン、育成ツールをまとめて確認できます。",
+      "syncedUtc": "UTC同期"
+    },
+    "serverReset": {
+      "heading": "サーバーリセット",
+      "dailyCycle": "デイリーサイクル",
+      "regions": {
+        "Asia": "アジア",
+        "Europe": "ヨーロッパ",
+        "America": "アメリカ"
+      },
+      "countdownLabel": "{region}のデイリーリセットまで"
+    },
+    "notices": {
+      "heading": "お知らせ",
+      "tabs": {
+        "Banners": "バナー",
+        "Events": "イベント",
+        "Patches": "パッチ",
+        "Progression": "進行",
+        "Other": "その他"
+      },
+      "status": {
+        "past": "終了",
+        "current": "開催中",
+        "upcoming": "予告"
+      },
+      "empty": "現在{tab}はありません。"
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "ゲーム内イベントとバナー履歴",
+        "characters": "ステータス、スキル、オリジン",
+        "weapons": "全武器と精錬情報",
+        "geniemons": "仲間、スキル、特性",
+        "wedges": "魔の楔、系統、フィルター",
+        "items": "素材、消耗品、コレクション"
+      }
+    },
+    "birthdays": {
+      "heading": "近日の誕生日",
+      "liveData": "ライブデータ",
+      "portraitSuffix": "ポートレート",
+      "empty": "誕生日データはまだありません。",
+      "relative": {
+        "today": "今日",
+        "tomorrow": "明日",
+        "inDays": "{days}日後"
+      }
     }
   }
 }

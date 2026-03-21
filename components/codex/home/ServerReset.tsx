@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
+import { getNestedTranslation } from "@/lib/i18n";
 
 type Region = "Asia" | "Europe" | "America";
 
@@ -36,6 +38,7 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 	const [activeRegion, setActiveRegion] = useState<Region>("Asia");
 	const [serverOffset, setServerOffset] = useState(0);
 	const [nowMs, setNowMs] = useState(() => Date.now());
+  const uiDictionary = useUiDictionary();
 
 	useEffect(() => {
 		(async () => {
@@ -64,6 +67,7 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 	const countdownText = useMemo(() => {
 		return calcTimeLeft(new Date(nowMs + serverOffset), REGION_CONFIGS[activeRegion]);
 	}, [activeRegion, nowMs, serverOffset]);
+  const localizedRegion = getNestedTranslation(uiDictionary, `ui.home.serverReset.regions.${activeRegion}`, activeRegion) || activeRegion;
 
 	return (
 		<div
@@ -74,10 +78,12 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 			}
 		>
 			<div className={compact ? "mb-2.5 flex items-center justify-between gap-3" : "mb-4"}>
-				<h2 className={compact ? "heading-bar text-sm" : "heading-bar text-xl"}>Server Reset</h2>
+				<h2 className={compact ? "heading-bar text-sm" : "heading-bar text-xl"}>
+          {getNestedTranslation(uiDictionary, "ui.home.serverReset.heading", "Server Reset")}
+        </h2>
 				{compact && (
 					<span className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[var(--text-faint)]">
-						Daily cycle
+						{getNestedTranslation(uiDictionary, "ui.home.serverReset.dailyCycle", "Daily cycle")}
 					</span>
 				)}
 			</div>
@@ -90,7 +96,7 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 						onClick={() => setActiveRegion(region)}
 						className={`tab-pill flex-1 text-center ${activeRegion === region ? "active" : ""} ${compact ? "px-2 py-1 text-[11px]" : ""}`}
 					>
-						{region}
+						{getNestedTranslation(uiDictionary, `ui.home.serverReset.regions.${region}`, region)}
 					</button>
 				))}
 			</div>
@@ -106,7 +112,10 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 				<p
 					className={`font-semibold uppercase tracking-widest text-[var(--text-faint)] ${compact ? "mt-1 text-[9px]" : "mt-1.5 text-[10px]"}`}
 				>
-					until {activeRegion} daily reset
+					{(
+            getNestedTranslation(uiDictionary, "ui.home.serverReset.countdownLabel", "until {region} daily reset")
+            || "until {region} daily reset"
+          ).replace("{region}", localizedRegion)}
 				</p>
 			</div>
 		</div>

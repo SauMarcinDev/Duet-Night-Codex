@@ -1,9 +1,10 @@
 "use client";
 
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { createPortal } from "react-dom";
 import { useEffect, useRef, useState } from "react";
-import { LOCALES, LOCALE_STORAGE_KEY, Locale, localizePath, stripLocaleFromPath } from "@/lib/i18n";
+import { getNestedTranslation, LOCALES, LOCALE_STORAGE_KEY, Locale, localizePath, stripLocaleFromPath } from "@/lib/i18n";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
 type PanelPosition = {
@@ -14,6 +15,7 @@ type PanelPosition = {
 
 export function LanguageSelector() {
   const currentLocale = useCurrentLocale();
+  const uiDictionary = useUiDictionary();
   const pathname = usePathname();
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -173,7 +175,7 @@ export function LanguageSelector() {
             }}
           >
             <div className="mb-1 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--text-muted)]">
-              Select Language
+              {getNestedTranslation(uiDictionary, "ui.languageSelector.title", "Select Language")}
             </div>
             <div className="max-h-[55vh] overflow-y-auto pr-1">
               {LOCALES.map((locale) => (

@@ -1,24 +1,24 @@
 {
   "menus": {
-    "playground": "Database Dev Playground",
-    "home": "Home",
-    "settings": "Settings"
+    "playground": "Entwickler-Spielplatz",
+    "home": "Start",
+    "settings": "Einstellungen"
   },
   "stats": {
     "atk": "ATK",
     "hp": "HP",
     "sanity": "Sanity",
-    "def": "DEF (Static)",
-    "shield": "Shield (Static)",
-    "vol": "Tolerance Limit (Vol)"
+    "def": "DEF (Statisch)",
+    "shield": "Schild (Statisch)",
+    "vol": "Toleranzgrenze (Vol)"
   },
   "labels": {
-    "loading": "Loading Dictionaries...",
-    "skillLvl": "Skill Level {level} / {max}",
-    "charLvl": "Char Lvl {level} / {max}",
-    "multiplier": "Multiplier: x{value}",
-    "expNext": "EXP for NEXT level:",
-    "levelingChar": "Leveling: Character ({name})",
+    "loading": "Wörterbücher werden geladen...",
+    "skillLvl": "Fähigkeitsstufe {level} / {max}",
+    "charLvl": "Char.-Lvl {level} / {max}",
+    "multiplier": "Multiplikator: x{value}",
+    "expNext": "EXP für die NÄCHSTE Stufe:",
+    "levelingChar": "Aufwertung: Charakter ({name})",
     "source": "Quelle"
   },
   "profile": {
@@ -238,6 +238,81 @@
     },
     "locations": {
       "Everywhere": "Uberall"
+    }
+  },
+  "navigation": {
+    "links": {
+      "home": "Start",
+      "timeline": "Chronik",
+      "characters": "Charaktere",
+      "weapons": "Waffen",
+      "geniemons": "Geniemon",
+      "wedges": "Keile",
+      "items": "Gegenstände"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "Community-Kodex",
+    "version": "Version"
+  },
+  "languageSelector": {
+    "title": "Sprache wählen"
+  },
+  "home": {
+    "hero": {
+      "badge": "Community-Kodex",
+      "subtitle": "Dein Open-Source-Guide für Duet Night Abyss - Charaktere, Waffen, Zeitleisten und alles dazwischen."
+    },
+    "currentTime": {
+      "description": "Willkommen, Reisender. Entdecke Charakter-Builds, Waffen, Zeitleisten und Fortschrittswerkzeuge.",
+      "syncedUtc": "Synchronisierte UTC"
+    },
+    "serverReset": {
+      "heading": "Server-Reset",
+      "dailyCycle": "Tageszyklus",
+      "regions": {
+        "Asia": "Asien",
+        "Europe": "Europa",
+        "America": "Amerika"
+      },
+      "countdownLabel": "bis zum täglichen Reset von {region}"
+    },
+    "notices": {
+      "heading": "Hinweise",
+      "tabs": {
+        "Banners": "Banner",
+        "Events": "Events",
+        "Patches": "Patches",
+        "Progression": "Fortschritt",
+        "Other": "Sonstiges"
+      },
+      "status": {
+        "past": "Vergangen",
+        "current": "Aktuell",
+        "upcoming": "Bevorstehend"
+      },
+      "empty": "Derzeit keine aktiven {tab}."
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "Spielevents und Banner-Verlauf",
+        "characters": "Werte, Fähigkeiten und Intron",
+        "weapons": "Alle Waffen und Veredelungen",
+        "geniemons": "Begleiter, Fähigkeiten und Merkmale",
+        "wedges": "Dämonenkeile, Pfade und Filter",
+        "items": "Materialien, Verbrauchsgüter und Sammlerstücke"
+      }
+    },
+    "birthdays": {
+      "heading": "Kommende Geburtstage",
+      "liveData": "Live-Daten",
+      "portraitSuffix": "Porträt",
+      "empty": "Es sind noch keine Geburtstagsdaten verfügbar.",
+      "relative": {
+        "today": "Heute",
+        "tomorrow": "Morgen",
+        "inDays": "In {days} T"
+      }
     }
   }
 }

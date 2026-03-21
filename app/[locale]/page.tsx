@@ -9,6 +9,7 @@ import { CHARACTERS } from "@/data";
 import { getLocalizedTimelineEvents } from "@/data/timeline";
 import {
   getCharacterLocaleEntry,
+  getDictionary,
   getLocaleParams,
   getNestedTranslation,
   isLocale,
@@ -16,6 +17,7 @@ import {
   Locale,
 } from "@/lib/i18n";
 import { HOME_NAV_LINKS } from "@/components/codex/codexNavLinks";
+import { getGameBrandName, getGameFullName } from "@/lib/gameBrand";
 
 export const revalidate = 3600;
 
@@ -37,13 +39,24 @@ type UpcomingBirthday = {
 const UPCOMING_BIRTHDAY_LIMIT = 4;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 
-const QUICK_LINK_DESCRIPTIONS: Record<string, string> = {
-  "/timeline": "Game events & banner history",
-  "/archive/characters": "Stats, skills & constellations",
-  "/archive/weapons": "All weapons & refinements",
-  "/archive/geniemons": "Companions, forms & categories",
-  "/archive/wedges": "Mods, tracks & resonance tools",
-  "/archive/items": "Materials, currencies & consumables",
+const QUICK_LINK_DESCRIPTION_KEYS: Record<string, string> = {
+  "/timeline": "ui.home.quickLinks.descriptions.timeline",
+  "/archive/characters": "ui.home.quickLinks.descriptions.characters",
+  "/archive/weapons": "ui.home.quickLinks.descriptions.weapons",
+  "/archive/geniemons": "ui.home.quickLinks.descriptions.geniemons",
+  "/archive/wedges": "ui.home.quickLinks.descriptions.wedges",
+  "/archive/items": "ui.home.quickLinks.descriptions.items",
+};
+
+const LOCALE_DATE_FORMATS: Record<Locale, string> = {
+  en: "en-US",
+  es: "es-ES",
+  fr: "fr-FR",
+  de: "de-DE",
+  jp: "ja-JP",
+  kr: "ko-KR",
+  cn: "zh-CN",
+  tc: "zh-TW",
 };
 
 function isLeapYear(year: number): boolean {
@@ -73,10 +86,14 @@ function createBirthdayDate(year: number, birthday: NormalizedBirthday): Date {
   return new Date(Date.UTC(year, birthday.month - 1, birthday.day));
 }
 
-function getUpcomingBirthdays(locale: Locale, limit = UPCOMING_BIRTHDAY_LIMIT): UpcomingBirthday[] {
+function getUpcomingBirthdays(
+  locale: Locale,
+  uiDictionary: Record<string, unknown>,
+  limit = UPCOMING_BIRTHDAY_LIMIT
+): UpcomingBirthday[] {
   const now = new Date();
   const todayUtc = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
-  const dateFormatter = new Intl.DateTimeFormat("en-US", {
+  const dateFormatter = new Intl.DateTimeFormat(LOCALE_DATE_FORMATS[locale], {
     month: "short",
     day: "numeric",
     timeZone: "UTC",
@@ -94,7 +111,14 @@ function getUpcomingBirthdays(locale: Locale, limit = UPCOMING_BIRTHDAY_LIMIT): 
 
       const daysUntil = Math.round((nextBirthday.getTime() - todayUtc.getTime()) / MS_PER_DAY);
       const relativeLabel =
-        daysUntil === 0 ? "Today" : daysUntil === 1 ? "Tomorrow" : `In ${daysUntil}d`;
+        daysUntil === 0
+          ? getNestedTranslation(uiDictionary, "ui.home.birthdays.relative.today", "Today") || "Today"
+          : daysUntil === 1
+            ? getNestedTranslation(uiDictionary, "ui.home.birthdays.relative.tomorrow", "Tomorrow") || "Tomorrow"
+            : (
+              getNestedTranslation(uiDictionary, "ui.home.birthdays.relative.inDays", "In {days}d")
+              || "In {days}d"
+            ).replace("{days}", String(daysUntil));
 
       return {
         id: character.id,
@@ -125,7 +149,10 @@ export default async function HomePage({
     notFound();
   }
 
-  const upcomingBirthdays = getUpcomingBirthdays(locale);
+  const gameBrandName = getGameBrandName(locale);
+  const gameFullName = getGameFullName(locale);
+  const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
+  const upcomingBirthdays = getUpcomingBirthdays(locale, uiDictionary);
   const localizedBirthdays: UpcomingBirthdayItem[] = await Promise.all(
     upcomingBirthdays.map(async (birthday) => {
       const dictionary = await getCharacterLocaleEntry(locale, birthday.id);
@@ -151,16 +178,19 @@ export default async function HomePage({
             <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[rgba(184,85,224,0.3)] bg-[rgba(184,85,224,0.12)] px-3 py-1">
               <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent-purple)] animate-pulse" />
               <span className="text-xs font-bold uppercase tracking-widest text-[var(--accent-purple)]">
-                Community Codex
+                {getNestedTranslation(uiDictionary, "ui.home.hero.badge", "Community Codex")}
               </span>
             </div>
 
             <h1 className="font-display text-5xl md:text-6xl font-bold text-white leading-tight">
-              Duet Night <span className="gradient-text-gold">Codex</span>
+              {gameBrandName} <span className="gradient-text-gold">Codex</span>
             </h1>
             <p className="mt-2 text-lg text-[var(--text-muted)] leading-relaxed">
-              Your open-source guide to Duet Night Abyss - characters, weapons,
-              timelines, and everything in between.
+              {getNestedTranslation(
+                uiDictionary,
+                "ui.home.hero.subtitle",
+                `Your open-source guide to ${gameFullName} - characters, weapons, timelines, and everything in between.`
+              )}
             </p>
 
             <CurrentTime />
@@ -200,10 +230,10 @@ export default async function HomePage({
                 </div>
                 <div className="min-w-0">
                   <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)] transition-colors group-hover:text-white">
-                    {link.label}
+                    {getNestedTranslation(uiDictionary, link.labelKey, link.label)}
                   </p>
                   <p className="mt-1 text-xs leading-snug text-[var(--text-faint)]">
-                    {QUICK_LINK_DESCRIPTIONS[link.href]}
+                    {getNestedTranslation(uiDictionary, QUICK_LINK_DESCRIPTION_KEYS[link.href], "")}
                   </p>
                 </div>
               </div>

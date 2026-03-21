@@ -1,24 +1,24 @@
 {
   "menus": {
-    "playground": "Database Dev Playground",
-    "home": "Home",
-    "settings": "Settings"
+    "playground": "개발 플레이그라운드",
+    "home": "홈",
+    "settings": "설정"
   },
   "stats": {
     "atk": "ATK",
     "hp": "HP",
-    "sanity": "Sanity",
-    "def": "DEF (Static)",
-    "shield": "Shield (Static)",
-    "vol": "Tolerance Limit (Vol)"
+    "sanity": "정신력",
+    "def": "방어력 (고정)",
+    "shield": "실드 (고정)",
+    "vol": "내성 한계 (Vol)"
   },
   "labels": {
-    "loading": "Loading Dictionaries...",
-    "skillLvl": "Skill Level {level} / {max}",
-    "charLvl": "Char Lvl {level} / {max}",
-    "multiplier": "Multiplier: x{value}",
-    "expNext": "EXP for NEXT level:",
-    "levelingChar": "Leveling: Character ({name})",
+    "loading": "사전을 불러오는 중...",
+    "skillLvl": "스킬 레벨 {level} / {max}",
+    "charLvl": "캐릭터 Lv {level} / {max}",
+    "multiplier": "배율: x{value}",
+    "expNext": "다음 레벨 필요 EXP:",
+    "levelingChar": "육성 중: 캐릭터 ({name})",
     "source": "아이디어 조각 출처"
   },
   "profile": {
@@ -238,6 +238,81 @@
     },
     "locations": {
       "Everywhere": "전 지역"
+    }
+  },
+  "navigation": {
+    "links": {
+      "home": "홈",
+      "timeline": "타임라인",
+      "characters": "캐릭터",
+      "weapons": "무기",
+      "geniemons": "마령",
+      "wedges": "악마의 쐐기",
+      "items": "아이템"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "커뮤니티 코덱스",
+    "version": "버전"
+  },
+  "languageSelector": {
+    "title": "언어 선택"
+  },
+  "home": {
+    "hero": {
+      "badge": "커뮤니티 코덱스",
+      "subtitle": "Duet Night Abyss의 캐릭터, 무기, 타임라인 등을 정리한 오픈소스 가이드입니다."
+    },
+    "currentTime": {
+      "description": "캐릭터 정보, 무기, 타임라인, 육성 도구를 한곳에서 살펴보세요.",
+      "syncedUtc": "UTC 동기화"
+    },
+    "serverReset": {
+      "heading": "서버 리셋",
+      "dailyCycle": "일일 주기",
+      "regions": {
+        "Asia": "아시아",
+        "Europe": "유럽",
+        "America": "아메리카"
+      },
+      "countdownLabel": "{region} 일일 리셋까지"
+    },
+    "notices": {
+      "heading": "공지사항",
+      "tabs": {
+        "Banners": "배너",
+        "Events": "이벤트",
+        "Patches": "패치",
+        "Progression": "진행",
+        "Other": "기타"
+      },
+      "status": {
+        "past": "종료",
+        "current": "진행 중",
+        "upcoming": "예정"
+      },
+      "empty": "현재 활성화된 {tab} 항목이 없습니다."
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "게임 이벤트 및 배너 기록",
+        "characters": "스탯, 스킬, 근원",
+        "weapons": "모든 무기와 제련",
+        "geniemons": "동료, 스킬, 특성",
+        "wedges": "악마의 쐐기, 트랙, 필터",
+        "items": "재료, 소비 아이템, 수집품"
+      }
+    },
+    "birthdays": {
+      "heading": "다가오는 생일",
+      "liveData": "실시간 데이터",
+      "portraitSuffix": "초상화",
+      "empty": "아직 생일 데이터가 없습니다.",
+      "relative": {
+        "today": "오늘",
+        "tomorrow": "내일",
+        "inDays": "{days}일 후"
+      }
     }
   }
 }

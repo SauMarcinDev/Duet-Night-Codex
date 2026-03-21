@@ -1,24 +1,24 @@
 {
   "menus": {
-    "playground": "Database Dev Playground",
-    "home": "Home",
-    "settings": "Settings"
+    "playground": "開發測試場",
+    "home": "首頁",
+    "settings": "設定"
   },
   "stats": {
     "atk": "ATK",
     "hp": "HP",
-    "sanity": "Sanity",
-    "def": "DEF (Static)",
-    "shield": "Shield (Static)",
-    "vol": "Tolerance Limit (Vol)"
+    "sanity": "理智",
+    "def": "防禦（固定）",
+    "shield": "護盾（固定）",
+    "vol": "耐受上限（Vol）"
   },
   "labels": {
-    "loading": "Loading Dictionaries...",
-    "skillLvl": "Skill Level {level} / {max}",
-    "charLvl": "Char Lvl {level} / {max}",
-    "multiplier": "Multiplier: x{value}",
-    "expNext": "EXP for NEXT level:",
-    "levelingChar": "Leveling: Character ({name})",
+    "loading": "正在載入詞典...",
+    "skillLvl": "技能等級 {level} / {max}",
+    "charLvl": "角色等級 {level} / {max}",
+    "multiplier": "倍率：x{value}",
+    "expNext": "下一級所需 EXP：",
+    "levelingChar": "養成中：角色（{name}）",
     "source": "思緒片段來源"
   },
   "profile": {
@@ -238,6 +238,81 @@
     },
     "locations": {
       "Everywhere": "全地區"
+    }
+  },
+  "navigation": {
+    "links": {
+      "home": "首頁",
+      "timeline": "時間線",
+      "characters": "角色",
+      "weapons": "武器",
+      "geniemons": "魔靈",
+      "wedges": "魔之楔",
+      "items": "物品"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "社群圖鑑",
+    "version": "版本"
+  },
+  "languageSelector": {
+    "title": "選擇語言"
+  },
+  "home": {
+    "hero": {
+      "badge": "社群圖鑑",
+      "subtitle": "你的 二重螺旋 開源指南，涵蓋角色、武器、時間線與更多內容。"
+    },
+    "currentTime": {
+      "description": "歡迎，旅人。探索角色資料、武器、時間線與養成工具。",
+      "syncedUtc": "UTC 已同步"
+    },
+    "serverReset": {
+      "heading": "伺服器重置",
+      "dailyCycle": "每日循環",
+      "regions": {
+        "Asia": "亞洲",
+        "Europe": "歐洲",
+        "America": "美洲"
+      },
+      "countdownLabel": "距離 {region} 每日重置還有"
+    },
+    "notices": {
+      "heading": "公告",
+      "tabs": {
+        "Banners": "卡池",
+        "Events": "活動",
+        "Patches": "更新",
+        "Progression": "進度",
+        "Other": "其他"
+      },
+      "status": {
+        "past": "已結束",
+        "current": "進行中",
+        "upcoming": "即將開始"
+      },
+      "empty": "目前沒有{tab}內容。"
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "遊戲活動與卡池歷史",
+        "characters": "屬性、技能與溯源",
+        "weapons": "全部武器與精煉",
+        "geniemons": "同伴、技能與特性",
+        "wedges": "魔之楔、軌道與篩選",
+        "items": "材料、消耗品與收藏品"
+      }
+    },
+    "birthdays": {
+      "heading": "即將到來的生日",
+      "liveData": "即時資料",
+      "portraitSuffix": "肖像",
+      "empty": "目前還沒有生日資料。",
+      "relative": {
+        "today": "今天",
+        "tomorrow": "明天",
+        "inDays": "{days}天後"
+      }
     }
   }
 }

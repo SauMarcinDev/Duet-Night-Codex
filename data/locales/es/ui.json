@@ -239,5 +239,80 @@
     "locations": {
       "Everywhere": "En todas partes"
     }
+  },
+  "navigation": {
+    "links": {
+      "home": "Inicio",
+      "timeline": "Cronología",
+      "characters": "Personajes",
+      "weapons": "Armas",
+      "geniemons": "Geniemon",
+      "wedges": "Cuñas",
+      "items": "Objetos"
+    }
+  },
+  "sidebar": {
+    "communityWiki": "Codex comunitario",
+    "version": "Versión"
+  },
+  "languageSelector": {
+    "title": "Seleccionar idioma"
+  },
+  "home": {
+    "hero": {
+      "badge": "Codex comunitario",
+      "subtitle": "Tu guía de código abierto de Duet Night Abyss: personajes, armas, cronologías y todo lo demás."
+    },
+    "currentTime": {
+      "description": "Bienvenido, viajero. Explora kits de personajes, armas, cronologías y herramientas de progreso.",
+      "syncedUtc": "UTC sincronizado"
+    },
+    "serverReset": {
+      "heading": "Reinicio del servidor",
+      "dailyCycle": "Ciclo diario",
+      "regions": {
+        "Asia": "Asia",
+        "Europe": "Europa",
+        "America": "América"
+      },
+      "countdownLabel": "hasta el reinicio diario de {region}"
+    },
+    "notices": {
+      "heading": "Avisos",
+      "tabs": {
+        "Banners": "Banners",
+        "Events": "Eventos",
+        "Patches": "Parches",
+        "Progression": "Progreso",
+        "Other": "Otros"
+      },
+      "status": {
+        "past": "Pasado",
+        "current": "Actual",
+        "upcoming": "Próximo"
+      },
+      "empty": "No hay {tab} activos en este momento."
+    },
+    "quickLinks": {
+      "descriptions": {
+        "timeline": "Eventos del juego e historial de banners",
+        "characters": "Estadísticas, habilidades e Intron",
+        "weapons": "Todas las armas y refinamientos",
+        "geniemons": "Compañeros, habilidades y rasgos",
+        "wedges": "Cuñas demoníacas, tracks y filtros",
+        "items": "Materiales, consumibles y coleccionables"
+      }
+    },
+    "birthdays": {
+      "heading": "Próximos cumpleaños",
+      "liveData": "Datos en vivo",
+      "portraitSuffix": "retrato",
+      "empty": "Todavía no hay datos de cumpleaños disponibles.",
+      "relative": {
+        "today": "Hoy",
+        "tomorrow": "Mañana",
+        "inDays": "En {days}d"
+      }
+    }
   }
 }
