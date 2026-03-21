@@ -1,8 +1,11 @@
 import { Character } from "@/types";
 import { StatIcon } from "@/components/codex/stats/StatIcon";
+import { SmartImage } from "@/components/codex/media/SmartImage";
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
+import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { getWeaponTypeFallbackLabel, getWeaponTypeTranslationKey } from "@/lib/weapons";
+import { getTraitAssetBases, getTraitMeta } from "@/lib/traits";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
 
@@ -98,25 +101,57 @@ export function CharacterStatsPanel({
             label={t("ui.profile.birthday") || "Birthday"}
             value={character.profileStats.birthday}
           />
-          <div className="flex items-center justify-between py-1.5 mt-2 border-t border-[rgba(255,255,255,0.08)] pt-2">
-            <span className="text-[var(--text-muted)]">{t("ui.profile.traits") || "Traits"}</span>
-            <div className="flex flex-wrap gap-1.5 justify-end">
-              {character.profileStats.traits?.slice(0, 3).map((trait, index) => (
-                (() => {
-                  const traitSlug = t(`ui.traitKeyByName.${trait}`) || "";
-                  const localizedTrait = traitSlug
-                    ? (t(`ui.traits.${traitSlug}.name`) || trait)
-                    : trait;
-                  return (
-                <span
-                  key={`${trait}-${index}`}
-                  className="rounded bg-[rgba(255,255,255,0.1)] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white border border-[rgba(255,255,255,0.15)] shadow-sm"
-                >
-                  {localizedTrait}
-                </span>
-                  );
-                })()
-              ))}
+          <div className="mt-2 border-t border-[rgba(255,255,255,0.08)] pt-2">
+            <span className="mb-2 block text-[var(--text-muted)]">{t("ui.profile.traits") || "Traits"}</span>
+            <div className="space-y-1.5">
+              {character.profileStats.traits?.slice(0, 3).map((trait, index) => {
+                const traitMeta = getTraitMeta(trait);
+                const localizedTrait = traitMeta
+                  ? (t(`ui.traits.${traitMeta.slug}.name`) || trait)
+                  : trait;
+                const localizedDescription = traitMeta
+                  ? (t(`ui.traits.${traitMeta.slug}.description`) || "")
+                  : "";
+
+                return (
+                  <FloatingTooltip
+                    key={`${trait}-${index}`}
+                    disabled={!localizedDescription}
+                    tooltipClassName="w-56"
+                    content={
+                      <>
+                        <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-[var(--accent-gold)]">
+                          {localizedTrait}
+                        </p>
+                        <p className="text-xs leading-relaxed text-[var(--text-muted)]">
+                          {localizedDescription}
+                        </p>
+                      </>
+                    }
+                  >
+                    <div className="group/trait flex min-w-0 items-center gap-2 rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.05)] px-2 py-1.5 shadow-sm transition-all hover:border-[rgba(184,158,103,0.3)] hover:bg-[rgba(255,255,255,0.08)]">
+                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.22)]">
+                        <SmartImage
+                          bases={getTraitAssetBases(trait)}
+                          alt={`${localizedTrait} icon`}
+                          width={20}
+                          height={20}
+                          className="h-5 w-5 opacity-90 transition-transform group-hover/trait:scale-105"
+                          formats={["svg"]}
+                          fallback={
+                            <span className="text-[9px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                              {localizedTrait.slice(0, 3)}
+                            </span>
+                          }
+                        />
+                      </div>
+                      <span className="min-w-0 text-[11px] font-bold uppercase tracking-[0.1em] text-white">
+                        {localizedTrait}
+                      </span>
+                    </div>
+                  </FloatingTooltip>
+                );
+              })}
             </div>
           </div>
         </div>
