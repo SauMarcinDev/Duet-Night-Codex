@@ -52,8 +52,8 @@ type ArchiveEntity = Character | Weapon | Geniemon | DemonWedge | Item;
 const FILTER_OPTION_ORDER: Partial<Record<string, string[]>> = {
   trackType: WEDGE_TRACK_ORDER,
   suitabilityType: ["Character", "Melee", "Ranged", "MeleeConsonance", "RangedConsonance"],
-  preferredMelee: ["All", ...MELEE_WEAPON_TYPES],
-  preferredRanged: ["All", ...RANGED_WEAPON_TYPES],
+  preferredMelee: [...MELEE_WEAPON_TYPES, "All"],
+  preferredRanged: [...RANGED_WEAPON_TYPES, "All"],
 };
 
 export function isArchiveKind(value: string): value is ArchiveKind {
