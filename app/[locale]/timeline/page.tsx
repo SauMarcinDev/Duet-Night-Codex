@@ -28,8 +28,8 @@ export default async function TimelinePage({
 				</p>
 			</div>
 
-			<div className="rounded-2xl bg-gradient-to-b from-[rgba(154,143,208,0.05)] to-transparent p-[1px] shadow-2xl">
-				<div className="rounded-2xl bg-[var(--panel-bg)] p-4 border border-[rgba(255,255,255,0.05)]">
+			<div className="p-0 shadow-none sm:rounded-2xl sm:bg-gradient-to-b sm:from-[rgba(154,143,208,0.05)] sm:to-transparent sm:p-[1px] sm:shadow-2xl">
+				<div className="border-0 bg-transparent p-0 sm:rounded-2xl sm:border sm:border-[rgba(255,255,255,0.05)] sm:bg-[var(--panel-bg)] sm:p-4">
 					<Timeline events={timelineEvents} daysToShow={31} />
 				</div>
 			</div>
