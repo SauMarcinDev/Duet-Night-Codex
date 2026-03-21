@@ -97,6 +97,64 @@
     "Impression: Wisdom": "impressionWisdom",
     "Rapt Attention": "raptAttention"
   },
+  "traits": {
+    "adventurer": {
+      "name": "冒险家",
+      "description": "擅长战斗。"
+    },
+    "impressionBenefit": {
+      "name": "印象：功利",
+      "description": "注重权衡利弊，获取收益。"
+    },
+    "impressionChaos": {
+      "name": "印象：混沌",
+      "description": "做人最要紧的当然是自己开心。"
+    },
+    "gleaner": {
+      "name": "拾穗者",
+      "description": "擅长采集。"
+    },
+    "impressionEmpathy": {
+      "name": "印象：共情",
+      "description": "同理心强，擅长感知他人情绪。"
+    },
+    "piscator": {
+      "name": "烟波客",
+      "description": "擅长钓鱼。"
+    },
+    "fortuneFavour": {
+      "name": "诸神宠儿",
+      "description": "幸运儿，常常得到计划外的收益。"
+    },
+    "geologist": {
+      "name": "地质员",
+      "description": "擅长采矿。"
+    },
+    "impressionMorality": {
+      "name": "印象：道德",
+      "description": "注重惩恶扬善，公序良俗。"
+    },
+    "tamer": {
+      "name": "训练师",
+      "description": "擅长训练魔灵。"
+    },
+    "keenInsight": {
+      "name": "见微知著",
+      "description": "办事细致，更有可能成功地完成任务。"
+    },
+    "astuteMind": {
+      "name": "左右逢源",
+      "description": "得心应手，有概率获得多倍的派遣奖励。"
+    },
+    "impressionWisdom": {
+      "name": "印象：才智",
+      "description": "才思敏捷或某一领域知识丰富。"
+    },
+    "raptAttention": {
+      "name": "全神贯注",
+      "description": "办事高效，可以更快完成任务。"
+    }
+  },
   "characterRoles": {
     "Consonance": {
       "name": "共鸣",
