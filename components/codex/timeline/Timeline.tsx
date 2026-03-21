@@ -13,8 +13,10 @@ interface TimelineProps {
 }
 
 const LANES: TimelineCategory[] = ["Patches", "Banners", "Events", "Progression", "Other"];
-const DAY_WIDTH = 64;
-const LANE_LABEL_WIDTH = 200;
+const DESKTOP_DAY_WIDTH = 64;
+const MOBILE_DAY_WIDTH = 48;
+const DESKTOP_LANE_LABEL_WIDTH = 200;
+const MOBILE_LANE_LABEL_WIDTH = 94;
 const TIMELINE_IMAGE_MAX_WIDTH = 300;
 const TIMELINE_IMAGE_FADE_WIDTH = 160;
 const TIMELINE_IMAGE_STICKY_FADE_WIDTH = 84;
@@ -25,6 +27,14 @@ const TIMELINE_TEXT_STICKY_VIEWPORT_GAP = 8;
 const TIMELINE_TEXT_MIN_WIDTH = 140;
 const TIMELINE_TEXT_STICKY_MAX_WIDTH = 360;
 const DAY_MS = 1000 * 60 * 60 * 24;
+const MOBILE_BREAKPOINT_QUERY = "(max-width: 767px)";
+const MOBILE_LANE_LABELS: Record<TimelineCategory, string> = {
+	Patches: "Patch",
+	Banners: "Banner",
+	Events: "Events",
+	Progression: "Prog.",
+	Other: "Other",
+};
 
 function normalizeTimelineImagePath(path?: string): string | undefined {
 	if (!path) return undefined;
@@ -52,12 +62,30 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 	const scrollViewportRef = useRef<HTMLDivElement | null>(null);
 	const [scrollViewportWidth, setScrollViewportWidth] = useState(0);
 	const scrollAnimationFrameRef = useRef<number | null>(null);
+	const [isMobileViewport, setIsMobileViewport] = useState(false);
+	const dayWidth = isMobileViewport ? MOBILE_DAY_WIDTH : DESKTOP_DAY_WIDTH;
+	const laneLabelWidth = isMobileViewport ? MOBILE_LANE_LABEL_WIDTH : DESKTOP_LANE_LABEL_WIDTH;
 
 	// Sync time logic similar to CurrentTime but simplified for interval
 	useEffect(() => {
 		setNow(new Date());
 		const timer = setInterval(() => setNow(new Date()), 60000);
 		return () => clearInterval(timer);
+	}, []);
+
+	useEffect(() => {
+		const mediaQuery = window.matchMedia(MOBILE_BREAKPOINT_QUERY);
+		const updateViewportMode = () => setIsMobileViewport(mediaQuery.matches);
+
+		updateViewportMode();
+
+		if (typeof mediaQuery.addEventListener === "function") {
+			mediaQuery.addEventListener("change", updateViewportMode);
+			return () => mediaQuery.removeEventListener("change", updateViewportMode);
+		}
+
+		mediaQuery.addListener(updateViewportMode);
+		return () => mediaQuery.removeListener(updateViewportMode);
 	}, []);
 
 	useEffect(() => {
@@ -168,8 +196,8 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 		if (!now) return -1000;
 		// Calculate precise position including hours/minutes
 		const diff = (now.getTime() - currentMonthStart.getTime()) / DAY_MS;
-		return diff * DAY_WIDTH;
-	}, [now, currentMonthStart]);
+		return diff * dayWidth;
+	}, [now, currentMonthStart, dayWidth]);
 
 	const visibleCategories = useMemo(
 		() => LANES.filter((category) => !(compact && timelineData[category].rows.length === 0)),
@@ -177,51 +205,60 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 	);
 
 	return (
-		<div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[rgba(20,18,35,0.6)] backdrop-blur-md">
-			<div className="flex min-w-0">
-				<div className="shrink-0 border-r border-[rgba(255,255,255,0.1)] bg-[rgba(20,18,35,0.82)] backdrop-blur-sm">
-					<div className="sticky top-0 z-30 flex h-14 w-[200px] items-center justify-center border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] text-xs font-bold uppercase tracking-widest text-[var(--accent-gold)] backdrop-blur-xl">
-						{currentMonthStart.toLocaleDateString("en-US", { month: "long" })}
-					</div>
-					{visibleCategories.map((category) => {
-						const lane = timelineData[category];
-						return (
-							<div
-								key={category}
-								className="flex w-[200px] items-center border-b border-[rgba(255,255,255,0.05)] px-4"
-								style={{ height: getLaneBlockHeight(lane.rows.length) }}
-							>
-								<span className="text-xs font-bold uppercase tracking-wider text-white opacity-40">{category}</span>
-							</div>
-						);
-					})}
-				</div>
-
-				<div ref={scrollViewportRef} className="min-w-0 flex-1 overflow-x-auto custom-scrollbar">
-					<div
-						className="relative min-w-max pb-4"
-						style={{ width: daysToShow * DAY_WIDTH }}
-					>
-						{/* Timeline Header (Days) */}
-						<div className="sticky top-0 z-30 flex h-14 border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] backdrop-blur-xl">
-							{daysLabels.map((d, i) => {
-								const showMonth = i === 0 || d.day === 1;
-								return (
-									<div
-										key={i}
-										className={`relative flex w-[64px] flex-col items-center justify-center border-r border-[rgba(255,255,255,0.05)] text-[10px] uppercase ${d.isToday ? 'bg-[rgba(154,143,208,0.2)] text-white' : 'text-[var(--text-muted)]'}`}
-									>
-										{showMonth && (
-											<span className="absolute -top-3 left-1 text-[8px] font-bold text-[var(--accent-gold)] opacity-80 whitespace-nowrap uppercase tracking-tighter">
-												{new Date(currentMonthStart.getTime() + i * 24 * 60 * 60 * 1000).toLocaleDateString("en-US", { month: "short" })}
-											</span>
-										)}
-										<span className="opacity-60">{d.weekday}</span>
-										<span className={`text-sm font-display leading-none ${d.isToday ? 'text-[var(--accent-gold)] font-bold' : ''}`}>{d.day}</span>
-									</div>
-								);
-							})}
+			<div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[rgba(20,18,35,0.6)] backdrop-blur-md">
+				<div className="flex min-w-0">
+					<div className="shrink-0 border-r border-[rgba(255,255,255,0.1)] bg-[rgba(20,18,35,0.82)] backdrop-blur-sm">
+						<div
+							className="sticky top-0 z-30 flex h-14 items-center justify-center border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] px-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent-gold)] backdrop-blur-xl sm:px-4 sm:text-xs sm:tracking-widest"
+							style={{ width: laneLabelWidth }}
+						>
+							{currentMonthStart.toLocaleDateString("en-US", { month: "long" })}
 						</div>
+						{visibleCategories.map((category) => {
+							const lane = timelineData[category];
+							return (
+								<div
+									key={category}
+									className="flex items-center border-b border-[rgba(255,255,255,0.05)] px-2 sm:px-4"
+									style={{ height: getLaneBlockHeight(lane.rows.length), width: laneLabelWidth }}
+								>
+									<span
+										className="text-[10px] font-bold uppercase tracking-wide text-white opacity-40 sm:text-xs sm:tracking-wider"
+										style={{ width: laneLabelWidth - (isMobileViewport ? 16 : 32) }}
+									>
+										{isMobileViewport ? MOBILE_LANE_LABELS[category] : category}
+									</span>
+								</div>
+							);
+						})}
+					</div>
+
+					<div ref={scrollViewportRef} className="min-w-0 flex-1 overflow-x-auto custom-scrollbar">
+						<div
+							className="relative min-w-max pb-4"
+							style={{ width: daysToShow * dayWidth }}
+						>
+							{/* Timeline Header (Days) */}
+							<div className="sticky top-0 z-30 flex h-14 border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] backdrop-blur-xl">
+								{daysLabels.map((d, i) => {
+									const showMonth = i === 0 || d.day === 1;
+									return (
+										<div
+											key={i}
+											className={`relative flex shrink-0 flex-col items-center justify-center border-r border-[rgba(255,255,255,0.05)] text-[9px] uppercase sm:text-[10px] ${d.isToday ? 'bg-[rgba(154,143,208,0.2)] text-white' : 'text-[var(--text-muted)]'}`}
+											style={{ width: dayWidth }}
+										>
+											{showMonth && (
+												<span className="absolute -top-3 left-1 text-[7px] font-bold text-[var(--accent-gold)] opacity-80 whitespace-nowrap uppercase tracking-tighter sm:text-[8px]">
+													{new Date(currentMonthStart.getTime() + i * DAY_MS).toLocaleDateString("en-US", { month: "short" })}
+												</span>
+											)}
+											<span className="opacity-60">{d.weekday}</span>
+											<span className={`text-xs font-display leading-none sm:text-sm ${d.isToday ? 'text-[var(--accent-gold)] font-bold' : ''}`}>{d.day}</span>
+										</div>
+									);
+								})}
+							</div>
 
 						{/* Current Time Line */}
 						<div
@@ -240,34 +277,35 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 							return (
 								<div key={category} className="group relative border-b border-[rgba(255,255,255,0.05)] last:border-0 transition-colors hover:bg-[rgba(255,255,255,0.02)]">
 									{/* Grid Background */}
-									<div
-										className="pointer-events-none absolute inset-0 z-0"
-										style={{
-											backgroundImage: `repeating-linear-gradient(to right, transparent 0px, transparent ${DAY_WIDTH - 1}px, rgba(255,255,255,0.03) ${DAY_WIDTH - 1}px, rgba(255,255,255,0.03) ${DAY_WIDTH}px)`,
-										}}
-									/>
+										<div
+											className="pointer-events-none absolute inset-0 z-0"
+											style={{
+												backgroundImage: `repeating-linear-gradient(to right, transparent 0px, transparent ${dayWidth - 1}px, rgba(255,255,255,0.03) ${dayWidth - 1}px, rgba(255,255,255,0.03) ${dayWidth}px)`,
+											}}
+										/>
 
 									{/* Rows for events */}
 									<div className="flex flex-col gap-2 py-3 pr-4">
-										{lane.rows.map((row, rowIdx) => (
-											<div key={rowIdx} className="relative h-10 w-full">
-												{row.map((event: any) => {
-													const isEnded = event.parsedEnd < (now || new Date());
-													const isCurrent = (now || new Date()) >= event.parsedStart && (now || new Date()) <= event.parsedEnd;
-													const eventLeft = event.visibleStartDays * DAY_WIDTH + 4;
-													const eventWidth = Math.max((event.visibleEndDays - event.visibleStartDays) * DAY_WIDTH - 8, 28);
-													const shouldUseStickyImage = Boolean(event.image) && eventWidth > TIMELINE_IMAGE_STICKY_THRESHOLD && scrollViewportWidth > 0;
-													const imageVisualWidth = event.image ? Math.min(TIMELINE_IMAGE_MAX_WIDTH, eventWidth) : 0;
-													const imageReservedWidth = event.image
-														? Math.max(
-															imageVisualWidth - (shouldUseStickyImage ? TIMELINE_IMAGE_STICKY_FADE_WIDTH : TIMELINE_IMAGE_FADE_WIDTH),
-															0
-														)
-														: 0;
-													const actionReserve = event.link && isCurrent ? 120 : event.link || isCurrent ? 72 : 20;
-													const contentViewportWidth = scrollViewportWidth;
-													const stickyImageRight = shouldUseStickyImage
-														? `clamp(0px, calc(${eventLeft + eventWidth}px - var(--timeline-scroll-left, 0px) - ${scrollViewportWidth}px + ${TIMELINE_IMAGE_STICKY_VIEWPORT_GAP}px), ${Math.max(eventWidth - TIMELINE_IMAGE_MAX_WIDTH, 0)}px)`
+											{lane.rows.map((row, rowIdx) => (
+												<div key={rowIdx} className="relative h-10 w-full">
+													{row.map((event: any) => {
+														const isEnded = event.parsedEnd < (now || new Date());
+														const isCurrent = (now || new Date()) >= event.parsedStart && (now || new Date()) <= event.parsedEnd;
+														const eventLeft = event.visibleStartDays * dayWidth + 4;
+														const eventWidth = Math.max((event.visibleEndDays - event.visibleStartDays) * dayWidth - 8, 28);
+														const shouldUseStickyImage = Boolean(event.image) && eventWidth > TIMELINE_IMAGE_STICKY_THRESHOLD && scrollViewportWidth > 0;
+														const imageVisualWidth = event.image ? Math.min(TIMELINE_IMAGE_MAX_WIDTH, eventWidth) : 0;
+														const imageReservedWidth = event.image
+															? Math.max(
+																imageVisualWidth - (shouldUseStickyImage ? TIMELINE_IMAGE_STICKY_FADE_WIDTH : TIMELINE_IMAGE_FADE_WIDTH),
+																0
+															)
+															: 0;
+														const showLinkBadge = Boolean(event.link) && !isMobileViewport;
+														const actionReserve = showLinkBadge && isCurrent ? 120 : showLinkBadge || isCurrent ? 72 : 20;
+														const contentViewportWidth = scrollViewportWidth;
+														const stickyImageRight = shouldUseStickyImage
+															? `clamp(0px, calc(${eventLeft + eventWidth}px - var(--timeline-scroll-left, 0px) - ${scrollViewportWidth}px + ${TIMELINE_IMAGE_STICKY_VIEWPORT_GAP}px), ${Math.max(eventWidth - TIMELINE_IMAGE_MAX_WIDTH, 0)}px)`
 														: undefined;
 													const textReservedRight = imageReservedWidth + actionReserve;
 													const textAvailableWidth = Math.max(eventWidth - textReservedRight - 24, 0);
@@ -388,11 +426,11 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 																			)}
 																		</div>
 
-																		<div className="absolute right-3 top-1/2 z-20 flex -translate-y-1/2 items-center gap-1.5 whitespace-nowrap">
-																			{event.link && (
-																				<span className="shrink-0 rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide text-white/80">
-																					Link
-																				</span>
+																			<div className="absolute right-3 top-1/2 z-20 flex -translate-y-1/2 items-center gap-1.5 whitespace-nowrap">
+																				{showLinkBadge && (
+																					<span className="shrink-0 rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide text-white/80">
+																						Link
+																					</span>
 																			)}
 																			{isCurrent && (
 																				<div className="flex h-5 shrink-0 items-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.15)] px-2 text-[8px] font-bold text-[var(--accent-gold)] backdrop-blur-md">
@@ -422,11 +460,11 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 																			</div>
 																		</div>
 
-																		<div className="flex shrink-0 items-center gap-1.5 whitespace-nowrap">
-																			{event.link && (
-																				<span className="rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide text-white/80">
-																					Link
-																				</span>
+																			<div className="flex shrink-0 items-center gap-1.5 whitespace-nowrap">
+																				{showLinkBadge && (
+																					<span className="rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide text-white/80">
+																						Link
+																					</span>
 																			)}
 																			{isCurrent && (
 																				<div className="flex h-5 items-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.15)] px-2 text-[8px] font-bold text-[var(--accent-gold)] backdrop-blur-md">
