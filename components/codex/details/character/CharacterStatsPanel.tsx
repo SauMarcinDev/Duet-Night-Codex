@@ -1,4 +1,5 @@
 import { Character } from "@/types";
+import { ReactNode } from "react";
 import { StatIcon } from "@/components/codex/stats/StatIcon";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
@@ -82,6 +83,11 @@ export function CharacterStatsPanel({
 
         <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md">
           <div className="grid grid-cols-2 gap-2">
+            <InfoCard
+              label={t("ui.profile.gender") || "Gender"}
+              value={t(`ui.profile.genderOptions.${character.profileStats.gender.toLowerCase()}`) || character.profileStats.gender}
+              valuePrefix={<GenderSymbol gender={character.profileStats.gender} />}
+            />
             <InfoCard
               label={t("ui.profile.allegiance") || "Allegiance"}
               value={t(character.profileStats.allegiance) || character.profileStats.allegiance}
@@ -187,15 +193,47 @@ function StatRow({
   );
 }
 
-function InfoCard({ label, value }: { label: string; value: string }) {
+function InfoCard({
+  label,
+  value,
+  valuePrefix,
+}: {
+  label: string;
+  value: string;
+  valuePrefix?: ReactNode;
+}) {
   return (
     <div className="rounded-md border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] px-2.5 py-2">
       <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">
         {label}
       </p>
-      <p className="truncate text-sm font-semibold text-white">
-        {value}
-      </p>
+      <div className="flex min-w-0 items-center gap-2">
+        {valuePrefix}
+        <p className="truncate text-sm font-semibold text-white">
+          {value}
+        </p>
+      </div>
     </div>
+  );
+}
+
+function GenderSymbol({ gender }: { gender: Character["profileStats"]["gender"] }) {
+  const isFemale = gender === "Female";
+  const strokeColor = isFemale ? "#F08AC1" : "#76B9FF";
+
+  return (
+    <span className="flex h-5 w-5 shrink-0 items-center justify-center">
+      {isFemale ? (
+        <svg viewBox="0 0 24 24" className="h-4.5 w-4.5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="10" cy="10" r="5.5" stroke={strokeColor} strokeWidth="1.9" />
+          <path d="M10 15.5V22M7 19H13" stroke={strokeColor} strokeWidth="1.9" strokeLinecap="round" />
+        </svg>
+      ) : (
+        <svg viewBox="0 0 24 24" className="h-4.5 w-4.5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="9" cy="15" r="5.5" stroke={strokeColor} strokeWidth="1.9" />
+          <path d="M13 11L20 4M15.5 4H20V8.5" stroke={strokeColor} strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      )}
+    </span>
   );
 }
