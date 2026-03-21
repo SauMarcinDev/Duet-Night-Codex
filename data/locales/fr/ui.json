@@ -314,5 +314,29 @@
         "inDays": "Dans {days} j"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "Chronologie",
+      "description": "Suivez les ?v?nements en cours, les banni?res ? venir et les r?initialisations de progression importantes."
+    },
+    "categories": {
+      "Patches": "Mises ? jour",
+      "Banners": "Banni?res",
+      "Events": "?v?nements",
+      "Progression": "Progression",
+      "Other": "Autre"
+    },
+    "categoriesCompact": {
+      "Patches": "Patch",
+      "Banners": "Banni?re",
+      "Events": "?v?n.",
+      "Progression": "Progr.",
+      "Other": "Autre"
+    },
+    "now": "Maintenant",
+    "active": "Actif",
+    "link": "Lien",
+    "emptyLane": "Aucun {category} actif"
   }
 }

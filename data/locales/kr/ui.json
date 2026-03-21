@@ -314,5 +314,29 @@
         "inDays": "{days}일 후"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "타임라인",
+      "description": "진행 중인 이벤트, 예정된 배너, 중요한 진행 리셋을 한눈에 확인하세요."
+    },
+    "categories": {
+      "Patches": "패치",
+      "Banners": "배너",
+      "Events": "이벤트",
+      "Progression": "진행",
+      "Other": "기타"
+    },
+    "categoriesCompact": {
+      "Patches": "패치",
+      "Banners": "배너",
+      "Events": "이벤트",
+      "Progression": "진행",
+      "Other": "기타"
+    },
+    "now": "지금",
+    "active": "진행 중",
+    "link": "링크",
+    "emptyLane": "현재 활성화된 {category} 항목이 없습니다"
   }
 }

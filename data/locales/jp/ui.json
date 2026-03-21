@@ -314,5 +314,29 @@
         "inDays": "{days}日後"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "タイムライン",
+      "description": "進行中のイベント、今後のバナー、重要な進行リセットを追跡します。"
+    },
+    "categories": {
+      "Patches": "パッチ",
+      "Banners": "バナー",
+      "Events": "イベント",
+      "Progression": "進行",
+      "Other": "その他"
+    },
+    "categoriesCompact": {
+      "Patches": "パッチ",
+      "Banners": "バナー",
+      "Events": "イベント",
+      "Progression": "進行",
+      "Other": "その他"
+    },
+    "now": "現在",
+    "active": "開催中",
+    "link": "リンク",
+    "emptyLane": "現在{category}はありません"
   }
 }

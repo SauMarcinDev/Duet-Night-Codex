@@ -252,5 +252,29 @@
         "inDays": "{days}天后"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "时间线",
+      "description": "跟踪当前活动、即将到来的卡池以及重要的进度重置。"
+    },
+    "categories": {
+      "Patches": "补丁",
+      "Banners": "卡池",
+      "Events": "活动",
+      "Progression": "进度",
+      "Other": "其他"
+    },
+    "categoriesCompact": {
+      "Patches": "补丁",
+      "Banners": "卡池",
+      "Events": "活动",
+      "Progression": "进度",
+      "Other": "其他"
+    },
+    "now": "现在",
+    "active": "进行中",
+    "link": "链接",
+    "emptyLane": "当前没有{category}内容"
   }
 }

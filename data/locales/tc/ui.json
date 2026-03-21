@@ -314,5 +314,29 @@
         "inDays": "{days}天後"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "時間線",
+      "description": "追蹤當前活動、即將到來的卡池以及重要的進度重置。"
+    },
+    "categories": {
+      "Patches": "更新",
+      "Banners": "卡池",
+      "Events": "活動",
+      "Progression": "進度",
+      "Other": "其他"
+    },
+    "categoriesCompact": {
+      "Patches": "更新",
+      "Banners": "卡池",
+      "Events": "活動",
+      "Progression": "進度",
+      "Other": "其他"
+    },
+    "now": "現在",
+    "active": "進行中",
+    "link": "連結",
+    "emptyLane": "目前沒有{category}內容"
   }
 }

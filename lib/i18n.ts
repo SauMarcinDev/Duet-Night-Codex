@@ -15,6 +15,17 @@ export const LOCALES: Array<{ code: Locale; name: string; flag: string }> = [
 
 export const DEFAULT_LOCALE: Locale = "en";
 
+export const INTL_LOCALE_MAP: Record<Locale, string> = {
+  en: "en-US",
+  es: "es-ES",
+  fr: "fr-FR",
+  de: "de-DE",
+  jp: "ja-JP",
+  kr: "ko-KR",
+  cn: "zh-CN",
+  tc: "zh-TW",
+};
+
 export function isLocale(value: string): value is Locale {
   return LOCALE_CODES.some((locale) => locale === value);
 }
@@ -22,6 +33,10 @@ export function isLocale(value: string): value is Locale {
 export function normalizeLocale(value: string | undefined | null): Locale {
   if (!value) return DEFAULT_LOCALE;
   return isLocale(value) ? value : DEFAULT_LOCALE;
+}
+
+export function getIntlLocale(locale: Locale): string {
+  return INTL_LOCALE_MAP[locale] || INTL_LOCALE_MAP[DEFAULT_LOCALE];
 }
 
 export function getLocaleParams(): Array<{ locale: Locale }> {

@@ -10,6 +10,7 @@ import { getLocalizedTimelineEvents } from "@/data/timeline";
 import {
   getCharacterLocaleEntry,
   getDictionary,
+  getIntlLocale,
   getLocaleParams,
   getNestedTranslation,
   isLocale,
@@ -48,17 +49,6 @@ const QUICK_LINK_DESCRIPTION_KEYS: Record<string, string> = {
   "/archive/items": "ui.home.quickLinks.descriptions.items",
 };
 
-const LOCALE_DATE_FORMATS: Record<Locale, string> = {
-  en: "en-US",
-  es: "es-ES",
-  fr: "fr-FR",
-  de: "de-DE",
-  jp: "ja-JP",
-  kr: "ko-KR",
-  cn: "zh-CN",
-  tc: "zh-TW",
-};
-
 function isLeapYear(year: number): boolean {
   return year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
 }
@@ -93,7 +83,7 @@ function getUpcomingBirthdays(
 ): UpcomingBirthday[] {
   const now = new Date();
   const todayUtc = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
-  const dateFormatter = new Intl.DateTimeFormat(LOCALE_DATE_FORMATS[locale], {
+  const dateFormatter = new Intl.DateTimeFormat(getIntlLocale(locale), {
     month: "short",
     day: "numeric",
     timeZone: "UTC",

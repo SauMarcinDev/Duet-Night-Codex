@@ -314,5 +314,29 @@
         "inDays": "En {days}d"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "Cronología",
+      "description": "Sigue eventos activos, banners próximos y reinicios importantes de progreso."
+    },
+    "categories": {
+      "Patches": "Parches",
+      "Banners": "Banners",
+      "Events": "Eventos",
+      "Progression": "Progreso",
+      "Other": "Otros"
+    },
+    "categoriesCompact": {
+      "Patches": "Parche",
+      "Banners": "Banner",
+      "Events": "Eventos",
+      "Progression": "Progr.",
+      "Other": "Otros"
+    },
+    "now": "Ahora",
+    "active": "Activo",
+    "link": "Enlace",
+    "emptyLane": "No hay {category} activos"
   }
 }

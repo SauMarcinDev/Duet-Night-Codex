@@ -314,5 +314,29 @@
         "inDays": "In {days}d"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "Timeline",
+      "description": "Track ongoing events, upcoming banners, and important progression resets."
+    },
+    "categories": {
+      "Patches": "Patches",
+      "Banners": "Banners",
+      "Events": "Events",
+      "Progression": "Progression",
+      "Other": "Other"
+    },
+    "categoriesCompact": {
+      "Patches": "Patch",
+      "Banners": "Banner",
+      "Events": "Events",
+      "Progression": "Prog.",
+      "Other": "Other"
+    },
+    "now": "Now",
+    "active": "Active",
+    "link": "Link",
+    "emptyLane": "No active {category}"
   }
 }

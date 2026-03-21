@@ -314,5 +314,29 @@
         "inDays": "In {days} T"
       }
     }
+  },
+  "timeline": {
+    "page": {
+      "title": "Chronik",
+      "description": "Verfolge laufende Events, kommende Banner und wichtige Fortschritts-Resets."
+    },
+    "categories": {
+      "Patches": "Patches",
+      "Banners": "Banner",
+      "Events": "Events",
+      "Progression": "Fortschritt",
+      "Other": "Sonstiges"
+    },
+    "categoriesCompact": {
+      "Patches": "Patch",
+      "Banners": "Banner",
+      "Events": "Events",
+      "Progression": "Fortsch.",
+      "Other": "Sonst."
+    },
+    "now": "Jetzt",
+    "active": "Aktiv",
+    "link": "Link",
+    "emptyLane": "Keine aktiven {category}"
   }
 }

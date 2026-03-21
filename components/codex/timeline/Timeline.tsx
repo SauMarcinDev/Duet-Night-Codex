@@ -1,16 +1,26 @@
 "use client";
 
 import { useMemo, useState, useEffect, useRef } from "react";
+import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
+import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { TimelineEvent, TimelineCategory } from "@/types/timeline";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { formatTimelineDisplayDate, parseTimelineInput } from "@/data/timeline/utils";
+import { getIntlLocale, getNestedTranslation } from "@/lib/i18n";
 
 interface TimelineProps {
 	events: TimelineEvent[];
 	daysToShow?: number;
 	compact?: boolean;
 }
+
+type TimelineLaneEvent = TimelineEvent & {
+	visibleStartDays: number;
+	visibleEndDays: number;
+	parsedStart: Date;
+	parsedEnd: Date;
+};
 
 const LANES: TimelineCategory[] = ["Patches", "Banners", "Events", "Progression", "Other"];
 const DESKTOP_DAY_WIDTH = 64;
@@ -29,12 +39,19 @@ const TIMELINE_TEXT_STICKY_MAX_WIDTH = 360;
 const MOBILE_TEXT_IMAGE_RESERVE_REDUCTION = 180;
 const DAY_MS = 1000 * 60 * 60 * 24;
 const MOBILE_BREAKPOINT_QUERY = "(max-width: 767px)";
-const MOBILE_LANE_LABELS: Record<TimelineCategory, string> = {
-	Patches: "Patch",
-	Banners: "Banner",
-	Events: "Events",
-	Progression: "Prog.",
-	Other: "Other",
+const TIMELINE_CATEGORY_LABEL_KEYS: Record<TimelineCategory, string> = {
+	Patches: "ui.timeline.categories.Patches",
+	Banners: "ui.timeline.categories.Banners",
+	Events: "ui.timeline.categories.Events",
+	Progression: "ui.timeline.categories.Progression",
+	Other: "ui.timeline.categories.Other",
+};
+const TIMELINE_MOBILE_CATEGORY_LABEL_KEYS: Record<TimelineCategory, string> = {
+	Patches: "ui.timeline.categoriesCompact.Patches",
+	Banners: "ui.timeline.categoriesCompact.Banners",
+	Events: "ui.timeline.categoriesCompact.Events",
+	Progression: "ui.timeline.categoriesCompact.Progression",
+	Other: "ui.timeline.categoriesCompact.Other",
 };
 
 function normalizeTimelineImagePath(path?: string): string | undefined {
@@ -60,6 +77,8 @@ function getLaneBlockHeight(rowCount: number): number {
 
 export function Timeline({ events, daysToShow = 31, compact = false }: TimelineProps) {
 	const [now, setNow] = useState<Date | null>(null);
+	const currentLocale = useCurrentLocale();
+	const uiDictionary = useUiDictionary();
 	const scrollViewportRef = useRef<HTMLDivElement | null>(null);
 	const [scrollViewportWidth, setScrollViewportWidth] = useState(0);
 	const scrollAnimationFrameRef = useRef<number | null>(null);
@@ -69,12 +88,17 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 	const [isMobileViewport, setIsMobileViewport] = useState(false);
 	const dayWidth = isMobileViewport ? MOBILE_DAY_WIDTH : DESKTOP_DAY_WIDTH;
 	const laneLabelWidth = isMobileViewport ? MOBILE_LANE_LABEL_WIDTH : DESKTOP_LANE_LABEL_WIDTH;
+	const intlLocale = getIntlLocale(currentLocale);
 
 	// Sync time logic similar to CurrentTime but simplified for interval
 	useEffect(() => {
-		setNow(new Date());
-		const timer = setInterval(() => setNow(new Date()), 60000);
-		return () => clearInterval(timer);
+		const updateNow = () => setNow(new Date());
+		const frameId = window.requestAnimationFrame(updateNow);
+		const timer = window.setInterval(updateNow, 60000);
+		return () => {
+			window.cancelAnimationFrame(frameId);
+			window.clearInterval(timer);
+		};
 	}, []);
 
 	useEffect(() => {
@@ -181,15 +205,15 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 			d.setDate(i + 1);
 			return {
 				day: d.getDate(),
-				weekday: d.toLocaleDateString("en-US", { weekday: "short" }).toLowerCase(),
+				weekday: d.toLocaleDateString(intlLocale, { weekday: "short" }).toLowerCase(),
 				isToday: now ? d.toDateString() === now.toDateString() : false,
 			};
 		});
-	}, [currentMonthStart, daysToShow, now]);
+	}, [currentMonthStart, daysToShow, intlLocale, now]);
 
 	// Logic to calculate lanes and rows
 	const timelineData = useMemo(() => {
-		const lanes: Record<TimelineCategory, { rows: any[][] }> = {
+		const lanes: Record<TimelineCategory, { rows: TimelineLaneEvent[][] }> = {
 			Patches: { rows: [] },
 			Banners: { rows: [] },
 			Events: { rows: [] },
@@ -219,7 +243,7 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 
 			// Fit into rows
 			let placed = false;
-			for (let row of lane.rows) {
+			for (const row of lane.rows) {
 				const lastEventInRow = row[row.length - 1];
 				if (start.getTime() >= lastEventInRow.parsedEnd.getTime()) {
 					row.push({ ...event, visibleStartDays, visibleEndDays, parsedStart: start, parsedEnd: end });
@@ -256,7 +280,7 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 						className="sticky top-0 z-30 flex h-14 items-center justify-center border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] px-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent-gold)] backdrop-blur-xl sm:px-4 sm:text-xs sm:tracking-widest"
 						style={{ width: laneLabelWidth }}
 					>
-						{currentMonthStart.toLocaleDateString("en-US", { month: "long" })}
+						{currentMonthStart.toLocaleDateString(intlLocale, { month: "long" })}
 					</div>
 					{visibleCategories.map((category) => {
 						const lane = timelineData[category];
@@ -270,7 +294,17 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 									className="text-[10px] font-bold uppercase tracking-wide text-white opacity-40 sm:text-xs sm:tracking-wider"
 									style={{ width: laneLabelWidth - (isMobileViewport ? 16 : 32) }}
 								>
-									{isMobileViewport ? MOBILE_LANE_LABELS[category] : category}
+									{isMobileViewport
+										? getNestedTranslation(
+											uiDictionary,
+											TIMELINE_MOBILE_CATEGORY_LABEL_KEYS[category],
+											category
+										)
+										: getNestedTranslation(
+											uiDictionary,
+											TIMELINE_CATEGORY_LABEL_KEYS[category],
+											category
+										)}
 								</span>
 							</div>
 						);
@@ -294,7 +328,7 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 									>
 										{showMonth && (
 											<span className="absolute -top-3 left-1 text-[7px] font-bold text-[var(--accent-gold)] opacity-80 whitespace-nowrap uppercase tracking-tighter sm:text-[8px]">
-												{new Date(currentMonthStart.getTime() + i * DAY_MS).toLocaleDateString("en-US", { month: "short" })}
+												{new Date(currentMonthStart.getTime() + i * DAY_MS).toLocaleDateString(intlLocale, { month: "short" })}
 											</span>
 										)}
 										<span className="opacity-60">{d.weekday}</span>
@@ -310,7 +344,7 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 							style={{ left: nowPosition }}
 						>
 							<div className="absolute top-[0px] left-1/2 -translate-x-1/2 rounded-full bg-white px-1.5 py-0.5 text-[8px] font-bold text-[#1a162d] shadow-lg">
-								NOW
+								{getNestedTranslation(uiDictionary, "ui.timeline.now", "Now")}
 							</div>
 						</div>
 
@@ -332,9 +366,9 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 									<div className="flex flex-col gap-2 py-3 pr-4">
 										{lane.rows.map((row, rowIdx) => (
 											<div key={rowIdx} className="relative h-10 w-full">
-												{row.map((event: any) => {
-													const isEnded = event.parsedEnd < (now || new Date());
-													const isCurrent = (now || new Date()) >= event.parsedStart && (now || new Date()) <= event.parsedEnd;
+													{row.map((event: TimelineLaneEvent) => {
+														const isEnded = now ? event.parsedEnd < now : false;
+														const isCurrent = now ? now >= event.parsedStart && now <= event.parsedEnd : false;
 													const eventLeft = event.visibleStartDays * dayWidth + 4;
 													const eventWidth = Math.max((event.visibleEndDays - event.visibleStartDays) * dayWidth - 8, 28);
 													const shouldUseStickyImage = Boolean(event.image) && eventWidth > TIMELINE_IMAGE_STICKY_THRESHOLD && scrollViewportWidth > 0;
@@ -476,12 +510,12 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 																		<div className="absolute right-3 top-1/2 z-20 flex -translate-y-1/2 items-center gap-1.5 whitespace-nowrap">
 																			{showLinkBadge && (
 																				<span className="shrink-0 rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide text-white/80">
-																					Link
+																					{getNestedTranslation(uiDictionary, "ui.timeline.link", "Link")}
 																				</span>
 																			)}
 																			{isCurrent && (
 																				<div className="flex h-5 shrink-0 items-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.15)] px-2 text-[8px] font-bold text-[var(--accent-gold)] backdrop-blur-md">
-																					ACTIVE
+																					{getNestedTranslation(uiDictionary, "ui.timeline.active", "Active")}
 																				</div>
 																			)}
 																		</div>
@@ -510,12 +544,12 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 																		<div className="flex shrink-0 items-center gap-1.5 whitespace-nowrap">
 																			{showLinkBadge && (
 																				<span className="rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-wide text-white/80">
-																					Link
+																					{getNestedTranslation(uiDictionary, "ui.timeline.link", "Link")}
 																				</span>
 																			)}
 																			{isCurrent && (
 																				<div className="flex h-5 items-center rounded-full border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.15)] px-2 text-[8px] font-bold text-[var(--accent-gold)] backdrop-blur-md">
-																					ACTIVE
+																					{getNestedTranslation(uiDictionary, "ui.timeline.active", "Active")}
 																				</div>
 																			)}
 																		</div>
@@ -562,7 +596,20 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
 										))}
 										{lane.rows.length === 0 && (
 											<div className="flex h-10 items-center pl-4 text-[10px] italic text-[var(--text-muted)] opacity-30">
-												No active {category.toLowerCase()}
+												{(
+													getNestedTranslation(uiDictionary, "ui.timeline.emptyLane", "No active {category}")
+													|| "No active {category}"
+												).replace(
+													"{category}",
+													(
+														getNestedTranslation(
+															uiDictionary,
+															TIMELINE_CATEGORY_LABEL_KEYS[category],
+															category
+														)
+														|| category
+													).toLowerCase()
+												)}
 											</div>
 										)}
 									</div>

@@ -1,10 +1,27 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Timeline } from "@/components/codex/timeline/Timeline";
 import { getLocalizedTimelineEvents } from "@/data/timeline";
-import { getLocaleParams, isLocale } from "@/lib/i18n";
+import { getDictionary, getLocaleParams, getNestedTranslation, isLocale } from "@/lib/i18n";
 
 export function generateStaticParams() {
   return getLocaleParams();
+}
+
+export async function generateMetadata({
+  params,
+}: Readonly<{
+  params: Promise<{ locale: string }>;
+}>): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) {
+    return {};
+  }
+
+  const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
+  return {
+    title: getNestedTranslation(uiDictionary, "ui.timeline.page.title", "Timeline") || "Timeline",
+  };
 }
 
 export default async function TimelinePage({
@@ -18,13 +35,20 @@ export default async function TimelinePage({
   }
 
   const timelineEvents = await getLocalizedTimelineEvents(locale);
+  const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
 
 	return (
 		<section className="space-y-6">
 			<div className="flex flex-col gap-2">
-				<h1 className="font-display text-6xl text-white tracking-tight">Timeline</h1>
+				<h1 className="font-display text-6xl tracking-tight text-white">
+          {getNestedTranslation(uiDictionary, "ui.timeline.page.title", "Timeline")}
+        </h1>
 				<p className="max-w-none text-xl text-[var(--text-muted)] sm:whitespace-nowrap">
-					Track ongoing events, upcoming banners, and important progression resets.
+					{getNestedTranslation(
+            uiDictionary,
+            "ui.timeline.page.description",
+            "Track ongoing events, upcoming banners, and important progression resets."
+          )}
 				</p>
 			</div>
 
