@@ -189,20 +189,20 @@ function WeaponPreferenceBadge({
   weaponType: keyof typeof WEAPON_ICON_MAP;
 }) {
   return (
-    <div className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] px-2.5 py-2 shadow-inner">
-      <p className="mb-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+    <div className="rounded-lg border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] pt-2 shadow-inner">
+      <p className="mb-1 px-2.5 text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
         {label}
       </p>
-      <div className="flex items-center gap-2 rounded-md border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2 py-1.5">
+      <div className="flex items-center gap-2 rounded-b-lg border-t border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] px-2.5 py-2">
         {WEAPON_ICON_MAP[weaponType] && (
           <div className="flex h-7 w-7 shrink-0 items-center justify-center">
             <SmartImage
               bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weaponType]}`]}
               alt={value}
-              width={22}
+              width={18}
               height={18}
               formats={["svg"]}
-              className="h-4.5 w-4.5"
+              className="h-6 w-6"
             />
           </div>
         )}
