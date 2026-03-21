@@ -1,3 +1,4 @@
+import { useEffect, useLayoutEffect, useState } from "react";
 import { Character, LocalizableValue } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import {
@@ -11,6 +12,8 @@ import { CollapsiblePanel } from "@/components/codex/details/common/CollapsibleP
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
+
+const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 const SKILL_ICON_KEY_BY_VARIANT: Record<string, string> = {
   dmg: "DMG",
@@ -231,6 +234,13 @@ export function CharacterSkillTrainingSection({
   onSkillLevelChange,
 }: CharacterSkillTrainingSectionProps) {
   const { skillAttributeDecimals, showInternalIds } = useCodexSettings();
+  const [hasHydrated, setHasHydrated] = useState(false);
+
+  useHydratingLayoutEffect(() => {
+    setHasHydrated(true);
+  }, []);
+
+  const shouldShowInternalIds = hasHydrated && showInternalIds;
 
   const skillNodes: SkillNode[] = [
     {
@@ -319,7 +329,7 @@ export function CharacterSkillTrainingSection({
                               t(`skills.${skill.id}.name`) ||
                               String(skill.name)}
                           </p>
-                          {showInternalIds && (
+                          {shouldShowInternalIds && (
                             <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
                               {skill.id}
                             </span>
@@ -447,7 +457,7 @@ export function CharacterSkillTrainingSection({
                                         t(`skills.${auxNode?.id}.name`) ||
                                         String(auxNode?.name)}
                                     </p>
-                                    {showInternalIds && auxNode?.id && (
+                                    {shouldShowInternalIds && auxNode?.id && (
                                       <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[10px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
                                         {auxNode.id}
                                       </span>

@@ -1,3 +1,4 @@
+import { useEffect, useLayoutEffect, useState } from "react";
 import { Character } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { getCharacterImageBases } from "@/lib/media";
@@ -20,6 +21,8 @@ type CharacterSidebarPanelProps = {
   setActiveTab: (tab: string) => void;
 };
 
+const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
 export function CharacterSidebarPanel({
   character,
   t,
@@ -30,9 +33,17 @@ export function CharacterSidebarPanel({
   setActiveTab,
 }: CharacterSidebarPanelProps) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
+  const [hasHydrated, setHasHydrated] = useState(false);
+
+  useHydratingLayoutEffect(() => {
+    setHasHydrated(true);
+  }, []);
+
+  const shouldShowInternalIds = hasHydrated && showInternalIds;
+  const shouldShowInternalNames = hasHydrated && showInternalNames;
   const roles = Array.isArray(character.roles) ? character.roles : [character.roles];
   const localizedName = t("name") || character.internalName;
-  const titleName = showInternalNames ? character.internalName : localizedName;
+  const titleName = shouldShowInternalNames ? character.internalName : localizedName;
   const preferredMeleeLabel = t(getWeaponTypeTranslationKey(character.preferredMelee) || "")
     || getWeaponTypeFallbackLabel(character.preferredMelee);
   const preferredRangedLabel = t(getWeaponTypeTranslationKey(character.preferredRanged) || "")
@@ -58,7 +69,7 @@ export function CharacterSidebarPanel({
                 <p className="min-w-0 text-3xl md:text-4xl font-bold text-white tracking-tight leading-none">
                   {titleName}
                 </p>
-                {showInternalIds && (
+                {shouldShowInternalIds && (
                   <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
                     {character.id}
                   </span>
