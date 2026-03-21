@@ -87,23 +87,30 @@ export function CharacterStatsPanel({
         </div>
 
         <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-4 backdrop-blur-md">
-          <InfoRow label={t("ui.profile.preferredMelee") || "Preferred Melee"} value={preferredMeleeLabel} />
-          <InfoRow label={t("ui.profile.preferredRanged") || "Preferred Ranged"} value={preferredRangedLabel} />
-          <InfoRow
-            label={t("ui.profile.allegiance") || "Allegiance"}
-            value={t(character.profileStats.allegiance) || character.profileStats.allegiance}
-          />
-          <InfoRow
-            label={t("ui.profile.birthplace") || "Birthplace"}
-            value={t(character.profileStats.birthplace) || character.profileStats.birthplace}
-          />
-          <InfoRow
-            label={t("ui.profile.birthday") || "Birthday"}
-            value={character.profileStats.birthday}
-          />
-          <div className="mt-2 border-t border-[rgba(255,255,255,0.08)] pt-2">
-            <span className="mb-2 block text-[var(--text-muted)]">{t("ui.profile.traits") || "Traits"}</span>
-            <div className="space-y-1.5">
+          <div className="grid grid-cols-2 gap-2">
+            <InfoCard label={t("ui.profile.preferredMelee") || "Preferred Melee"} value={preferredMeleeLabel} />
+            <InfoCard label={t("ui.profile.preferredRanged") || "Preferred Ranged"} value={preferredRangedLabel} />
+            <InfoCard
+              label={t("ui.profile.allegiance") || "Allegiance"}
+              value={t(character.profileStats.allegiance) || character.profileStats.allegiance}
+            />
+            <InfoCard
+              label={t("ui.profile.birthplace") || "Birthplace"}
+              value={t(character.profileStats.birthplace) || character.profileStats.birthplace}
+            />
+            <div className="col-span-2">
+              <InfoCard
+                label={t("ui.profile.birthday") || "Birthday"}
+                value={character.profileStats.birthday}
+              />
+            </div>
+          </div>
+
+          <div className="mt-3 border-t border-[rgba(255,255,255,0.08)] pt-2.5">
+            <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
+              {t("ui.profile.traits") || "Traits"}
+            </span>
+            <div className="grid grid-cols-3 gap-1.5">
               {character.profileStats.traits?.slice(0, 3).map((trait, index) => {
                 const traitMeta = getTraitMeta(trait);
                 const localizedTrait = traitMeta
@@ -129,14 +136,14 @@ export function CharacterStatsPanel({
                       </>
                     }
                   >
-                    <div className="group/trait flex min-w-0 items-center gap-2 rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.05)] px-2 py-1.5 shadow-sm transition-all hover:border-[rgba(184,158,103,0.3)] hover:bg-[rgba(255,255,255,0.08)]">
-                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.22)]">
+                    <div className="group/trait flex h-full min-w-0 flex-col items-center gap-1 rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.05)] px-2 py-2 text-center shadow-sm transition-all hover:border-[rgba(184,158,103,0.3)] hover:bg-[rgba(255,255,255,0.08)]">
+                      <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.22)]">
                         <SmartImage
                           bases={getTraitAssetBases(trait)}
                           alt={`${localizedTrait} icon`}
-                          width={20}
-                          height={20}
-                          className="h-5 w-5 opacity-90 transition-transform group-hover/trait:scale-105"
+                          width={18}
+                          height={18}
+                          className="h-4.5 w-4.5 opacity-90 transition-transform group-hover/trait:scale-105"
                           formats={["svg"]}
                           fallback={
                             <span className="text-[9px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
@@ -145,7 +152,7 @@ export function CharacterStatsPanel({
                           }
                         />
                       </div>
-                      <span className="min-w-0 text-[11px] font-bold uppercase tracking-[0.1em] text-white">
+                      <span className="line-clamp-2 min-w-0 text-[10px] font-bold uppercase leading-tight tracking-[0.08em] text-white">
                         {localizedTrait}
                       </span>
                     </div>
@@ -187,11 +194,15 @@ function StatRow({
   );
 }
 
-function InfoRow({ label, value }: { label: string; value: string }) {
+function InfoCard({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex items-center justify-between border-b border-[rgba(255,255,255,0.08)] py-1.5 last:border-0">
-      <span className="text-[var(--text-muted)]">{label}</span>
-      <span className="text-white">{value}</span>
+    <div className="rounded-md border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] px-2.5 py-2">
+      <p className="mb-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">
+        {label}
+      </p>
+      <p className="truncate text-sm font-semibold text-white">
+        {value}
+      </p>
     </div>
   );
 }
