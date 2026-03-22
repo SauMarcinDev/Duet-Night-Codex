@@ -115,10 +115,9 @@ const heavenEarthDivination: LevelableNode = {
 		},
 		{
 					label: "skills.4102.Skill02_Range01",
-					formula: [
-						F.value(12, { suffix: "Meter" }),
-						F.multiply(),
-						F.value(6, { suffix: "Meter" }),
+						formula: [
+							F.value(12, { suffix: "Meter" }),
+							F.multiply(6, { suffix: "Meter" }),
 					],
 			scalingWith: ["skillRange"],
 			group: "skills.4102.section_skill02_01",
@@ -132,12 +131,10 @@ const heavenEarthDivination: LevelableNode = {
 		},
 		{
 					label: "skills.4102.Skill02_Dmg02",
-					formula: [
-						F.scaled({ base: 473, incremental: 105 }, { isPercentage: true }),
-						F.multiply(),
-						F.value(3),
-						F.add(),
-						F.scaled({ base: 1420, incremental: 315 }, { isPercentage: true }),
+						formula: [
+							F.scaled({ base: 473, incremental: 105 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
+							F.multiply(3),
+							F.add({ base: 1420, incremental: 315 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
 					],
 			scalingWith: ["skillIntensity"],
 			group: "skills.4102.section_skill02_02",
@@ -225,12 +222,10 @@ const talismansCoalescence: LevelableNode = {
 	attributes: [
 		{
 					label: SKILL_ATTR.TriggerProb,
-					formula: [
-						F.scaled({ base: 14, incremental: 4 }, { isPercentage: true }),
-						F.add(),
-						F.value(50, { isPercentage: true }),
-						F.multiply(),
-						F.basedOn(FORMULA_STAT.MeleeTriggerProb),
+						formula: [
+							F.scaled({ base: 14, incremental: 4 }, { isPercentage: true }),
+							F.add(50, { isPercentage: true }),
+							F.multiply(F.ref(FORMULA_STAT.MeleeTriggerProb)),
 					],
 				},
 	]

@@ -17,12 +17,9 @@ const emeraldEffusion: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.HPRecovPerSecond,
-					formula: [
-						F.scaled({ base: 0.24, incremental: 0.04 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.ATK),
-						F.add(),
-						F.value(3),
+						formula: [
+							F.scaled({ base: 0.24, incremental: 0.04 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK, showBasedOn: true }),
+							F.add(3),
 					],
 					scalingWith: ["skillIntensity"],
 				},
@@ -67,12 +64,9 @@ const repulsionSynthesis: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.Heal,
-					formula: [
-						F.scaled({ base: 2.5, incremental: 0.5 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.ATK),
-						F.add(),
-						F.value(35),
+						formula: [
+							F.scaled({ base: 2.5, incremental: 0.5 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK, showBasedOn: true }),
+							F.add(35),
 					],
 					scalingWith: ["skillIntensity"],
 				},

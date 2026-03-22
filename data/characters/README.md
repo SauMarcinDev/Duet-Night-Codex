@@ -173,14 +173,27 @@ Supported parts:
   - level-scaled numeric term
 - `F.value(35, { ...options })`
   - static numeric term
-- `F.add()`
-  - semantic math operator (`+`)
-- `F.multiply()`
-  - semantic math operator (`x`)
+- `F.add(35)` or `F.add({ base, incremental }, { ...options })`
+  - semantic math operator (`+`) with optional inline operand
+- `F.multiply(3)` or `F.multiply(F.ref(FORMULA_STAT.MeleeTriggerProb))`
+  - semantic math operator (`x`) with optional inline operand
 - `F.text("skills.1801.term_Passive")`
   - literal text or a translation key for non-numeric terms
-- `F.basedOn(FORMULA_STAT.ATK)`
-  - localized stat reference such as `ATK`, `DEF`, `Max HP`, etc.
+- `F.ref(FORMULA_STAT.ATK)`
+  - explicit formula operand reference such as `ATK`, `DEF`, `Max HP`, etc.
+
+Supported value/scaled options:
+
+- `isPercentage`
+- `suffix`
+- `basedOn`
+- `showBasedOn`
+
+`basedOn` can be used in two ways:
+
+- directly inside `F.value(...)` or `F.scaled(...)` for semantic scaling
+- through `showBasedOn: true` when the game UI actually displays the stat label
+- as a separate reference term with `F.ref(...)` when the stat itself is an operand in the expression
 
 Important:
 
@@ -196,11 +209,26 @@ import { FORMULA as F, FORMULA_STAT, SKILL_ATTR } from "@/types";
 {
   label: SKILL_ATTR.Heal,
   formula: [
-    F.scaled({ base: 2.5, incremental: 0.5 }, { isPercentage: true }),
-    F.text(" "),
-    F.basedOn(FORMULA_STAT.ATK),
-    F.add(),
-    F.value(35),
+    F.scaled(
+      { base: 2.5, incremental: 0.5 },
+      { isPercentage: true, basedOn: FORMULA_STAT.ATK, showBasedOn: true }
+    ),
+    F.add(35),
+  ],
+  scalingWith: ["skillIntensity"],
+}
+```
+
+Shorthand example:
+
+```ts
+{
+  label: "skills.3201.Skill01Dot",
+  formula: [
+    F.scaled(
+      { base: 24, incremental: 4 },
+      { isPercentage: true, basedOn: FORMULA_STAT.MaxHp, showBasedOn: true }
+    ),
   ],
   scalingWith: ["skillIntensity"],
 }
@@ -212,11 +240,9 @@ Another example:
 {
   label: "skills.4102.Skill02_Dmg02",
   formula: [
-    F.scaled({ base: 473, incremental: 105 }, { isPercentage: true }),
-    F.multiply(),
-    F.value(3),
-    F.add(),
-    F.scaled({ base: 1420, incremental: 315 }, { isPercentage: true }),
+    F.scaled({ base: 473, incremental: 105 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
+    F.multiply(3),
+    F.add({ base: 1420, incremental: 315 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
   ],
   scalingWith: ["skillIntensity"],
 }
@@ -227,8 +253,11 @@ Another example:
 - Use `suffix` for simple units like `Meter`, `Second`, or one straightforward stat label.
 - Use `formula` for compound expressions, multipliers, or stat-based formulas.
 - Prefer `basedOn` instead of hardcoding strings like `ATK +`, `DEF +`, or `Max HP +`.
+- Prefer `showBasedOn: true` only when the game actually prints the stat name.
 - Prefer `operator` over text like `" x "` or `" + "` whenever the term is mathematical.
 - Prefer the `FORMULA as F` helpers over writing `kind:` objects by hand.
+- For simple stat-based terms, prefer `basedOn` inside `F.value(...)` / `F.scaled(...)`.
+- For more explicit expressions, use `F.ref(...)` as a separate operand term.
 
 ## Preferred Weapons
 

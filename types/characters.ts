@@ -147,6 +147,7 @@ export const SKILL_FORMULA_OPERATOR = {
 	Multiply: "multiply",
 } as const;
 export const SKILL_FORMULA_STAT = {
+	None: "None",
 	ATK: "ATK",
 	HP: "HP",
 	Shield: "Shield",
@@ -180,45 +181,81 @@ export type AttributeFormulaReference = typeof SKILL_FORMULA_STAT[keyof typeof S
 type AttributeFormulaValueOptions = {
 	isPercentage?: boolean;
 	suffix?: LocalizableValue;
+	basedOn?: AttributeFormulaReference;
+	showBasedOn?: boolean;
 };
-export type AttributeFormulaPart =
+type AttributeFormulaValuePart =
 	| {
 			kind: typeof SKILL_FORMULA.ScaledValue;
 			value: number | SkillValues;
 			isPercentage?: boolean;
 			suffix?: LocalizableValue;
+			basedOn?: AttributeFormulaReference;
+			showBasedOn?: boolean;
 	  }
 	| {
 			kind: typeof SKILL_FORMULA.Value;
-		value: number;
-		isPercentage?: boolean;
-		suffix?: LocalizableValue;
-	}
+			value: number;
+			isPercentage?: boolean;
+			suffix?: LocalizableValue;
+			basedOn?: AttributeFormulaReference;
+			showBasedOn?: boolean;
+	  }
 	| {
-		kind: typeof SKILL_FORMULA.Text;
-		value: LocalizableValue;
-	}
-	| {
-		kind: typeof SKILL_FORMULA.Operator;
-		operator: AttributeFormulaOperator;
-	}
+			kind: typeof SKILL_FORMULA.Text;
+			value: LocalizableValue;
+	  }
 	| {
 			kind: typeof SKILL_FORMULA.BasedOn;
 			stat: AttributeFormulaReference;
 	  };
+export type AttributeFormulaPart =
+	| AttributeFormulaValuePart
+	| {
+			kind: typeof SKILL_FORMULA.Operator;
+			operator: AttributeFormulaOperator;
+			operand?: AttributeFormulaValuePart;
+	  };
+type AttributeFormulaOperandInput = number | SkillValues | AttributeFormulaValuePart;
+function normalizeFormulaValueOptions(options: AttributeFormulaValueOptions = {}) {
+	return {
+		basedOn: options.basedOn ?? FORMULA_STAT.None,
+		showBasedOn: options.showBasedOn ?? false,
+		...options,
+	};
+}
+function toFormulaOperand(value: AttributeFormulaOperandInput, options: AttributeFormulaValueOptions = {}): AttributeFormulaValuePart {
+	if (typeof value === "object" && value !== null && "kind" in value) {
+		return value;
+	}
+	const normalizedOptions = normalizeFormulaValueOptions(options);
+	if (typeof value === "number") {
+		return {
+			kind: SKILL_FORMULA.Value,
+			value,
+			...normalizedOptions,
+		};
+	}
+
+	return {
+		kind: SKILL_FORMULA.ScaledValue,
+		value,
+		...normalizedOptions,
+	};
+}
 export const FORMULA = {
 	scaled(value: number | SkillValues, options: AttributeFormulaValueOptions = {}) {
 		return {
 			kind: SKILL_FORMULA.ScaledValue,
 			value,
-			...options,
+			...normalizeFormulaValueOptions(options),
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.ScaledValue }>;
 	},
 	value(value: number, options: AttributeFormulaValueOptions = {}) {
 		return {
 			kind: SKILL_FORMULA.Value,
 			value,
-			...options,
+			...normalizeFormulaValueOptions(options),
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Value }>;
 	},
 	text(value: LocalizableValue) {
@@ -227,23 +264,28 @@ export const FORMULA = {
 			value,
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Text }>;
 	},
-	add() {
+	add(operand?: AttributeFormulaOperandInput, options: AttributeFormulaValueOptions = {}) {
 		return {
 			kind: SKILL_FORMULA.Operator,
 			operator: SKILL_FORMULA_OPERATOR.Add,
+			operand: operand === undefined ? undefined : toFormulaOperand(operand, options),
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Operator }>;
 	},
-	multiply() {
+	multiply(operand?: AttributeFormulaOperandInput, options: AttributeFormulaValueOptions = {}) {
 		return {
 			kind: SKILL_FORMULA.Operator,
 			operator: SKILL_FORMULA_OPERATOR.Multiply,
+			operand: operand === undefined ? undefined : toFormulaOperand(operand, options),
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Operator }>;
 	},
-	basedOn(stat: AttributeFormulaReference) {
+	ref(stat: AttributeFormulaReference) {
 		return {
 			kind: SKILL_FORMULA.BasedOn,
 			stat,
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.BasedOn }>;
+	},
+	basedOn(stat: AttributeFormulaReference) {
+		return this.ref(stat);
 	},
 } as const;
 
@@ -252,6 +294,8 @@ interface BaseAttribute {
 	label: LocalizableValue;
 	group?: LocalizableValue;
 	scalingWith?: AdvancedStatScaling[]; // If this attribute scales with an advanced stat, specify which one
+	basedOn?: AttributeFormulaReference;
+	showBasedOn?: boolean;
 }
 
 interface SimpleAttributeFields {

@@ -139,10 +139,9 @@ const extraEffectNode: StaticNode = {
 	attributes: [
 				{
 					label: SKILL_ATTR.DmgUp,
-					formula: [
-						F.value(1, { isPercentage: true }),
-						F.multiply(),
-						F.text("skills.1801.term_Passive"),
+						formula: [
+							F.value(1, { isPercentage: true }),
+							F.multiply(F.text("skills.1801.term_Passive")),
 					],
 				},
 		{

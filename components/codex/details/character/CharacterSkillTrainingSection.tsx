@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useState } from "react";
-import { AttributeFormulaPart, Character, LocalizableValue, SKILL_FORMULA, SKILL_FORMULA_OPERATOR } from "@/types";
+import { AttributeFormulaPart, Character, FORMULA_STAT, LocalizableValue, SKILL_FORMULA, SKILL_FORMULA_OPERATOR } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import {
   getCharacterImageBases,
@@ -117,6 +117,8 @@ type RenderableAttribute = {
   isPercentage?: boolean;
   suffix?: LocalizableValue;
   formula?: AttributeFormulaPart[];
+  basedOn?: string;
+  showBasedOn?: boolean;
 };
 
 function resolveTranslation(t: Translator, value: LocalizableValue | undefined): string {
@@ -147,6 +149,8 @@ function renderFormattedValue(
   value: number,
   isPercentage: boolean | undefined,
   suffix: LocalizableValue | undefined,
+  basedOn: string | undefined,
+  showBasedOn: boolean | undefined,
   t: Translator,
   maxFractionDigits: number
 ) {
@@ -156,12 +160,16 @@ function renderFormattedValue(
   });
   const percentText = isPercentage ? "%" : "";
   const suffixText = resolveTranslation(t, suffix as string | string[]);
+  const normalizedBasedOn = basedOn && basedOn !== FORMULA_STAT.None ? basedOn : undefined;
+  const basedOnText =
+    showBasedOn && normalizedBasedOn ? ` ${t(`attributes.${normalizedBasedOn}`) || normalizedBasedOn}` : "";
 
   return (
     <>
       {valueText}
       {percentText}
       {suffixText}
+      {basedOnText}
     </>
   );
 }
@@ -195,11 +203,18 @@ function renderAttributeFormula(
         }
 
         if (part.kind === SKILL_FORMULA.Operator) {
-          return <span key={index}>{getFormulaOperatorText(part.operator)}</span>;
+          return (
+            <span key={index}>
+              {getFormulaOperatorText(part.operator)}
+              {part.operand
+                ? renderAttributeFormula([part.operand], t, maxFractionDigits, level)
+                : null}
+            </span>
+          );
         }
 
         if (part.kind === SKILL_FORMULA.BasedOn) {
-          return <span key={index}>{t(`attributes.${part.stat}`) || String(part.stat)}</span>;
+          return part.stat === FORMULA_STAT.None ? null : <span key={index}>{t(`attributes.${part.stat}`) || String(part.stat)}</span>;
         }
 
         const targetValue =
@@ -213,6 +228,8 @@ function renderAttributeFormula(
               targetValue,
               part.isPercentage,
               part.suffix,
+              "basedOn" in part ? part.basedOn : undefined,
+              "showBasedOn" in part ? part.showBasedOn : undefined,
               t,
               maxFractionDigits
             )}
@@ -254,7 +271,15 @@ function renderAttributeValue(
 
   return (
     <>
-      {renderFormattedValue(value, attr.isPercentage, attr.suffix, t, maxFractionDigits)}
+      {renderFormattedValue(
+        value,
+        attr.isPercentage,
+        attr.suffix,
+        attr.basedOn,
+        attr.showBasedOn,
+        t,
+        maxFractionDigits
+      )}
       {extraValue !== null && extraValue !== undefined && (
         <>
           {" "}

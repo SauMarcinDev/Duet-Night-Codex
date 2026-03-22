@@ -31,10 +31,8 @@ const ragingInferno: LevelableNode = {
 		},
 				{
 					label: "skills.3201.Skill01Dot",
-					formula: [
-						F.scaled({ base: 24, incremental: 4 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.MaxHp),
+						formula: [
+							F.scaled({ base: 24, incremental: 4 }, { isPercentage: true, basedOn: FORMULA_STAT.MaxHp, showBasedOn: true }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.3201.section_skill01_01",
@@ -55,12 +53,9 @@ const ragingInferno: LevelableNode = {
 		},
 				{
 					label: "skills.3201.Skill01Damage",
-					formula: [
-						F.scaled({ base: 36, incremental: 9 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.MaxHp),
-						F.add(),
-						F.scaled({ base: 128, incremental: 27 }),
+						formula: [
+							F.scaled({ base: 36, incremental: 9 }, { isPercentage: true, basedOn: FORMULA_STAT.MaxHp, showBasedOn: true }),
+							F.add({ base: 128, incremental: 27 }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.3201.section_skill01_02",
@@ -92,12 +87,9 @@ const cageOfDespair: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.DMG,
-					formula: [
-						F.scaled({ base: 67, incremental: 15 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.MaxHp),
-						F.add(),
-						F.scaled({ base: 110, incremental: 23 }),
+						formula: [
+							F.scaled({ base: 67, incremental: 15 }, { isPercentage: true, basedOn: FORMULA_STAT.MaxHp, showBasedOn: true }),
+							F.add({ base: 110, incremental: 23 }),
 					],
 					scalingWith: ["skillIntensity"],
 				},
@@ -130,10 +122,8 @@ const retributiveResolve: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.HPRecovPerSecond,
-					formula: [
-						F.value(0.3, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.MaxHp),
+						formula: [
+							F.value(0.3, { isPercentage: true, basedOn: FORMULA_STAT.MaxHp, showBasedOn: true }),
 					],
 				},
 	]

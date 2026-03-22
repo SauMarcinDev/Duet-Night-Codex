@@ -1,5 +1,5 @@
 ﻿import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, FORMULA as F, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const inTheNameOfPatience: LevelableNode = {
 	id: 150101,
@@ -17,12 +17,10 @@ const inTheNameOfPatience: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.DMG,
-					formula: [
-						F.scaled({ base: 274, incremental: 60 }, { isPercentage: true }),
-						F.multiply(),
-						F.value(3),
-						F.add(),
-						F.scaled({ base: 667, incremental: 148 }, { isPercentage: true }),
+						formula: [
+							F.scaled({ base: 274, incremental: 60 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
+							F.multiply(3),
+							F.add({ base: 667, incremental: 148 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
 					],
 					scalingWith: ["skillIntensity"]
 				},
@@ -83,20 +81,18 @@ const thatSIt: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.ComboDamage3,
-					formula: [
-						F.scaled({ base: 200, incremental: 23 }, { isPercentage: true }),
-						F.multiply(),
-						F.value(2),
+						formula: [
+							F.scaled({ base: 200, incremental: 23 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
+							F.multiply(2),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "weapon.150101.name"
 				},
 				{
 					label: SKILL_ATTR.ComboDamage4,
-					formula: [
-						F.scaled({ base: 189, incremental: 21 }, { isPercentage: true }),
-						F.add(),
-						F.scaled({ base: 566, incremental: 63 }, { isPercentage: true }),
+						formula: [
+							F.scaled({ base: 189, incremental: 21 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
+							F.add({ base: 566, incremental: 63 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "weapon.150101.name"
@@ -128,20 +124,18 @@ const thatSIt: LevelableNode = {
 		},
 				{
 					label: "skills.1501.FullHeavyAttackDmg",
-					formula: [
-						F.scaled({ base: 179, incremental: 20 }, { isPercentage: true }),
-						F.add(),
-						F.scaled({ base: 848, incremental: 95 }, { isPercentage: true }),
+						formula: [
+							F.scaled({ base: 179, incremental: 20 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
+							F.add({ base: 848, incremental: 95 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "weapon.150101.name"
 				},
 				{
 					label: SKILL_ATTR.HeavyAttackRange,
-					formula: [
-						F.value(6, { suffix: "Meter" }),
-						F.multiply(),
-						F.value(6, { suffix: "Meter" }),
+						formula: [
+							F.value(6, { suffix: "Meter" }),
+							F.multiply(6, { suffix: "Meter" }),
 					],
 					group: "weapon.150101.name"
 				},

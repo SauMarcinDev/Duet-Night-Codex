@@ -34,12 +34,9 @@ const legitimateSlackness: LevelableNode = {
 		},
 				{
 					label: SKILL_ATTR.DMG,
-					formula: [
-						F.scaled({ base: 42, incremental: 8 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.DEF),
-						F.add(),
-						F.scaled({ base: 17, incremental: 5 }),
+						formula: [
+							F.scaled({ base: 42, incremental: 8 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
+							F.add({ base: 17, incremental: 5 }),
 					],
 					scalingWith: ["skillIntensity"]
 				},
@@ -57,10 +54,8 @@ const legitimateSlackness: LevelableNode = {
 		},
 				{
 					label: "skills.4202.Skill01DebuffDmg",
-					formula: [
-						F.scaled({ base: 23, incremental: 6 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.DEF),
+						formula: [
+							F.scaled({ base: 23, incremental: 6 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.4202.section_skill01_01"
@@ -102,24 +97,18 @@ const specialGift: LevelableNode = {
 		},
 				{
 					label: "skills.4202.Skill02EsDamage",
-					formula: [
-						F.scaled({ base: 119, incremental: 25 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.DEF),
-						F.add(),
-						F.scaled({ base: 30, incremental: 7 }),
+						formula: [
+							F.scaled({ base: 119, incremental: 25 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
+							F.add({ base: 30, incremental: 7 }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.4202.section_skill02_01"
 				},
 				{
 					label: "skills.4202.Skill02EsConvertRate",
-					formula: [
-						F.scaled({ base: 0.37, incremental: 0.07 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.DEF),
-						F.add(),
-						F.value(10),
+						formula: [
+							F.scaled({ base: 0.37, incremental: 0.07 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
+							F.add(10),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.4202.section_skill02_01"
@@ -137,10 +126,8 @@ const cavalierComposure: LevelableNode = {
 	attributes: [
 				{
 					label: SKILL_ATTR.DefUpPerStack,
-					formula: [
-						F.scaled({ base: 0.37, incremental: 0.07 }, { isPercentage: true }),
-						F.text(" "),
-						F.basedOn(FORMULA_STAT.DEF),
+						formula: [
+							F.scaled({ base: 0.37, incremental: 0.07 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
 					],
 				},
 		{
