@@ -135,6 +135,110 @@ Optional depending on the node:
 - `teamCondition`
 - `levelCosts`
 
+## Attribute Authoring
+
+For simple values, keep using the normal fields:
+
+- `label`
+- `values` or `value`
+- `isPercentage`
+- `suffix`
+- `extraValues` or `extraValue`
+
+Example:
+
+```ts
+{
+  label: SKILL_ATTR.Duration,
+  values: 12,
+  suffix: "Second",
+  scalingWith: ["skillDuration"],
+}
+```
+
+### When to Use `formula`
+
+Use `formula` when the display is a real expression instead of a plain value with a suffix.
+
+Typical cases:
+
+- `1418% x 3 + 4255%`
+- `12m x 6m`
+- `2.5% ATK + 35`
+- `24% Max HP`
+
+Supported parts:
+
+- `{ kind: SKILL_FORMULA.ScaledValue, value: { base, incremental } }`
+  - level-scaled numeric term
+- `{ kind: SKILL_FORMULA.Value, value: 35 }`
+  - static numeric term
+- `{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add }`
+  - semantic math operator (`+`)
+- `{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply }`
+  - semantic math operator (`x`)
+- `{ kind: SKILL_FORMULA.Text, value: "skills.1801.term_Passive" }`
+  - literal text or a translation key for non-numeric terms
+- `{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK }`
+  - localized stat reference such as `ATK`, `DEF`, `Max HP`, etc.
+
+Important:
+
+- A `formula` should be self-contained.
+- Do not split formula numbers across top-level `values` / `extraValues`.
+- If you use `formula`, put each numeric term inline in the formula itself.
+
+Example:
+
+```ts
+{
+  label: SKILL_ATTR.Heal,
+  formula: [
+    {
+      kind: SKILL_FORMULA.ScaledValue,
+      value: { base: 2.5, incremental: 0.5 },
+      isPercentage: true,
+    },
+    { kind: SKILL_FORMULA.Text, value: " " },
+    { kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK },
+    { kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+    { kind: SKILL_FORMULA.Value, value: 35 },
+  ],
+  scalingWith: ["skillIntensity"],
+}
+```
+
+Another example:
+
+```ts
+{
+  label: "skills.4102.Skill02_Dmg02",
+  formula: [
+    {
+      kind: SKILL_FORMULA.ScaledValue,
+      value: { base: 473, incremental: 105 },
+      isPercentage: true,
+    },
+    { kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+    { kind: SKILL_FORMULA.Value, value: 3 },
+    { kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+    {
+      kind: SKILL_FORMULA.ScaledValue,
+      value: { base: 1420, incremental: 315 },
+      isPercentage: true,
+    },
+  ],
+  scalingWith: ["skillIntensity"],
+}
+```
+
+### Recommendation
+
+- Use `suffix` for simple units like `Meter`, `Second`, or one straightforward stat label.
+- Use `formula` for compound expressions, multipliers, or stat-based formulas.
+- Prefer `basedOn` instead of hardcoding strings like `ATK +`, `DEF +`, or `Max HP +`.
+- Prefer `operator` over text like `" x "` or `" + "` whenever the term is mathematical.
+
 ## Preferred Weapons
 
 `preferredMelee` and `preferredRanged` accept:

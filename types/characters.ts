@@ -135,30 +135,108 @@ export interface DescriptionSection {
  * @param scalingWith - Optional array of advanced stats that the attribute scales with
  */
 export type LocalizableValue = string | TranslationKey | (string | TranslationKey)[];
+export const SKILL_FORMULA = {
+	ScaledValue: "scaledValue",
+	Value: "value",
+	Text: "text",
+	Operator: "operator",
+	BasedOn: "basedOn",
+} as const;
+export const SKILL_FORMULA_OPERATOR = {
+	Add: "add",
+	Multiply: "multiply",
+} as const;
+export const SKILL_FORMULA_STAT = {
+	ATK: "ATK",
+	HP: "HP",
+	Shield: "Shield",
+	DEF: "DEF",
+	Sanity: "Sanity",
+	SkillIntensity: "SkillIntensity",
+	SkillRange: "SkillRange",
+	SkillDuration: "SkillDuration",
+	SkillEfficiency: "SkillEfficiency",
+	Morale: "Morale",
+	Resolve: "Resolve",
+	CritChance: "CritChance",
+	CritDamage: "CritDamage",
+	ATKSpeed: "ATKSpeed",
+	ATKRange: "ATKRange",
+	TriggerProb: "TriggerProb",
+	Multishot: "Multishot",
+	MagCapacity: "MagCapacity",
+	MaxAmmo: "MaxAmmo",
+	AmmoConversion: "AmmoConversion",
+	Damage: "Damage",
+	MaxHp: "MaxHp",
+	MaxEs: "MaxEs",
+	MeleeTriggerProb: "MeleeTriggerProb",
+	RangedTriggerProb: "RangedTriggerProb",
+} as const;
+export type AttributeFormulaKind = typeof SKILL_FORMULA[keyof typeof SKILL_FORMULA];
+export type AttributeFormulaOperator = typeof SKILL_FORMULA_OPERATOR[keyof typeof SKILL_FORMULA_OPERATOR];
+export type AttributeFormulaReference = typeof SKILL_FORMULA_STAT[keyof typeof SKILL_FORMULA_STAT];
+export type AttributeFormulaPart =
+	| {
+			kind: typeof SKILL_FORMULA.ScaledValue;
+			value: number | SkillValues;
+			isPercentage?: boolean;
+			suffix?: LocalizableValue;
+	  }
+	| {
+			kind: typeof SKILL_FORMULA.Value;
+		value: number;
+		isPercentage?: boolean;
+		suffix?: LocalizableValue;
+	}
+	| {
+		kind: typeof SKILL_FORMULA.Text;
+		value: LocalizableValue;
+	}
+	| {
+		kind: typeof SKILL_FORMULA.Operator;
+		operator: AttributeFormulaOperator;
+	}
+	| {
+		kind: typeof SKILL_FORMULA.BasedOn;
+		stat: AttributeFormulaReference;
+	};
 
 interface BaseAttribute {
 	stat?: GameAttribute | AllGameAttribute;
 	label: LocalizableValue;
-	isPercentage?: boolean;
-	isMultiplying?: boolean; // Whether the attribute is a multiplier (e.g., "DMG x1.5")
-	suffix?: LocalizableValue;
 	group?: LocalizableValue;
 	scalingWith?: AdvancedStatScaling[]; // If this attribute scales with an advanced stat, specify which one
 }
 
-// For active skills (12 values)
-interface LevelableAttribute extends BaseAttribute {
-	values: number | SkillValues;
-	extraValues?: number | SkillValues; // For attributes that have an extra damage or attribute value (e.g., "378% + 1133%")
-	extraSuffix?: LocalizableValue; // Optional suffix for the extra value (e.g., "DMG")
+interface SimpleAttributeFields {
+	isPercentage?: boolean;
+	suffix?: LocalizableValue;
 }
 
-// For passive/stat boosts (1 value)
-interface StaticAttribute extends BaseAttribute {
-	value: number;
-	extraValue?: number; // For extra static values
-	extraSuffix?: LocalizableValue;
+interface FormulaAttributeFields {
+	formula: AttributeFormulaPart[];
 }
+
+// For active skills (12 values)
+interface SimpleLevelableAttribute extends BaseAttribute, SimpleAttributeFields {
+	values: number | SkillValues;
+	extraValues?: number | SkillValues; // Optional secondary value used by formula expressions or compound displays
+}
+
+interface FormulaLevelableAttribute extends BaseAttribute, FormulaAttributeFields {}
+
+type LevelableAttribute = SimpleLevelableAttribute | FormulaLevelableAttribute;
+
+// For passive/stat boosts (1 value)
+interface SimpleStaticAttribute extends BaseAttribute, SimpleAttributeFields {
+	value: number;
+	extraValue?: number; // Optional secondary value used by formula expressions or compound displays
+}
+
+interface FormulaStaticAttribute extends BaseAttribute, FormulaAttributeFields {}
+
+type StaticAttribute = SimpleStaticAttribute | FormulaStaticAttribute;
 // Common fields every node has
 interface BaseNode {
 	id: number;

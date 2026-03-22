@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR, SKILL_FORMULA_STAT } from "@/types";
 
 const celestialRevelation: LevelableNode = {
 	id: 410201,
@@ -115,11 +115,11 @@ const heavenEarthDivination: LevelableNode = {
 		},
 		{
 			label: "skills.4102.Skill02_Range01",
-			values: 12,
-			suffix: "Meter",
-			isMultiplying: true,
-			extraValues: 6,
-			extraSuffix: "Meter",
+			formula: [
+				{ kind: SKILL_FORMULA.Value, value: 12, suffix: "Meter" },
+				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+				{ kind: SKILL_FORMULA.Value, value: 6, suffix: "Meter" },
+			],
 			scalingWith: ["skillRange"],
 			group: "skills.4102.section_skill02_01",
 		},
@@ -132,12 +132,13 @@ const heavenEarthDivination: LevelableNode = {
 		},
 		{
 			label: "skills.4102.Skill02_Dmg02",
-			values: { base: 473, incremental: 105 },
-			isPercentage: true,
-			isMultiplying: true,
-			suffix: "3 +",
-			extraValues: { base: 1420, incremental: 315 },
-			extraSuffix: "%",
+			formula: [
+				{ kind: SKILL_FORMULA.ScaledValue, value: { base: 473, incremental: 105 }, isPercentage: true },
+				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+				{ kind: SKILL_FORMULA.Value, value: 3 },
+				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+				{ kind: SKILL_FORMULA.ScaledValue, value: { base: 1420, incremental: 315 }, isPercentage: true },
+			],
 			scalingWith: ["skillIntensity"],
 			group: "skills.4102.section_skill02_02",
 		},
@@ -224,11 +225,13 @@ const talismansCoalescence: LevelableNode = {
 	attributes: [
 		{
 			label: SKILL_ATTR.TriggerProb,
-			values: { base: 14, incremental: 4 },
-			isPercentage: true,
-			suffix: " +",
-			extraValues: 50,
-			extraSuffix: ["% x ", SKILL_ATTR.MeleeTriggerProb],
+			formula: [
+				{ kind: SKILL_FORMULA.ScaledValue, value: { base: 14, incremental: 4 }, isPercentage: true },
+				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+				{ kind: SKILL_FORMULA.Value, value: 50, isPercentage: true },
+				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+				{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.MeleeTriggerProb },
+			],
 		},
 	]
 };
@@ -262,7 +265,7 @@ const divineRetribution: StaticNode = {
 	description: "skills.410003.description",
 	attributes: [
 		{
-			label: "ATK Boost",
+			label: SKILL_ATTR.AtkUp,
 			value: 50,
 			isPercentage: true,
 		},

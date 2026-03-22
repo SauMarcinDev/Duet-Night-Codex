@@ -1,5 +1,5 @@
 ﻿import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR } from "@/types";
 
 const inTheNameOfPatience: LevelableNode = {
 	id: 150101,
@@ -15,16 +15,17 @@ const inTheNameOfPatience: LevelableNode = {
 			values: 15,
 			scalingWith: ["skillEfficiency"]
 		},
-		{
-			label: SKILL_ATTR.DMG,
-			values: { base: 274, incremental: 60 },
-			isPercentage: true,
-			isMultiplying: true,
-			suffix: "3 +",
-			extraValues: { base: 667, incremental: 148 },
-			extraSuffix: "%",
-			scalingWith: ["skillIntensity"]
-		},
+				{
+					label: SKILL_ATTR.DMG,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 274, incremental: 60 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+						{ kind: SKILL_FORMULA.Value, value: 3 },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 667, incremental: 148 }, isPercentage: true },
+					],
+					scalingWith: ["skillIntensity"]
+				},
 		{
 			label: SKILL_ATTR.DamageRadius,
 			values: 6,
@@ -80,25 +81,26 @@ const thatSIt: LevelableNode = {
 			scalingWith: ["skillIntensity"],
 			group: "weapon.150101.name"
 		},
-		{
-			label: SKILL_ATTR.ComboDamage3,
-			values: { base: 200, incremental: 23 },
-			isPercentage: true,
-			isMultiplying: true,
-			suffix: "2",
-			scalingWith: ["skillIntensity"],
-			group: "weapon.150101.name"
-		},
-		{
-			label: SKILL_ATTR.ComboDamage4,
-			values: { base: 189, incremental: 21 },
-			isPercentage: true,
-			suffix: "+",
-			extraValues: { base: 566, incremental: 63 },
-			extraSuffix: "%",
-			scalingWith: ["skillIntensity"],
-			group: "weapon.150101.name"
-		},
+				{
+					label: SKILL_ATTR.ComboDamage3,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 200, incremental: 23 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+						{ kind: SKILL_FORMULA.Value, value: 2 },
+					],
+					scalingWith: ["skillIntensity"],
+					group: "weapon.150101.name"
+				},
+				{
+					label: SKILL_ATTR.ComboDamage4,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 189, incremental: 21 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 566, incremental: 63 }, isPercentage: true },
+					],
+					scalingWith: ["skillIntensity"],
+					group: "weapon.150101.name"
+			},
 		{
 			label: SKILL_ATTR.ComboDamageRadius,
 			values: 3,
@@ -124,25 +126,25 @@ const thatSIt: LevelableNode = {
 			scalingWith: ["skillIntensity"],
 			group: "weapon.150101.name"
 		},
-		{
-			label: "skills.1501.FullHeavyAttackDmg",
-			values: { base: 179, incremental: 20 },
-			isPercentage: true,
-			suffix: "+",
-			extraValues: { base: 848, incremental: 95 },
-			extraSuffix: "%",
-			scalingWith: ["skillIntensity"],
-			group: "weapon.150101.name"
-		},
-		{
-			label: SKILL_ATTR.HeavyAttackRange,
-			values: 6,
-			isMultiplying: true,
-			suffix: "Meter",
-			extraValues: 6,
-			extraSuffix: "Meter",
-			group: "weapon.150101.name"
-		},
+				{
+					label: "skills.1501.FullHeavyAttackDmg",
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 179, incremental: 20 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 848, incremental: 95 }, isPercentage: true },
+					],
+					scalingWith: ["skillIntensity"],
+					group: "weapon.150101.name"
+				},
+				{
+					label: SKILL_ATTR.HeavyAttackRange,
+					formula: [
+						{ kind: SKILL_FORMULA.Value, value: 6, suffix: "Meter" },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+						{ kind: SKILL_FORMULA.Value, value: 6, suffix: "Meter" },
+					],
+					group: "weapon.150101.name"
+				},
 		{
 			label: "skills.1501.HeavyAttackSp",
 			values: 25,

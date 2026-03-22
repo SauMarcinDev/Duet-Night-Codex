@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR, SKILL_FORMULA_STAT } from "@/types";
 
 const legitimateSlackness: LevelableNode = {
 	id: 420201,
@@ -32,14 +32,17 @@ const legitimateSlackness: LevelableNode = {
 			isPercentage: false,
 			scalingWith: ["skillEfficiency", "skillDuration"]
 		},
-		{
-			label: SKILL_ATTR.DMG,
-			values: { base: 42, incremental: 8 },
-			isPercentage: true,
-			suffix: [SKILL_ATTR.DEF, " +"],
-			extraValues: { base: 17, incremental: 5 },
-			scalingWith: ["skillIntensity"]
-		},
+				{
+					label: SKILL_ATTR.DMG,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 42, incremental: 8 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.DEF },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 17, incremental: 5 } },
+					],
+					scalingWith: ["skillIntensity"]
+				},
 		{
 			label: SKILL_ATTR.EffectRadius,
 			values: 10,
@@ -52,14 +55,16 @@ const legitimateSlackness: LevelableNode = {
 			isPercentage: true,
 			group: "skills.4202.section_skill01_01"
 		},
-		{
-			label: "skills.4202.Skill01DebuffDmg",
-			values: { base: 23, incremental: 6 },
-			isPercentage: true,
-			suffix: SKILL_ATTR.DEF,
-			scalingWith: ["skillIntensity"],
-			group: "skills.4202.section_skill01_01"
-		},
+				{
+					label: "skills.4202.Skill01DebuffDmg",
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 23, incremental: 6 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.DEF },
+					],
+					scalingWith: ["skillIntensity"],
+					group: "skills.4202.section_skill01_01"
+			},
 	]
 };
 
@@ -95,24 +100,30 @@ const specialGift: LevelableNode = {
 			suffix: "Meter",
 			scalingWith: ["skillRange"]
 		},
-		{
-			label: "skills.4202.Skill02EsDamage",
-			values: { base: 119, incremental: 25 },
-			isPercentage: true,
-			suffix: [SKILL_ATTR.DEF, " +"],
-			extraValues: { base: 30, incremental: 7 },
-			scalingWith: ["skillIntensity"],
-			group: "skills.4202.section_skill02_01"
-		},
-		{
-			label: "skills.4202.Skill02EsConvertRate",
-			values: { base: 0.37, incremental: 0.07 },
-			isPercentage: true,
-			suffix: [SKILL_ATTR.DEF, " +"],
-			extraValues: 10,
-			scalingWith: ["skillIntensity"],
-			group: "skills.4202.section_skill02_01"
-		},
+				{
+					label: "skills.4202.Skill02EsDamage",
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 119, incremental: 25 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.DEF },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 30, incremental: 7 } },
+					],
+					scalingWith: ["skillIntensity"],
+					group: "skills.4202.section_skill02_01"
+				},
+				{
+					label: "skills.4202.Skill02EsConvertRate",
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 0.37, incremental: 0.07 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.DEF },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.Value, value: 10 },
+					],
+					scalingWith: ["skillIntensity"],
+					group: "skills.4202.section_skill02_01"
+				},
 	]
 };
 
@@ -124,12 +135,14 @@ const cavalierComposure: LevelableNode = {
 	name: "skills.420203.name",
 	description: "skills.420203.description",
 	attributes: [
-		{
-			label: SKILL_ATTR.DefUpPerStack,
-			values: { base: 0.37, incremental: 0.07 },
-			isPercentage: true,
-			suffix: "DEF",
-		},
+				{
+					label: SKILL_ATTR.DefUpPerStack,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 0.37, incremental: 0.07 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.DEF },
+					],
+				},
 		{
 			label: SKILL_ATTR.DefUpLayerSup,
 			values: 20,

@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR, SKILL_FORMULA_STAT } from "@/types";
 
 const emeraldEffusion: LevelableNode = {
 	id: 540101,
@@ -15,14 +15,17 @@ const emeraldEffusion: LevelableNode = {
 			values: 50,
 			scalingWith: ["skillEfficiency"],
 		},
-		{
-			label: SKILL_ATTR.HPRecovPerSecond,
-			values: { base: 0.24, incremental: 0.04 },
-			isPercentage: true,
-			suffix: "ATK +",
-			extraValues: 3,
-			scalingWith: ["skillIntensity"],
-		},
+				{
+					label: SKILL_ATTR.HPRecovPerSecond,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 0.24, incremental: 0.04 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.Value, value: 3 },
+					],
+					scalingWith: ["skillIntensity"],
+				},
 		{
 			label: SKILL_ATTR.Duration,
 			values: 15,
@@ -62,14 +65,17 @@ const repulsionSynthesis: LevelableNode = {
 			values: 60,
 			scalingWith: ["skillEfficiency"],
 		},
-		{
-			label: SKILL_ATTR.Heal,
-			values: { base: 2.5, incremental: 0.5 },
-			isPercentage: true,
-			suffix: "ATK +",
-			extraValues: 35,
-			scalingWith: ["skillIntensity"],
-		},
+				{
+					label: SKILL_ATTR.Heal,
+					formula: [
+						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 2.5, incremental: 0.5 }, isPercentage: true },
+						{ kind: SKILL_FORMULA.Text, value: " " },
+						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
+						{ kind: SKILL_FORMULA.Value, value: 35 },
+					],
+					scalingWith: ["skillIntensity"],
+				},
 		{
 			label: "skills.5401.BuffSustain",
 			values: 12,

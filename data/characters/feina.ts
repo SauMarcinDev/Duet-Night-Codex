@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR } from "@/types";
 
 const onAWarmAfternoon: LevelableNode = {
 	id: 180101,
@@ -137,13 +137,14 @@ const extraEffectNode: StaticNode = {
 	name: "skills.180104.name",
 	description: "skills.180104.description",
 	attributes: [
-		{
-			label: SKILL_ATTR.DmgUp,
-			value: 1,
-			isPercentage: true,
-			isMultiplying: true,
-			suffix: "skills.1801.term_Passive",
-		},
+				{
+					label: SKILL_ATTR.DmgUp,
+					formula: [
+						{ kind: SKILL_FORMULA.Value, value: 1, isPercentage: true },
+						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
+						{ kind: SKILL_FORMULA.Text, value: "skills.1801.term_Passive" },
+					],
+				},
 		{
 			label: SKILL_ATTR.Duration,
 			value: 12,

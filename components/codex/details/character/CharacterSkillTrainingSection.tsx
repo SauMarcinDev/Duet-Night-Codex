@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useState } from "react";
-import { Character, LocalizableValue } from "@/types";
+import { AttributeFormulaPart, Character, LocalizableValue, SKILL_FORMULA, SKILL_FORMULA_OPERATOR } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import {
   getCharacterImageBases,
@@ -115,9 +115,8 @@ function getOptionalScaledValue(
 
 type RenderableAttribute = {
   isPercentage?: boolean;
-  isMultiplying?: boolean;
   suffix?: LocalizableValue;
-  extraSuffix?: LocalizableValue;
+  formula?: AttributeFormulaPart[];
 };
 
 function resolveTranslation(t: Translator, value: LocalizableValue | undefined): string {
@@ -144,10 +143,10 @@ function resolveSkillIconLabel(t: Translator, category: string): string {
   return category;
 }
 
-function renderAttributeValue(
-  attr: RenderableAttribute,
+function renderFormattedValue(
   value: number,
-  extraValue: number | null | undefined,
+  isPercentage: boolean | undefined,
+  suffix: LocalizableValue | undefined,
   t: Translator,
   maxFractionDigits: number
 ) {
@@ -155,72 +154,114 @@ function renderAttributeValue(
     maximumFractionDigits: maxFractionDigits,
     minimumFractionDigits: 0,
   });
-  const extraValueText =
-    extraValue === null || extraValue === undefined
-      ? null
-      : extraValue.toLocaleString(undefined, {
-        maximumFractionDigits: maxFractionDigits,
-        minimumFractionDigits: 0,
-      });
-  const percentText = attr.isPercentage ? "%" : "";
-  const suffixText = resolveTranslation(t, attr.suffix as string | string[]);
-  const extraSuffixText = resolveTranslation(t, attr.extraSuffix as string | string[]);
-  const isPlusSuffix = suffixText.trim() === "+";
-  const normalSuffixText = isPlusSuffix ? ` ${suffixText}` : suffixText;
-
-  if (attr.isMultiplying) {
-    if (extraValueText !== null) {
-      // e.g. "274% x 3 + 667%" or "6m x 6m"
-      if (suffixText.includes("+")) {
-        return (
-          <>
-            {valueText}
-            {percentText}
-            {" x "}
-            {suffixText}
-            {" "}
-            {extraValueText}
-            {extraSuffixText}
-          </>
-        );
-      }
-
-      return (
-        <>
-          {valueText}
-          {percentText}
-          {suffixText}
-          {" x "}
-          {extraValueText}
-          {extraSuffixText}
-        </>
-      );
-    }
-
-    return (
-      <>
-        {valueText}
-        {percentText}
-        {suffixText ? (
-          <>
-            {" x "}
-            {suffixText}
-          </>
-        ) : null}
-      </>
-    );
-  }
+  const percentText = isPercentage ? "%" : "";
+  const suffixText = resolveTranslation(t, suffix as string | string[]);
 
   return (
     <>
       {valueText}
       {percentText}
-      {normalSuffixText}
-      {extraValueText !== null && (
+      {suffixText}
+    </>
+  );
+}
+
+function getFormulaOperatorText(operator: string) {
+  switch (operator) {
+    case SKILL_FORMULA_OPERATOR.Add:
+      return " + ";
+    case SKILL_FORMULA_OPERATOR.Multiply:
+      return " x ";
+    default:
+      return ` ${operator} `;
+  }
+}
+
+function renderAttributeFormula(
+  formula: AttributeFormulaPart[] | undefined,
+  t: Translator,
+  maxFractionDigits: number,
+  level: number
+) {
+  if (!formula?.length) {
+    return null;
+  }
+
+  return (
+    <>
+      {formula.map((part, index) => {
+        if (part.kind === SKILL_FORMULA.Text) {
+          return <span key={index}>{resolveTranslation(t, part.value as string | string[])}</span>;
+        }
+
+        if (part.kind === SKILL_FORMULA.Operator) {
+          return <span key={index}>{getFormulaOperatorText(part.operator)}</span>;
+        }
+
+        if (part.kind === SKILL_FORMULA.BasedOn) {
+          return <span key={index}>{t(`attributes.${part.stat}`) || String(part.stat)}</span>;
+        }
+
+        const targetValue =
+          part.kind === SKILL_FORMULA.ScaledValue
+            ? getScaledValue(part.value, level)
+            : part.value;
+
+        return (
+          <span key={index}>
+            {renderFormattedValue(
+              targetValue,
+              part.isPercentage,
+              part.suffix,
+              t,
+              maxFractionDigits
+            )}
+          </span>
+        );
+      })}
+    </>
+  );
+}
+
+function renderAttributeValue(
+  attr: RenderableAttribute & {
+    values?: ScalableValue;
+    extraValues?: ScalableValue;
+    value?: number;
+    extraValue?: number;
+  },
+  t: Translator,
+  maxFractionDigits: number,
+  level: number
+) {
+  const formula = renderAttributeFormula(attr.formula, t, maxFractionDigits, level);
+  if (formula) {
+    return formula;
+  }
+
+  const value =
+    attr.values !== undefined
+      ? getScaledValue(attr.values, level)
+      : attr.value;
+  const extraValue =
+    attr.extraValues !== undefined
+      ? getOptionalScaledValue(attr.extraValues, level)
+      : attr.extraValue;
+
+  if (value === undefined) {
+    return null;
+  }
+
+  return (
+    <>
+      {renderFormattedValue(value, attr.isPercentage, attr.suffix, t, maxFractionDigits)}
+      {extraValue !== null && extraValue !== undefined && (
         <>
           {" "}
-          {extraValueText}
-          {extraSuffixText}
+          {extraValue.toLocaleString(undefined, {
+            maximumFractionDigits: maxFractionDigits,
+            minimumFractionDigits: 0,
+          })}
         </>
       )}
     </>
@@ -278,19 +319,28 @@ export function CharacterSkillTrainingSection({
             const skill = node.skill;
             const currentSkillLvl = skillLevels[skill.id] || 10;
 
-            return (
-              <div key={skill.id} className="group relative flex flex-col">
-                {node.statBoosts && (
-                  <div className="absolute -top-4 right-2 z-30 flex gap-2 sm:-top-5 sm:right-4 sm:gap-3">
-                    {node.statBoosts.map((boost, idx) => (
-                      <div
-                        key={idx}
-                        className="group/node relative flex h-9 w-9 cursor-help items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] transition-all duration-200 hover:scale-110 hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)] sm:h-[40px] sm:w-[40px]"
-                      >
-                        <span className="text-[11px] font-bold tracking-tighter text-[rgba(255,255,255,0.9)] transition-colors group-hover/node:text-[var(--accent-gold)]">
-                          +{boost?.attributes?.[0]?.value}
-                          {boost?.attributes?.[0]?.isPercentage ? "%" : ""}
-                        </span>
+	            return (
+	              <div key={skill.id} className="group relative flex flex-col">
+	                {node.statBoosts && (
+	                  <div className="absolute -top-4 right-2 z-30 flex gap-2 sm:-top-5 sm:right-4 sm:gap-3">
+	                    {node.statBoosts.map((boost, idx) => {
+	                      const boostAttribute = boost?.attributes?.[0];
+	                      const boostValue = boostAttribute && "value" in boostAttribute ? boostAttribute.value : null;
+	                      const boostIsPercentage = boostAttribute && "isPercentage" in boostAttribute ? boostAttribute.isPercentage : false;
+
+	                      return (
+	                        <div
+	                          key={idx}
+	                          className="group/node relative flex h-9 w-9 cursor-help items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] transition-all duration-200 hover:scale-110 hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)] sm:h-[40px] sm:w-[40px]"
+	                        >
+	                          <span className="text-[11px] font-bold tracking-tighter text-[rgba(255,255,255,0.9)] transition-colors group-hover/node:text-[var(--accent-gold)]">
+	                            {boostValue !== null ? (
+	                              <>
+	                                +{boostValue}
+	                                {boostIsPercentage ? "%" : ""}
+	                              </>
+	                            ) : null}
+	                          </span>
 
                         <div className="pointer-events-none absolute bottom-full right-1/2 z-50 mb-3 hidden w-40 translate-x-1/2 rounded border border-[rgba(255,255,255,0.15)] bg-black/95 p-3 text-center text-[11px] shadow-[0_4px_25px_rgba(0,0,0,0.8)] group-hover/node:block">
                           <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
@@ -300,10 +350,11 @@ export function CharacterSkillTrainingSection({
                             {resolveTranslation(t, boost?.description)}
                           </p>
                         </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
+	                        </div>
+	                      );
+	                    })}
+	                  </div>
+	                )}
 
                 <article className="relative z-10 flex flex-col overflow-hidden rounded-xl border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.03)] p-2.5 shadow-lg transition-all group-hover:border-[rgba(255,255,255,0.2)] group-hover:bg-[rgba(255,255,255,0.06)] sm:p-4">
                   <div
@@ -398,9 +449,6 @@ export function CharacterSkillTrainingSection({
                             </p>
                             <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
                               {item.attrs.map(({ attr, attrIdx }) => {
-                                const val = getScaledValue(attr.values, currentSkillLvl);
-                                const extraVal = getOptionalScaledValue(attr.extraValues, currentSkillLvl);
-
                                 return (
                                   <div
                                     key={attrIdx}
@@ -410,7 +458,7 @@ export function CharacterSkillTrainingSection({
                                       {resolveTranslation(t, attr.label as string | string[])}
                                     </span>
                                     <span className="text-[13px] font-mono font-bold text-white sm:text-sm">
-                                      {renderAttributeValue(attr, val, extraVal, t, skillAttributeDecimals)}
+                                      {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
                                     </span>
                                   </div>
                                 );
@@ -421,9 +469,6 @@ export function CharacterSkillTrainingSection({
                       }
 
                       const { attr, attrIdx } = item;
-                      const val = getScaledValue(attr.values, currentSkillLvl);
-                      const extraVal = getOptionalScaledValue(attr.extraValues, currentSkillLvl);
-
                       return (
                         <div
                           key={attrIdx}
@@ -433,7 +478,7 @@ export function CharacterSkillTrainingSection({
                             {resolveTranslation(t, attr.label as string | string[])}
                           </span>
                           <span className="text-[13px] font-mono font-bold text-white sm:text-sm">
-                            {renderAttributeValue(attr, val, extraVal, t, skillAttributeDecimals)}
+                            {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
                           </span>
                         </div>
                       );
@@ -510,7 +555,7 @@ export function CharacterSkillTrainingSection({
                                                   {resolveTranslation(t, attr.label as string | string[])}
                                                 </span>
                                                 <span className="font-mono font-bold text-white">
-                                                  {renderAttributeValue(attr, attr.value, attr.extraValue, t, skillAttributeDecimals)}
+                                                  {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
                                                 </span>
                                               </div>
                                             ))}
@@ -525,14 +570,14 @@ export function CharacterSkillTrainingSection({
 	                                        key={attrIdx}
 	                                        className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[12px] last:border-b-0 last:pb-0"
 	                                      >
-	                                        <span className="pr-2 text-[var(--text-muted)]">
-	                                          {resolveTranslation(t, (attr.label ?? "") as string | string[])}
+		                                        <span className="pr-2 text-[var(--text-muted)]">
+		                                          {resolveTranslation(t, (attr.label ?? "") as string | string[])}
+		                                        </span>
+		                                        <span className="font-mono font-bold text-white">
+		                                          {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
 	                                        </span>
-	                                        <span className="font-mono font-bold text-white">
-	                                          {renderAttributeValue(attr, attr.value, attr.extraValue, t, skillAttributeDecimals)}
-                                        </span>
-                                      </div>
-                                    );
+	                                      </div>
+	                                    );
                                   })}
                                 </div>
                               )}
