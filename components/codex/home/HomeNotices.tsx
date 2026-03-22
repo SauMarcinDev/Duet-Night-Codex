@@ -160,29 +160,29 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 												</div>
 											)}
 											<div className={`relative z-10 ${hasImage ? "pr-12 sm:pr-24" : ""}`}>
-												<div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-2">
-													<div className="flex min-w-0 items-start gap-2">
+												<div className="flex min-w-0 items-start gap-2">
 														<span className={`inline-flex shrink-0 items-center rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.18em] ${statusClasses}`}>
 															{statusLabel}
-													</span>
-													<span className="line-clamp-2 min-w-0 text-[13px] font-semibold leading-snug text-white transition-colors group-hover:text-[var(--accent-gold)] sm:truncate sm:text-sm">
-														{notice.title}
-														{notice.titleSuffix}
-													</span>
+														</span>
+													<div className="min-w-0 flex-1">
+														<span className="line-clamp-2 block min-w-0 text-[13px] font-semibold leading-snug text-white transition-colors group-hover:text-[var(--accent-gold)] sm:text-sm">
+															{notice.title}
+															{notice.titleSuffix}
+														</span>
+														{(notice.subtitle || notice.subtitleSuffix) && (
+															<span className="mt-1 block min-w-0 text-[8px] font-bold uppercase tracking-[0.14em] text-[var(--accent-gold)] opacity-60 sm:tracking-widest">
+																{notice.subtitle}
+																{notice.subtitleSuffix && (
+																	<span style={{ color: notice.subtitleSuffixColor }}>
+																		{notice.subtitleSuffix}
+																	</span>
+																)}
+															</span>
+														)}
+													</div>
 												</div>
-											{(notice.subtitle || notice.subtitleSuffix) && (
-												<span className="block min-w-0 pl-0 text-[8px] font-bold uppercase tracking-[0.14em] text-[var(--accent-gold)] opacity-60 sm:shrink-0 sm:truncate sm:pl-2 sm:tracking-widest">
-													{notice.subtitle}
-													{notice.subtitleSuffix && (
-														<span style={{ color: notice.subtitleSuffixColor }}>
-														{notice.subtitleSuffix}
-													</span>
-												)}
-												</span>
-													)}
-											</div>
-												<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-faint)]">
-													{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
+													<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-faint)]">
+														{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
 													{notice.endDate !== notice.startDate
 														? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
 														: ""}
