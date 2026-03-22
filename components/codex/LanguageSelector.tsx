@@ -13,7 +13,11 @@ type PanelPosition = {
   width: number;
 };
 
-export function LanguageSelector() {
+type LanguageSelectorProps = {
+  variant?: "sidebar" | "compact";
+};
+
+export function LanguageSelector({ variant = "sidebar" }: LanguageSelectorProps) {
   const currentLocale = useCurrentLocale();
   const uiDictionary = useUiDictionary();
   const pathname = usePathname();
@@ -125,24 +129,36 @@ export function LanguageSelector() {
             return !prev;
           });
         }}
-        className={`group/lang relative flex h-12 w-full items-center rounded-xl border transition-all duration-300 ${
-          isOpen
-            ? "bg-[rgba(154,143,208,0.2)] border-[var(--accent-gold)]"
-            : "bg-[rgba(255,255,255,0.03)] border-[rgba(255,255,255,0.08)]"
-        } hover:bg-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.2)]`}
+        className={
+          variant === "compact"
+            ? `group/lang relative flex h-11 w-full items-center rounded-xl border px-3 transition-all duration-300 ${
+                isOpen
+                  ? "bg-[rgba(154,143,208,0.2)] border-[var(--accent-gold)]"
+                  : "bg-[rgba(255,255,255,0.03)] border-[rgba(255,255,255,0.08)]"
+              } hover:bg-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.2)]`
+            : `group/lang relative flex h-12 w-full items-center rounded-xl border transition-all duration-300 ${
+                isOpen
+                  ? "bg-[rgba(154,143,208,0.2)] border-[var(--accent-gold)]"
+                  : "bg-[rgba(255,255,255,0.03)] border-[rgba(255,255,255,0.08)]"
+              } hover:bg-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.2)]`
+        }
         aria-haspopup="menu"
         aria-expanded={isOpen}
       >
-        <div className="ml-2 flex h-8 w-8 min-w-[32px] items-center justify-center rounded-md border border-[rgba(255,255,255,0.15)] bg-[rgba(255,255,255,0.06)] text-[10px] font-bold tracking-widest text-white">
+        <div className={`${variant === "compact" ? "" : "ml-2 "}flex h-8 w-8 min-w-[32px] items-center justify-center rounded-md border border-[rgba(255,255,255,0.15)] bg-[rgba(255,255,255,0.06)] text-[10px] font-bold tracking-widest text-white`}>
           {activeLocale.flag}
         </div>
 
-        <span className="ml-3 flex-1 whitespace-nowrap text-left text-xs font-bold tracking-wider text-white opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100">
+        <span className={`ml-3 flex-1 whitespace-nowrap text-left text-xs font-bold tracking-wider text-white ${
+          variant === "compact" ? "" : "opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100"
+        }`}>
           {activeLocale.name}
         </span>
 
         <svg
-          className={`mr-3 h-4 w-4 text-[var(--text-muted)] opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100 ${
+          className={`${variant === "compact" ? "" : "mr-3 "}h-4 w-4 text-[var(--text-muted)] ${
+            variant === "compact" ? "opacity-100" : "opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100"
+          } ${
             isOpen ? "rotate-180" : ""
           }`}
           viewBox="0 0 24 24"
@@ -153,7 +169,7 @@ export function LanguageSelector() {
           <path d="m6 9 6 6 6-6" />
         </svg>
 
-        {!isOpen && (
+        {variant !== "compact" && !isOpen && (
           <div className="pointer-events-none absolute left-[65px] z-[100] whitespace-nowrap rounded-md bg-[rgba(0,0,0,0.85)] px-3 py-1.5 text-xs font-bold text-white opacity-0 shadow-2xl backdrop-blur-md outline outline-1 outline-[rgba(255,255,255,0.1)] transition-all group-hover/lang:translate-x-1 group-hover/lang:opacity-100 group-hover/sidebar:hidden">
             {activeLocale.name}
           </div>

@@ -194,7 +194,11 @@ function ToggleRow({
 
 // ── Main component ───────────────────────────────────────────────────────────
 
-export function CodexSettingsButton() {
+type CodexSettingsButtonProps = {
+  variant?: "sidebar" | "compact";
+};
+
+export function CodexSettingsButton({ variant = "sidebar" }: CodexSettingsButtonProps) {
   const [isOpen, setIsOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -268,30 +272,41 @@ export function CodexSettingsButton() {
       <button
         ref={triggerRef}
         onClick={() => setIsOpen((prev) => !prev)}
-        className={`group/settings relative flex h-12 w-full items-center rounded-xl border transition-all duration-300 ${isOpen
-            ? "bg-[rgba(154,143,208,0.2)] border-[var(--accent-gold)]"
-            : "bg-[rgba(255,255,255,0.03)] border-[rgba(255,255,255,0.08)]"
-          } hover:bg-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.2)]`}
+        className={
+          variant === "compact"
+            ? `group/settings relative flex h-11 w-full items-center rounded-xl border px-3 transition-all duration-300 ${
+                isOpen
+                  ? "bg-[rgba(154,143,208,0.2)] border-[var(--accent-gold)]"
+                  : "bg-[rgba(255,255,255,0.03)] border-[rgba(255,255,255,0.08)]"
+              } hover:bg-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.2)]`
+            : `group/settings relative flex h-12 w-full items-center rounded-xl border transition-all duration-300 ${
+                isOpen
+                  ? "bg-[rgba(154,143,208,0.2)] border-[var(--accent-gold)]"
+                  : "bg-[rgba(255,255,255,0.03)] border-[rgba(255,255,255,0.08)]"
+              } hover:bg-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.2)]`
+        }
         aria-haspopup="dialog"
         aria-expanded={isOpen}
       >
         <div
-          className="ml-2 flex h-8 w-8 min-w-[32px] items-center justify-center rounded-md border border-[rgba(255,255,255,0.15)] bg-[rgba(255,255,255,0.06)] text-white"
+          className={`${variant === "compact" ? "" : "ml-2 "}flex h-8 w-8 min-w-[32px] items-center justify-center rounded-md border border-[rgba(255,255,255,0.15)] bg-[rgba(255,255,255,0.06)] text-white`}
           aria-hidden
         >
           <IconSettings />
         </div>
 
-        <div className="ml-3 flex min-w-0 flex-1 flex-col overflow-hidden text-left opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100">
-          <span className="truncate text-xs font-bold uppercase tracking-wider text-white">
+        <div className={`ml-3 flex min-w-0 flex-1 flex-col overflow-hidden text-left ${
+          variant === "compact" ? "" : "opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100"
+        }`}>
+          <span className={`truncate text-xs font-bold ${variant === "compact" ? "" : "uppercase tracking-wider"} text-white`}>
             {settingsLabel}
           </span>
-          <span className="truncate text-[10px] text-[var(--text-faint)]">
+          <span className={`truncate text-[10px] text-[var(--text-faint)] ${variant === "compact" ? "" : ""}`}>
             {precisionSummary}
           </span>
         </div>
 
-        {!isOpen && (
+        {variant !== "compact" && !isOpen && (
           <div className="pointer-events-none absolute left-[65px] z-[100] whitespace-nowrap rounded-md bg-[rgba(0,0,0,0.85)] px-3 py-1.5 text-xs font-bold text-white opacity-0 shadow-2xl backdrop-blur-md outline outline-1 outline-[rgba(255,255,255,0.1)] transition-all group-hover/settings:translate-x-1 group-hover/settings:opacity-100 group-hover/sidebar:hidden">
             {settingsLabel}
           </div>

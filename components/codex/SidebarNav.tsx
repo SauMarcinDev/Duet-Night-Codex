@@ -194,6 +194,17 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
               );
             })}
           </div>
+          <div className="border-t border-[rgba(255,255,255,0.06)] p-2 pt-2">
+            <div className="mb-2 px-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--text-faint)]">
+              {getNestedTranslation(uiDictionary, "ui.labels.tools", "Tools")}
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <Suspense fallback={<LanguageSelectorFallback />}>
+                <LanguageSelector variant="compact" />
+              </Suspense>
+              <CodexSettingsButton variant="compact" />
+            </div>
+          </div>
         </div>
       )}
 
