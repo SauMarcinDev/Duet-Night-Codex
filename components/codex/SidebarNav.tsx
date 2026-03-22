@@ -151,6 +151,9 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
   const normalizedPathname = stripLocaleFromPath(pathname);
   const [isExpanded, setIsExpanded] = useState(false);
   const hasOverflow = MOBILE_OVERFLOW_NAV_LINKS.length > 0;
+  const activeOverflowItem = MOBILE_OVERFLOW_NAV_LINKS.find((item) =>
+    isActive(normalizedPathname, item.href)
+  );
   const hasActiveOverflowLink = MOBILE_OVERFLOW_NAV_LINKS.some((item) =>
     isActive(normalizedPathname, item.href)
   );
@@ -240,15 +243,26 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
                 ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.5)]"
                 : ""
             }`}>
-              <svg viewBox="0 0 24 24" fill="none" className={`h-5 w-5 transition-transform duration-200 ${isExpanded ? "" : "rotate-180"}`}>
-                <path
-                  d="M6 9L12 15L18 9"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+              <div className="relative flex h-6 w-6 items-start justify-center">
+                <svg viewBox="0 0 24 24" fill="none" className={`h-5 w-5 transition-transform duration-200 ${isExpanded ? "" : "rotate-180"}`}>
+                  <path
+                    d="M6 9L12 15L18 9"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+                {!isExpanded && activeOverflowItem ? (
+                  <div className="absolute bottom-[-2px] flex h-3.5 w-3.5 items-center justify-center">
+                    <UIIcon
+                      src={activeOverflowItem.iconSrc}
+                      className="h-2.5 w-2.5"
+                      scale={activeOverflowItem.iconScale ?? 1}
+                    />
+                  </div>
+                ) : null}
+              </div>
             </div>
             <span className="text-[9px] font-semibold tracking-wide leading-none">
               {getNestedTranslation(uiDictionary, "ui.labels.more", "More")}
