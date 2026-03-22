@@ -567,5 +567,8 @@
     "Rapid": "속사탄",
     "Summon": "소환",
     "Support": "지원"
+  },
+  "footer": {
+    "disclaimer": "비공식 팬 제작 프로젝트입니다. Pan Studio 또는 Hero Games와 관련이 없습니다."
   }
 }

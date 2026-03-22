@@ -567,5 +567,8 @@
     "Rapid": "Schnellfeuergeschosse",
     "Summon": "Beschwörung",
     "Support": "Unterstützung"
+  },
+  "footer": {
+    "disclaimer": "Inoffizielles Fanprojekt. Nicht mit Pan Studio oder Hero Games verbunden."
   }
 }

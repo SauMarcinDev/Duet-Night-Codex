@@ -567,5 +567,8 @@
     "Rapid": "Obus à tir rapide",
     "Summon": "Invocation",
     "Support": "Soutien"
+  },
+  "footer": {
+    "disclaimer": "Projet de fan non officiel. Non affilié à Pan Studio ou Hero Games."
   }
 }

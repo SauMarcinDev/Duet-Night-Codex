@@ -567,5 +567,8 @@
     "Rapid": "速射彈",
     "Summon": "召喚",
     "Support": "支援"
+  },
+  "footer": {
+    "disclaimer": "非官方同人專案。與 Pan Studio 與 Hero Games 無關。"
   }
 }

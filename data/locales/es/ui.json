@@ -567,5 +567,8 @@
     "Rapid": "Disparos de Alta Cadencia",
     "Summon": "Invocación",
     "Support": "Apoyo"
+  },
+  "footer": {
+    "disclaimer": "Proyecto fan no oficial. No afiliado a Pan Studio ni Hero Games."
   }
 }

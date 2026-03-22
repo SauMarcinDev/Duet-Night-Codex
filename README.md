@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Duet Night Codex
 
-## Getting Started
+Duet Night Codex is an unofficial, community-built codex for Duet Night Abyss / 二重螺旋.
 
-First, run the development server:
+This project exists to help the community explore characters, weapons, wedges, items, timelines, and related game data in a clean, searchable format. It is a fan project built for learning, preservation, and community reference. It is not intended for commercial use.
+
+## Status
+
+- Community project
+- Unofficial
+- Source-available
+- Non-commercial
+
+## What This Repository Includes
+
+- A Next.js frontend for the codex experience
+- Structured game data and localization files
+- UI components, filters, detail pages, and supporting scripts
+
+## Development
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## License and Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This repository is shared under a custom community non-commercial license.
 
-## Learn More
+- You may view, study, fork, modify, and share this code for personal, educational, archival, research, and community purposes.
+- You may not sell this project, sell modified versions of it, or use it as part of a paid commercial product or service without prior written permission.
+- Game assets, trademarks, logos, character names, and other third-party materials are not covered by this repository's code license.
 
-To learn more about Next.js, take a look at the following resources:
+See [LICENSE.md](./LICENSE.md) and [DISCLAIMER.md](./DISCLAIMER.md) for details.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Important note: because commercial use is restricted, this repository is not an OSI-style open source project in the strict legal sense. It is source-available for community use.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Disclaimer
 
-## Deploy on Vercel
+Duet Night Codex is not affiliated with, endorsed by, sponsored by, or approved by Pan Studio, Hero Games, or any related rights holder.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+All Duet Night Abyss / 二重螺旋-related names, trademarks, logos, images, audio, video, and other official assets belong to their respective owners.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing
+
+Community contributions are welcome, as long as they respect the non-commercial intent of the project and the rights of the original game owners.

@@ -567,5 +567,8 @@
     "Rapid": "速射弾",
     "Summon": "召喚",
     "Support": "支援"
+  },
+  "footer": {
+    "disclaimer": "非公式のファンメイドプロジェクトです。Pan Studio または Hero Games とは一切関係ありません。"
   }
 }
