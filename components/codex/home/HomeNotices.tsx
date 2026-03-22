@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { SmartImage } from "@/components/codex/media/SmartImage";
 import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { formatTimelineDisplayDate, parseTimelineInput } from "@/data/timeline/utils";
 import { getNestedTranslation } from "@/lib/i18n";
@@ -9,6 +10,22 @@ import { TimelineEvent } from "@/types/timeline";
 type NoticeTab = "Banners" | "Events" | "Patches" | "Progression" | "Other";
 
 const TABS: NoticeTab[] = ["Banners", "Events", "Patches", "Progression", "Other"];
+
+function normalizeTimelineImagePath(path?: string): string | undefined {
+	if (!path) return undefined;
+
+	const withoutExtension = path.replace(/\.(png|webp|jpe?g|avif)$/i, "");
+	if (withoutExtension.startsWith("/")) {
+		return withoutExtension;
+	}
+
+	return `/timeline/${withoutExtension}`;
+}
+
+function toSmartImageBases(path?: string): string[] {
+	const normalized = normalizeTimelineImagePath(path);
+	return normalized ? [normalized] : [];
+}
 
 interface HomeNoticesProps {
 	events: TimelineEvent[];
@@ -101,22 +118,42 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 							: isCurrent
 								? "border-[rgba(240,201,109,0.28)] bg-[rgba(240,201,109,0.12)] text-[var(--accent-gold)]"
 								: "border-[rgba(123,200,255,0.24)] bg-[rgba(123,200,255,0.1)] text-[#9edbff]";
-						const cardClasses = isPast
-							? "border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.02)] opacity-75"
-							: isCurrent
-								? "border-[rgba(240,201,109,0.18)] bg-[rgba(255,255,255,0.04)]"
-								: "border-[rgba(123,200,255,0.14)] bg-[rgba(255,255,255,0.035)]";
+							const cardClasses = isPast
+								? "border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.02)] opacity-75"
+								: isCurrent
+									? "border-[rgba(240,201,109,0.18)] bg-[rgba(255,255,255,0.04)]"
+									: "border-[rgba(123,200,255,0.14)] bg-[rgba(255,255,255,0.035)]";
+							const hasImage = Boolean(notice.image);
 
-							return (
-									<div
-										key={notice.id}
-										className={`group fade-in cursor-pointer rounded-xl border px-3 py-2.5 transition-all duration-200 hover:translate-x-1 hover:border-[rgba(255,255,255,0.14)] hover:bg-[rgba(255,255,255,0.07)] sm:px-3 sm:py-2 ${cardClasses}`}
-										style={{ animationDelay: `${i * 40}ms` }}
-									>
-										<div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-2">
-												<div className="flex min-w-0 items-start gap-2">
-													<span className={`inline-flex shrink-0 items-center rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.18em] ${statusClasses}`}>
-														{statusLabel}
+								return (
+										<div
+											key={notice.id}
+											className={`group fade-in relative cursor-pointer overflow-hidden rounded-xl border px-3 py-2.5 transition-all duration-200 hover:translate-x-1 hover:border-[rgba(255,255,255,0.14)] hover:bg-[rgba(255,255,255,0.07)] sm:px-3 sm:py-2 ${cardClasses}`}
+											style={{ animationDelay: `${i * 40}ms` }}
+										>
+											{hasImage && (
+												<div className="pointer-events-none absolute inset-y-0 right-0 z-0 w-[44%] max-w-[170px] overflow-hidden sm:max-w-[220px]">
+													<SmartImage
+														bases={toSmartImageBases(notice.image)}
+														alt=""
+														width={320}
+														height={160}
+														className="h-full w-full object-cover object-right opacity-30 mix-blend-screen blur-[0.5px] transition-opacity duration-200 group-hover:opacity-40"
+													/>
+													<div
+														className="absolute inset-0"
+														style={{
+															background:
+																"linear-gradient(to left, rgba(34,28,56,0.08) 0%, rgba(34,28,56,0.34) 24%, rgba(34,28,56,0.82) 62%, rgba(34,28,56,1) 100%)",
+														}}
+													/>
+												</div>
+											)}
+											<div className={`relative z-10 ${hasImage ? "pr-12 sm:pr-24" : ""}`}>
+												<div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-2">
+													<div className="flex min-w-0 items-start gap-2">
+														<span className={`inline-flex shrink-0 items-center rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.18em] ${statusClasses}`}>
+															{statusLabel}
 													</span>
 													<span className="line-clamp-2 min-w-0 text-[13px] font-semibold leading-snug text-white transition-colors group-hover:text-[var(--accent-gold)] sm:truncate sm:text-sm">
 														{notice.title}
@@ -132,17 +169,18 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 													</span>
 												)}
 												</span>
-											)}
-										</div>
-										<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-faint)]">
-											{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
-											{notice.endDate !== notice.startDate
-												? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
-										: ""}
-								</span>
-							</div>
-						);
-					})}
+													)}
+											</div>
+												<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-faint)]">
+													{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
+													{notice.endDate !== notice.startDate
+														? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
+														: ""}
+												</span>
+											</div>
+								</div>
+							);
+						})}
 
 				{filteredNotices.length === 0 && (
 					<p className="pt-2 text-sm italic text-[var(--text-faint)]">
