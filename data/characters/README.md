@@ -169,17 +169,17 @@ Typical cases:
 
 Supported parts:
 
-- `{ kind: SKILL_FORMULA.ScaledValue, value: { base, incremental } }`
+- `F.scaled({ base, incremental }, { ...options })`
   - level-scaled numeric term
-- `{ kind: SKILL_FORMULA.Value, value: 35 }`
+- `F.value(35, { ...options })`
   - static numeric term
-- `{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add }`
+- `F.add()`
   - semantic math operator (`+`)
-- `{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply }`
+- `F.multiply()`
   - semantic math operator (`x`)
-- `{ kind: SKILL_FORMULA.Text, value: "skills.1801.term_Passive" }`
+- `F.text("skills.1801.term_Passive")`
   - literal text or a translation key for non-numeric terms
-- `{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK }`
+- `F.basedOn(FORMULA_STAT.ATK)`
   - localized stat reference such as `ATK`, `DEF`, `Max HP`, etc.
 
 Important:
@@ -191,18 +191,16 @@ Important:
 Example:
 
 ```ts
+import { FORMULA as F, FORMULA_STAT, SKILL_ATTR } from "@/types";
+
 {
   label: SKILL_ATTR.Heal,
   formula: [
-    {
-      kind: SKILL_FORMULA.ScaledValue,
-      value: { base: 2.5, incremental: 0.5 },
-      isPercentage: true,
-    },
-    { kind: SKILL_FORMULA.Text, value: " " },
-    { kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK },
-    { kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-    { kind: SKILL_FORMULA.Value, value: 35 },
+    F.scaled({ base: 2.5, incremental: 0.5 }, { isPercentage: true }),
+    F.text(" "),
+    F.basedOn(FORMULA_STAT.ATK),
+    F.add(),
+    F.value(35),
   ],
   scalingWith: ["skillIntensity"],
 }
@@ -214,19 +212,11 @@ Another example:
 {
   label: "skills.4102.Skill02_Dmg02",
   formula: [
-    {
-      kind: SKILL_FORMULA.ScaledValue,
-      value: { base: 473, incremental: 105 },
-      isPercentage: true,
-    },
-    { kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-    { kind: SKILL_FORMULA.Value, value: 3 },
-    { kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-    {
-      kind: SKILL_FORMULA.ScaledValue,
-      value: { base: 1420, incremental: 315 },
-      isPercentage: true,
-    },
+    F.scaled({ base: 473, incremental: 105 }, { isPercentage: true }),
+    F.multiply(),
+    F.value(3),
+    F.add(),
+    F.scaled({ base: 1420, incremental: 315 }, { isPercentage: true }),
   ],
   scalingWith: ["skillIntensity"],
 }
@@ -238,6 +228,7 @@ Another example:
 - Use `formula` for compound expressions, multipliers, or stat-based formulas.
 - Prefer `basedOn` instead of hardcoding strings like `ATK +`, `DEF +`, or `Max HP +`.
 - Prefer `operator` over text like `" x "` or `" + "` whenever the term is mathematical.
+- Prefer the `FORMULA as F` helpers over writing `kind:` objects by hand.
 
 ## Preferred Weapons
 

@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR, SKILL_FORMULA_STAT } from "@/types";
+import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const celestialRevelation: LevelableNode = {
 	id: 410201,
@@ -114,12 +114,12 @@ const heavenEarthDivination: LevelableNode = {
 			group: "skills.4102.section_skill02_01",
 		},
 		{
-			label: "skills.4102.Skill02_Range01",
-			formula: [
-				{ kind: SKILL_FORMULA.Value, value: 12, suffix: "Meter" },
-				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-				{ kind: SKILL_FORMULA.Value, value: 6, suffix: "Meter" },
-			],
+					label: "skills.4102.Skill02_Range01",
+					formula: [
+						F.value(12, { suffix: "Meter" }),
+						F.multiply(),
+						F.value(6, { suffix: "Meter" }),
+					],
 			scalingWith: ["skillRange"],
 			group: "skills.4102.section_skill02_01",
 		},
@@ -131,14 +131,14 @@ const heavenEarthDivination: LevelableNode = {
 			group: "skills.4102.section_skill02_02",
 		},
 		{
-			label: "skills.4102.Skill02_Dmg02",
-			formula: [
-				{ kind: SKILL_FORMULA.ScaledValue, value: { base: 473, incremental: 105 }, isPercentage: true },
-				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-				{ kind: SKILL_FORMULA.Value, value: 3 },
-				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-				{ kind: SKILL_FORMULA.ScaledValue, value: { base: 1420, incremental: 315 }, isPercentage: true },
-			],
+					label: "skills.4102.Skill02_Dmg02",
+					formula: [
+						F.scaled({ base: 473, incremental: 105 }, { isPercentage: true }),
+						F.multiply(),
+						F.value(3),
+						F.add(),
+						F.scaled({ base: 1420, incremental: 315 }, { isPercentage: true }),
+					],
 			scalingWith: ["skillIntensity"],
 			group: "skills.4102.section_skill02_02",
 		},
@@ -224,15 +224,15 @@ const talismansCoalescence: LevelableNode = {
 	description: "skills.410203.description",
 	attributes: [
 		{
-			label: SKILL_ATTR.TriggerProb,
-			formula: [
-				{ kind: SKILL_FORMULA.ScaledValue, value: { base: 14, incremental: 4 }, isPercentage: true },
-				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-				{ kind: SKILL_FORMULA.Value, value: 50, isPercentage: true },
-				{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-				{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.MeleeTriggerProb },
-			],
-		},
+					label: SKILL_ATTR.TriggerProb,
+					formula: [
+						F.scaled({ base: 14, incremental: 4 }, { isPercentage: true }),
+						F.add(),
+						F.value(50, { isPercentage: true }),
+						F.multiply(),
+						F.basedOn(FORMULA_STAT.MeleeTriggerProb),
+					],
+				},
 	]
 };
 

@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR, SKILL_FORMULA_STAT } from "@/types";
+import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const subcelestialSolace: LevelableNode = {
 	id: 240101,
@@ -42,11 +42,11 @@ const subcelestialSolace: LevelableNode = {
 				{
 					label: SKILL_ATTR.SummonedHeal,
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 0.6, incremental: 0.1 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Text, value: " " },
-						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.Value, value: 5 },
+						F.scaled({ base: 0.6, incremental: 0.1 }, { isPercentage: true }),
+						F.text(" "),
+						F.basedOn(FORMULA_STAT.ATK),
+						F.add(),
+						F.value(5),
 					],
 					scalingWith: ["skillIntensity"],
 				},
@@ -93,11 +93,11 @@ const holisticHarmony: LevelableNode = {
 				{
 					label: SKILL_ATTR.OverES,
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 2.7, incremental: 0.6 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Text, value: " " },
-						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.ATK },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.Value, value: 80 },
+						F.scaled({ base: 2.7, incremental: 0.6 }, { isPercentage: true }),
+						F.text(" "),
+						F.basedOn(FORMULA_STAT.ATK),
+						F.add(),
+						F.value(80),
 					],
 					scalingWith: ["skillIntensity"],
 				},

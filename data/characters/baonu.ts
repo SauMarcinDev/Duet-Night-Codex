@@ -1,5 +1,5 @@
 ﻿import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR } from "@/types";
+import { Character, FORMULA as F, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const inTheNameOfPatience: LevelableNode = {
 	id: 150101,
@@ -18,11 +18,11 @@ const inTheNameOfPatience: LevelableNode = {
 				{
 					label: SKILL_ATTR.DMG,
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 274, incremental: 60 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-						{ kind: SKILL_FORMULA.Value, value: 3 },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 667, incremental: 148 }, isPercentage: true },
+						F.scaled({ base: 274, incremental: 60 }, { isPercentage: true }),
+						F.multiply(),
+						F.value(3),
+						F.add(),
+						F.scaled({ base: 667, incremental: 148 }, { isPercentage: true }),
 					],
 					scalingWith: ["skillIntensity"]
 				},
@@ -84,9 +84,9 @@ const thatSIt: LevelableNode = {
 				{
 					label: SKILL_ATTR.ComboDamage3,
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 200, incremental: 23 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-						{ kind: SKILL_FORMULA.Value, value: 2 },
+						F.scaled({ base: 200, incremental: 23 }, { isPercentage: true }),
+						F.multiply(),
+						F.value(2),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "weapon.150101.name"
@@ -94,9 +94,9 @@ const thatSIt: LevelableNode = {
 				{
 					label: SKILL_ATTR.ComboDamage4,
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 189, incremental: 21 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 566, incremental: 63 }, isPercentage: true },
+						F.scaled({ base: 189, incremental: 21 }, { isPercentage: true }),
+						F.add(),
+						F.scaled({ base: 566, incremental: 63 }, { isPercentage: true }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "weapon.150101.name"
@@ -129,9 +129,9 @@ const thatSIt: LevelableNode = {
 				{
 					label: "skills.1501.FullHeavyAttackDmg",
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 179, incremental: 20 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 848, incremental: 95 }, isPercentage: true },
+						F.scaled({ base: 179, incremental: 20 }, { isPercentage: true }),
+						F.add(),
+						F.scaled({ base: 848, incremental: 95 }, { isPercentage: true }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "weapon.150101.name"
@@ -139,9 +139,9 @@ const thatSIt: LevelableNode = {
 				{
 					label: SKILL_ATTR.HeavyAttackRange,
 					formula: [
-						{ kind: SKILL_FORMULA.Value, value: 6, suffix: "Meter" },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Multiply },
-						{ kind: SKILL_FORMULA.Value, value: 6, suffix: "Meter" },
+						F.value(6, { suffix: "Meter" }),
+						F.multiply(),
+						F.value(6, { suffix: "Meter" }),
 					],
 					group: "weapon.150101.name"
 				},

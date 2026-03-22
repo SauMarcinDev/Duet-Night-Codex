@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR, SKILL_FORMULA, SKILL_FORMULA_OPERATOR, SKILL_FORMULA_STAT } from "@/types";
+import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const ragingInferno: LevelableNode = {
 	id: 320101,
@@ -32,9 +32,9 @@ const ragingInferno: LevelableNode = {
 				{
 					label: "skills.3201.Skill01Dot",
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 24, incremental: 4 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Text, value: " " },
-						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.MaxHp },
+						F.scaled({ base: 24, incremental: 4 }, { isPercentage: true }),
+						F.text(" "),
+						F.basedOn(FORMULA_STAT.MaxHp),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.3201.section_skill01_01",
@@ -56,11 +56,11 @@ const ragingInferno: LevelableNode = {
 				{
 					label: "skills.3201.Skill01Damage",
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 36, incremental: 9 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Text, value: " " },
-						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.MaxHp },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 128, incremental: 27 } },
+						F.scaled({ base: 36, incremental: 9 }, { isPercentage: true }),
+						F.text(" "),
+						F.basedOn(FORMULA_STAT.MaxHp),
+						F.add(),
+						F.scaled({ base: 128, incremental: 27 }),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.3201.section_skill01_02",
@@ -93,11 +93,11 @@ const cageOfDespair: LevelableNode = {
 				{
 					label: SKILL_ATTR.DMG,
 					formula: [
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 67, incremental: 15 }, isPercentage: true },
-						{ kind: SKILL_FORMULA.Text, value: " " },
-						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.MaxHp },
-						{ kind: SKILL_FORMULA.Operator, operator: SKILL_FORMULA_OPERATOR.Add },
-						{ kind: SKILL_FORMULA.ScaledValue, value: { base: 110, incremental: 23 } },
+						F.scaled({ base: 67, incremental: 15 }, { isPercentage: true }),
+						F.text(" "),
+						F.basedOn(FORMULA_STAT.MaxHp),
+						F.add(),
+						F.scaled({ base: 110, incremental: 23 }),
 					],
 					scalingWith: ["skillIntensity"],
 				},
@@ -131,9 +131,9 @@ const retributiveResolve: LevelableNode = {
 				{
 					label: SKILL_ATTR.HPRecovPerSecond,
 					formula: [
-						{ kind: SKILL_FORMULA.Value, value: 0.3, isPercentage: true },
-						{ kind: SKILL_FORMULA.Text, value: " " },
-						{ kind: SKILL_FORMULA.BasedOn, stat: SKILL_FORMULA_STAT.MaxHp },
+						F.value(0.3, { isPercentage: true }),
+						F.text(" "),
+						F.basedOn(FORMULA_STAT.MaxHp),
 					],
 				},
 	]

@@ -173,9 +173,14 @@ export const SKILL_FORMULA_STAT = {
 	MeleeTriggerProb: "MeleeTriggerProb",
 	RangedTriggerProb: "RangedTriggerProb",
 } as const;
+export const FORMULA_STAT = SKILL_FORMULA_STAT;
 export type AttributeFormulaKind = typeof SKILL_FORMULA[keyof typeof SKILL_FORMULA];
 export type AttributeFormulaOperator = typeof SKILL_FORMULA_OPERATOR[keyof typeof SKILL_FORMULA_OPERATOR];
 export type AttributeFormulaReference = typeof SKILL_FORMULA_STAT[keyof typeof SKILL_FORMULA_STAT];
+type AttributeFormulaValueOptions = {
+	isPercentage?: boolean;
+	suffix?: LocalizableValue;
+};
 export type AttributeFormulaPart =
 	| {
 			kind: typeof SKILL_FORMULA.ScaledValue;
@@ -198,9 +203,49 @@ export type AttributeFormulaPart =
 		operator: AttributeFormulaOperator;
 	}
 	| {
-		kind: typeof SKILL_FORMULA.BasedOn;
-		stat: AttributeFormulaReference;
-	};
+			kind: typeof SKILL_FORMULA.BasedOn;
+			stat: AttributeFormulaReference;
+	  };
+export const FORMULA = {
+	scaled(value: number | SkillValues, options: AttributeFormulaValueOptions = {}) {
+		return {
+			kind: SKILL_FORMULA.ScaledValue,
+			value,
+			...options,
+		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.ScaledValue }>;
+	},
+	value(value: number, options: AttributeFormulaValueOptions = {}) {
+		return {
+			kind: SKILL_FORMULA.Value,
+			value,
+			...options,
+		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Value }>;
+	},
+	text(value: LocalizableValue) {
+		return {
+			kind: SKILL_FORMULA.Text,
+			value,
+		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Text }>;
+	},
+	add() {
+		return {
+			kind: SKILL_FORMULA.Operator,
+			operator: SKILL_FORMULA_OPERATOR.Add,
+		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Operator }>;
+	},
+	multiply() {
+		return {
+			kind: SKILL_FORMULA.Operator,
+			operator: SKILL_FORMULA_OPERATOR.Multiply,
+		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Operator }>;
+	},
+	basedOn(stat: AttributeFormulaReference) {
+		return {
+			kind: SKILL_FORMULA.BasedOn,
+			stat,
+		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.BasedOn }>;
+	},
+} as const;
 
 interface BaseAttribute {
 	stat?: GameAttribute | AllGameAttribute;
