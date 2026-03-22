@@ -538,17 +538,74 @@ export function WedgeDetail({
   // ── Rarity visual effects ──────────────────────────────────────────
   const rarityAccent = useMemo(() => {
     switch (entity.rarity) {
-      case 5: return { color: "#fbc02d", border: "rgba(251,192,45, 0.40)", shadow: "rgba(251,192,45, 0.35)", sparkle: "rgba(251,192,45, 0.12)" }; // Gold
-      case 4: return { color: "#b388ff", border: "rgba(184,85,224, 0.40)", shadow: "rgba(184,85,224, 0.35)", sparkle: "rgba(184,85,224, 0.12)" }; // Purple
-      case 3: return { color: "#82b1ff", border: "rgba(80,160,255, 0.40)",  shadow: "rgba(80,160,255, 0.35)",  sparkle: "rgba(80,160,255, 0.12)" }; // Blue
-      case 2: return { color: "#64d4c0", border: "rgba(64,212,192, 0.40)",  shadow: "rgba(64,212,192, 0.35)",  sparkle: "rgba(64,212,192, 0.12)" }; // Green/Teal
-      default: return { color: "#bdbdbd", border: "rgba(189,189,189, 0.40)",shadow: "rgba(189,189,189, 0.35)", sparkle: "rgba(189,189,189, 0.12)" }; // Gray
+      case 5:
+        return {
+          color: "#f6c85d",
+          border: "rgba(246,200,93,0.52)",
+          shadow: "rgba(246,200,93,0.30)",
+          sparkle: "rgba(246,200,93,0.14)",
+          panelBg: "rgba(246,200,93,0.10)",
+          panelBorder: "rgba(246,200,93,0.22)",
+          badgeBg: "rgba(246,200,93,0.16)",
+          textGlow: "rgba(246,200,93,0.26)",
+          sheen: "rgba(255,244,205,0.22)",
+        };
+      case 4:
+        return {
+          color: "#b68cff",
+          border: "rgba(182,140,255,0.46)",
+          shadow: "rgba(182,140,255,0.28)",
+          sparkle: "rgba(182,140,255,0.12)",
+          panelBg: "rgba(182,140,255,0.09)",
+          panelBorder: "rgba(182,140,255,0.20)",
+          badgeBg: "rgba(182,140,255,0.14)",
+          textGlow: "rgba(182,140,255,0.24)",
+          sheen: "rgba(226,210,255,0.16)",
+        };
+      case 3:
+        return {
+          color: "#81b8ff",
+          border: "rgba(129,184,255,0.44)",
+          shadow: "rgba(129,184,255,0.24)",
+          sparkle: "rgba(129,184,255,0.11)",
+          panelBg: "rgba(129,184,255,0.08)",
+          panelBorder: "rgba(129,184,255,0.18)",
+          badgeBg: "rgba(129,184,255,0.12)",
+          textGlow: "rgba(129,184,255,0.22)",
+          sheen: "rgba(214,231,255,0.12)",
+        };
+      case 2:
+        return {
+          color: "#64d4c0",
+          border: "rgba(100,212,192,0.42)",
+          shadow: "rgba(100,212,192,0.22)",
+          sparkle: "rgba(100,212,192,0.10)",
+          panelBg: "rgba(100,212,192,0.08)",
+          panelBorder: "rgba(100,212,192,0.18)",
+          badgeBg: "rgba(100,212,192,0.12)",
+          textGlow: "rgba(100,212,192,0.20)",
+          sheen: "rgba(198,246,238,0.10)",
+        };
+      default:
+        return {
+          color: "#bdbdbd",
+          border: "rgba(189,189,189,0.40)",
+          shadow: "rgba(189,189,189,0.20)",
+          sparkle: "rgba(189,189,189,0.10)",
+          panelBg: "rgba(189,189,189,0.08)",
+          panelBorder: "rgba(189,189,189,0.16)",
+          badgeBg: "rgba(189,189,189,0.10)",
+          textGlow: "rgba(189,189,189,0.18)",
+          sheen: "rgba(235,235,235,0.10)",
+        };
     }
   }, [entity.rarity]);
 
   const rarityFilled = entity.rarity;
   const rarityEmpty  = Math.max(0, 5 - rarityFilled);
   const toleranceCostValue = formatWedgeValue(entity.toleranceCost[normalizedLevel] ?? entity.toleranceCost[0]);
+  const isLegendaryWedge = entity.rarity >= 5;
+  const trackWatermarkUrl = entity.trackType ? `/common/polarity/${trackAssetKey}.svg` : null;
 
   return (
     <>
@@ -558,7 +615,8 @@ export function WedgeDetail({
         className="relative mx-auto mt-2 h-auto overflow-hidden rounded-xl bg-[var(--panel-bg)] md:mt-4 transition-all duration-300"
         style={{
           border: `1px solid ${rarityAccent.border}`,
-          boxShadow: `0 10px 40px -10px ${rarityAccent.shadow}`
+          boxShadow: `0 10px 40px -10px ${rarityAccent.shadow}`,
+          backgroundImage: `linear-gradient(155deg, ${rarityAccent.panelBg} 0%, transparent 34%)`,
         }}
       >
 
@@ -575,6 +633,14 @@ export function WedgeDetail({
                `
             }}
           />
+          {isLegendaryWedge && (
+            <div
+              className="absolute inset-x-[-15%] top-[-18%] h-[42%] rotate-[-6deg] blur-3xl"
+              style={{
+                background: `linear-gradient(90deg, transparent 0%, ${rarityAccent.sheen} 18%, transparent 52%)`,
+              }}
+            />
+          )}
           {/* Track background subtle light */}
           <div
             className="absolute right-[-5%] top-[-10%] h-[70%] w-[60%] blur-3xl mix-blend-screen"
@@ -589,15 +655,32 @@ export function WedgeDetail({
         <div className="relative z-10 grid h-full w-full grid-cols-1 md:grid-cols-2">
 
           {/* ════════ LEFT PANEL — image + identity ════════ */}
-          <div className="relative flex min-h-[360px] flex-col overflow-hidden border-b border-[rgba(255,255,255,0.07)] bg-[rgba(0,0,0,0.15)] md:min-h-0 md:border-b-0 md:border-r">
+	          <div className="relative flex min-h-[360px] flex-col overflow-hidden border-b border-[rgba(255,255,255,0.07)] bg-[rgba(0,0,0,0.15)] md:min-h-0 md:border-b-0 md:border-r">
 
-            {/* Radial glow behind image */}
-            <div
-              className="pointer-events-none absolute inset-0 mix-blend-screen"
-              style={{ background: `radial-gradient(circle at 50% 60%, ${trackAccent.glow} 0%, transparent 65%)` }}
-            />
+	            {/* Radial glow behind image */}
+		            <div
+		              className="pointer-events-none absolute inset-0 mix-blend-screen"
+		              style={{ background: `radial-gradient(circle at 50% 60%, ${rarityAccent.panelBg} 0%, transparent 68%)` }}
+		            />
+                {trackWatermarkUrl && (
+                  <div
+                    className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[80%] w-[80%] -translate-x-1/2 -translate-y-1/2 opacity-[0.16] mix-blend-screen"
+                    style={{
+                      background: `linear-gradient(180deg, ${trackAccent.color} 0%, ${trackAccent.glow} 100%)`,
+                      maskImage: `url(${trackWatermarkUrl})`,
+                      WebkitMaskImage: `url(${trackWatermarkUrl})`,
+                      maskRepeat: "no-repeat",
+                      WebkitMaskRepeat: "no-repeat",
+                      maskPosition: "center",
+                      WebkitMaskPosition: "center",
+                      maskSize: "contain",
+                      WebkitMaskSize: "contain",
+                      filter: `drop-shadow(0 0 18px ${trackAccent.glow})`,
+                    }}
+                  />
+                )}
 
-            {/* Top identity bar */}
+	            {/* Top identity bar */}
             <div className="absolute left-0 top-0 z-20 flex w-full items-start gap-3 p-4">
               {entity.trackType ? (
                 <div
@@ -631,17 +714,28 @@ export function WedgeDetail({
                   )}
                 </div>
                 <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-                  {entity.trackType && (
+	                  {entity.trackType && (
+	                    <span
+	                      className="rounded border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em]"
+	                      style={{ borderColor: trackAccent.border, backgroundColor: "rgba(6,6,12,0.28)", color: trackAccent.color }}
+	                    >
+	                      {localizedTrackType || entity.trackType}
+	                    </span>
+	                  )}
                     <span
-                      className="rounded border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white"
-                      style={{ borderColor: trackAccent.border, backgroundColor: trackAccent.bg }}
+                      className="rounded border px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.18em]"
+                      style={{
+                        borderColor: rarityAccent.panelBorder,
+                        backgroundColor: rarityAccent.badgeBg,
+                        color: rarityAccent.color,
+                        boxShadow: `0 0 14px ${rarityAccent.textGlow}`,
+                      }}
                     >
-                      {localizedTrackType || entity.trackType}
+                      {entity.rarity}★
                     </span>
-                  )}
-                  <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f3f4f6] backdrop-blur-sm">
-                    {getLocalizedWedgeSuitabilityType(dictionary, entity.suitability.type)}
-                  </span>
+	                  <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f3f4f6] backdrop-blur-sm">
+	                    {getLocalizedWedgeSuitabilityType(dictionary, entity.suitability.type)}
+	                  </span>
                   
                   {entity.suitability.elements?.map((el) => {
                     const locName = getLocalizedElementName(dictionary, el);
@@ -697,12 +791,12 @@ export function WedgeDetail({
                   <span style={{ opacity: 0.35 }}>{"☆".repeat(rarityEmpty)}</span>
                 </span>
               </div>
-              <div className="flex flex-col items-end gap-0.5">
-                <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">Tolerance Cost</span>
-                <span className="text-sm font-bold leading-none" style={{ color: trackAccent.color }}>
-                  ◆ {toleranceCostValue}
-                </span>
-              </div>
+	              <div className="flex flex-col items-end gap-0.5">
+	                <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">Tolerance Cost</span>
+	                <span className="text-sm font-bold leading-none" style={{ color: rarityAccent.color, textShadow: `0 0 10px ${rarityAccent.textGlow}` }}>
+	                  ◆ {toleranceCostValue}
+	                </span>
+	              </div>
             </div>
           </div>
 
@@ -710,17 +804,20 @@ export function WedgeDetail({
           <div className="flex h-full flex-col gap-3 overflow-y-auto p-4 pb-6 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[rgba(255,255,255,0.18)] [&::-webkit-scrollbar]:w-1.5">
 
             {/* Level slider */}
-            <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md">
-              <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-2.5">
-                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[var(--text-muted)]">Enhancement Level</p>
-              </div>
-              <div className="flex items-center gap-3 p-4">
-                <span
-                  className="w-[76px] shrink-0 rounded-lg border px-2 py-1.5 text-center text-[12px] font-bold tracking-wide text-white shadow-sm"
-                  style={{ borderColor: trackAccent.border, backgroundColor: trackAccent.bg }}
-                >
-                  +{normalizedLevel}
-                </span>
+	            <div
+                className="overflow-hidden rounded-xl border bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md"
+                style={{ borderColor: rarityAccent.panelBorder, boxShadow: `0 12px 30px -18px ${rarityAccent.shadow}` }}
+              >
+	              <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-2.5">
+	                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[var(--text-muted)]">Enhancement Level</p>
+	              </div>
+	              <div className="flex items-center gap-3 p-4">
+	                <span
+	                  className="w-[76px] shrink-0 rounded-lg border px-2 py-1.5 text-center text-[12px] font-bold tracking-wide text-white shadow-sm"
+	                  style={{ borderColor: rarityAccent.panelBorder, backgroundColor: rarityAccent.badgeBg, color: rarityAccent.color, boxShadow: `0 0 18px ${rarityAccent.textGlow}` }}
+	                >
+	                  +{normalizedLevel}
+	                </span>
                 <div className="flex-1">
                   <DetailSlider min={0} max={entity.maxLevel} value={normalizedLevel} onChange={setLevel} />
                 </div>
@@ -732,13 +829,16 @@ export function WedgeDetail({
 
 	            {/* Attributes */}
 	            {entity.attributes.length > 0 && (
-	              <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md">
-	                <div
-	                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
-	                  style={{ borderLeft: `3px solid ${trackAccent.color}` }}
-	                >
-	                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">Attributes</h2>
-	                </div>
+		              <div
+                    className="overflow-hidden rounded-xl border bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md"
+                    style={{ borderColor: rarityAccent.panelBorder, boxShadow: `0 12px 30px -18px ${rarityAccent.shadow}` }}
+                  >
+		                <div
+		                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
+		                  style={{ borderLeft: `3px solid ${rarityAccent.color}` }}
+		                >
+		                  <h2 className="text-sm font-bold uppercase tracking-wider text-white" style={{ textShadow: `0 0 14px ${rarityAccent.textGlow}` }}>Attributes</h2>
+		                </div>
 	                <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-2">
 	                  {entity.attributes.map((attribute) => {
 	                    const description = getLocalizedWedgeAttributeDescription(dictionary, attribute.label);
@@ -757,12 +857,12 @@ export function WedgeDetail({
 	                            {description}
 	                          </span>
 	                        )}
-	                        <span
-	                          className="font-display text-2xl font-bold"
-	                          style={{ color: trackAccent.color, textShadow: `0 0 14px ${trackAccent.glow}` }}
-	                        >
-	                          {valueStr}
-	                        </span>
+		                        <span
+		                          className="font-display text-2xl font-bold"
+		                          style={{ color: rarityAccent.color, textShadow: `0 0 14px ${rarityAccent.textGlow}` }}
+		                        >
+		                          {valueStr}
+		                        </span>
 	                      </div>
 	                    );
 	                  })}
@@ -772,19 +872,22 @@ export function WedgeDetail({
 
             {/* Effect block */}
             {effectDescription && (
-              <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md">
-                <div
-                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
-                  style={{ borderLeft: `3px solid ${trackAccent.color}` }}
-                >
-                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">Effect</h2>
-                  {entity.effect?.requiredCount != null && (
-                    <span
-                      className="rounded border px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em]"
-                      style={{ borderColor: trackAccent.border, backgroundColor: trackAccent.bg, color: trackAccent.color }}
-                    >
-                      ×{entity.effect.requiredCount}
-                    </span>
+	              <div
+                className="overflow-hidden rounded-xl border bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md"
+                style={{ borderColor: rarityAccent.panelBorder, boxShadow: `0 12px 30px -18px ${rarityAccent.shadow}` }}
+              >
+	                <div
+	                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
+	                  style={{ borderLeft: `3px solid ${rarityAccent.color}` }}
+	                >
+	                  <h2 className="text-sm font-bold uppercase tracking-wider text-white" style={{ textShadow: `0 0 14px ${rarityAccent.textGlow}` }}>Effect</h2>
+	                  {entity.effect?.requiredCount != null && (
+	                    <span
+	                      className="rounded border px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em]"
+	                      style={{ borderColor: rarityAccent.panelBorder, backgroundColor: rarityAccent.badgeBg, color: rarityAccent.color }}
+	                    >
+	                      ×{entity.effect.requiredCount}
+	                    </span>
                   )}
                 </div>
                 <div className="px-4 py-3">
