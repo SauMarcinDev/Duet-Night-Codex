@@ -62,3 +62,9 @@ If you violate these terms, your permission to use, copy, modify, or distribute 
 ## Questions
 
 If you want to use this project in a commercial context, obtain permission from the repository owner first.
+
+## Future Relicensing
+
+The repository owner may publish future versions of this project under different license terms.
+
+Any such change applies only to the version(s) explicitly released under the new license and does not retroactively revoke permissions already granted for earlier versions.

@@ -39,6 +39,8 @@ See [LICENSE.md](./LICENSE.md) and [DISCLAIMER.md](./DISCLAIMER.md) for details.
 
 Important note: because commercial use is restricted, this repository is not an OSI-style open source project in the strict legal sense. It is source-available for community use.
 
+The project license may be updated in future versions if the maintainer decides to relicense the project for broader community use.
+
 ## Disclaimer
 
 Duet Night Codex is not affiliated with, endorsed by, sponsored by, or approved by Pan Studio, Hero Games, or any related rights holder.
