@@ -564,39 +564,40 @@ export function WedgeDetail({
         };
       case 3:
         return {
-          color: "#81b8ff",
-          border: "rgba(129,184,255,0.44)",
-          shadow: "rgba(129,184,255,0.24)",
-          sparkle: "rgba(129,184,255,0.11)",
-          panelBg: "rgba(129,184,255,0.08)",
-          panelBorder: "rgba(129,184,255,0.18)",
-          badgeBg: "rgba(129,184,255,0.12)",
-          textGlow: "rgba(129,184,255,0.22)",
-          sheen: "rgba(214,231,255,0.12)",
+          color: "#79b4ff",
+          border: "rgba(121,180,255,0.52)",
+          shadow: "rgba(121,180,255,0.30)",
+          sparkle: "rgba(121,180,255,0.15)",
+          panelBg: "rgba(121,180,255,0.13)",
+          panelBorder: "rgba(121,180,255,0.24)",
+          badgeBg: "rgba(121,180,255,0.18)",
+          textGlow: "rgba(121,180,255,0.28)",
+          sheen: "rgba(214,231,255,0.16)",
         };
       case 2:
         return {
-          color: "#64d4c0",
-          border: "rgba(100,212,192,0.42)",
-          shadow: "rgba(100,212,192,0.22)",
-          sparkle: "rgba(100,212,192,0.10)",
-          panelBg: "rgba(100,212,192,0.08)",
-          panelBorder: "rgba(100,212,192,0.18)",
-          badgeBg: "rgba(100,212,192,0.12)",
-          textGlow: "rgba(100,212,192,0.20)",
-          sheen: "rgba(198,246,238,0.10)",
+          color: "#57dcc8",
+          border: "rgba(87,220,200,0.50)",
+          shadow: "rgba(87,220,200,0.28)",
+          sparkle: "rgba(87,220,200,0.14)",
+          panelBg: "rgba(87,220,200,0.12)",
+          panelBorder: "rgba(87,220,200,0.22)",
+          badgeBg: "rgba(87,220,200,0.17)",
+          textGlow: "rgba(87,220,200,0.26)",
+          sheen: "rgba(198,246,238,0.14)",
         };
+      case 1:
       default:
         return {
-          color: "#bdbdbd",
-          border: "rgba(189,189,189,0.40)",
-          shadow: "rgba(189,189,189,0.20)",
-          sparkle: "rgba(189,189,189,0.10)",
-          panelBg: "rgba(189,189,189,0.08)",
-          panelBorder: "rgba(189,189,189,0.16)",
-          badgeBg: "rgba(189,189,189,0.10)",
-          textGlow: "rgba(189,189,189,0.18)",
-          sheen: "rgba(235,235,235,0.10)",
+          color: "#d4d7de",
+          border: "rgba(212,215,222,0.48)",
+          shadow: "rgba(212,215,222,0.24)",
+          sparkle: "rgba(212,215,222,0.13)",
+          panelBg: "rgba(212,215,222,0.11)",
+          panelBorder: "rgba(212,215,222,0.22)",
+          badgeBg: "rgba(212,215,222,0.16)",
+          textGlow: "rgba(212,215,222,0.24)",
+          sheen: "rgba(245,247,250,0.14)",
         };
     }
   }, [entity.rarity]);
