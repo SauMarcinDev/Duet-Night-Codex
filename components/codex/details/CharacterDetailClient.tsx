@@ -14,6 +14,7 @@ import { CharacterIntronSection } from "@/components/codex/details/character/Cha
 import { CharacterConsonanceSection } from "@/components/codex/details/character/CharacterConsonanceSection";
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
 import { getNormalizedReleaseStatus } from "@/lib/release";
+import { getCharacterActiveBoostTotals } from "@/components/codex/details/character/skillTrainingBoosts";
 
 const ELEMENT_ATK_MAP: Record<string, string> = {
   Pyro: "ATK_Fire.name",
@@ -52,6 +53,7 @@ export function CharacterDetailClient({
     [character.characterSkillTree.ultimateLine.ultimateSkill.id]: 10,
     [character.characterSkillTree.passiveLine.corePassive.id]: 10,
   });
+  const [activeBoostIds, setActiveBoostIds] = useState<Record<number, boolean>>({});
 
   const levelData = getLevelData(level, "char") ?? { mult: 1, vol: 20, expMax: 0 };
 
@@ -72,15 +74,28 @@ export function CharacterDetailClient({
     [character.consonanceWeapon, consonanceWeapon]
   );
 
+  const activeBoostTotals = useMemo(
+    () => getCharacterActiveBoostTotals(character, activeBoostIds),
+    [character, activeBoostIds]
+  );
+
   const currentStats = useMemo(
-    () => ({
-      hp: Math.round(character.baseStats.hp * levelData.mult),
-      atk: character.baseStats.atk * levelData.mult,
-      def: character.baseStats.def,
-      shield: Math.round(character.baseStats.shield * levelData.mult),
-      sanity: character.baseStats.sanity,
-    }),
-    [character.baseStats, levelData.mult]
+    () => {
+      const hpBoostMultiplier = 1 + (activeBoostTotals.HP ?? 0) / 100;
+      const atkBoostMultiplier = 1 + (activeBoostTotals.ATK ?? 0) / 100;
+      const defBoostMultiplier = 1 + (activeBoostTotals.DEF ?? 0) / 100;
+      const shieldBoostMultiplier = 1 + (activeBoostTotals.Shield ?? 0) / 100;
+      const sanityBoostMultiplier = 1 + (activeBoostTotals.Sanity ?? 0) / 100;
+
+      return {
+        hp: Math.round(character.baseStats.hp * levelData.mult * hpBoostMultiplier),
+        atk: character.baseStats.atk * levelData.mult * atkBoostMultiplier,
+        def: character.baseStats.def * defBoostMultiplier,
+        shield: Math.round(character.baseStats.shield * levelData.mult * shieldBoostMultiplier),
+        sanity: Math.round(character.baseStats.sanity * sanityBoostMultiplier),
+      };
+    },
+    [activeBoostTotals, character.baseStats, levelData.mult]
   );
 
   const releaseStatus = useMemo(
@@ -100,6 +115,12 @@ export function CharacterDetailClient({
 
   const handleSkillLevelChange = (id: number, val: number) => {
     setSkillLevels((prev) => ({ ...prev, [id]: val }));
+  };
+  const handleBoostToggle = (id: number) => {
+    setActiveBoostIds((current) => ({
+      ...current,
+      [id]: !current[id],
+    }));
   };
 
   return (
@@ -151,6 +172,9 @@ export function CharacterDetailClient({
           t={t}
           skillLevels={skillLevels}
           onSkillLevelChange={handleSkillLevelChange}
+          activeBoostIds={activeBoostIds}
+          activeBoostTotals={activeBoostTotals}
+          onToggleBoost={handleBoostToggle}
         />
       )}
 

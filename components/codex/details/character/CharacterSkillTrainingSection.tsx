@@ -10,6 +10,7 @@ import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
+import { ActiveBoostIds, ActiveBoostTotals, getActiveBoostMetadata } from "@/components/codex/details/character/skillTrainingBoosts";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
 
@@ -41,6 +42,9 @@ type CharacterSkillTrainingSectionProps = {
   t: Translator;
   skillLevels: Record<number, number>;
   onSkillLevelChange: (id: number, val: number) => void;
+  activeBoostIds: ActiveBoostIds;
+  activeBoostTotals: ActiveBoostTotals;
+  onToggleBoost: (id: number) => void;
 };
 
 type SkillNode = {
@@ -345,25 +349,6 @@ function renderAttributeValue(
   );
 }
 
-function getActiveBoostMetadata(
-  boost: Character["characterSkillTree"]["combatLine"]["statBoost1"]
-) {
-  const boostAttribute = boost?.attributes?.[0];
-  if (!boostAttribute || !("value" in boostAttribute) || !("stat" in boostAttribute)) {
-    return null;
-  }
-  if (boostAttribute.stat === undefined || boostAttribute.value === undefined) {
-    return null;
-  }
-
-  return {
-    id: boost.id,
-    stat: boostAttribute.stat,
-    value: boostAttribute.value,
-    isPercentage: "isPercentage" in boostAttribute ? boostAttribute.isPercentage : false,
-  };
-}
-
 function getScalingFactorForAttribute(
   attr: RenderableAttribute,
   character: Character,
@@ -469,11 +454,13 @@ export function CharacterSkillTrainingSection({
   t,
   skillLevels,
   onSkillLevelChange,
+  activeBoostIds,
+  activeBoostTotals,
+  onToggleBoost,
 }: CharacterSkillTrainingSectionProps) {
   const { skillAttributeDecimals, showInternalIds } = useCodexSettings();
   const [hasHydrated, setHasHydrated] = useState(false);
   const [expandedScalingKeys, setExpandedScalingKeys] = useState<Record<string, boolean>>({});
-  const [activeBoostIds, setActiveBoostIds] = useState<Record<number, boolean>>({});
 
   useHydratingLayoutEffect(() => {
     setHasHydrated(true);
@@ -484,12 +471,6 @@ export function CharacterSkillTrainingSection({
     setExpandedScalingKeys((current) => ({
       ...current,
       [key]: !current[key],
-    }));
-  };
-  const toggleBoost = (id: number) => {
-    setActiveBoostIds((current) => ({
-      ...current,
-      [id]: !current[id],
     }));
   };
 
@@ -517,14 +498,6 @@ export function CharacterSkillTrainingSection({
       ],
     },
   ];
-  const activeBoostTotals = skillNodes.reduce<Partial<Record<string, number>>>((totals, node) => {
-    node.statBoosts?.forEach((boost) => {
-      const metadata = getActiveBoostMetadata(boost);
-      if (!metadata || !activeBoostIds[metadata.id]) return;
-      totals[metadata.stat] = (totals[metadata.stat] ?? 0) + metadata.value;
-    });
-    return totals;
-  }, {});
 
   return (
     <CollapsiblePanel title={t("ui.characterDetail.panels.skillTraining") || "Skill Training"} className="relative z-10 mt-4 w-full sm:mt-8">
@@ -553,7 +526,7 @@ export function CharacterSkillTrainingSection({
                               aria-pressed={isActive}
                               onClick={() => {
                                 if (metadata) {
-                                  toggleBoost(metadata.id);
+                                  onToggleBoost(metadata.id);
                                 }
                               }}
 		                          key={idx}
