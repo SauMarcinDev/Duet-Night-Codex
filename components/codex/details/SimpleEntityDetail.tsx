@@ -60,6 +60,7 @@ export function GeniemonDetail({
 }) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
   const [now] = useState<Date | null>(() => new Date());
+  const [hasHydrated, setHasHydrated] = useState(false);
   const [ascension, setAscension] = useState(0);
   const variants = useMemo(() => getGeniemonVariants(entity), [entity]);
   const resolvedInitialVariantId = useMemo(
@@ -75,13 +76,19 @@ export function GeniemonDetail({
     return () => window.cancelAnimationFrame(frame);
   }, [entity, resolvedInitialVariantId, variants]);
 
+  useEffect(() => {
+    setHasHydrated(true);
+  }, []);
+
   const releaseStatus = useMemo(() => getNormalizedReleaseStatus(entity, now), [entity, now]);
   const localizedElementName = getLocalizedElementName(dictionary, entity.element);
   const localizedCategoryName = getLocalizedGeniemonCategory(dictionary, entity.category);
   const localizedLocationName = getLocalizedGeniemonLocation(dictionary, entity.location);
   const selectedVariant = getGeniemonVariantById(entity, selectedVariantId);
   const displayName = getLocalizedGeniemonVariantName(dictionary, entity, selectedVariant);
-  const titleName = showInternalNames && entity.internalName
+  const shouldShowInternalIds = hasHydrated && showInternalIds;
+  const shouldShowInternalNames = hasHydrated && showInternalNames;
+  const titleName = shouldShowInternalNames && entity.internalName
     ? entity.internalName
     : (displayName || `Geniemon ${entity.id}`);
   const isShinyActiveGeniemon = entity.category === "Active" && selectedVariant.id === "shiny";
@@ -174,7 +181,7 @@ export function GeniemonDetail({
                   >
                     {titleName}
                   </h1>
-                  {showInternalIds && (
+                  {shouldShowInternalIds && (
                     <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
                       {entity.id}
                     </span>
@@ -457,8 +464,10 @@ export function WedgeDetail({
 }) {
   const { showInternalIds, useTrackShapeAsName } = useCodexSettings();
   const [now] = useState<Date | null>(() => new Date());
+  const [hasHydrated, setHasHydrated] = useState(false);
   const [level, setLevel] = useState(0);
   const releaseStatus = useMemo(() => getNormalizedReleaseStatus(entity, now), [entity, now]);
+  const shouldShowInternalIds = hasHydrated && showInternalIds;
   const normalizedLevel = Math.max(0, Math.min(level, entity.maxLevel));
   const displayName = getLocalizedWedgeName(dictionary, entity);
   const sourceLines = getLocalizedWedgeSources(dictionary, entity.source);
@@ -608,6 +617,10 @@ export function WedgeDetail({
   const isLegendaryWedge = entity.rarity >= 5;
   const trackWatermarkUrl = entity.trackType ? `/common/polarity/${trackAssetKey}.svg` : null;
 
+  useEffect(() => {
+    setHasHydrated(true);
+  }, []);
+
   return (
     <>
       <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
@@ -708,7 +721,7 @@ export function WedgeDetail({
                   <h1 className="line-clamp-2 min-w-0 font-display text-xl font-bold text-white drop-shadow-sm md:line-clamp-none">
                     {displayName}
                   </h1>
-                  {showInternalIds && (
+                  {shouldShowInternalIds && (
                     <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
                       {entity.id}
                     </span>
@@ -772,12 +785,13 @@ export function WedgeDetail({
 
             {/* Image stage */}
             <div className="relative flex h-full min-h-[320px] w-full flex-1 items-center justify-center p-12 pt-24 md:min-h-0">
-              <SmartImage
-                bases={getGenericEntityImageBases("wedges", entity.icon)}
-                alt={typeof entity.name === "string" ? entity.name : String(entity.id)}
-                className="relative z-10 h-full w-full max-h-[240px] object-contain drop-shadow-[0_18px_36px_rgba(0,0,0,0.80)] transition-transform duration-500 ease-out hover:scale-[1.03]"
-                fallback={<span className="text-white opacity-30">{entity.icon}</span>}
-              />
+	              <SmartImage
+	                bases={getGenericEntityImageBases("wedges", entity.icon)}
+	                alt={typeof entity.name === "string" ? entity.name : String(entity.id)}
+	                className="relative z-10 h-full w-full max-h-[240px] object-contain drop-shadow-[0_18px_36px_rgba(0,0,0,0.80)] transition-transform duration-500 ease-out hover:scale-[1.03]"
+	                formats={["webp"]}
+	                fallback={<span className="text-white opacity-30">{entity.icon}</span>}
+	              />
             </div>
 
             {/* Bottom identity strip */}
@@ -942,6 +956,8 @@ export function ItemDetail({
   dictionary?: Record<string, unknown>;
 }) {
   const { showInternalIds } = useCodexSettings();
+  const [hasHydrated, setHasHydrated] = useState(false);
+  const shouldShowInternalIds = hasHydrated && showInternalIds;
   const displayName = getLocalizedItemName(dictionary, entity);
   const description = getLocalizedItemDescription(dictionary, entity);
   const sourceLines = getLocalizedItemSources(dictionary, entity);
@@ -953,13 +969,17 @@ export function ItemDetail({
   const localizedCategory = getLocalizedItemCategory(dictionary, entity.category);
   const localizedType = entity.type ? getLocalizedItemType(dictionary, entity.type) : null;
 
+  useEffect(() => {
+    setHasHydrated(true);
+  }, []);
+
   return (
     <section className="rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] p-4">
       <div className="flex flex-wrap items-center gap-2">
         <h1 className="font-display text-4xl text-white">
           {displayName}
         </h1>
-        {showInternalIds && (
+        {shouldShowInternalIds && (
           <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
             {entity.id}
           </span>
@@ -968,15 +988,16 @@ export function ItemDetail({
       <div className="mt-3 grid grid-cols-1 gap-3 xl:grid-cols-[320px_minmax(0,1fr)]">
         <div className="rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] p-3">
           <div className="flex h-[250px] items-center justify-center overflow-hidden rounded border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.06)] text-sm text-[var(--text-muted)]">
-            <SmartImage
-              bases={getGenericEntityImageBases("items", entity.icon, {
-                category: entity.category,
-                type: entity.type,
-              })}
-              alt={displayName}
-              className="h-full w-full object-contain"
-              fallback={<span>{entity.icon}</span>}
-            />
+	            <SmartImage
+	              bases={getGenericEntityImageBases("items", entity.icon, {
+	                category: entity.category,
+	                type: entity.type,
+	              })}
+	              alt={displayName}
+	              className="h-full w-full object-contain"
+	              formats={["webp"]}
+	              fallback={<span>{entity.icon}</span>}
+	            />
           </div>
           <p className="mt-3 text-sm text-[var(--text-muted)]">{categoryLabel}: {localizedCategory}</p>
           {localizedType ? (
