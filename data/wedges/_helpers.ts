@@ -1,12 +1,21 @@
 import { DemonWedge, Rarity, ReleaseMetadata, TranslationKey, WedgeAttribute, WedgeCategory, WedgeSuitability, WedgeTrack } from "@/types";
 
+type WedgeScaleByOverride = {
+	levelOverride: number[];
+	base?: never;
+	incremental?: never;
+};
+
+type WedgeScaleByBase = {
+	base: number;
+	incremental?: number;
+	levelOverride?: never;
+};
+
 export type WedgeScaleDefinition =
 	| number[]
-	| {
-			base?: number;
-			incremental?: number;
-			levelOverride?: number[];
-		};
+	| WedgeScaleByOverride
+	| WedgeScaleByBase;
 
 export interface WedgeAttributeDefinition {
 	label: WedgeAttribute["label"];
