@@ -63,25 +63,30 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 	}, [activeTab, events]);
 
 	return (
-		<div>
-			<h2 className="heading-bar mb-4 text-xl">
-        {getNestedTranslation(uiDictionary, "ui.home.notices.heading", "Notices")}
-      </h2>
+			<div>
+				<h2 className="heading-bar mb-4 text-xl">
+	        {getNestedTranslation(uiDictionary, "ui.home.notices.heading", "Notices")}
+	      </h2>
 
-			<div className="mb-3 flex gap-1.5">
-				{TABS.map((tab) => (
-					<button
-						key={tab}
-						onClick={() => setActiveTab(tab)}
-						className={`tab-pill ${activeTab === tab ? "active" : ""}`}
-					>
-						{getNestedTranslation(uiDictionary, `ui.home.notices.tabs.${tab}`, tab)}
-					</button>
-				))}
-			</div>
+				<div className="mb-3 grid grid-cols-3 gap-1.5 sm:flex sm:flex-wrap">
+					{TABS.map((tab) => (
+						<button
+							key={tab}
+							onClick={() => setActiveTab(tab)}
+							className={`tab-pill min-w-0 px-2.5 text-[11px] sm:text-[13px] ${activeTab === tab ? "active" : ""}`}
+						>
+							<span className="hidden sm:inline">
+								{getNestedTranslation(uiDictionary, `ui.home.notices.tabs.${tab}`, tab)}
+							</span>
+							<span className="sm:hidden">
+								{getNestedTranslation(uiDictionary, `ui.timeline.categoriesCompact.${tab}`, tab)}
+							</span>
+						</button>
+					))}
+				</div>
 
-				<div className="min-h-[140px] space-y-1.5">
-					{filteredNotices.map((notice, i) => {
+					<div className="min-h-[140px] space-y-2">
+						{filteredNotices.map((notice, i) => {
 						const parsedStart = parseTimelineInput(notice.startDate, "startOfDay").date;
 						const parsedEnd = parseTimelineInput(notice.endDate, "endOfDay").date;
 						const isPast = parsedEnd.getTime() < now.getTime();
@@ -102,37 +107,37 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 								? "border-[rgba(240,201,109,0.18)] bg-[rgba(255,255,255,0.04)]"
 								: "border-[rgba(123,200,255,0.14)] bg-[rgba(255,255,255,0.035)]";
 
-						return (
-								<div
-									key={notice.id}
-									className={`group fade-in cursor-pointer rounded-xl border px-3 py-2 transition-all duration-200 hover:translate-x-1 hover:border-[rgba(255,255,255,0.14)] hover:bg-[rgba(255,255,255,0.07)] ${cardClasses}`}
-									style={{ animationDelay: `${i * 40}ms` }}
-								>
-									<div className="flex items-start justify-between gap-2">
-											<div className="flex min-w-0 items-center gap-2">
-												<span className={`inline-flex shrink-0 items-center rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.18em] ${statusClasses}`}>
-													{statusLabel}
-												</span>
-												<span className="truncate text-sm font-semibold leading-snug text-white transition-colors group-hover:text-[var(--accent-gold)]">
-													{notice.title}
-													{notice.titleSuffix}
-												</span>
-											</div>
-										{(notice.subtitle || notice.subtitleSuffix) && (
-											<span className="shrink-0 truncate pl-2 text-[8px] font-bold uppercase tracking-widest text-[var(--accent-gold)] opacity-60">
-												{notice.subtitle}
-												{notice.subtitleSuffix && (
-													<span style={{ color: notice.subtitleSuffixColor }}>
+							return (
+									<div
+										key={notice.id}
+										className={`group fade-in cursor-pointer rounded-xl border px-3 py-2.5 transition-all duration-200 hover:translate-x-1 hover:border-[rgba(255,255,255,0.14)] hover:bg-[rgba(255,255,255,0.07)] sm:px-3 sm:py-2 ${cardClasses}`}
+										style={{ animationDelay: `${i * 40}ms` }}
+									>
+										<div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-2">
+												<div className="flex min-w-0 items-start gap-2">
+													<span className={`inline-flex shrink-0 items-center rounded-full border px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.18em] ${statusClasses}`}>
+														{statusLabel}
+													</span>
+													<span className="line-clamp-2 min-w-0 text-[13px] font-semibold leading-snug text-white transition-colors group-hover:text-[var(--accent-gold)] sm:truncate sm:text-sm">
+														{notice.title}
+														{notice.titleSuffix}
+													</span>
+												</div>
+											{(notice.subtitle || notice.subtitleSuffix) && (
+												<span className="block min-w-0 pl-0 text-[8px] font-bold uppercase tracking-[0.14em] text-[var(--accent-gold)] opacity-60 sm:shrink-0 sm:truncate sm:pl-2 sm:tracking-widest">
+													{notice.subtitle}
+													{notice.subtitleSuffix && (
+														<span style={{ color: notice.subtitleSuffixColor }}>
 														{notice.subtitleSuffix}
 													</span>
 												)}
-											</span>
-										)}
-									</div>
-									<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-wider text-[var(--text-faint)]">
-										{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
-										{notice.endDate !== notice.startDate
-											? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
+												</span>
+											)}
+										</div>
+										<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-faint)]">
+											{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
+											{notice.endDate !== notice.startDate
+												? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
 										: ""}
 								</span>
 							</div>
