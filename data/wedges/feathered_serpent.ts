@@ -18,8 +18,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1513.description',
 			params: [{ values: { base: 128 }, isPercentage: true }],
@@ -40,8 +38,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1522.description',
 			params: [{ values: { base: 10 }, isPercentage: true }],
@@ -62,8 +58,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1502.description',
 			params: [{ values: { base: 256 }, isPercentage: true }],
@@ -84,8 +78,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1532.description',
 			params: [{ values: { base: 256 }, isPercentage: true }],
@@ -106,8 +98,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1512.description',
 			params: [{ values: { base: 6 } }],
@@ -151,8 +141,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1525.description',
 			params: [{ values: { base: 3 }, isPercentage: true }, { values: { base: 5 } }],
@@ -196,8 +184,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1526.description',
 			params: [{ values: { base: 15 }, isPercentage: true }],
@@ -218,8 +204,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1523.description',
 			params: [{ values: { base: 300 } }],
@@ -240,8 +224,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 2, incremental: 1 },
 		toleranceDerivedAttributes: [{ label: 'attributes.ToleranceCap', multiplier: 2.5, rounding: 'floor' }],
-		attributes: [
-		],
 		effect: {
 			description: '1524.description',
 			params: [{ values: { base: -50 }, isPercentage: true }, { values: { base: 20 }, isPercentage: true }],

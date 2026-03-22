@@ -3,10 +3,10 @@ import { DemonWedge, Rarity, ReleaseMetadata, TranslationKey, WedgeAttribute, We
 export type WedgeScaleDefinition =
 	| number[]
 	| {
-		base: number;
-		incremental?: number;
-		levelOverride?: number[];
-	};
+			base?: number;
+			incremental?: number;
+			levelOverride?: number[];
+		};
 
 export interface WedgeAttributeDefinition {
 	label: WedgeAttribute["label"];
@@ -46,7 +46,7 @@ export interface DemonWedgeDefinition extends ReleaseMetadata {
 	suitability: WedgeSuitability;
 	toleranceCost: WedgeScaleDefinition;
 	toleranceDerivedAttributes?: WedgeToleranceDerivedAttributeDefinition[];
-	attributes: WedgeAttributeDefinition[];
+	attributes?: WedgeAttributeDefinition[];
 	effect?: WedgeEffectDefinition;
 	source: DemonWedge["source"];
 	blueprintSources?: DemonWedge["blueprintSources"];
@@ -100,20 +100,25 @@ export function resolveWedgeScale(
 		return [...override];
 	}
 
+	if (typeof scale.base !== "number") {
+		throw new Error(`${context} requires either levelOverride or base.`);
+	}
+
+	const base = scale.base;
 	const incremental = scale.incremental ?? 0;
-	return Array.from({ length: maxLevel + 1 }, (_, level) => scale.base + incremental * level);
+	return Array.from({ length: maxLevel + 1 }, (_, level) => base + incremental * level);
 }
 
 export function createDemonWedge(definition: DemonWedgeDefinition): DemonWedge {
 	const maxLevel = definition.maxLevel ?? getDefaultWedgeMaxLevel(definition.rarity);
 	const resolvedToleranceCost = resolveWedgeScale(definition.toleranceCost, maxLevel, `Wedge ${definition.id} toleranceCost`);
-		const derivedAttributes = (definition.toleranceDerivedAttributes ?? []).map((attribute) => ({
-			label: attribute.label,
-			isPercentage: attribute.isPercentage ?? false,
-			values: resolvedToleranceCost.map((cost) => (
-				applyDerivedRounding(cost * attribute.multiplier, attribute.rounding)
-			)),
-		}));
+	const derivedAttributes = (definition.toleranceDerivedAttributes ?? []).map((attribute) => ({
+		label: attribute.label,
+		isPercentage: attribute.isPercentage ?? false,
+		values: resolvedToleranceCost.map((cost) => (
+			applyDerivedRounding(cost * attribute.multiplier, attribute.rounding)
+		)),
+	}));
 
 	return {
 		...definition,
@@ -122,10 +127,10 @@ export function createDemonWedge(definition: DemonWedgeDefinition): DemonWedge {
 		toleranceCost: resolvedToleranceCost,
 		attributes: [
 			...derivedAttributes,
-			...definition.attributes.map((attribute, index) => ({
-			label: attribute.label,
-			isPercentage: attribute.isPercentage ?? false,
-			values: resolveWedgeScale(attribute.values, maxLevel, `Wedge ${definition.id} attribute[${index}] (${String(attribute.label)})`),
+			...(definition.attributes ?? []).map((attribute, index) => ({
+				label: attribute.label,
+				isPercentage: attribute.isPercentage ?? false,
+				values: resolveWedgeScale(attribute.values, maxLevel, `Wedge ${definition.id} attribute[${index}] (${String(attribute.label)})`),
 			})),
 		],
 		effect: definition.effect

@@ -79,7 +79,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 15, 23, 30] },
+				values: { levelOverride: [8, 15, 23, 30] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward1001_dungeon91101', kind: 'drop' }],
@@ -209,7 +209,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 15, 23, 30] },
+				values: { levelOverride: [8, 15, 23, 30] },
 			},
 			{
 				label: 'attributes.CriUp',
@@ -284,7 +284,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 3, levelOverride: [3, 6, 10, 13, 16, 20] },
+				values: { levelOverride: [3, 6, 10, 13, 16, 20] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward3003_dungeon90167', kind: 'drop' }, { text: 'sources.entries.drop.reward3001_dungeon90161', kind: 'drop' }],
@@ -304,7 +304,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Smash',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -324,7 +324,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Slash',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -344,7 +344,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Spike',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -364,7 +364,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkRangeUp',
 				isPercentage: false,
-				values: { base: 0.17, levelOverride: [0.17, 0.33, 0.5, 0.67, 0.84, 1] },
+				values: { levelOverride: [0.17, 0.33, 0.5, 0.67, 0.84, 1] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward3004_dungeon90168', kind: 'drop' }, { text: 'sources.entries.drop.reward3002_dungeon90162', kind: 'drop' }],
@@ -385,7 +385,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -406,7 +406,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 25, 38, 50, 63, 75] },
+				values: { levelOverride: [13, 25, 38, 50, 63, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -427,7 +427,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -448,7 +448,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -469,7 +469,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 7, levelOverride: [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 75] },
+				values: { levelOverride: [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -535,7 +535,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 27, 41, 54, 68, 82, 95, 109, 122, 136, 150] },
+				values: { levelOverride: [14, 27, 41, 54, 68, 82, 95, 109, 122, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -557,7 +557,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 7, levelOverride: [7, 14, 20, 27, 34, 41, 48, 54, 61, 68, 75] },
+				values: { levelOverride: [7, 14, 20, 27, 34, 41, 48, 54, 61, 68, 75] },
 			},
 			{
 				label: 'attributes.CriUp',
@@ -633,7 +633,7 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkRangeUp',
 				isPercentage: false,
-				values: { base: 0.23, levelOverride: [0.23, 0.45, 0.68, 0.91, 1.14, 1.36, 1.59, 1.82, 2.04, 2.27, 2.5] },
+				values: { levelOverride: [0.23, 0.45, 0.68, 0.91, 1.14, 1.36, 1.59, 1.82, 2.04, 2.27, 2.5] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],

@@ -730,43 +730,45 @@ export function WedgeDetail({
               </div>
             </div>
 
-            {/* Attributes */}
-            <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md">
-              <div
-                className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
-                style={{ borderLeft: `3px solid ${trackAccent.color}` }}
-              >
-                <h2 className="text-sm font-bold uppercase tracking-wider text-white">Attributes</h2>
-              </div>
-              <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-2">
-                {entity.attributes.map((attribute) => {
-                  const description = getLocalizedWedgeAttributeDescription(dictionary, attribute.label);
-                  const rawValue = attribute.values[normalizedLevel] ?? attribute.values[0];
-                  const valueStr = `${formatSignedWedgeValue(rawValue)}${attribute.isPercentage ? "%" : ""}`;
-                  return (
-                    <div
-                      key={String(attribute.label)}
-                      className="flex flex-col gap-1 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-2.5"
-                    >
-                      <span className="text-[9px] font-bold uppercase tracking-widest text-[var(--text-muted)] opacity-80">
-                        {getLocalizedWedgeAttributeLabel(dictionary, attribute.label)}
-                      </span>
-                      {description && (
-                        <span className="text-[10px] leading-relaxed text-[rgba(255,255,255,0.45)]">
-                          {description}
-                        </span>
-                      )}
-                      <span
-                        className="font-display text-2xl font-bold"
-                        style={{ color: trackAccent.color, textShadow: `0 0 14px ${trackAccent.glow}` }}
-                      >
-                        {valueStr}
-                      </span>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
+	            {/* Attributes */}
+	            {entity.attributes.length > 0 && (
+	              <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.60)] shadow-lg backdrop-blur-md">
+	                <div
+	                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
+	                  style={{ borderLeft: `3px solid ${trackAccent.color}` }}
+	                >
+	                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">Attributes</h2>
+	                </div>
+	                <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-2">
+	                  {entity.attributes.map((attribute) => {
+	                    const description = getLocalizedWedgeAttributeDescription(dictionary, attribute.label);
+	                    const rawValue = attribute.values[normalizedLevel] ?? attribute.values[0];
+	                    const valueStr = `${formatSignedWedgeValue(rawValue)}${attribute.isPercentage ? "%" : ""}`;
+	                    return (
+	                      <div
+	                        key={String(attribute.label)}
+	                        className="flex flex-col gap-1 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-2.5"
+	                      >
+	                        <span className="text-[9px] font-bold uppercase tracking-widest text-[var(--text-muted)] opacity-80">
+	                          {getLocalizedWedgeAttributeLabel(dictionary, attribute.label)}
+	                        </span>
+	                        {description && (
+	                          <span className="text-[10px] leading-relaxed text-[rgba(255,255,255,0.45)]">
+	                            {description}
+	                          </span>
+	                        )}
+	                        <span
+	                          className="font-display text-2xl font-bold"
+	                          style={{ color: trackAccent.color, textShadow: `0 0 14px ${trackAccent.glow}` }}
+	                        >
+	                          {valueStr}
+	                        </span>
+	                      </div>
+	                    );
+	                  })}
+	                </div>
+	              </div>
+	            )}
 
             {/* Effect block */}
             {effectDescription && (

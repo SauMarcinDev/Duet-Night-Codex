@@ -16,8 +16,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1811.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -36,8 +34,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1812.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -56,8 +52,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1804.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -76,8 +70,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1808.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -96,8 +88,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1803.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -116,8 +106,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1809.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -136,8 +124,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1806.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -156,8 +142,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1807.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -176,8 +160,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1802.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -196,8 +178,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1810.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -216,8 +196,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1801.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -236,8 +214,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1805.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -256,8 +232,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1811.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -277,8 +251,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1812.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -298,8 +270,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1804.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -319,8 +289,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1808.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -340,8 +308,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1803.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -361,8 +327,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1809.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -382,8 +346,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1806.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -403,8 +365,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1807.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -424,8 +384,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1802.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -445,8 +403,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1810.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -466,8 +422,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1801.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
@@ -487,8 +441,6 @@ export const JORMUNGAND_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 4, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1805.description',
 			params: [{ values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],

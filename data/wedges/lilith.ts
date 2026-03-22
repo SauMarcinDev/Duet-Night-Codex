@@ -79,7 +79,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 15, 23, 30] },
+				values: { levelOverride: [8, 15, 23, 30] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward1003_dungeon91103', kind: 'drop' }],
@@ -209,7 +209,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 15, 23, 30] },
+				values: { levelOverride: [8, 15, 23, 30] },
 			},
 			{
 				label: 'attributes.CriUp',
@@ -304,7 +304,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Smash',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -324,7 +324,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Slash',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -364,7 +364,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Spike',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -437,7 +437,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -458,7 +458,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 			{
 				label: 'attributes.AtkSpeedUp',
@@ -484,7 +484,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 25, 38, 50, 63, 75] },
+				values: { levelOverride: [13, 25, 38, 50, 63, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -505,7 +505,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.BulletMax',
 				isPercentage: true,
-				values: { base: 33, levelOverride: [33, 66, 99, 132, 165, 200] },
+				values: { levelOverride: [33, 66, 99, 132, 165, 200] },
 			},
 			{
 				label: 'attributes.AttackSpeed_Reload',
@@ -531,7 +531,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -552,12 +552,12 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 27, 40, 53, 67, 80] },
+				values: { levelOverride: [13, 27, 40, 53, 67, 80] },
 			},
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 27, 40, 53, 67, 80] },
+				values: { levelOverride: [13, 27, 40, 53, 67, 80] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward5004_dungeon90166', kind: 'drop' }],
@@ -578,7 +578,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MultiShootUpLayer',
 				isPercentage: true,
-				values: { base: 33, levelOverride: [33, 66, 99, 132, 165, 200] },
+				values: { levelOverride: [33, 66, 99, 132, 165, 200] },
 			},
 		],
 		effect: {
@@ -603,7 +603,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 17, levelOverride: [17, 33, 50, 67, 84, 100] },
+				values: { levelOverride: [17, 33, 50, 67, 84, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
@@ -651,7 +651,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -771,7 +771,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MultiShootUpLayer',
 				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 27, 41, 54, 68, 82, 95, 109, 122, 136, 150] },
+				values: { levelOverride: [14, 27, 41, 54, 68, 82, 95, 109, 122, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -820,7 +820,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 27, 41, 54, 68, 82, 95, 109, 122, 136, 150] },
+				values: { levelOverride: [14, 27, 41, 54, 68, 82, 95, 109, 122, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -842,7 +842,7 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 7, levelOverride: [7, 14, 20, 27, 34, 41, 48, 54, 61, 68, 75] },
+				values: { levelOverride: [7, 14, 20, 27, 34, 41, 48, 54, 61, 68, 75] },
 			},
 			{
 				label: 'attributes.CriUp',
@@ -892,11 +892,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 				label: 'attributes.CrdUp',
 				isPercentage: true,
 				values: { base: 20, incremental: 20 },
-			},
-			{
-				label: 'attributes.RayLength',
-				isPercentage: true,
-				values: { base: 10, incremental: 10 },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],

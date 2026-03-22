@@ -16,8 +16,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 11, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1313.description',
 			params: [{ values: { base: 4, incremental: 4 }, isPercentage: true }],
@@ -40,12 +38,12 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxHp',
 				isPercentage: true,
-				values: { base: -5, levelOverride: [-5, -9, -14, -18, -23, -27] },
+				values: { levelOverride: [-5, -9, -14, -18, -23, -27] },
 			},
 			{
 				label: 'attributes.MaxEs',
 				isPercentage: true,
-				values: { base: -5, levelOverride: [-5, -9, -14, -18, -23, -27] },
+				values: { levelOverride: [-5, -9, -14, -18, -23, -27] },
 			},
 		],
 		effect: {
@@ -66,8 +64,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 12, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1311.description',
 			params: [{ values: { base: 2, incremental: 2 }, isPercentage: true }, { values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 30 } }, { values: { base: 15 } }],
@@ -86,8 +82,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1316.description',
 			params: [{ values: { base: 7, incremental: 7 }, isPercentage: true }],
@@ -106,8 +100,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 11, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1315.description',
 			params: [{ values: { base: 4, incremental: 4 }, isPercentage: true }],
@@ -126,8 +118,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 11, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1314.description',
 			params: [{ values: { base: 0.2, incremental: 0.2 }, isPercentage: true }],
@@ -146,8 +136,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 8, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1313.description',
 			params: [{ values: { base: 4, incremental: 4 }, isPercentage: true }],
@@ -171,17 +159,17 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxHp',
 				isPercentage: true,
-				values: { base: -5, levelOverride: [-5, -9, -14, -18, -23, -27, -32, -36, -41, -45, -50] },
+				values: { levelOverride: [-5, -9, -14, -18, -23, -27, -32, -36, -41, -45, -50] },
 			},
 			{
 				label: 'attributes.MaxEs',
 				isPercentage: true,
-				values: { base: -5, levelOverride: [-5, -9, -14, -18, -23, -27, -32, -36, -41, -45, -50] },
+				values: { levelOverride: [-5, -9, -14, -18, -23, -27, -32, -36, -41, -45, -50] },
 			},
 		],
 		effect: {
 			description: '1312.description',
-			params: [{ values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 64, 73, 82, 91, 100] }, isPercentage: true }, { values: { base: 30 } }],
+			params: [{ values: { levelOverride: [9, 18, 27, 36, 45, 54, 64, 73, 82, 91, 100] }, isPercentage: true }, { values: { base: 30 } }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7002_dungeon91138', kind: 'drop' }],
@@ -198,8 +186,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1311.description',
 			params: [{ values: { base: 2, incremental: 2 }, isPercentage: true }, { values: { base: 1, incremental: 1 }, isPercentage: true }, { values: { base: 30 } }, { values: { base: 15 } }],
@@ -219,8 +205,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 6, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1316.description',
 			params: [{ values: { base: 7, incremental: 7 }, isPercentage: true }],
@@ -240,8 +224,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 8, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1315.description',
 			params: [{ values: { base: 4, incremental: 4 }, isPercentage: true }],
@@ -261,8 +243,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'Character' },
 		toleranceCost: { base: 8, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '1314.description',
 			params: [{ values: { base: 0.2, incremental: 0.2 }, isPercentage: true }],

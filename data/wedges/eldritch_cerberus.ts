@@ -19,7 +19,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 1.2, levelOverride: [1.2, 2.4, 3.6, 5] },
+				values: { levelOverride: [1.2, 2.4, 3.6, 5] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -59,7 +59,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 3.7, levelOverride: [3.7, 7.4, 11.1, 15] },
+				values: { levelOverride: [3.7, 7.4, 11.1, 15] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -299,7 +299,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 3.3, levelOverride: [3.3, 6.6, 9.9, 13.2, 16.5, 20] },
+				values: { levelOverride: [3.3, 6.6, 9.9, 13.2, 16.5, 20] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -359,7 +359,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -419,7 +419,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -459,7 +459,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -480,7 +480,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 4.1, levelOverride: [4.1, 8.2, 12.3, 16.4, 20.5, 25] },
+				values: { levelOverride: [4.1, 8.2, 12.3, 16.4, 20.5, 25] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -543,7 +543,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
+				values: { levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -606,7 +606,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
+				values: { levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -648,7 +648,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
+				values: { levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -667,14 +667,9 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 18, incremental: 2 },
 		attributes: [
 			{
-				label: 'attributes.SlideAttackRate',
-				isPercentage: true,
-				values: { base: 7.3, levelOverride: [7.3, 14.6, 21.9, 29.2, 36.5, 43.8, 51.1, 58.4, 65.7, 73, 80] },
-			},
-			{
 				label: 'attributes.AttackSpeed_SlideAttack',
 				isPercentage: true,
-				values: { base: 3.6, levelOverride: [3.6, 7.2, 10.8, 14.4, 18, 21.6, 25.2, 28.8, 32.4, 36, 40] },
+				values: { levelOverride: [3.6, 7.2, 10.8, 14.4, 18, 21.6, 25.2, 28.8, 32.4, 36, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -696,7 +691,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 4.5, levelOverride: [4.5, 9, 13.5, 18, 22.5, 27, 31.5, 36, 40.5, 45, 50] },
+				values: { levelOverride: [4.5, 9, 13.5, 18, 22.5, 27, 31.5, 36, 40.5, 45, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -718,7 +713,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Smash',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -738,14 +733,9 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 18, incremental: 2 },
 		attributes: [
 			{
-				label: 'attributes.FallAttackRate',
-				isPercentage: true,
-				values: { base: 7.3, levelOverride: [7.3, 14.6, 21.9, 29.2, 36.5, 43.8, 51.1, 58.4, 65.7, 73, 80] },
-			},
-			{
 				label: 'attributes.AttackSpeed_FallAttack',
 				isPercentage: true,
-				values: { base: 3.6, levelOverride: [3.6, 7.2, 10.8, 14.4, 18, 21.6, 25.2, 28.8, 32.4, 36, 40] },
+				values: { levelOverride: [3.6, 7.2, 10.8, 14.4, 18, 21.6, 25.2, 28.8, 32.4, 36, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -767,7 +757,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Slash',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -785,8 +775,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'MeleeConsonance' },
 		toleranceCost: { base: 16, incremental: 2 },
-		attributes: [
-		],
 		effect: {
 			description: '4205.description',
 			params: [{ values: { base: 12, incremental: 12 }, isPercentage: true }],
@@ -810,7 +798,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -830,14 +818,9 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 18, incremental: 2 },
 		attributes: [
 			{
-				label: 'attributes.NormalAttackRate',
-				isPercentage: true,
-				values: { base: 7.3, levelOverride: [7.3, 14.6, 21.9, 29.2, 36.5, 43.8, 51.1, 58.4, 65.7, 73, 80] },
-			},
-			{
 				label: 'attributes.AtkRangeUp',
 				isPercentage: false,
-				values: { base: 0.09, levelOverride: [0.09, 0.18, 0.27, 0.36, 0.45, 0.54, 0.63, 0.72, 0.81, 0.9, 1] },
+				values: { levelOverride: [0.09, 0.18, 0.27, 0.36, 0.45, 0.54, 0.63, 0.72, 0.81, 0.9, 1] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -859,7 +842,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -881,7 +864,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Spike',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -903,7 +886,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -921,8 +904,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		maxLevel: 10,
 		suitability: { type: 'MeleeConsonance' },
 		toleranceCost: { base: 16, incremental: 2 },
-		attributes: [
-		],
 		effect: {
 			description: '4204.description',
 			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 10, incremental: 1 } }, { values: { base: 5 } }],
@@ -968,7 +949,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -990,12 +971,12 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 10.9, levelOverride: [10.9, 21.8, 32.7, 43.6, 54.5, 65.4, 76.3, 87.2, 98.1, 109, 120] },
+				values: { levelOverride: [10.9, 21.8, 32.7, 43.6, 54.5, 65.4, 76.3, 87.2, 98.1, 109, 120] },
 			},
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 7.3, levelOverride: [7.3, 14.6, 21.9, 29.2, 36.5, 43.8, 51.1, 58.4, 65.7, 73, 80] },
+				values: { levelOverride: [7.3, 14.6, 21.9, 29.2, 36.5, 43.8, 51.1, 58.4, 65.7, 73, 80] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],

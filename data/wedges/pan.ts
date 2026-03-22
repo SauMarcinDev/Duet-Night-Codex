@@ -19,7 +19,7 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.SkillSustain',
 				isPercentage: true,
-				values: { base: 3, levelOverride: [3, 7, 10, 13, 17, 20] },
+				values: { levelOverride: [3, 7, 10, 13, 17, 20] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward4005_dungeon91111', kind: 'drop' }],
@@ -39,7 +39,7 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.SkillEfficiency',
 				isPercentage: true,
-				values: { base: 3, levelOverride: [3, 5, 8, 11, 13, 16] },
+				values: { levelOverride: [3, 5, 8, 11, 13, 16] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward4003_dungeon91109', kind: 'drop' }],
@@ -200,7 +200,7 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.SkillSustain',
 				isPercentage: true,
-				values: { base: 6, levelOverride: [6, 13, 20, 26, 33, 40] },
+				values: { levelOverride: [6, 13, 20, 26, 33, 40] },
 			},
 			{
 				label: 'attributes.SkillRangeUp',
@@ -226,7 +226,7 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.SkillRangeUp',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 34, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 34, 42, 50] },
 			},
 			{
 				label: 'attributes.SkillIntensity',

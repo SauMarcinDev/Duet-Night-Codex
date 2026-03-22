@@ -45,12 +45,12 @@ export const SIREN_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxSp',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 55, 64, 73, 82, 91, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 55, 64, 73, 82, 91, 100] },
 			},
 			{
 				label: 'attributes.SkillEfficiency',
 				isPercentage: true,
-				values: { base: 3, levelOverride: [3, 6, 9, 12, 15, 17, 20, 23, 26, 29, 32] },
+				values: { levelOverride: [3, 6, 9, 12, 15, 17, 20, 23, 26, 29, 32] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],

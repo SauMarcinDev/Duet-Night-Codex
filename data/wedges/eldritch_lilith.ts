@@ -19,7 +19,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 1.2, levelOverride: [1.2, 2.4, 3.6, 5] },
+				values: { levelOverride: [1.2, 2.4, 3.6, 5] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -59,7 +59,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 3.7, levelOverride: [3.7, 7.4, 11.1, 15] },
+				values: { levelOverride: [3.7, 7.4, 11.1, 15] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -299,7 +299,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 3.3, levelOverride: [3.3, 6.6, 9.9, 13.2, 16.5, 20] },
+				values: { levelOverride: [3.3, 6.6, 9.9, 13.2, 16.5, 20] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -359,7 +359,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -379,7 +379,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MultiShootUpLayer',
 				isPercentage: true,
-				values: { base: 3.3, levelOverride: [3.3, 6.6, 9.9, 13.2, 16.5, 20] },
+				values: { levelOverride: [3.3, 6.6, 9.9, 13.2, 16.5, 20] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -439,7 +439,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -459,7 +459,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -480,7 +480,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 4.1, levelOverride: [4.1, 8.2, 12.3, 16.4, 20.5, 25] },
+				values: { levelOverride: [4.1, 8.2, 12.3, 16.4, 20.5, 25] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -543,7 +543,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
+				values: { levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -564,7 +564,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MultiShootUpLayer',
 				isPercentage: true,
-				values: { base: 4.1, levelOverride: [4.1, 8.2, 12.3, 16.4, 20.5, 25] },
+				values: { levelOverride: [4.1, 8.2, 12.3, 16.4, 20.5, 25] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -627,7 +627,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
+				values: { levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -648,7 +648,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
+				values: { levelOverride: [8.3, 16.6, 24.9, 33.2, 41.5, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
@@ -669,7 +669,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AtkSpeedUp',
 				isPercentage: true,
-				values: { base: 4.5, levelOverride: [4.5, 9, 13.5, 18, 22.5, 27, 31.5, 36, 40.5, 45, 50] },
+				values: { levelOverride: [4.5, 9, 13.5, 18, 22.5, 27, 31.5, 36, 40.5, 45, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -691,7 +691,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Smash',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -713,7 +713,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Slash',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -735,7 +735,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CriUp',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -757,7 +757,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MultiShootUpLayer',
 				isPercentage: true,
-				values: { base: 4.5, levelOverride: [4.5, 9, 13.5, 18, 22.5, 27, 31.5, 36, 40.5, 45, 50] },
+				values: { levelOverride: [4.5, 9, 13.5, 18, 22.5, 27, 31.5, 36, 40.5, 45, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -779,7 +779,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -801,7 +801,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK_Spike',
 				isPercentage: true,
-				values: { base: 13.6, levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
+				values: { levelOverride: [13.6, 27.2, 40.8, 54.4, 68, 81.6, 95.2, 108.8, 122.4, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -823,7 +823,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.CrdUp',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -845,7 +845,7 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.TriggerProb',
 				isPercentage: true,
-				values: { base: 9, levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
+				values: { levelOverride: [9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 100] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],

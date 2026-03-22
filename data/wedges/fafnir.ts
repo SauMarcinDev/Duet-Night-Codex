@@ -55,8 +55,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 5, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3332.description',
 			params: [{ values: { base: 5, incremental: 5 }, isPercentage: true }],
@@ -94,11 +92,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 3, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3322.description',
-			params: [{ values: { base: 15, levelOverride: [15, 30, 45, 60, 75, 100] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [15, 30, 45, 60, 75, 100] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward4003_dungeon91109', kind: 'drop' }, { text: 'sources.entries.drop.reward4001_dungeon91107', kind: 'drop' }],
 	},
@@ -133,11 +129,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 7, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3331.description',
-			params: [{ values: { base: 10 } }, { values: { base: 1.6, levelOverride: [1.6, 3.2, 5, 6.6, 8.2, 10] }, isPercentage: true }, { values: { base: 5 } }],
+			params: [{ values: { base: 10 } }, { values: { levelOverride: [1.6, 3.2, 5, 6.6, 8.2, 10] }, isPercentage: true }, { values: { base: 5 } }],
 		},
 		source: [{ text: 'sources.entries.drop.reward4005_dungeon91111', kind: 'drop' }],
 	},
@@ -152,8 +146,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 5, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3311.description',
 			params: [{ values: { base: 2.5, incremental: 2.5 }, isPercentage: true }],
@@ -191,8 +183,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 5, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3321.description',
 			params: [{ values: { base: 5, incremental: 5 }, isPercentage: true }, { values: { base: 5 } }, { values: { base: 5 } }],
@@ -211,13 +201,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 12, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.RayLength',
-				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 16, 24, 33, 41, 50] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward6007_dungeon91124', kind: 'drop' }, { text: 'sources.entries.drop.reward6001_dungeon91118', kind: 'drop' }, { text: 'sources.entries.drop.reward5506_dungeon91117', kind: 'drop' }],
 	},
 	// Archive: Fafnir Ⅷ
@@ -232,11 +215,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3703.description',
-			params: [{ values: { base: 8.3, levelOverride: [8.3, 16.6, 24.9, 33.3, 41.6, 50] }, isPercentage: true }, { values: { base: 120, incremental: 120 }, isPercentage: true }],
+			params: [{ values: { levelOverride: [8.3, 16.6, 24.9, 33.3, 41.6, 50] }, isPercentage: true }, { values: { base: 120, incremental: 120 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward5005_dungeon90169', kind: 'drop' }],
 	},
@@ -252,8 +233,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3343.description',
 			params: [{ values: { base: 6, incremental: -1 } }],
@@ -272,15 +251,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'JhRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '3503.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6509_dungeon90188', kind: 'drop' }],
 	},
@@ -296,8 +269,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3312.description',
 			params: [{ values: { base: 8, incremental: 8 }, isPercentage: true }, { values: { base: 8, incremental: 8 }, isPercentage: true }, { values: { base: 8, incremental: 8 }, isPercentage: true }, { values: { base: 15 } }],
@@ -316,15 +287,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'GrRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '3501.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6507_dungeon90186', kind: 'drop' }],
 	},
@@ -340,8 +305,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3702.description',
 			params: [{ values: { base: 200, incremental: 200 }, isPercentage: true }],
@@ -360,15 +323,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'SqRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '3504.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6005_dungeon91122', kind: 'drop' }],
 	},
@@ -384,8 +341,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 12, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3341.description',
 			params: [{ values: { base: 5, incremental: 5 }, isPercentage: true }],
@@ -404,15 +359,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 15, incremental: 1 },
-		attributes: [
-			{
-				label: 'RayCreatureRate',
-				isPercentage: false,
-				values: { base: 0.03, levelOverride: [0.03, 0.07, 0.1, 0.13, 0.17, 0.2] },
-			},
-		],
 		effect: {
 			description: '3402.description',
+			params: [{ values: { levelOverride: [3, 7, 10, 13, 17, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward5505_dungeon91116', kind: 'drop' }, { text: 'sources.entries.drop.reward5502_dungeon91113', kind: 'drop' }],
 	},
@@ -428,15 +377,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 15, incremental: 1 },
-		attributes: [
-			{
-				label: 'ExplodeBulletRate',
-				isPercentage: false,
-				values: { base: 0.03, levelOverride: [0.03, 0.07, 0.1, 0.13, 0.17, 0.2] },
-			},
-		],
 		effect: {
 			description: '3401.description',
+			params: [{ values: { levelOverride: [3, 7, 10, 13, 17, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward5504_dungeon91115', kind: 'drop' }, { text: 'sources.entries.drop.reward5501_dungeon91112', kind: 'drop' }],
 	},
@@ -452,15 +395,9 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'JtRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '3502.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6508_dungeon90187', kind: 'drop' }],
 	},
@@ -476,8 +413,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3301.description',
 			params: [{ values: { base: 7.5, incremental: 7.5 }, isPercentage: true }, { values: { base: 5, incremental: 1 } }],
@@ -496,13 +431,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.TriggerHpRate',
-				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 26, 40, 54, 68, 80] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward6010_dungeon91127', kind: 'drop' }, { text: 'sources.entries.drop.reward6006_dungeon91123', kind: 'drop' }],
 	},
 	// Archive: Fafnir Ⅸ
@@ -517,8 +445,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3342.description',
 			params: [{ values: { base: 30 } }, { values: { base: 10, incremental: 10 }, isPercentage: true }, { values: { base: 18 } }],
@@ -537,13 +463,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.TriggerEsRate',
-				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 26, 40, 54, 68, 80] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward5503_dungeon91114', kind: 'drop' }],
 	},
 	// Archive: Fafnir Ⅷ
@@ -558,8 +477,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '3701.description',
 			params: [{ values: { base: 1, incremental: 1 } }],
@@ -578,13 +495,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.BulletSpeed',
-				isPercentage: true,
-				values: { base: 10, incremental: 10 },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward6009_dungeon91126', kind: 'drop' }, { text: 'sources.entries.drop.reward6002_dungeon91119', kind: 'drop' }],
 	},
 	// Archive: Fafnir Ⅵ
@@ -599,13 +509,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Ranged' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.BulletSpeed',
-				isPercentage: true,
-				values: { base: -10, incremental: -10 },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward6008_dungeon91125', kind: 'drop' }, { text: 'sources.entries.drop.reward6003_dungeon91120', kind: 'drop' }],
 	},
 ]);

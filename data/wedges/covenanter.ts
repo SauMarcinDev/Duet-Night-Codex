@@ -265,7 +265,7 @@ export const COVENANTER_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.EnmityValue',
 				isPercentage: true,
-				values: { base: 0.66, levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4] },
+				values: { levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4] },
 			},
 		],
 		effect: {
@@ -295,7 +295,7 @@ export const COVENANTER_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.EnmityValue',
 				isPercentage: true,
-				values: { base: 0.66, levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4] },
+				values: { levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4] },
 			},
 		],
 		effect: {
@@ -983,7 +983,7 @@ export const COVENANTER_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.EnmityValue',
 				isPercentage: true,
-				values: { base: 0.66, levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4, 4.66, 5.32, 5.98, 6.64, 7.3] },
+				values: { levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4, 4.66, 5.32, 5.98, 6.64, 7.3] },
 			},
 		],
 		effect: {
@@ -1014,7 +1014,7 @@ export const COVENANTER_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.EnmityValue',
 				isPercentage: true,
-				values: { base: 0.66, levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4, 4.66, 5.32, 5.98, 6.64, 7.3] },
+				values: { levelOverride: [0.66, 1.32, 1.98, 2.64, 3.3, 4, 4.66, 5.32, 5.98, 6.64, 7.3] },
 			},
 		],
 		effect: {

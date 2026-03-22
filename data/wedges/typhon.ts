@@ -580,7 +580,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -620,7 +620,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -660,7 +660,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -700,7 +700,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -740,7 +740,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -780,7 +780,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1457,7 +1457,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1492,7 +1492,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1527,7 +1527,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1562,7 +1562,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1597,7 +1597,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1632,7 +1632,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
@@ -1672,7 +1672,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -1713,7 +1713,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -1754,7 +1754,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -1795,7 +1795,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -1836,7 +1836,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -1877,7 +1877,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1403.description',
-			params: [{ values: { base: 50 }, isPercentage: true }],
+			params: [{ values: { base: 50 }, isPercentage: true }, { values: { base: 3, incremental: 3 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -2573,7 +2573,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -2609,7 +2609,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -2645,7 +2645,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -2681,7 +2681,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -2717,7 +2717,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
@@ -2753,7 +2753,7 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1405.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 5, 7, 9, 11, 13, 15, 16, 18, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],

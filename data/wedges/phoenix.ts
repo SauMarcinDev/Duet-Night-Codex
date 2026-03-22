@@ -19,7 +19,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 4, levelOverride: [4, 8, 11, 15] },
+				values: { levelOverride: [4, 8, 11, 15] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward1003_dungeon91103', kind: 'drop' }, { text: 'sources.entries.drop.reward1001_dungeon91101', kind: 'drop' }],
@@ -39,7 +39,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxEs',
 				isPercentage: true,
-				values: { base: 4, levelOverride: [4, 8, 11, 15] },
+				values: { levelOverride: [4, 8, 11, 15] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
@@ -59,7 +59,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxHp',
 				isPercentage: true,
-				values: { base: 4, levelOverride: [4, 8, 11, 15] },
+				values: { levelOverride: [4, 8, 11, 15] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
@@ -79,7 +79,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.DEF',
 				isPercentage: true,
-				values: { base: 4, levelOverride: [4, 8, 11, 15] },
+				values: { levelOverride: [4, 8, 11, 15] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
@@ -474,7 +474,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxSp',
 				isPercentage: true,
-				values: { base: 6.6, levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
+				values: { levelOverride: [6.6, 13.2, 19.8, 26.4, 33, 40] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
@@ -520,7 +520,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.ATK',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 25, 38, 50, 63, 75] },
+				values: { levelOverride: [13, 25, 38, 50, 63, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
@@ -541,7 +541,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxEs',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 25, 38, 50, 63, 75] },
+				values: { levelOverride: [13, 25, 38, 50, 63, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
@@ -562,7 +562,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxHp',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 25, 38, 50, 63, 75] },
+				values: { levelOverride: [13, 25, 38, 50, 63, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
@@ -583,7 +583,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.DEF',
 				isPercentage: true,
-				values: { base: 13, levelOverride: [13, 25, 38, 50, 63, 75] },
+				values: { levelOverride: [13, 25, 38, 50, 63, 75] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
@@ -604,7 +604,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxSp',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
@@ -625,7 +625,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxEs',
 				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 27, 41, 55, 68, 82, 95, 109, 123, 136, 150] },
+				values: { levelOverride: [14, 27, 41, 55, 68, 82, 95, 109, 123, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -647,7 +647,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.MaxHp',
 				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 27, 41, 55, 68, 82, 95, 109, 123, 136, 150] },
+				values: { levelOverride: [14, 27, 41, 55, 68, 82, 95, 109, 123, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
@@ -669,7 +669,7 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.DEF',
 				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 27, 41, 55, 68, 82, 95, 109, 123, 136, 150] },
+				values: { levelOverride: [14, 27, 41, 55, 68, 82, 95, 109, 123, 136, 150] },
 			},
 		],
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],

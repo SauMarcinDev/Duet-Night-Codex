@@ -35,15 +35,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 7, incremental: 1 },
-		attributes: [
-			{
-				label: 'ExtraComboProb',
-				isPercentage: false,
-				values: { base: 0.17, levelOverride: [0.17, 0.33, 0.5, 0.67, 0.84, 1] },
-			},
-		],
 		effect: {
 			description: '2202.description',
+			params: [{ values: { levelOverride: [17, 33, 50, 67, 84, 100] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
@@ -58,11 +52,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 5, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2302.description',
-			params: [{ values: { base: 2, levelOverride: [2, 4, 6, 8, 10, 16] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [2, 4, 6, 8, 10, 16] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward4004_dungeon91110', kind: 'drop' }],
 	},
@@ -77,11 +69,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 8, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2301.description',
-			params: [{ values: { base: 3, levelOverride: [3, 7, 10, 13, 17, 20] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [3, 7, 10, 13, 17, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward4002_dungeon91108', kind: 'drop' }, { text: 'sources.entries.drop.reward4001_dungeon91107', kind: 'drop' }],
 	},
@@ -97,11 +87,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2421.description',
-			params: [{ values: { base: 16, levelOverride: [16, 33, 49, 65, 82, 100] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [16, 33, 49, 65, 82, 100] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6004_dungeon91121', kind: 'drop' }],
 	},
@@ -141,13 +129,6 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 12, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.SlideAttackRate',
-				isPercentage: true,
-				values: { base: 3, levelOverride: [3, 7, 10, 13, 17, 20] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward6004_dungeon91121', kind: 'drop' }, { text: 'sources.entries.drop.reward5505_dungeon91116', kind: 'drop' }, { text: 'sources.entries.drop.reward5502_dungeon91113', kind: 'drop' }],
 	},
 	// Archive: Fenrir Ⅳ
@@ -162,8 +143,6 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 15, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2311.description',
 			params: [{ values: { base: 10 } }, { values: { base: 5, incremental: 5 }, isPercentage: true }, { values: { base: 2 } }],
@@ -256,15 +235,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'JhRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '2503.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6506_dungeon90185', kind: 'drop' }],
 	},
@@ -280,13 +253,6 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 12, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.FallAttackRate',
-				isPercentage: true,
-				values: { base: 3, levelOverride: [3, 7, 10, 13, 17, 20] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward5504_dungeon91115', kind: 'drop' }, { text: 'sources.entries.drop.reward5501_dungeon91112', kind: 'drop' }],
 	},
 	// Archive: Fenrir: Greatsword
@@ -325,11 +291,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 10, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2312.description',
-			params: [{ values: { base: 10 } }, { values: { base: 3, levelOverride: [3, 7, 10, 13, 17, 20] }, isPercentage: true }],
+			params: [{ values: { base: 10 } }, { values: { levelOverride: [3, 7, 10, 13, 17, 20] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward5001_dungeon90163', kind: 'drop' }],
 	},
@@ -345,15 +309,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'GrRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '2501.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6504_dungeon90183', kind: 'drop' }],
 	},
@@ -373,7 +331,7 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AttackSpeed_SlideAttack',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward6008_dungeon91125', kind: 'drop' }, { text: 'sources.entries.drop.reward6003_dungeon91120', kind: 'drop' }],
@@ -390,15 +348,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'SqRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '2504.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6005_dungeon91122', kind: 'drop' }],
 	},
@@ -438,15 +390,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'JtRate',
-				isPercentage: false,
-				values: { base: 0.07, levelOverride: [0.07, 0.13, 0.2, 0.27, 0.34, 0.4] },
-			},
-		],
 		effect: {
 			description: '2502.description',
+			params: [{ values: { levelOverride: [7, 13, 20, 27, 34, 40] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6505_dungeon90184', kind: 'drop' }],
 	},
@@ -462,8 +408,6 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 6, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2322.description',
 			params: [{ values: { base: 10 } }, { values: { base: 0.1, incremental: 0.1 } }, { values: { base: 2 } }],
@@ -482,13 +426,6 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.TriggerHpRate',
-				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 26, 40, 54, 68, 80] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward6010_dungeon91127', kind: 'drop' }, { text: 'sources.entries.drop.reward6006_dungeon91123', kind: 'drop' }],
 	},
 	// Archive: Fenrir: Polearm
@@ -599,13 +536,6 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-			{
-				label: 'attributes.TriggerEsRate',
-				isPercentage: true,
-				values: { base: 14, levelOverride: [14, 26, 40, 54, 68, 80] },
-			},
-		],
 		source: [{ text: 'sources.entries.drop.reward5503_dungeon91114', kind: 'drop' }],
 	},
 	// Archive: Fenrir: Polearm
@@ -672,7 +602,7 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AttackSpeed_FallAttack',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward6007_dungeon91124', kind: 'drop' }, { text: 'sources.entries.drop.reward6001_dungeon91118', kind: 'drop' }, { text: 'sources.entries.drop.reward5506_dungeon91117', kind: 'drop' }],
@@ -693,7 +623,7 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 			{
 				label: 'attributes.AttackSpeed_HeavyAttack',
 				isPercentage: true,
-				values: { base: 8, levelOverride: [8, 17, 25, 33, 42, 50] },
+				values: { levelOverride: [8, 17, 25, 33, 42, 50] },
 			},
 		],
 		source: [{ text: 'sources.entries.drop.reward6009_dungeon91126', kind: 'drop' }, { text: 'sources.entries.drop.reward6002_dungeon91119', kind: 'drop' }],
@@ -734,11 +664,9 @@ export const FENRIR_WEDGES = createDemonWedgeGroup([
 		maxLevel: 5,
 		suitability: { type: 'Melee' },
 		toleranceCost: { base: 9, incremental: 1 },
-		attributes: [
-		],
 		effect: {
 			description: '2321.description',
-			params: [{ values: { base: 10 } }, { values: { base: 1.65, levelOverride: [1.65, 3.3, 4.95, 6.6, 8.25, 10] }, isPercentage: true }, { values: { base: 10 } }],
+			params: [{ values: { base: 10 } }, { values: { levelOverride: [1.65, 3.3, 4.95, 6.6, 8.25, 10] }, isPercentage: true }, { values: { base: 10 } }],
 		},
 		source: [{ text: 'sources.entries.drop.reward5003_dungeon90165', kind: 'drop' }],
 	},

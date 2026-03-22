@@ -75,7 +75,7 @@ export const HELIOS_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1962.description',
-			params: [{ values: { base: 8.1, incremental: 8.1 }, isPercentage: true }, { values: { base: 19.5, levelOverride: [19.5, 39, 58.5, 78, 97.5, 117, 136.5, 156, 175.5, 195, 215] }, isPercentage: true }],
+			params: [{ values: { base: 8.1, incremental: 8.1 }, isPercentage: true }, { values: { levelOverride: [19.5, 39, 58.5, 78, 97.5, 117, 136.5, 156, 175.5, 195, 215] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151962', kind: 'secretLetter' }],
@@ -101,7 +101,7 @@ export const HELIOS_WEDGES = createDemonWedgeGroup([
 		],
 		effect: {
 			description: '1961.description',
-			params: [{ values: { base: 5.45, levelOverride: [5.45, 10.9, 16.35, 21.8, 27.25, 32.7, 38.15, 43.6, 49.05, 54.5, 60] }, isPercentage: true }, { values: { base: 1.36, levelOverride: [1.36, 2.72, 4.08, 5.44, 6.8, 8.16, 9.52, 10.88, 12.24, 13.6, 15] }, isPercentage: true }],
+			params: [{ values: { levelOverride: [5.45, 10.9, 16.35, 21.8, 27.25, 32.7, 38.15, 43.6, 49.05, 54.5, 60] }, isPercentage: true }, { values: { levelOverride: [1.36, 2.72, 4.08, 5.44, 6.8, 8.16, 9.52, 10.88, 12.24, 13.6, 15] }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151961', kind: 'secretLetter' }],
