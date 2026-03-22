@@ -184,6 +184,14 @@ type AttributeFormulaValueOptions = {
 	basedOn?: AttributeFormulaReference;
 	showBasedOn?: boolean;
 };
+type AttributeFormulaRawOperand = {
+	kind: "rawOperand";
+	value: number;
+	isPercentage?: boolean;
+	suffix?: LocalizableValue;
+	basedOn?: AttributeFormulaReference;
+	showBasedOn?: boolean;
+};
 type AttributeFormulaValuePart =
 	| {
 			kind: typeof SKILL_FORMULA.ScaledValue;
@@ -209,12 +217,16 @@ type AttributeFormulaValuePart =
 			kind: typeof SKILL_FORMULA.BasedOn;
 			stat: AttributeFormulaReference;
 	  };
+type AttributeFormulaOperatorOperand =
+	| number
+	| AttributeFormulaRawOperand
+	| AttributeFormulaValuePart;
 export type AttributeFormulaPart =
 	| AttributeFormulaValuePart
 	| {
 			kind: typeof SKILL_FORMULA.Operator;
 			operator: AttributeFormulaOperator;
-			operand?: AttributeFormulaValuePart;
+			operand?: AttributeFormulaOperatorOperand;
 	  };
 type AttributeFormulaOperandInput = number | SkillValues | AttributeFormulaValuePart;
 function normalizeFormulaValueOptions(options: AttributeFormulaValueOptions = {}) {
@@ -268,14 +280,28 @@ export const FORMULA = {
 		return {
 			kind: SKILL_FORMULA.Operator,
 			operator: SKILL_FORMULA_OPERATOR.Add,
-			operand: operand === undefined ? undefined : toFormulaOperand(operand, options),
+			operand:
+				operand === undefined
+					? undefined
+					: typeof operand === "number"
+						? Object.keys(options).length
+							? { kind: "rawOperand", value: operand, ...normalizeFormulaValueOptions(options) }
+							: operand
+						: toFormulaOperand(operand, options),
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Operator }>;
 	},
 	multiply(operand?: AttributeFormulaOperandInput, options: AttributeFormulaValueOptions = {}) {
 		return {
 			kind: SKILL_FORMULA.Operator,
 			operator: SKILL_FORMULA_OPERATOR.Multiply,
-			operand: operand === undefined ? undefined : toFormulaOperand(operand, options),
+			operand:
+				operand === undefined
+					? undefined
+					: typeof operand === "number"
+						? Object.keys(options).length
+							? { kind: "rawOperand", value: operand, ...normalizeFormulaValueOptions(options) }
+							: operand
+						: toFormulaOperand(operand, options),
 		} satisfies Extract<AttributeFormulaPart, { kind: typeof SKILL_FORMULA.Operator }>;
 	},
 	ref(stat: AttributeFormulaReference) {

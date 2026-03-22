@@ -135,8 +135,8 @@ const thatSIt: LevelableNode = {
 					label: SKILL_ATTR.HeavyAttackRange,
 						formula: [
 							F.value(6, { suffix: "Meter" }),
-							F.multiply(6, { suffix: "Meter" }),
-					],
+							F.multiply(F.value(6, { suffix: "Meter" })),
+						],
 					group: "weapon.150101.name"
 				},
 		{

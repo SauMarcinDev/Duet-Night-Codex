@@ -117,8 +117,8 @@ const heavenEarthDivination: LevelableNode = {
 					label: "skills.4102.Skill02_Range01",
 						formula: [
 							F.value(12, { suffix: "Meter" }),
-							F.multiply(6, { suffix: "Meter" }),
-					],
+							F.multiply(F.value(6, { suffix: "Meter" })),
+						],
 			scalingWith: ["skillRange"],
 			group: "skills.4102.section_skill02_01",
 		},

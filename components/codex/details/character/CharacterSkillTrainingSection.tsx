@@ -71,6 +71,14 @@ const ADVANCED_STAT_TO_ATTRIBUTE_KEY: Record<string, string> = {
   morale: "Morale",
   resolve: "Resolve",
 };
+const ATTRIBUTE_KEY_TO_ADVANCED_STAT: Record<string, keyof Character["advancedStats"]> = {
+  SkillIntensity: "skillIntensity",
+  SkillRange: "skillRange",
+  SkillDuration: "skillDuration",
+  SkillEfficiency: "skillEfficiency",
+  Morale: "morale",
+  Resolve: "resolve",
+};
 
 function getDescriptionSections(node: DescriptionCarrier) {
   return node.descriptionSections ?? [];
@@ -195,11 +203,41 @@ function getFormulaOperatorText(operator: string) {
   }
 }
 
+function renderRawFormulaOperand(
+  operand: number | {
+    value: number;
+    isPercentage?: boolean;
+    suffix?: LocalizableValue;
+    basedOn?: string;
+    showBasedOn?: boolean;
+  },
+  t: Translator,
+  maxFractionDigits: number
+) {
+  if (typeof operand === "number") {
+    return operand.toLocaleString(undefined, {
+      maximumFractionDigits: maxFractionDigits,
+      minimumFractionDigits: 0,
+    });
+  }
+
+  return renderFormattedValue(
+    operand.value,
+    operand.isPercentage,
+    operand.suffix,
+    operand.basedOn,
+    operand.showBasedOn,
+    t,
+    maxFractionDigits
+  );
+}
+
 function renderAttributeFormula(
   formula: AttributeFormulaPart[] | undefined,
   t: Translator,
   maxFractionDigits: number,
-  level: number
+  level: number,
+  scalingFactor: number
 ) {
   if (!formula?.length) {
     return null;
@@ -217,7 +255,10 @@ function renderAttributeFormula(
             <span key={index}>
               {getFormulaOperatorText(part.operator)}
               {part.operand
-                ? renderAttributeFormula([part.operand], t, maxFractionDigits, level)
+                ? typeof part.operand === "number" ||
+                  ("kind" in part.operand && part.operand.kind === "rawOperand")
+                  ? renderRawFormulaOperand(part.operand, t, maxFractionDigits)
+                  : renderAttributeFormula([part.operand], t, maxFractionDigits, level, scalingFactor)
                 : null}
             </span>
           );
@@ -235,7 +276,7 @@ function renderAttributeFormula(
         return (
           <span key={index}>
             {renderFormattedValue(
-              targetValue,
+              targetValue * scalingFactor,
               part.isPercentage,
               part.suffix,
               "basedOn" in part ? part.basedOn : undefined,
@@ -259,9 +300,10 @@ function renderAttributeValue(
   },
   t: Translator,
   maxFractionDigits: number,
-  level: number
+  level: number,
+  scalingFactor: number
 ) {
-  const formula = renderAttributeFormula(attr.formula, t, maxFractionDigits, level);
+  const formula = renderAttributeFormula(attr.formula, t, maxFractionDigits, level, scalingFactor);
   if (formula) {
     return formula;
   }
@@ -282,7 +324,7 @@ function renderAttributeValue(
   return (
     <>
       {renderFormattedValue(
-        value,
+        value * scalingFactor,
         attr.isPercentage,
         attr.suffix,
         attr.basedOn,
@@ -293,7 +335,7 @@ function renderAttributeValue(
       {extraValue !== null && extraValue !== undefined && (
         <>
           {" "}
-          {extraValue.toLocaleString(undefined, {
+          {(extraValue * scalingFactor).toLocaleString(undefined, {
             maximumFractionDigits: maxFractionDigits,
             minimumFractionDigits: 0,
           })}
@@ -301,6 +343,46 @@ function renderAttributeValue(
       )}
     </>
   );
+}
+
+function getActiveBoostMetadata(
+  boost: Character["characterSkillTree"]["combatLine"]["statBoost1"]
+) {
+  const boostAttribute = boost?.attributes?.[0];
+  if (!boostAttribute || !("value" in boostAttribute) || !("stat" in boostAttribute)) {
+    return null;
+  }
+  if (boostAttribute.stat === undefined || boostAttribute.value === undefined) {
+    return null;
+  }
+
+  return {
+    id: boost.id,
+    stat: boostAttribute.stat,
+    value: boostAttribute.value,
+    isPercentage: "isPercentage" in boostAttribute ? boostAttribute.isPercentage : false,
+  };
+}
+
+function getScalingFactorForAttribute(
+  attr: RenderableAttribute,
+  character: Character,
+  activeBoostTotals: Partial<Record<string, number>>
+) {
+  if (!attr.scalingWith?.length) return 1;
+
+  return attr.scalingWith.reduce((factor, scalingStat) => {
+    const attributeKey = ADVANCED_STAT_TO_ATTRIBUTE_KEY[scalingStat];
+    const advancedStatKey = ATTRIBUTE_KEY_TO_ADVANCED_STAT[attributeKey];
+    if (!advancedStatKey) return factor;
+
+    const baseValue = character.advancedStats[advancedStatKey];
+    const boostValue = activeBoostTotals[attributeKey] ?? 0;
+    const nextFactor =
+      baseValue > 0 ? (baseValue + boostValue) / baseValue : 1 + boostValue / 100;
+
+    return factor * nextFactor;
+  }, 1);
 }
 
 function resolveScalingLabels(
@@ -391,6 +473,7 @@ export function CharacterSkillTrainingSection({
   const { skillAttributeDecimals, showInternalIds } = useCodexSettings();
   const [hasHydrated, setHasHydrated] = useState(false);
   const [expandedScalingKeys, setExpandedScalingKeys] = useState<Record<string, boolean>>({});
+  const [activeBoostIds, setActiveBoostIds] = useState<Record<number, boolean>>({});
 
   useHydratingLayoutEffect(() => {
     setHasHydrated(true);
@@ -401,6 +484,12 @@ export function CharacterSkillTrainingSection({
     setExpandedScalingKeys((current) => ({
       ...current,
       [key]: !current[key],
+    }));
+  };
+  const toggleBoost = (id: number) => {
+    setActiveBoostIds((current) => ({
+      ...current,
+      [id]: !current[id],
     }));
   };
 
@@ -428,6 +517,14 @@ export function CharacterSkillTrainingSection({
       ],
     },
   ];
+  const activeBoostTotals = skillNodes.reduce<Partial<Record<string, number>>>((totals, node) => {
+    node.statBoosts?.forEach((boost) => {
+      const metadata = getActiveBoostMetadata(boost);
+      if (!metadata || !activeBoostIds[metadata.id]) return;
+      totals[metadata.stat] = (totals[metadata.stat] ?? 0) + metadata.value;
+    });
+    return totals;
+  }, {});
 
   return (
     <CollapsiblePanel title={t("ui.characterDetail.panels.skillTraining") || "Skill Training"} className="relative z-10 mt-4 w-full sm:mt-8">
@@ -443,21 +540,33 @@ export function CharacterSkillTrainingSection({
 	            return (
 	              <div key={skill.id} className="group relative flex flex-col">
 	                {node.statBoosts && (
-	                  <div className="absolute -top-4 right-2 z-30 flex gap-2 sm:-top-5 sm:right-4 sm:gap-3">
-	                    {node.statBoosts.map((boost, idx) => {
-	                      const boostAttribute = boost?.attributes?.[0];
-	                      const boostValue = boostAttribute && "value" in boostAttribute ? boostAttribute.value : null;
-	                      const boostIsPercentage = boostAttribute && "isPercentage" in boostAttribute ? boostAttribute.isPercentage : false;
+		                  <div className="absolute -top-4 right-2 z-30 flex gap-2 sm:-top-5 sm:right-4 sm:gap-3">
+		                    {node.statBoosts.map((boost, idx) => {
+		                      const metadata = getActiveBoostMetadata(boost);
+		                      const boostValue = metadata?.value ?? null;
+		                      const boostIsPercentage = metadata?.isPercentage ?? false;
+                          const isActive = metadata ? !!activeBoostIds[metadata.id] : false;
 
-	                      return (
-	                        <div
-	                          key={idx}
-	                          className="group/node relative flex h-9 w-9 cursor-help items-center justify-center rounded-full border-2 border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] transition-all duration-200 hover:scale-110 hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)] sm:h-[40px] sm:w-[40px]"
-	                        >
-	                          <span className="text-[11px] font-bold tracking-tighter text-[rgba(255,255,255,0.9)] transition-colors group-hover/node:text-[var(--accent-gold)]">
-	                            {boostValue !== null ? (
-	                              <>
-	                                +{boostValue}
+		                      return (
+		                        <button
+                              type="button"
+                              aria-pressed={isActive}
+                              onClick={() => {
+                                if (metadata) {
+                                  toggleBoost(metadata.id);
+                                }
+                              }}
+		                          key={idx}
+		                          className={`group/node relative flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border-2 transition-all duration-200 hover:scale-110 sm:h-[40px] sm:w-[40px] ${
+                                isActive
+                                  ? "border-[var(--accent-gold)] bg-[rgba(55,44,18,0.95)] shadow-[0_0_16px_rgba(234,179,8,0.18)]"
+                                  : "border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)]"
+                              }`}
+		                        >
+		                          <span className={`text-[11px] font-bold tracking-tighter transition-colors ${isActive ? "text-[var(--accent-gold)]" : "text-[rgba(255,255,255,0.9)] group-hover/node:text-[var(--accent-gold)]"}`}>
+		                            {boostValue !== null ? (
+		                              <>
+		                                +{boostValue}
 	                                {boostIsPercentage ? "%" : ""}
 	                              </>
 	                            ) : null}
@@ -467,14 +576,14 @@ export function CharacterSkillTrainingSection({
                           <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
                             {resolveTranslation(t, boost?.name)}
                           </p>
-                          <p className="italic leading-tight text-[var(--accent-gold)]">
-                            {resolveTranslation(t, boost?.description)}
-                          </p>
-                        </div>
+	                          <p className="italic leading-tight text-[var(--accent-gold)]">
+	                            {resolveTranslation(t, boost?.description)}
+	                          </p>
 	                        </div>
-	                      );
-	                    })}
-	                  </div>
+		                        </button>
+		                      );
+		                    })}
+		                  </div>
 	                )}
 
                 <article className="relative z-10 flex flex-col overflow-hidden rounded-xl border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.03)] p-2.5 shadow-lg transition-all group-hover:border-[rgba(255,255,255,0.2)] group-hover:bg-[rgba(255,255,255,0.06)] sm:p-4">
@@ -569,9 +678,10 @@ export function CharacterSkillTrainingSection({
                               {resolveTranslation(t, item.name as string | string[])}
                             </p>
 	                            <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
-	                              {item.attrs.map(({ attr, attrIdx }) => {
+		                              {item.attrs.map(({ attr, attrIdx }) => {
                                   const attrKey = `${skill.id}-group-${groupIdx}-${attrIdx}`;
-	                                return (
+                                  const scalingFactor = getScalingFactorForAttribute(attr, character, activeBoostTotals);
+		                                return (
 	                                  <div
 	                                    key={attrIdx}
 	                                    className="border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
@@ -586,9 +696,9 @@ export function CharacterSkillTrainingSection({
                                           onToggleScaling={toggleScalingKey}
                                           className="mr-2 text-[13px] text-[var(--text-muted)] sm:text-sm"
                                         />
-	                                      <span className="shrink-0 text-[13px] font-mono font-bold text-white sm:text-sm">
-	                                        {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
-	                                      </span>
+		                                      <span className="shrink-0 text-[13px] font-mono font-bold text-white sm:text-sm">
+		                                        {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl, scalingFactor)}
+		                                      </span>
                                         </div>
                                       </div>
 	                                  </div>
@@ -599,9 +709,10 @@ export function CharacterSkillTrainingSection({
                         );
                       }
 
-	                      const { attr, attrIdx } = item;
+		                      const { attr, attrIdx } = item;
                         const attrKey = `${skill.id}-single-${attrIdx}`;
-	                      return (
+                        const scalingFactor = getScalingFactorForAttribute(attr, character, activeBoostTotals);
+		                      return (
 	                        <div
 	                          key={attrIdx}
 	                          className="border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
@@ -616,9 +727,9 @@ export function CharacterSkillTrainingSection({
                                 onToggleScaling={toggleScalingKey}
                                 className="mr-2 text-[13px] text-[var(--text-muted)] sm:text-sm"
                               />
-	                            <span className="shrink-0 text-[13px] font-mono font-bold text-white sm:text-sm">
-	                              {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
-	                            </span>
+		                            <span className="shrink-0 text-[13px] font-mono font-bold text-white sm:text-sm">
+		                              {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl, scalingFactor)}
+		                            </span>
                               </div>
                             </div>
 	                        </div>
@@ -687,11 +798,14 @@ export function CharacterSkillTrainingSection({
                                             {resolveTranslation(t, item.name as string | string[])}
                                           </p>
 	                                          <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
-	                                            {item.attrs.map(({ attr, attrIdx }) => (
-                                                <div
-                                                  key={attrIdx}
-                                                  className="border-b border-[rgba(255,255,255,0.05)] pb-1 text-[11px] last:border-b-0 last:pb-0"
-                                                >
+		                                            {item.attrs.map(({ attr, attrIdx }) => (
+                                                (() => {
+                                                  const scalingFactor = getScalingFactorForAttribute(attr, character, activeBoostTotals);
+                                                  return (
+	                                                <div
+	                                                  key={attrIdx}
+	                                                  className="border-b border-[rgba(255,255,255,0.05)] pb-1 text-[11px] last:border-b-0 last:pb-0"
+	                                                >
                                                   <div className="flex flex-col gap-0.5">
                                                     <div className="flex items-start justify-between gap-3">
 	                                                <AttributeLabel
@@ -702,19 +816,22 @@ export function CharacterSkillTrainingSection({
                                                       onToggleScaling={toggleScalingKey}
                                                       className="pr-2 text-[var(--text-muted)]"
                                                     />
-	                                                <span className="shrink-0 font-mono font-bold text-white">
-	                                                  {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
-	                                                </span>
-                                                    </div>
-                                                  </div>
-                                                </div>
-	                                            ))}
+		                                                <span className="shrink-0 font-mono font-bold text-white">
+		                                                  {renderAttributeValue(attr, t, skillAttributeDecimals, 1, scalingFactor)}
+		                                                </span>
+	                                                    </div>
+	                                                  </div>
+	                                                </div>
+                                                  );
+                                                })()
+		                                            ))}
 	                                          </div>
                                         </div>
                                       );
                                     }
 
-                                    const { attr, attrIdx } = item;
+		                                    const { attr, attrIdx } = item;
+                                        const scalingFactor = getScalingFactorForAttribute(attr, character, activeBoostTotals);
 		                                    return (
 		                                      <div
 		                                        key={attrIdx}
@@ -731,7 +848,7 @@ export function CharacterSkillTrainingSection({
                                                   className="pr-2 text-[var(--text-muted)]"
                                                 />
 			                                        <span className="shrink-0 font-mono font-bold text-white">
-			                                          {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
+			                                          {renderAttributeValue(attr, t, skillAttributeDecimals, 1, scalingFactor)}
 		                                        </span>
                                                 </div>
                                               </div>

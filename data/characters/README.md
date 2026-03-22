@@ -195,6 +195,11 @@ Supported value/scaled options:
 - through `showBasedOn: true` when the game UI actually displays the stat label
 - as a separate reference term with `F.ref(...)` when the stat itself is an operand in the expression
 
+Operator rule:
+
+- raw numbers inside `F.add(...)` / `F.multiply(...)` are treated as fixed constants and do **not** scale with advanced stat boosts
+- wrapped operands like `F.value(...)`, `F.scaled(...)`, or `F.ref(...)` are treated as real formula terms and follow their normal behavior
+
 Important:
 
 - A `formula` should be self-contained.
@@ -245,6 +250,19 @@ Another example:
     F.add({ base: 1420, incremental: 315 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK }),
   ],
   scalingWith: ["skillIntensity"],
+}
+```
+
+Scaled operator operand example:
+
+```ts
+{
+  label: "skills.4102.Skill02_Range01",
+  formula: [
+    F.value(12, { suffix: "Meter" }),
+    F.multiply(F.value(6, { suffix: "Meter" })),
+  ],
+  scalingWith: ["skillRange"],
 }
 ```
 
