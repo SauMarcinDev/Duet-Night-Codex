@@ -160,11 +160,20 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
 
   return (
     <div
-      className="md:hidden fixed bottom-0 inset-x-0 z-50"
+      className="md:hidden fixed inset-0 z-50 pointer-events-none"
     >
+      {isExpanded && (
+        <button
+          type="button"
+          aria-label="Close mobile navigation"
+          onClick={() => setIsExpanded(false)}
+          className="absolute inset-0 z-0 pointer-events-auto bg-[rgba(6,4,14,0.22)] backdrop-blur-[2px]"
+        />
+      )}
+
       {hasOverflow && (
         <div
-          className={`mx-2 mb-2 overflow-hidden rounded-2xl border border-[rgba(255,255,255,0.09)] bg-[rgba(14,10,26,0.94)] shadow-[0_-10px_35px_rgba(0,0,0,0.28)] backdrop-blur-2xl transition-all duration-250 ${
+          className={`absolute bottom-[calc(max(8px,env(safe-area-inset-bottom))+62px)] inset-x-0 z-10 mx-2 overflow-hidden rounded-2xl border border-[rgba(255,255,255,0.09)] bg-[rgba(14,10,26,0.94)] shadow-[0_-10px_35px_rgba(0,0,0,0.28)] backdrop-blur-2xl transition-all duration-250 ${
             isExpanded
               ? "pointer-events-auto translate-y-0 opacity-100"
               : "pointer-events-none translate-y-3 opacity-0"
@@ -209,7 +218,7 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
       )}
 
       <nav
-        className="flex items-center justify-between rounded-t-2xl border-x border-t border-[rgba(255,255,255,0.07)]
+        className="pointer-events-auto absolute bottom-0 inset-x-0 z-10 flex items-center justify-between rounded-t-2xl border-x border-t border-[rgba(255,255,255,0.07)]
           bg-[rgba(10,6,20,0.90)] backdrop-blur-2xl px-1.5 pt-2 shadow-[0_-8px_24px_rgba(0,0,0,0.25)]"
         style={{ paddingBottom: "max(8px, env(safe-area-inset-bottom))" }}
       >
