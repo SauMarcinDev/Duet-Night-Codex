@@ -63,6 +63,15 @@ type DescriptionCarrier = {
   }>;
 };
 
+const ADVANCED_STAT_TO_ATTRIBUTE_KEY: Record<string, string> = {
+  skillIntensity: "SkillIntensity",
+  skillRange: "SkillRange",
+  skillDuration: "SkillDuration",
+  skillEfficiency: "SkillEfficiency",
+  morale: "Morale",
+  resolve: "Resolve",
+};
+
 function getDescriptionSections(node: DescriptionCarrier) {
   return node.descriptionSections ?? [];
 }
@@ -119,6 +128,7 @@ type RenderableAttribute = {
   formula?: AttributeFormulaPart[];
   basedOn?: string;
   showBasedOn?: boolean;
+  scalingWith?: string[];
 };
 
 function resolveTranslation(t: Translator, value: LocalizableValue | undefined): string {
@@ -293,6 +303,85 @@ function renderAttributeValue(
   );
 }
 
+function resolveScalingLabels(
+  scalingWith: string[] | undefined,
+  t: Translator
+) {
+  if (!scalingWith?.length) return [];
+
+  return scalingWith
+    .map((stat) => {
+      const attributeKey = ADVANCED_STAT_TO_ATTRIBUTE_KEY[stat] || stat;
+      return (
+        t(`ui.attributes.${attributeKey}.name`) ||
+        t(`attributes.${attributeKey}`) ||
+        attributeKey
+      );
+    })
+    .filter(Boolean);
+}
+
+function AttributeLabel({
+  attr,
+  attrKey,
+  t,
+  expandedScalingKeys,
+  onToggleScaling,
+  className,
+}: {
+  attr: RenderableAttribute & { label?: LocalizableValue };
+  attrKey: string;
+  t: Translator;
+  expandedScalingKeys: Record<string, boolean>;
+  onToggleScaling: (key: string) => void;
+  className: string;
+}) {
+  const scalingLabels = resolveScalingLabels(attr.scalingWith, t);
+  const isExpandable = scalingLabels.length > 0;
+  const isOpen = !!expandedScalingKeys[attrKey];
+  const labelText = resolveTranslation(t, (attr.label ?? "") as string | string[]);
+
+  if (!isExpandable) {
+    return <span className={className}>{labelText}</span>;
+  }
+
+  return (
+    <div className="min-w-0">
+      <button
+        type="button"
+        onClick={() => onToggleScaling(attrKey)}
+        className={`group/scale inline-flex max-w-full items-center gap-1 text-left transition-colors hover:text-white ${className}`}
+        aria-expanded={isOpen}
+      >
+        <span className="truncate">{labelText}</span>
+        <svg
+          viewBox="0 0 16 16"
+          aria-hidden="true"
+          className={`mt-px h-3 w-3 shrink-0 opacity-50 transition-all duration-200 group-hover/scale:opacity-80 ${isOpen ? "rotate-180" : ""}`}
+          fill="none"
+        >
+          <path
+            d="M4.25 6.5L8 10.25L11.75 6.5"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </button>
+      {isOpen ? (
+        <div className="mt-0.5 flex max-w-full flex-wrap gap-x-1.5 gap-y-0.5 text-[10px] font-medium tracking-wide text-[rgba(255,245,220,0.72)]">
+          {scalingLabels.map((label, index) => (
+            <span key={`${attrKey}-${index}`} className="whitespace-nowrap">
+              {label}
+            </span>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 export function CharacterSkillTrainingSection({
   character,
   t,
@@ -301,12 +390,19 @@ export function CharacterSkillTrainingSection({
 }: CharacterSkillTrainingSectionProps) {
   const { skillAttributeDecimals, showInternalIds } = useCodexSettings();
   const [hasHydrated, setHasHydrated] = useState(false);
+  const [expandedScalingKeys, setExpandedScalingKeys] = useState<Record<string, boolean>>({});
 
   useHydratingLayoutEffect(() => {
     setHasHydrated(true);
   }, []);
 
   const shouldShowInternalIds = hasHydrated && showInternalIds;
+  const toggleScalingKey = (key: string) => {
+    setExpandedScalingKeys((current) => ({
+      ...current,
+      [key]: !current[key],
+    }));
+  };
 
   const skillNodes: SkillNode[] = [
     {
@@ -472,41 +568,61 @@ export function CharacterSkillTrainingSection({
                             <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-[var(--accent-gold)] opacity-50">
                               {resolveTranslation(t, item.name as string | string[])}
                             </p>
-                            <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
-                              {item.attrs.map(({ attr, attrIdx }) => {
-                                return (
-                                  <div
-                                    key={attrIdx}
-                                    className="flex justify-between border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
-                                  >
-                                    <span className="mr-2 truncate text-[13px] text-[var(--text-muted)] sm:text-sm">
-                                      {resolveTranslation(t, attr.label as string | string[])}
-                                    </span>
-                                    <span className="text-[13px] font-mono font-bold text-white sm:text-sm">
-                                      {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
-                                    </span>
-                                  </div>
-                                );
-                              })}
+	                            <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
+	                              {item.attrs.map(({ attr, attrIdx }) => {
+                                  const attrKey = `${skill.id}-group-${groupIdx}-${attrIdx}`;
+	                                return (
+	                                  <div
+	                                    key={attrIdx}
+	                                    className="border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
+	                                  >
+                                      <div className="flex flex-col gap-0.5">
+                                        <div className="flex items-start justify-between gap-3">
+	                                      <AttributeLabel
+                                          attr={attr}
+                                          attrKey={attrKey}
+                                          t={t}
+                                          expandedScalingKeys={expandedScalingKeys}
+                                          onToggleScaling={toggleScalingKey}
+                                          className="mr-2 text-[13px] text-[var(--text-muted)] sm:text-sm"
+                                        />
+	                                      <span className="shrink-0 text-[13px] font-mono font-bold text-white sm:text-sm">
+	                                        {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
+	                                      </span>
+                                        </div>
+                                      </div>
+	                                  </div>
+	                                );
+	                              })}
                             </div>
                           </div>
                         );
                       }
 
-                      const { attr, attrIdx } = item;
-                      return (
-                        <div
-                          key={attrIdx}
-                          className="flex justify-between border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
-                        >
-                          <span className="mr-2 truncate text-[13px] text-[var(--text-muted)] sm:text-sm">
-                            {resolveTranslation(t, attr.label as string | string[])}
-                          </span>
-                          <span className="text-[13px] font-mono font-bold text-white sm:text-sm">
-                            {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
-                          </span>
-                        </div>
-                      );
+	                      const { attr, attrIdx } = item;
+                        const attrKey = `${skill.id}-single-${attrIdx}`;
+	                      return (
+	                        <div
+	                          key={attrIdx}
+	                          className="border-b border-[rgba(255,255,255,0.02)] py-0.5 text-[11px] last:border-0"
+	                        >
+                            <div className="flex flex-col gap-0.5">
+                              <div className="flex items-start justify-between gap-3">
+	                            <AttributeLabel
+                                attr={attr}
+                                attrKey={attrKey}
+                                t={t}
+                                expandedScalingKeys={expandedScalingKeys}
+                                onToggleScaling={toggleScalingKey}
+                                className="mr-2 text-[13px] text-[var(--text-muted)] sm:text-sm"
+                              />
+	                            <span className="shrink-0 text-[13px] font-mono font-bold text-white sm:text-sm">
+	                              {renderAttributeValue(attr, t, skillAttributeDecimals, currentSkillLvl)}
+	                            </span>
+                              </div>
+                            </div>
+	                        </div>
+	                      );
                     })}
                   </div>
 
@@ -570,39 +686,57 @@ export function CharacterSkillTrainingSection({
                                           <p className="mb-1 text-[9px] font-bold uppercase tracking-wider text-[var(--accent-gold)] opacity-50">
                                             {resolveTranslation(t, item.name as string | string[])}
                                           </p>
-                                          <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
-                                            {item.attrs.map(({ attr, attrIdx }) => (
-                                              <div
-                                                key={attrIdx}
-                                                className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[11px] last:border-b-0 last:pb-0"
-                                              >
-                                                <span className="pr-2 text-[var(--text-muted)]">
-                                                  {resolveTranslation(t, attr.label as string | string[])}
-                                                </span>
-                                                <span className="font-mono font-bold text-white">
-                                                  {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
-                                                </span>
-                                              </div>
-                                            ))}
-                                          </div>
+	                                          <div className="space-y-1 pl-4 border-l border-[rgba(184,158,103,0.15)]">
+	                                            {item.attrs.map(({ attr, attrIdx }) => (
+                                                <div
+                                                  key={attrIdx}
+                                                  className="border-b border-[rgba(255,255,255,0.05)] pb-1 text-[11px] last:border-b-0 last:pb-0"
+                                                >
+                                                  <div className="flex flex-col gap-0.5">
+                                                    <div className="flex items-start justify-between gap-3">
+	                                                <AttributeLabel
+                                                      attr={attr}
+                                                      attrKey={`${auxNode?.id ?? idx}-aux-group-${groupIdx}-${attrIdx}`}
+                                                      t={t}
+                                                      expandedScalingKeys={expandedScalingKeys}
+                                                      onToggleScaling={toggleScalingKey}
+                                                      className="pr-2 text-[var(--text-muted)]"
+                                                    />
+	                                                <span className="shrink-0 font-mono font-bold text-white">
+	                                                  {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
+	                                                </span>
+                                                    </div>
+                                                  </div>
+                                                </div>
+	                                            ))}
+	                                          </div>
                                         </div>
                                       );
                                     }
 
                                     const { attr, attrIdx } = item;
-	                                    return (
-	                                      <div
-	                                        key={attrIdx}
-	                                        className="flex items-center justify-between border-b border-[rgba(255,255,255,0.05)] pb-1 text-[12px] last:border-b-0 last:pb-0"
-	                                      >
-		                                        <span className="pr-2 text-[var(--text-muted)]">
-		                                          {resolveTranslation(t, (attr.label ?? "") as string | string[])}
+		                                    return (
+		                                      <div
+		                                        key={attrIdx}
+		                                        className="border-b border-[rgba(255,255,255,0.05)] pb-1 text-[12px] last:border-b-0 last:pb-0"
+		                                      >
+                                              <div className="flex flex-col gap-0.5">
+                                                <div className="flex items-start justify-between gap-3">
+			                                        <AttributeLabel
+                                                  attr={attr}
+                                                  attrKey={`${auxNode?.id ?? idx}-aux-single-${attrIdx}`}
+                                                  t={t}
+                                                  expandedScalingKeys={expandedScalingKeys}
+                                                  onToggleScaling={toggleScalingKey}
+                                                  className="pr-2 text-[var(--text-muted)]"
+                                                />
+			                                        <span className="shrink-0 font-mono font-bold text-white">
+			                                          {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
 		                                        </span>
-		                                        <span className="font-mono font-bold text-white">
-		                                          {renderAttributeValue(attr, t, skillAttributeDecimals, 1)}
-	                                        </span>
-	                                      </div>
-	                                    );
+                                                </div>
+                                              </div>
+		                                      </div>
+		                                    );
                                   })}
                                 </div>
                               )}
