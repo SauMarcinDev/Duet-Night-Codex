@@ -320,13 +320,25 @@ export function CodexSettingsButton({ variant = "sidebar" }: CodexSettingsButton
             className="fixed inset-0 flex items-center justify-center p-4"
             style={{ zIndex: 2147483647 }}
           >
-            {/* Backdrop */}
-            <button
-              className="absolute inset-0 z-0"
-              style={{ backgroundColor: "rgba(5, 4, 18, 0.82)", backdropFilter: "blur(4px)" }}
-              onClick={() => setIsOpen(false)}
-              aria-label={tt("ui.codexSettings.dialog.closeAriaLabel", "Close settings")}
-            />
+	            {/* Backdrop */}
+	            <button
+	              className="absolute inset-0 z-0"
+	              style={{ backgroundColor: "rgba(5, 4, 18, 0.82)", backdropFilter: "blur(4px)" }}
+	              onPointerDown={(event) => {
+	                event.preventDefault();
+	                event.stopPropagation();
+	              }}
+	              onPointerUp={(event) => {
+	                event.preventDefault();
+	                event.stopPropagation();
+	              }}
+	              onClick={(event) => {
+	                event.preventDefault();
+	                event.stopPropagation();
+	                setIsOpen(false);
+	              }}
+	              aria-label={tt("ui.codexSettings.dialog.closeAriaLabel", "Close settings")}
+	            />
 
             {/* Panel */}
             <div
@@ -348,70 +360,72 @@ export function CodexSettingsButton({ variant = "sidebar" }: CodexSettingsButton
                 animation: "fade-up 0.22s cubic-bezier(0.34,1.56,0.64,1) both",
               }}
             >
-              {/* Header gradient bar */}
-              <div style={{
-                height: "3px",
-                borderRadius: "20px 20px 0 0",
-                background: "linear-gradient(90deg, var(--accent-purple) 0%, var(--accent-gold) 50%, var(--accent-teal) 100%)",
-              }} />
-
-              {/* Header */}
-              <div style={{ padding: "20px 22px 16px", borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
-                <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "12px" }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-                    <div style={{
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      width: "36px",
-                      height: "36px",
-                      borderRadius: "10px",
-                      background: "rgba(168,100,220,0.2)",
-                      border: "1px solid rgba(168,100,220,0.35)",
-                      color: "var(--accent-purple)",
-                      flexShrink: 0,
-                    }}>
-                      <IconSettings />
-                    </div>
-                    <div>
-                      <h3 style={{ margin: 0, fontSize: "15px", fontWeight: 700, color: "white", lineHeight: 1.2 }}>
-                        {tt("ui.codexSettings.dialog.title", "Codex Settings")}
-                      </h3>
-                      <p style={{ margin: "3px 0 0", fontSize: "11px", color: "rgba(180,165,210,0.75)", lineHeight: 1.3 }}>
-                        {tt("ui.codexSettings.dialog.subtitle", "Customize how data is displayed and explored.")}
-                      </p>
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => setIsOpen(false)}
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      width: "30px",
-                      height: "30px",
-                      borderRadius: "8px",
-                      border: "1px solid rgba(255,255,255,0.15)",
-                      background: "rgba(255,255,255,0.06)",
-                      color: "rgba(200,190,230,0.8)",
-                      cursor: "pointer",
-                      transition: "background 0.15s, color 0.15s",
-                      flexShrink: 0,
-                    }}
-                    onMouseEnter={(e) => {
-                      (e.currentTarget as HTMLButtonElement).style.background = "rgba(255,255,255,0.12)";
-                      (e.currentTarget as HTMLButtonElement).style.color = "white";
-                    }}
-                    onMouseLeave={(e) => {
-                      (e.currentTarget as HTMLButtonElement).style.background = "rgba(255,255,255,0.06)";
-                      (e.currentTarget as HTMLButtonElement).style.color = "rgba(200,190,230,0.8)";
-                    }}
-                  >
-                    <IconClose />
-                  </button>
-                </div>
-              </div>
+	              <div className="codex-settings-sticky-header" style={{ position: "relative", zIndex: 2 }}>
+	                {/* Header gradient bar */}
+	                <div style={{
+	                  height: "3px",
+	                  borderRadius: "20px 20px 0 0",
+	                  background: "linear-gradient(90deg, var(--accent-purple) 0%, var(--accent-gold) 50%, var(--accent-teal) 100%)",
+	                }} />
+	
+	                {/* Header */}
+	                <div style={{ padding: "20px 22px 16px", borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
+	                  <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "12px" }}>
+	                    <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+	                      <div style={{
+	                        display: "flex",
+	                        alignItems: "center",
+	                        justifyContent: "center",
+	                        width: "36px",
+	                        height: "36px",
+	                        borderRadius: "10px",
+	                        background: "rgba(168,100,220,0.2)",
+	                        border: "1px solid rgba(168,100,220,0.35)",
+	                        color: "var(--accent-purple)",
+	                        flexShrink: 0,
+	                      }}>
+	                        <IconSettings />
+	                      </div>
+	                      <div>
+	                        <h3 style={{ margin: 0, fontSize: "15px", fontWeight: 700, color: "white", lineHeight: 1.2 }}>
+	                          {tt("ui.codexSettings.dialog.title", "Codex Settings")}
+	                        </h3>
+	                        <p style={{ margin: "3px 0 0", fontSize: "11px", color: "rgba(180,165,210,0.75)", lineHeight: 1.3 }}>
+	                          {tt("ui.codexSettings.dialog.subtitle", "Customize how data is displayed and explored.")}
+	                        </p>
+	                      </div>
+	                    </div>
+	
+	                    <button
+	                      onClick={() => setIsOpen(false)}
+	                      style={{
+	                        display: "flex",
+	                        alignItems: "center",
+	                        justifyContent: "center",
+	                        width: "30px",
+	                        height: "30px",
+	                        borderRadius: "8px",
+	                        border: "1px solid rgba(255,255,255,0.15)",
+	                        background: "rgba(255,255,255,0.06)",
+	                        color: "rgba(200,190,230,0.8)",
+	                        cursor: "pointer",
+	                        transition: "background 0.15s, color 0.15s",
+	                        flexShrink: 0,
+	                      }}
+	                      onMouseEnter={(e) => {
+	                        (e.currentTarget as HTMLButtonElement).style.background = "rgba(255,255,255,0.12)";
+	                        (e.currentTarget as HTMLButtonElement).style.color = "white";
+	                      }}
+	                      onMouseLeave={(e) => {
+	                        (e.currentTarget as HTMLButtonElement).style.background = "rgba(255,255,255,0.06)";
+	                        (e.currentTarget as HTMLButtonElement).style.color = "rgba(200,190,230,0.8)";
+	                      }}
+	                    >
+	                      <IconClose />
+	                    </button>
+	                  </div>
+	                </div>
+	              </div>
 
               {/* Body */}
               <div style={{ padding: "18px 22px 22px", display: "flex", flexDirection: "column", gap: "20px" }}>

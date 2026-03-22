@@ -515,6 +515,15 @@ body {
   .mobile-nav-spacer {
     padding-bottom: 68px;
   }
+
+  .codex-settings-sticky-header {
+    position: sticky !important;
+    top: 0;
+    z-index: 5;
+    background: linear-gradient(160deg, rgba(33, 24, 56, 0.98) 0%, rgba(26, 18, 48, 0.98) 60%, rgba(30, 21, 48, 0.98) 100%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
 }
 
 /* =====================================================================
