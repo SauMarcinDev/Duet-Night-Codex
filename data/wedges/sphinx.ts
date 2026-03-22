@@ -84,7 +84,7 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 10, incremental: 1 },
 		effect: {
 			description: '1316.description',
-			params: [{ values: { base: 7, incremental: 7 }, isPercentage: true }],
+			params: [{ values: { base: 7, incremental: 7 }, isPercentage: true }, { values: { base: 21, incremental: 21 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6006_dungeon91123', kind: 'drop' }],
 	},
@@ -120,7 +120,7 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 11, incremental: 1 },
 		effect: {
 			description: '1314.description',
-			params: [{ values: { base: 0.2, incremental: 0.2 }, isPercentage: true }],
+			params: [{ values: { base: 0.2, incremental: 0.2 }, isPercentage: true }, { values: { base: 4, incremental: 4 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.drop.reward6004_dungeon91121', kind: 'drop' }],
 	},
@@ -207,7 +207,7 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 6, incremental: 1 },
 		effect: {
 			description: '1316.description',
-			params: [{ values: { base: 7, incremental: 7 }, isPercentage: true }],
+			params: [{ values: { base: 7, incremental: 7 }, isPercentage: true }, { values: { base: 21, incremental: 21 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7006_dungeon91142', kind: 'drop' }],
@@ -245,7 +245,7 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 8, incremental: 1 },
 		effect: {
 			description: '1314.description',
-			params: [{ values: { base: 0.2, incremental: 0.2 }, isPercentage: true }],
+			params: [{ values: { base: 0.2, incremental: 0.2 }, isPercentage: true }, { values: { base: 4, incremental: 4 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7004_dungeon91140', kind: 'drop' }],

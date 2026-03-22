@@ -777,7 +777,7 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 16, incremental: 2 },
 		effect: {
 			description: '4205.description',
-			params: [{ values: { base: 12, incremental: 12 }, isPercentage: true }],
+			params: [{ values: { base: 12, incremental: 12 }, isPercentage: true }, { values: { base: 72, incremental: 72 }, isPercentage: true }],
 		},
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
