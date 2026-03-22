@@ -108,7 +108,7 @@ const specialGift: LevelableNode = {
 					label: "skills.4202.Skill02EsConvertRate",
 						formula: [
 							F.scaled({ base: 0.37, incremental: 0.07 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
-							F.add(10),
+							F.add(F.value(10)),
 					],
 					scalingWith: ["skillIntensity"],
 					group: "skills.4202.section_skill02_01"

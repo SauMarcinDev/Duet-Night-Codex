@@ -224,7 +224,7 @@ const talismansCoalescence: LevelableNode = {
 					label: SKILL_ATTR.TriggerProb,
 						formula: [
 							F.scaled({ base: 14, incremental: 4 }, { isPercentage: true }),
-							F.add(50, { isPercentage: true }),
+							F.add(F.value(50, { isPercentage: true })),
 							F.multiply(F.ref(FORMULA_STAT.MeleeTriggerProb)),
 					],
 				},

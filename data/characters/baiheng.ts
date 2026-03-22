@@ -43,7 +43,7 @@ const subcelestialSolace: LevelableNode = {
 			label: SKILL_ATTR.SummonedHeal,
 			formula: [
 				F.scaled({ base: 0.6, incremental: 0.1 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK, showBasedOn: true }),
-				F.add(5),
+				F.add(F.value(5)),
 			],
 			scalingWith: ["skillIntensity"],
 		},
@@ -91,7 +91,7 @@ const holisticHarmony: LevelableNode = {
 			label: SKILL_ATTR.OverES,
 			formula: [
 				F.scaled({ base: 2.7, incremental: 0.6 }, { isPercentage: true, basedOn: FORMULA_STAT.ATK, showBasedOn: true }),
-				F.add(80),
+				F.add(F.value(80)),
 			],
 			scalingWith: ["skillIntensity"],
 		},
