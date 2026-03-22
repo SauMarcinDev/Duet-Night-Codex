@@ -148,7 +148,7 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 5, incremental: 1 },
 		effect: {
 			description: '3311.description',
-			params: [{ values: { base: 2.5, incremental: 2.5 }, isPercentage: true }],
+			params: [{ values: { base: 2.5, incremental: 2.5 }, isPercentage: true }, { values: { base: 6 } }],
 		},
 		source: [{ text: 'sources.entries.drop.reward4003_dungeon91109', kind: 'drop' }],
 	},
