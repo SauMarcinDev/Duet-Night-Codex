@@ -9,9 +9,11 @@ type FloatingTooltipProps = {
   content: ReactNode;
   children: ReactNode;
   disabled?: boolean;
+  forceOpen?: boolean;
   tooltipClassName?: string;
   wrapperClassName?: string;
   interactive?: boolean;
+  clickToToggle?: boolean;
   preferredPlacement?: "auto" | TooltipPlacement;
   anchorMode?: "trigger" | "cursor";
 };
@@ -20,21 +22,25 @@ export function FloatingTooltip({
   content,
   children,
   disabled = false,
+  forceOpen = false,
   tooltipClassName,
   wrapperClassName,
   interactive = false,
+  clickToToggle = true,
   preferredPlacement = "auto",
   anchorMode = "trigger",
 }: FloatingTooltipProps) {
   const triggerRef = useRef<HTMLDivElement | null>(null);
   const tooltipRef = useRef<HTMLDivElement | null>(null);
+  const openedFromFocusRef = useRef(false);
   const [isOpen, setIsOpen] = useState(false);
   const [isPositioned, setIsPositioned] = useState(false);
   const [coords, setCoords] = useState({ top: 0, left: 0 });
   const [cursorPosition, setCursorPosition] = useState<{ x: number; y: number } | null>(null);
+  const isTooltipOpen = !disabled && (forceOpen || isOpen);
 
   useEffect(() => {
-    if (!isOpen || disabled) return;
+    if (!isTooltipOpen) return;
 
     const updatePosition = () => {
       if (!triggerRef.current || !tooltipRef.current) return;
@@ -159,10 +165,10 @@ export function FloatingTooltip({
       window.removeEventListener("resize", handleViewportChange);
       window.removeEventListener("scroll", handleViewportChange, true);
     };
-  }, [anchorMode, cursorPosition, disabled, isOpen, preferredPlacement]);
+  }, [anchorMode, cursorPosition, isTooltipOpen, preferredPlacement]);
 
   useEffect(() => {
-    if (!isOpen || disabled) return;
+    if (!isTooltipOpen) return;
 
     const closeOnOutsidePointer = (event: PointerEvent) => {
       const target = event.target as Node;
@@ -176,7 +182,7 @@ export function FloatingTooltip({
     return () => {
       document.removeEventListener("pointerdown", closeOnOutsidePointer);
     };
-  }, [disabled, isOpen]);
+  }, [isTooltipOpen]);
 
   if (disabled) {
     return <>{children}</>;
@@ -200,15 +206,26 @@ export function FloatingTooltip({
           setIsOpen(false);
           setIsPositioned(false);
         }}
-        onFocus={() => setIsOpen(true)}
+        onFocus={() => {
+          openedFromFocusRef.current = true;
+          setIsOpen(true);
+        }}
         onBlur={(event) => {
           const nextFocused = event.relatedTarget as Node | null;
           if (nextFocused && triggerRef.current?.contains(nextFocused)) return;
+          openedFromFocusRef.current = false;
           setIsOpen(false);
           setIsPositioned(false);
         }}
         onClick={() => {
+          if (!clickToToggle) {
+            return;
+          }
           setIsOpen((prev) => {
+            if (openedFromFocusRef.current && prev) {
+              openedFromFocusRef.current = false;
+              return true;
+            }
             if (prev) setIsPositioned(false);
             return !prev;
           });
@@ -216,7 +233,7 @@ export function FloatingTooltip({
       >
         {children}
       </div>
-      {isOpen &&
+      {isTooltipOpen &&
         createPortal(
           <div
             ref={tooltipRef}

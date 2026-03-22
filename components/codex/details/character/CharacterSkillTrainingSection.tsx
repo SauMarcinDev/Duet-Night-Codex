@@ -9,6 +9,7 @@ import {
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
+import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import { ActiveBoostIds, ActiveBoostTotals, getActiveBoostMetadata } from "@/components/codex/details/character/skillTrainingBoosts";
 
@@ -536,47 +537,55 @@ export function CharacterSkillTrainingSection({
 		                      const boostIsPercentage = metadata?.isPercentage ?? false;
                           const isActive = metadata ? !!activeBoostIds[metadata.id] : false;
 
-			                      return (
-			                        <button
-	                              type="button"
+				                      return (
+                              <FloatingTooltip
+                                key={idx}
+                                forceOpen={touchTooltipBoostId === metadata?.id}
+                                clickToToggle={false}
+                                preferredPlacement="top"
+                                tooltipClassName="w-40 rounded border border-[rgba(255,255,255,0.15)] bg-black/95 p-3 text-center text-[11px] shadow-[0_4px_25px_rgba(0,0,0,0.8)]"
+                                content={
+                                  <>
+                                    <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
+                                      {resolveTranslation(t, boost?.name)}
+                                    </p>
+                                    <p className="italic leading-tight text-[var(--accent-gold)]">
+                                      {resolveTranslation(t, boost?.description)}
+                                    </p>
+                                  </>
+                                }
+                              >
+				                        <button
+		                              type="button"
                               data-boost-node="true"
-	                              aria-pressed={isActive}
-	                              onClick={() => {
-	                                if (!metadata) {
-                                    return;
-                                  }
-	                                onToggleBoost(metadata.id);
-                                  setTouchTooltipBoostId((current) => (current === metadata.id ? null : metadata.id));
-	                              }}
-			                          key={idx}
-			                          className={`group/node relative flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border-2 transition-all duration-200 hover:scale-110 sm:h-[40px] sm:w-[40px] ${
-                                isActive
-                                  ? "border-[var(--accent-gold)] bg-[rgba(55,44,18,0.95)] shadow-[0_0_16px_rgba(234,179,8,0.18)]"
+		                              aria-pressed={isActive}
+		                              onClick={() => {
+		                                if (!metadata) {
+	                                    return;
+	                                  }
+		                                onToggleBoost(metadata.id);
+                                  setTouchTooltipBoostId((current) =>
+                                    current === metadata.id ? null : metadata.id
+                                  );
+		                              }}
+				                          className={`group/node relative flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border-2 transition-all duration-200 hover:scale-110 sm:h-[40px] sm:w-[40px] ${
+	                                isActive
+	                                  ? "border-[var(--accent-gold)] bg-[rgba(55,44,18,0.95)] shadow-[0_0_16px_rgba(234,179,8,0.18)]"
                                   : "border-[rgba(255,255,255,0.15)] bg-[rgba(25,20,40,0.95)] hover:!border-[var(--accent-gold)] hover:bg-[rgba(35,30,55,1)] group-hover:border-[rgba(255,255,255,0.35)]"
                               }`}
 		                        >
 		                          <span className={`text-[11px] font-bold tracking-tighter transition-colors ${isActive ? "text-[var(--accent-gold)]" : "text-[rgba(255,255,255,0.9)] group-hover/node:text-[var(--accent-gold)]"}`}>
-		                            {boostValue !== null ? (
-		                              <>
-		                                +{boostValue}
-	                                {boostIsPercentage ? "%" : ""}
-	                              </>
-	                            ) : null}
-	                          </span>
-
-	                        <div className={`pointer-events-none absolute bottom-full right-1/2 z-50 mb-3 w-40 translate-x-1/2 rounded border border-[rgba(255,255,255,0.15)] bg-black/95 p-3 text-center text-[11px] shadow-[0_4px_25px_rgba(0,0,0,0.8)] ${
-                            touchTooltipBoostId === metadata?.id ? "block" : "hidden group-hover/node:block"
-                          }`}>
-                          <p className="mb-1 text-xs font-bold uppercase tracking-tighter text-white">
-                            {resolveTranslation(t, boost?.name)}
-                          </p>
-	                          <p className="italic leading-tight text-[var(--accent-gold)]">
-	                            {resolveTranslation(t, boost?.description)}
-	                          </p>
-	                        </div>
-		                        </button>
-		                      );
-		                    })}
+			                            {boostValue !== null ? (
+			                              <>
+			                                +{boostValue}
+		                                {boostIsPercentage ? "%" : ""}
+		                              </>
+		                            ) : null}
+		                          </span>
+			                        </button>
+                              </FloatingTooltip>
+			                      );
+			                    })}
 		                  </div>
 	                )}
 
