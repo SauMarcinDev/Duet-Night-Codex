@@ -13,6 +13,9 @@ export const SKILL_ATTR = {
 	/** ATK Boost */
 	AtkUp: "attributes.AtkUp",
 
+	/** ATK Reduce */
+	AtkDown: "attributes.AtkDown",
+
 	/** +Weapon Attack Range */
 	AtkRangeUp: "attributes.AtkRangeUp",
 
@@ -91,23 +94,23 @@ export const SKILL_ATTR = {
 	/** CRIT DMG Boost per stack */
 	CritDmgUpPerStack: "attributes.CrdUpLayer",
 
-		/** CRIT Chance Boost */
-		CritUp: "attributes.CriUp",
+	/** CRIT Chance Boost */
+	CritUp: "attributes.CriUp",
 
-			/** CRIT Chance Boost */
-			CriUp: "attributes.CriUp",
+	/** CRIT Chance Boost */
+	CriUp: "attributes.CriUp",
 
-			/** CRIT Chance Boost */
-			CritChance: "attributes.CriUp",
+	/** CRIT Chance Boost */
+	CritChance: "attributes.CriUp",
 
-			/** CRIT DMG Boost */
-			CrdUp: "attributes.CrdUp",
+	/** CRIT DMG Boost */
+	CrdUp: "attributes.CrdUp",
 
-			/** CRIT DMG Boost */
-			CritDamage: "attributes.CrdUp",
+	/** CRIT DMG Boost */
+	CritDamage: "attributes.CrdUp",
 
-		/** CRIT Chance Boost per stack */
-		CritUpPerStack: "attributes.CriUpLayer",
+	/** CRIT Chance Boost per stack */
+	CritUpPerStack: "attributes.CriUpLayer",
 
 	/** Cross-Shaped Area Length */
 	CrossDamageLength: "attributes.CrossDamageLength",
@@ -117,6 +120,9 @@ export const SKILL_ATTR = {
 
 	/** DEF */
 	DEF: "attributes.DEF",
+
+	/** DEF Decrease */
+	DefDown: "attributes.DefDown",
 
 	/** DMG */
 	DMG: "attributes.Damage",
@@ -154,17 +160,17 @@ export const SKILL_ATTR = {
 	/** Weapon DMG Boost */
 	DmgUpWeapon: "attributes.DmgUpWeapon",
 
-		/** DMG Taken Boost */
-		DmgdDown: "attributes.DmgdDown",
+	/** DMG Taken Boost */
+	DmgdDown: "attributes.DmgdDown",
 
-		/** Damage Received */
-		DamagedRate: "attributes.DamagedRate",
+	/** Damage Received */
+	DamagedRate: "attributes.DamagedRate",
 
-		/** Tolerance Cap */
-		ToleranceCap: "attributes.ToleranceCap",
+	/** Tolerance Cap */
+	ToleranceCap: "attributes.ToleranceCap",
 
-		/** DMG Taken Decrease per stack */
-		DmgdDownPerStack: "attributes.DmgdDownLayer",
+	/** DMG Taken Decrease per stack */
+	DmgdDownPerStack: "attributes.DmgdDownLayer",
 
 	/** Enemy DMG Taken Increase */
 	DmgdUp: "attributes.DmgdUp",
@@ -184,11 +190,11 @@ export const SKILL_ATTR = {
 	/** Effect Radius for Opponents */
 	EffectRadiusEnemy: "attributes.EffectRadiusEnemy",
 
-		/** Resolve Boost */
-		ResolveUp: "attributes.Enmity",
+	/** Resolve Boost */
+	ResolveUp: "attributes.Enmity",
 
-		/** Resolve */
-		EnmityValue: "attributes.EnmityValue",
+	/** Resolve */
+	EnmityValue: "attributes.EnmityValue",
 
 	/** Explosion DMG */
 	ExploreDamage: "attributes.ExploreDamage",
@@ -274,14 +280,14 @@ export const SKILL_ATTR = {
 	/** × */
 	Multi: "attributes.Multi",
 
-		/** Multishot Boost per stack */
-		MultiShootUpPerStack: "attributes.MultiShootUpLayer",
+	/** Multishot Boost per stack */
+	MultiShootUpPerStack: "attributes.MultiShootUpLayer",
 
-			/** Multishot Boost per stack */
-			MultiShootUpLayer: "attributes.MultiShootUpLayer",
+	/** Multishot Boost per stack */
+	MultiShootUpLayer: "attributes.MultiShootUpLayer",
 
-			/** Multishot */
-			Multishot: "attributes.MultiShootUpLayer",
+	/** Multishot */
+	Multishot: "attributes.MultiShootUpLayer",
 
 	/** Ultra Shield */
 	OverES: "attributes.OverES",
@@ -379,23 +385,23 @@ export const SKILL_ATTR = {
 	/** Skill Intensity Boost per stack */
 	SkillIntenUpPerStack: "attributes.SkillIntenUpLayer",
 
-		/** Skill Intensity */
-		SkillIntensity: "attributes.SkillIntensity",
+	/** Skill Intensity */
+	SkillIntensity: "attributes.SkillIntensity",
 
-			/** Skill Efficiency */
-			SkillEfficiency: "attributes.SkillEfficiency",
+	/** Skill Efficiency */
+	SkillEfficiency: "attributes.SkillEfficiency",
 
-			/** Skill Range Boost */
-			SkillRangeUp: "attributes.SkillRangeUp",
+	/** Skill Range Boost */
+	SkillRangeUp: "attributes.SkillRangeUp",
 
-			/** Skill Range Boost */
-			SkillRange: "attributes.SkillRangeUp",
+	/** Skill Range Boost */
+	SkillRange: "attributes.SkillRangeUp",
 
-			/** Skill Duration */
-			SkillDuration: "attributes.SkillSustain",
+	/** Skill Duration */
+	SkillDuration: "attributes.SkillSustain",
 
-			/** Hitstun / Knockdown Recovery */
-			HitRecovery: "attributes.HitMontageRate",
+	/** Hitstun / Knockdown Recovery */
+	HitRecovery: "attributes.HitMontageRate",
 
 	/** Skill SPD Boost */
 	SkillSpeedUp: "attributes.SkillSpeedUp",
@@ -427,11 +433,11 @@ export const SKILL_ATTR = {
 	/** Sanity Recovery Boost */
 	SpRate: "attributes.SpRate",
 
-		/** Morale Boost */
-		MoraleUp: "attributes.Strong",
+	/** Morale Boost */
+	MoraleUp: "attributes.Strong",
 
-		/** Morale */
-		StrongValue: "attributes.StrongValue",
+	/** Morale */
+	StrongValue: "attributes.StrongValue",
 
 	/** Morale Boost per stack */
 	MoralePerStack: "attributes.StrongLayer",
@@ -457,11 +463,11 @@ export const SKILL_ATTR = {
 	/** Summon Duration */
 	SummonedDuration: "attributes.SummonedSustain",
 
-		/** Duration */
-		Duration: "attributes.Sustain",
+	/** Duration */
+	Duration: "attributes.Sustain",
 
-		/** Duration */
-		Sustain: "attributes.Sustain",
+	/** Duration */
+	Sustain: "attributes.Sustain",
 
 	/** Taunt Duration */
 	TauntDuration: "attributes.TauntSustain",

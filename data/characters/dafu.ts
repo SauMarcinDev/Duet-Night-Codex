@@ -99,11 +99,11 @@ const repulsionSynthesis: LevelableNode = {
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
 		},
-		{
-			label: "ATK Reduce",
-			values: 15,
-			isPercentage: true,
-		},
+			{
+				label: SKILL_ATTR.AtkDown,
+				values: 15,
+				isPercentage: true,
+			},
 		{
 			label: SKILL_ATTR.BoundDuration,
 			values: 3,

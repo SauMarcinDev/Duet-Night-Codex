@@ -1,58 +1,100 @@
 # Localization System (i18n)
 
-This project uses a modular localization system designed for easy contribution and maintenance.
+This project uses a modular localization structure designed to keep shared game terms separate from per-entity copy.
 
 ## Directory Structure
 
 ```text
 data/locales/
 ├── en/
-│   ├── characters/       # Character-specific data
-│   │   ├── 3101.json     # Linen (Lynn)
-│   │   └── 999.json      # Test Character
+│   ├── characters/
+│   │   ├── 3101.json
+│   │   └── 9999.json
 │   ├── shared/
-│   │   ├── common.json   # Shared skill names (e.g., ATK Boost)
-│   │   └── sources.json  # Shared wedge source strings
-│   ├── ui.json           # Interface translations
+│   │   ├── common.json
+│   │   ├── attributes.json
+│   │   ├── skills.json
+│   │   └── sources.json
+│   ├── ui.json
+│   ├── weapons.json
 │   └── ...
 ├── es/
 └── fr/
 ```
 
-## How to Contribute
+## What Goes Where
 
-### 1. Adding a New Character
-If you want to add translations for a new character (e.g., character ID `1234`):
-1. Create a file named `1234.json` in `data/locales/[language]/characters/`.
-2. Follow this structure:
-   ```json
-   {
-     "name": "Character Name",
-     "skills": {
-       "123401": {
-         "name": "Skill Name",
-         "description": "Skill Description..."
-       }
-     },
-     "introns": {
-       "iLvl1": "Intron 1 effect...",
-       "iLvl2": "Intron 2 effect..."
-     }
-   }
-   ```
+### `shared/common.json`
 
-### 2. Using Translation Keys in Code
-In character data files (e.g., `data/characters/linen.ts`), use nested keys:
-- Character Name: `"name"` (will be resolved within the character's JSON)
-- Skill Name: `"skills.123401.name"`
+Reusable text blocks that do not belong to a single character, weapon, or item.
+
+### `shared/attributes.json`
+
+Use this for canonical raw attribute keys such as:
+
+- `Attr_ATK_Name`
+- `ATTR_DESC_ATK_Fire`
+- `Attr_SkillIntensity_Name`
+
+This is the right place for base game attributes that have a stable name and sometimes a shared description.
+
+### `shared/skills.json`
+
+This file has two jobs:
+
+- shared skill entries by id, such as `100009`
+- generic skill attribute labels under `attributes`
+
+That `attributes` block is where labels coming from raw `Skill_DESC_*` / `SKILL_DESC_*` keys belong, for example:
+
+- `AtkUp`
+- `AtkDown`
+- `DefDown`
+- `Meter`
+- `Second`
+
+These are not always canonical `Attr_*` attributes in the raw data, so keeping them here makes auditing easier.
+
+### `characters/<id>.json`
+
+Character-specific localized content such as:
+
+- character name
+- skill names and descriptions
+- introns
+- profile text
+
+## Using Translation Keys in Code
+
+In character data files (for example [`data/characters/dafu.ts`](../characters/dafu.ts)), use translation keys instead of embedding UI copy directly:
+
+- Character name: `"name"`
+- Skill name: `"skills.540101.name"`
 - Intron: `"introns.iLvl1"`
+- Shared generic skill attribute: `"attributes.AtkDown"`
 
-### 3. Shared Stats/Skills
-If a skill node is shared across many characters (like generic Stat Boosts), add it to `shared/common.json` under the `skills` key. It will be automatically available to all characters.
+## Runtime Merge Behavior
 
-## Technical Details
-The `lib/i18n.ts` utility handles dynamic loading. When you request a character's dictionary, it automatically merges:
-1. `shared/common.json` (Base stats/skills)
-2. `characters/[charId].json` (Character-specific data)
+`lib/i18n.ts` loads and merges several dictionaries together. For characters, the main layers are:
 
-This means you can reuse common keys or override them if needed.
+1. `shared/common.json`
+2. `shared/attributes.json`
+3. `shared/skills.json`
+4. `characters/<id>.json`
+5. `ui.json`
+
+For convenience in the app, `shared/skills.json.attributes` is merged into the same runtime `attributes.*` namespace as `shared/attributes.json`.
+
+That means both of these can work at runtime:
+
+- `attributes.SkillIntensity` from `shared/attributes.json`
+- `attributes.AtkDown` from `shared/skills.json.attributes`
+
+This keeps the source files separated by raw origin without forcing different lookup patterns in the UI code.
+
+## Contribution Advice
+
+- Prefer shared files when a label is reused across multiple entries.
+- Prefer character-specific files when the text is tied to a particular character skill or profile.
+- Do not move `Skill_DESC_*` labels into `attributes.json` just because they look similar to attributes.
+- If a label comes from raw `Skill_DESC_*` and is generic, add it to `shared/skills.json -> attributes`.

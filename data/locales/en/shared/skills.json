@@ -204,6 +204,9 @@
         "TauntSustain": "Taunt Duration",
         "TriggerProb": "Effect Trigger Probability",
         "TriggerProbUp": "Trigger Probability Boost",
-        "TriggerProbUpLayer": "Trigger Probability Boost per stack"
+        "TriggerProbUpLayer": "Trigger Probability Boost per stack",
+        "AtkDown": "ATK Reduce",
+        "AtkUp": "ATK Boost",
+        "DefDown": "DEF Decrease"
     }
 }

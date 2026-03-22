@@ -204,6 +204,9 @@
         "TauntSustain": "Dauer des Spotts",
         "TriggerProb": "Effekt-Auslöserate",
         "TriggerProbUp": "Erhöhung der Auslöserate",
-        "TriggerProbUpLayer": "Erhöhung der Auslöserate pro Stapelung"
+        "TriggerProbUpLayer": "Erhöhung der Auslöserate pro Stapelung",
+        "AtkDown": "Reduzierung des ANG",
+        "AtkUp": "Erhöhung des ANG",
+        "DefDown": "Reduzierung der VTD"
     }
 }

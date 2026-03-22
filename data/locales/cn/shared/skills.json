@@ -204,6 +204,9 @@
         "TauntSustain": "嘲讽持续时间",
         "TriggerProb": "效果概率",
         "TriggerProbUp": "触发概率提高",
-        "TriggerProbUpLayer": "每层触发概率提高"
+        "TriggerProbUpLayer": "每层触发概率提高",
+        "AtkDown": "攻击降低",
+        "AtkUp": "攻击提高",
+        "DefDown": "防御降低"
     }
 }

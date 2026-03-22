@@ -204,6 +204,9 @@
         "TauntSustain": "Durée de Provocation",
         "TriggerProb": "Chance d’activation de l’effet",
         "TriggerProbUp": "Augmentation de la Chance de déclenchement",
-        "TriggerProbUpLayer": "Bonus de Chance de déclenchement par cumul"
+        "TriggerProbUpLayer": "Bonus de Chance de déclenchement par cumul",
+        "AtkDown": "Réduction d’ATQ",
+        "AtkUp": "Augmentation d’ATQ",
+        "DefDown": "Réduction de DÉF"
     }
 }

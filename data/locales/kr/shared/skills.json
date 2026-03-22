@@ -204,6 +204,9 @@
         "TauntSustain": "도발 지속 시간",
         "TriggerProb": "효과 확률",
         "TriggerProbUp": "발동 확률 상승",
-        "TriggerProbUpLayer": "단계당 발동 확률 상승"
+        "TriggerProbUpLayer": "단계당 발동 확률 상승",
+        "AtkDown": "공격력 감소",
+        "AtkUp": "공격 상승",
+        "DefDown": "방어 감소"
     }
 }

@@ -204,6 +204,9 @@
         "TauntSustain": "挑発持続時間",
         "TriggerProb": "効果確率",
         "TriggerProbUp": "発動確率アップ",
-        "TriggerProbUpLayer": "各段階の発動確率アップ"
+        "TriggerProbUpLayer": "各段階の発動確率アップ",
+        "AtkDown": "攻撃力ダウン",
+        "AtkUp": "攻撃力アップ",
+        "DefDown": "防御ダウン"
     }
 }
