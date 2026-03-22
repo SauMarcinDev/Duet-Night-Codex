@@ -25,7 +25,7 @@ const ELEMENT_ATK_MAP: Record<string, string> = {
   Umbro: "ATK_Dark.name",
 };
 
-const PROFILE_TABS = ["Profile", "Skills", "Introns", "Ascension"];
+const PROFILE_TABS = ["Skills", "Introns", "Profile", "Ascension"];
 const TAB_LABEL_KEYS: Record<string, string> = {
   Profile: "ui.characterDetail.tabs.Profile",
   Skills: "ui.characterDetail.tabs.Skills",
@@ -69,7 +69,7 @@ export function CharacterDetailClient({
   );
   const profileTabs = useMemo(
     () => (character.consonanceWeapon && consonanceWeapon
-      ? ["Profile", "Skills", "Consonance", "Introns", "Ascension"]
+      ? ["Skills", "Consonance", "Introns", "Profile", "Ascension"]
       : PROFILE_TABS),
     [character.consonanceWeapon, consonanceWeapon]
   );

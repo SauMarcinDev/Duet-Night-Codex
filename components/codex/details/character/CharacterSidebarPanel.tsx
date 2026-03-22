@@ -25,6 +25,7 @@ type CharacterSidebarPanelProps = {
 };
 
 const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+const SOON_TABS = new Set(["Profile", "Ascension"]);
 
 function getPreferenceLabel(
   preference: Character["preferredMelee"] | Character["preferredRanged"],
@@ -184,7 +185,12 @@ export function CharacterSidebarPanel({
                 : "text-[var(--text-muted)] hover:bg-[rgba(255,255,255,0.05)] hover:text-white"
                 }`}
             >
-              {t(tabLabelKeys[tab] || "") || tab}
+              <span>{t(tabLabelKeys[tab] || "") || tab}</span>
+              {SOON_TABS.has(tab) ? (
+                <span className="ml-auto rounded border border-[rgba(184,158,103,0.28)] bg-[rgba(184,158,103,0.14)] px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-[0.16em] text-[var(--accent-gold)]">
+                  {t("ui.codexSettings.badges.soon") || "Soon"}
+                </span>
+              ) : null}
             </button>
           ))}
         </nav>
