@@ -132,19 +132,29 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 											style={{ animationDelay: `${i * 40}ms` }}
 										>
 											{hasImage && (
-												<div className="pointer-events-none absolute inset-y-0 right-0 z-0 w-[44%] max-w-[170px] overflow-hidden sm:max-w-[220px]">
-													<SmartImage
-														bases={toSmartImageBases(notice.image)}
-														alt=""
-														width={320}
-														height={160}
-														className="h-full w-full object-cover object-right opacity-30 mix-blend-screen blur-[0.5px] transition-opacity duration-200 group-hover:opacity-40"
-													/>
+												<div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+													<div
+														className="absolute inset-y-0 right-0 w-[54%] max-w-[190px] sm:max-w-[240px]"
+														style={{
+															maskImage:
+																"linear-gradient(to right, transparent 0px, black 88px, black 100%)",
+															WebkitMaskImage:
+																"linear-gradient(to right, transparent 0px, black 88px, black 100%)",
+														}}
+													>
+														<SmartImage
+															bases={toSmartImageBases(notice.image)}
+															alt=""
+															width={320}
+															height={160}
+															className="h-full w-full object-cover object-right opacity-34 mix-blend-overlay transition-opacity duration-200 group-hover:opacity-50"
+														/>
+													</div>
 													<div
 														className="absolute inset-0"
 														style={{
 															background:
-																"linear-gradient(to left, rgba(34,28,56,0.08) 0%, rgba(34,28,56,0.34) 24%, rgba(34,28,56,0.82) 62%, rgba(34,28,56,1) 100%)",
+																"linear-gradient(to right, rgba(34,28,56,0) 0%, rgba(34,28,56,0.02) 48%, rgba(34,28,56,0.12) 66%, rgba(34,28,56,0.26) 82%, rgba(34,28,56,0.42) 100%)",
 														}}
 													/>
 												</div>
