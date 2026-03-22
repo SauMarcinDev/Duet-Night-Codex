@@ -26,89 +26,89 @@ import { YUMING } from "@/data/characters/yuming";
 import { ZHANGYU } from "@/data/characters/zhangyu";
 import { ZHILIU } from "@/data/characters/zhiliu";
 
-import { BAONU_WP } from "@/data/weapons/Baonu_WP";
-import { BOW_CHIXING } from "@/data/weapons/Bow_Chixing";
-import { BOW_HUGUANG } from "@/data/weapons/Bow_Huguang";
-import { BOW_SHASHI } from "@/data/weapons/Bow_Shashi";
-import { BOW_YINBU } from "@/data/weapons/Bow_Yinbu";
-import { BROADSWORD_GUZI } from "@/data/weapons/Broadsword_Guzi";
-import { BROADSWORD_HUIPO } from "@/data/weapons/Broadsword_Huipo";
-import { CANNON_CHIQIANG } from "@/data/weapons/Cannon_Chiqiang";
-import { CANNON_CHIXING } from "@/data/weapons/Cannon_Chixing";
-import { CANNON_GUIXU } from "@/data/weapons/Cannon_Guixu";
-import { CANNON_QUNXING } from "@/data/weapons/Cannon_Qunxing";
-import { CANNON_YINBAI } from "@/data/weapons/Cannon_Yinbai";
-import { CLAYMORE_CHENGJIE } from "@/data/weapons/Claymore_Chengjie";
-import { CLAYMORE_CHIXING } from "@/data/weapons/Claymore_Chixing";
-import { CLAYMORE_RIMIAN } from "@/data/weapons/Claymore_Rimian";
-import { CLAYMORE_WANGU } from "@/data/weapons/Claymore_Wangu";
-import { CROSSBOW_CHIXING } from "@/data/weapons/Crossbow_Chixing";
-import { CROSSBOW_GAOYU } from "@/data/weapons/Crossbow_Gaoyu";
-import { CROSSBOW_LANSE } from "@/data/weapons/Crossbow_Lanse";
-import { DUALBLADE_FENGYUN } from "@/data/weapons/Dualblade_Fengyun";
-import { DUALBLADE_LIUJIN } from "@/data/weapons/Dualblade_Liujin";
-import { DUALBLADE_SHIXIANG } from "@/data/weapons/Dualblade_Shixiang";
-import { DUALBLADE_YOUSHA } from "@/data/weapons/Dualblade_Yousha";
-import { HEITAO_WP } from "@/data/weapons/Heitao_WP";
-import { KATANA_CHIXING } from "@/data/weapons/Katana_Chixing";
-import { KATANA_FEIQIE } from "@/data/weapons/Katana_Feiqie";
-import { KATANA_YULI } from "@/data/weapons/Katana_Yuli";
-import { LINEN_WP } from "@/data/weapons/Linen_WP";
-import { MACHINEGUN_CHIXING } from "@/data/weapons/Machinegun_Chixing";
-import { MACHINEGUN_FANGZHU } from "@/data/weapons/Machinegun_Fangzhu";
-import { MACHINEGUN_POXIAO } from "@/data/weapons/Machinegun_Poxiao";
-import { MACHINEGUN_QIQING } from "@/data/weapons/Machinegun_Qiqing";
-import { MACHINEGUN_QUEWU } from "@/data/weapons/Machinegun_Quewu";
-import { MACHINEGUN_RUOHUA } from "@/data/weapons/Machinegun_Ruohua";
-import { MACHINEGUN_SANJIAO } from "@/data/weapons/Machinegun_Sanjiao";
-import { MACHINEGUN_YINLANG } from "@/data/weapons/Machinegun_Yinlang";
-import { MACHINEGUN_ZHIMENG } from "@/data/weapons/Machinegun_Zhimeng";
-import { PISTOL_CHIXING } from "@/data/weapons/Pistol_Chixing";
-import { PISTOL_GAOYU } from "@/data/weapons/Pistol_Gaoyu";
-import { PISTOL_WUXU } from "@/data/weapons/Pistol_Wuxu";
-import { POLEARM_CHUNJUE } from "@/data/weapons/Polearm_Chunjue";
-import { POLEARM_SAIREN } from "@/data/weapons/Polearm_Sairen";
-import { POLEARM_ZUIQIAN } from "@/data/weapons/Polearm_Zuiqian";
-import { SAIQI_WP } from "@/data/weapons/Saiqi_WP";
-import { SCYTHE_CHIXING } from "@/data/weapons/Scythe_Chixing";
-import { SCYTHE_XIJI } from "@/data/weapons/Scythe_Xiji";
-import { SCYTHE_YIHE } from "@/data/weapons/Scythe_Yihe";
-import { SHOTGUN_BANZI } from "@/data/weapons/Shotgun_Banzi";
-import { SHOTGUN_BAOPO } from "@/data/weapons/Shotgun_Baopo";
-import { SHOTGUN_CHIXING } from "@/data/weapons/Shotgun_Chixing";
-import { SHOTGUN_SHENGCAI } from "@/data/weapons/Shotgun_Shengcai";
-import { SWORDWHIP_BUYU } from "@/data/weapons/Swordwhip_Buyu";
-import { SWORDWHIP_CANGHU } from "@/data/weapons/Swordwhip_Canghu";
-import { SWORDWHIP_CHIXING } from "@/data/weapons/Swordwhip_Chixing";
-import { SWORDWHIP_ZESHI } from "@/data/weapons/Swordwhip_Zeshi";
-import { SWORD_HUIMOU } from "@/data/weapons/Sword_Huimou";
-import { SWORD_LIULANG } from "@/data/weapons/Sword_Liulang";
-import { SWORD_ZHUIYI } from "@/data/weapons/Sword_Zhuiyi";
+import { BAONU_WP } from "@/data/weapons/baonu_wp";
+import { BOW_CHIXING } from "@/data/weapons/bow_chixing";
+import { BOW_HUGUANG } from "@/data/weapons/bow_huguang";
+import { BOW_SHASHI } from "@/data/weapons/bow_shashi";
+import { BOW_YINBU } from "@/data/weapons/bow_yinbu";
+import { BROADSWORD_GUZI } from "@/data/weapons/broadsword_guzi";
+import { BROADSWORD_HUIPO } from "@/data/weapons/broadsword_huipo";
+import { CANNON_CHIQIANG } from "@/data/weapons/cannon_chiqiang";
+import { CANNON_CHIXING } from "@/data/weapons/cannon_chixing";
+import { CANNON_GUIXU } from "@/data/weapons/cannon_guixu";
+import { CANNON_QUNXING } from "@/data/weapons/cannon_qunxing";
+import { CANNON_YINBAI } from "@/data/weapons/cannon_yinbai";
+import { CLAYMORE_CHENGJIE } from "@/data/weapons/claymore_chengjie";
+import { CLAYMORE_CHIXING } from "@/data/weapons/claymore_chixing";
+import { CLAYMORE_RIMIAN } from "@/data/weapons/claymore_rimian";
+import { CLAYMORE_WANGU } from "@/data/weapons/claymore_wangu";
+import { CROSSBOW_CHIXING } from "@/data/weapons/crossbow_chixing";
+import { CROSSBOW_GAOYU } from "@/data/weapons/crossbow_gaoyu";
+import { CROSSBOW_LANSE } from "@/data/weapons/crossbow_lanse";
+import { DUALBLADE_FENGYUN } from "@/data/weapons/dualblade_fengyun";
+import { DUALBLADE_LIUJIN } from "@/data/weapons/dualblade_liujin";
+import { DUALBLADE_SHIXIANG } from "@/data/weapons/dualblade_shixiang";
+import { DUALBLADE_YOUSHA } from "@/data/weapons/dualblade_yousha";
+import { HEITAO_WP } from "@/data/weapons/heitao_wp";
+import { KATANA_CHIXING } from "@/data/weapons/katana_chixing";
+import { KATANA_FEIQIE } from "@/data/weapons/katana_feiqie";
+import { KATANA_YULI } from "@/data/weapons/katana_yuli";
+import { LINEN_WP } from "@/data/weapons/linen_wp";
+import { MACHINEGUN_CHIXING } from "@/data/weapons/machinegun_chixing";
+import { MACHINEGUN_FANGZHU } from "@/data/weapons/machinegun_fangzhu";
+import { MACHINEGUN_POXIAO } from "@/data/weapons/machinegun_poxiao";
+import { MACHINEGUN_QIQING } from "@/data/weapons/machinegun_qiqing";
+import { MACHINEGUN_QUEWU } from "@/data/weapons/machinegun_quewu";
+import { MACHINEGUN_RUOHUA } from "@/data/weapons/machinegun_ruohua";
+import { MACHINEGUN_SANJIAO } from "@/data/weapons/machinegun_sanjiao";
+import { MACHINEGUN_YINLANG } from "@/data/weapons/machinegun_yinlang";
+import { MACHINEGUN_ZHIMENG } from "@/data/weapons/machinegun_zhimeng";
+import { PISTOL_CHIXING } from "@/data/weapons/pistol_chixing";
+import { PISTOL_GAOYU } from "@/data/weapons/pistol_gaoyu";
+import { PISTOL_WUXU } from "@/data/weapons/pistol_wuxu";
+import { POLEARM_CHUNJUE } from "@/data/weapons/polearm_chunjue";
+import { POLEARM_SAIREN } from "@/data/weapons/polearm_sairen";
+import { POLEARM_ZUIQIAN } from "@/data/weapons/polearm_zuiqian";
+import { SAIQI_WP } from "@/data/weapons/saiqi_wp";
+import { SCYTHE_CHIXING } from "@/data/weapons/scythe_chixing";
+import { SCYTHE_XIJI } from "@/data/weapons/scythe_xiji";
+import { SCYTHE_YIHE } from "@/data/weapons/scythe_yihe";
+import { SHOTGUN_BANZI } from "@/data/weapons/shotgun_banzi";
+import { SHOTGUN_BAOPO } from "@/data/weapons/shotgun_baopo";
+import { SHOTGUN_CHIXING } from "@/data/weapons/shotgun_chixing";
+import { SHOTGUN_SHENGCAI } from "@/data/weapons/shotgun_shengcai";
+import { SWORDWHIP_BUYU } from "@/data/weapons/swordwhip_buyu";
+import { SWORDWHIP_CANGHU } from "@/data/weapons/swordwhip_canghu";
+import { SWORDWHIP_CHIXING } from "@/data/weapons/swordwhip_chixing";
+import { SWORDWHIP_ZESHI } from "@/data/weapons/swordwhip_zeshi";
+import { SWORD_HUIMOU } from "@/data/weapons/sword_huimou";
+import { SWORD_LIULANG } from "@/data/weapons/sword_liulang";
+import { SWORD_ZHUIYI } from "@/data/weapons/sword_zhuiyi";
 
-import { BIXI_GENIEMON } from "@/data/geniemons/Bixi";
-import { CIBAO_GENIEMON } from "@/data/geniemons/Cibao";
-import { DAHUO_GENIEMON } from "@/data/geniemons/Dahuo";
-import { FUYOU_GENIEMON } from "@/data/geniemons/Fuyou";
-import { HAOMENG_GENIEMON } from "@/data/geniemons/Haomeng";
-import { HEIYAO_GENIEMON } from "@/data/geniemons/Heiyao";
-import { JINQING_GENIEMON } from "@/data/geniemons/Jinqing";
-import { MANAO_GENIEMON } from "@/data/geniemons/Manao";
-import { MIANMIAN_GENIEMON } from "@/data/geniemons/Mianmian";
-import { NIHAO_GENIEMON } from "@/data/geniemons/Nihao";
-import { OUBO_GENIEMON } from "@/data/geniemons/Oubo";
-import { PIPA_GENIEMON } from "@/data/geniemons/Pipa";
-import { QIUQIU_GENIEMON } from "@/data/geniemons/Qiuqiu";
-import { SHANLING_GENIEMON } from "@/data/geniemons/Shanling";
-import { TANGSHUANG_GENIEMON } from "@/data/geniemons/Tangshuang";
-import { YAOYAO_GENIEMON } from "@/data/geniemons/Yaoyao";
-import { YAOYE_GENIEMON } from "@/data/geniemons/Yaoye";
-import { YUYI_GENIEMON } from "@/data/geniemons/Yuyi";
-import { YYHW_GENIEMON } from "@/data/geniemons/YYHW";
-import { ZHAMAO_GENIEMON } from "@/data/geniemons/Zhamao";
-import { ZHENZHU_GENIEMON } from "@/data/geniemons/Zhenzhu";
-import { ZHILIAO_GENIEMON } from "@/data/geniemons/Zhiliao";
-import { ZIJING_GENIEMON } from "@/data/geniemons/Zijing";
-import { ZISHA_GENIEMON } from "@/data/geniemons/Zisha";
+import { BIXI_GENIEMON } from "@/data/geniemons/bixi";
+import { CIBAO_GENIEMON } from "@/data/geniemons/cibao";
+import { DAHUO_GENIEMON } from "@/data/geniemons/dahuo";
+import { FUYOU_GENIEMON } from "@/data/geniemons/fuyou";
+import { HAOMENG_GENIEMON } from "@/data/geniemons/haomeng";
+import { HEIYAO_GENIEMON } from "@/data/geniemons/heiyao";
+import { JINQING_GENIEMON } from "@/data/geniemons/jinqing";
+import { MANAO_GENIEMON } from "@/data/geniemons/manao";
+import { MIANMIAN_GENIEMON } from "@/data/geniemons/mianmian";
+import { NIHAO_GENIEMON } from "@/data/geniemons/nihao";
+import { OUBO_GENIEMON } from "@/data/geniemons/oubo";
+import { PIPA_GENIEMON } from "@/data/geniemons/pipa";
+import { QIUQIU_GENIEMON } from "@/data/geniemons/qiuqiu";
+import { SHANLING_GENIEMON } from "@/data/geniemons/shanling";
+import { TANGSHUANG_GENIEMON } from "@/data/geniemons/tangshuang";
+import { YAOYAO_GENIEMON } from "@/data/geniemons/yaoyao";
+import { YAOYE_GENIEMON } from "@/data/geniemons/yaoye";
+import { YUYI_GENIEMON } from "@/data/geniemons/yuyi";
+import { YYHW_GENIEMON } from "@/data/geniemons/yyhw";
+import { ZHAMAO_GENIEMON } from "@/data/geniemons/zhamao";
+import { ZHENZHU_GENIEMON } from "@/data/geniemons/zhenzhu";
+import { ZHILIAO_GENIEMON } from "@/data/geniemons/zhiliao";
+import { ZIJING_GENIEMON } from "@/data/geniemons/zijing";
+import { ZISHA_GENIEMON } from "@/data/geniemons/zisha";
 
 import { ARBITER_WEDGES } from "@/data/wedges/arbiter";
 import { BAHAMUT_WEDGES } from "@/data/wedges/bahamut";
@@ -183,91 +183,91 @@ export const CHARACTERS: Character[] = [
 ];
 
 export const WEAPONS: Weapon[] = [
-  withInternalName(BAONU_WP, "Baonu_WP"),
-  withInternalName(BOW_CHIXING, "Bow_Chixing"),
-  withInternalName(BOW_HUGUANG, "Bow_Huguang"),
-  withInternalName(BOW_SHASHI, "Bow_Shashi"),
-  withInternalName(BOW_YINBU, "Bow_Yinbu"),
-  withInternalName(BROADSWORD_GUZI, "Broadsword_Guzi"),
-  withInternalName(BROADSWORD_HUIPO, "Broadsword_Huipo"),
-  withInternalName(CANNON_CHIQIANG, "Cannon_Chiqiang"),
-  withInternalName(CANNON_CHIXING, "Cannon_Chixing"),
-  withInternalName(CANNON_GUIXU, "Cannon_Guixu"),
-  withInternalName(CANNON_QUNXING, "Cannon_Qunxing"),
-  withInternalName(CANNON_YINBAI, "Cannon_Yinbai"),
-  withInternalName(CLAYMORE_CHENGJIE, "Claymore_Chengjie"),
-  withInternalName(CLAYMORE_CHIXING, "Claymore_Chixing"),
-  withInternalName(CLAYMORE_RIMIAN, "Claymore_Rimian"),
-  withInternalName(CLAYMORE_WANGU, "Claymore_Wangu"),
-  withInternalName(CROSSBOW_CHIXING, "Crossbow_Chixing"),
-  withInternalName(CROSSBOW_GAOYU, "Crossbow_Gaoyu"),
-  withInternalName(CROSSBOW_LANSE, "Crossbow_Lanse"),
-  withInternalName(DUALBLADE_FENGYUN, "Dualblade_Fengyun"),
-  withInternalName(DUALBLADE_LIUJIN, "Dualblade_Liujin"),
-  withInternalName(DUALBLADE_SHIXIANG, "Dualblade_Shixiang"),
-  withInternalName(DUALBLADE_YOUSHA, "Dualblade_Yousha"),
-  withInternalName(HEITAO_WP, "Heitao_WP"),
-  withInternalName(KATANA_CHIXING, "Katana_Chixing"),
-  withInternalName(KATANA_FEIQIE, "Katana_Feiqie"),
-  withInternalName(KATANA_YULI, "Katana_Yuli"),
-  withInternalName(LINEN_WP, "Linen_WP"),
-  withInternalName(MACHINEGUN_CHIXING, "Machinegun_Chixing"),
-  withInternalName(MACHINEGUN_FANGZHU, "Machinegun_Fangzhu"),
-  withInternalName(MACHINEGUN_POXIAO, "Machinegun_Poxiao"),
-  withInternalName(MACHINEGUN_QIQING, "Machinegun_Qiqing"),
-  withInternalName(MACHINEGUN_QUEWU, "Machinegun_Quewu"),
-  withInternalName(MACHINEGUN_RUOHUA, "Machinegun_Ruohua"),
-  withInternalName(MACHINEGUN_SANJIAO, "Machinegun_Sanjiao"),
-  withInternalName(MACHINEGUN_YINLANG, "Machinegun_Yinlang"),
-  withInternalName(MACHINEGUN_ZHIMENG, "Machinegun_Zhimeng"),
-  withInternalName(PISTOL_CHIXING, "Pistol_Chixing"),
-  withInternalName(PISTOL_GAOYU, "Pistol_Gaoyu"),
-  withInternalName(PISTOL_WUXU, "Pistol_Wuxu"),
-  withInternalName(POLEARM_CHUNJUE, "Polearm_Chunjue"),
-  withInternalName(POLEARM_SAIREN, "Polearm_Sairen"),
-  withInternalName(POLEARM_ZUIQIAN, "Polearm_Zuiqian"),
-  withInternalName(SAIQI_WP, "Saiqi_WP"),
-  withInternalName(SCYTHE_CHIXING, "Scythe_Chixing"),
-  withInternalName(SCYTHE_XIJI, "Scythe_Xiji"),
-  withInternalName(SCYTHE_YIHE, "Scythe_Yihe"),
-  withInternalName(SHOTGUN_BANZI, "Shotgun_Banzi"),
-  withInternalName(SHOTGUN_BAOPO, "Shotgun_Baopo"),
-  withInternalName(SHOTGUN_CHIXING, "Shotgun_Chixing"),
-  withInternalName(SHOTGUN_SHENGCAI, "Shotgun_Shengcai"),
-  withInternalName(SWORDWHIP_BUYU, "Swordwhip_Buyu"),
-  withInternalName(SWORDWHIP_CANGHU, "Swordwhip_Canghu"),
-  withInternalName(SWORDWHIP_CHIXING, "Swordwhip_Chixing"),
-  withInternalName(SWORDWHIP_ZESHI, "Swordwhip_Zeshi"),
-  withInternalName(SWORD_HUIMOU, "Sword_Huimou"),
-  withInternalName(SWORD_LIULANG, "Sword_Liulang"),
-  withInternalName(SWORD_ZHUIYI, "Sword_Zhuiyi")
+  withInternalName(BAONU_WP, "baonu_wp"),
+  withInternalName(BOW_CHIXING, "bow_chixing"),
+  withInternalName(BOW_HUGUANG, "bow_huguang"),
+  withInternalName(BOW_SHASHI, "bow_shashi"),
+  withInternalName(BOW_YINBU, "bow_yinbu"),
+  withInternalName(BROADSWORD_GUZI, "broadsword_guzi"),
+  withInternalName(BROADSWORD_HUIPO, "broadsword_huipo"),
+  withInternalName(CANNON_CHIQIANG, "cannon_chiqiang"),
+  withInternalName(CANNON_CHIXING, "cannon_chixing"),
+  withInternalName(CANNON_GUIXU, "cannon_guixu"),
+  withInternalName(CANNON_QUNXING, "cannon_qunxing"),
+  withInternalName(CANNON_YINBAI, "cannon_yinbai"),
+  withInternalName(CLAYMORE_CHENGJIE, "claymore_chengjie"),
+  withInternalName(CLAYMORE_CHIXING, "claymore_chixing"),
+  withInternalName(CLAYMORE_RIMIAN, "claymore_rimian"),
+  withInternalName(CLAYMORE_WANGU, "claymore_wangu"),
+  withInternalName(CROSSBOW_CHIXING, "crossbow_chixing"),
+  withInternalName(CROSSBOW_GAOYU, "crossbow_gaoyu"),
+  withInternalName(CROSSBOW_LANSE, "crossbow_lanse"),
+  withInternalName(DUALBLADE_FENGYUN, "dualblade_fengyun"),
+  withInternalName(DUALBLADE_LIUJIN, "dualblade_liujin"),
+  withInternalName(DUALBLADE_SHIXIANG, "dualblade_shixiang"),
+  withInternalName(DUALBLADE_YOUSHA, "dualblade_yousha"),
+  withInternalName(HEITAO_WP, "heitao_wp"),
+  withInternalName(KATANA_CHIXING, "katana_chixing"),
+  withInternalName(KATANA_FEIQIE, "katana_feiqie"),
+  withInternalName(KATANA_YULI, "katana_yuli"),
+  withInternalName(LINEN_WP, "linen_wp"),
+  withInternalName(MACHINEGUN_CHIXING, "machinegun_chixing"),
+  withInternalName(MACHINEGUN_FANGZHU, "machinegun_fangzhu"),
+  withInternalName(MACHINEGUN_POXIAO, "machinegun_poxiao"),
+  withInternalName(MACHINEGUN_QIQING, "machinegun_qiqing"),
+  withInternalName(MACHINEGUN_QUEWU, "machinegun_quewu"),
+  withInternalName(MACHINEGUN_RUOHUA, "machinegun_ruohua"),
+  withInternalName(MACHINEGUN_SANJIAO, "machinegun_sanjiao"),
+  withInternalName(MACHINEGUN_YINLANG, "machinegun_yinlang"),
+  withInternalName(MACHINEGUN_ZHIMENG, "machinegun_zhimeng"),
+  withInternalName(PISTOL_CHIXING, "pistol_chixing"),
+  withInternalName(PISTOL_GAOYU, "pistol_gaoyu"),
+  withInternalName(PISTOL_WUXU, "pistol_wuxu"),
+  withInternalName(POLEARM_CHUNJUE, "polearm_chunjue"),
+  withInternalName(POLEARM_SAIREN, "polearm_sairen"),
+  withInternalName(POLEARM_ZUIQIAN, "polearm_zuiqian"),
+  withInternalName(SAIQI_WP, "saiqi_wp"),
+  withInternalName(SCYTHE_CHIXING, "scythe_chixing"),
+  withInternalName(SCYTHE_XIJI, "scythe_xiji"),
+  withInternalName(SCYTHE_YIHE, "scythe_yihe"),
+  withInternalName(SHOTGUN_BANZI, "shotgun_banzi"),
+  withInternalName(SHOTGUN_BAOPO, "shotgun_baopo"),
+  withInternalName(SHOTGUN_CHIXING, "shotgun_chixing"),
+  withInternalName(SHOTGUN_SHENGCAI, "shotgun_shengcai"),
+  withInternalName(SWORDWHIP_BUYU, "swordwhip_buyu"),
+  withInternalName(SWORDWHIP_CANGHU, "swordwhip_canghu"),
+  withInternalName(SWORDWHIP_CHIXING, "swordwhip_chixing"),
+  withInternalName(SWORDWHIP_ZESHI, "swordwhip_zeshi"),
+  withInternalName(SWORD_HUIMOU, "sword_huimou"),
+  withInternalName(SWORD_LIULANG, "sword_liulang"),
+  withInternalName(SWORD_ZHUIYI, "sword_zhuiyi")
 ];
 
 export const GENIEMONS: Geniemon[] = [
-  withInternalName(BIXI_GENIEMON, "Bixi"),
-  withInternalName(CIBAO_GENIEMON, "Cibao"),
-  withInternalName(DAHUO_GENIEMON, "Dahuo"),
-  withInternalName(FUYOU_GENIEMON, "Fuyou"),
-  withInternalName(HAOMENG_GENIEMON, "Haomeng"),
-  withInternalName(HEIYAO_GENIEMON, "Heiyao"),
-  withInternalName(JINQING_GENIEMON, "Jinqing"),
-  withInternalName(MANAO_GENIEMON, "Manao"),
-  withInternalName(MIANMIAN_GENIEMON, "Mianmian"),
-  withInternalName(NIHAO_GENIEMON, "Nihao"),
-  withInternalName(OUBO_GENIEMON, "Oubo"),
-  withInternalName(PIPA_GENIEMON, "Pipa"),
-  withInternalName(QIUQIU_GENIEMON, "Qiuqiu"),
-  withInternalName(SHANLING_GENIEMON, "Shanling"),
-  withInternalName(TANGSHUANG_GENIEMON, "Tangshuang"),
-  withInternalName(YAOYAO_GENIEMON, "Yaoyao"),
-  withInternalName(YAOYE_GENIEMON, "Yaoye"),
-  withInternalName(YUYI_GENIEMON, "Yuyi"),
-  withInternalName(YYHW_GENIEMON, "YYHW"),
-  withInternalName(ZHAMAO_GENIEMON, "Zhamao"),
-  withInternalName(ZHENZHU_GENIEMON, "Zhenzhu"),
-  withInternalName(ZHILIAO_GENIEMON, "Zhiliao"),
-  withInternalName(ZIJING_GENIEMON, "Zijing"),
-  withInternalName(ZISHA_GENIEMON, "Zisha")
+  withInternalName(BIXI_GENIEMON, "bixi"),
+  withInternalName(CIBAO_GENIEMON, "cibao"),
+  withInternalName(DAHUO_GENIEMON, "dahuo"),
+  withInternalName(FUYOU_GENIEMON, "fuyou"),
+  withInternalName(HAOMENG_GENIEMON, "haomeng"),
+  withInternalName(HEIYAO_GENIEMON, "heiyao"),
+  withInternalName(JINQING_GENIEMON, "jinqing"),
+  withInternalName(MANAO_GENIEMON, "manao"),
+  withInternalName(MIANMIAN_GENIEMON, "mianmian"),
+  withInternalName(NIHAO_GENIEMON, "nihao"),
+  withInternalName(OUBO_GENIEMON, "oubo"),
+  withInternalName(PIPA_GENIEMON, "pipa"),
+  withInternalName(QIUQIU_GENIEMON, "qiuqiu"),
+  withInternalName(SHANLING_GENIEMON, "shanling"),
+  withInternalName(TANGSHUANG_GENIEMON, "tangshuang"),
+  withInternalName(YAOYAO_GENIEMON, "yaoyao"),
+  withInternalName(YAOYE_GENIEMON, "yaoye"),
+  withInternalName(YUYI_GENIEMON, "yuyi"),
+  withInternalName(YYHW_GENIEMON, "yyhw"),
+  withInternalName(ZHAMAO_GENIEMON, "zhamao"),
+  withInternalName(ZHENZHU_GENIEMON, "zhenzhu"),
+  withInternalName(ZHILIAO_GENIEMON, "zhiliao"),
+  withInternalName(ZIJING_GENIEMON, "zijing"),
+  withInternalName(ZISHA_GENIEMON, "zisha")
 ];
 
 export const WEDGES: DemonWedge[] = [
