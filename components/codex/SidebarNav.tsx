@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
 import { LanguageSelector } from "./LanguageSelector";
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
 import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
@@ -142,47 +142,121 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
 
 // ─── Mobile Bottom Nav ─────────────────────────────────────────────────────────
 // Shows only first 5 links + a "More" placeholder on tiny screens
-const MOBILE_NAV_LINKS = CODEX_NAV_LINKS.slice(0, 5);
+const MOBILE_PRIMARY_NAV_LINKS = CODEX_NAV_LINKS.slice(0, 4);
+const MOBILE_OVERFLOW_NAV_LINKS = CODEX_NAV_LINKS.slice(4);
 
 function MobileBottomNav({ pathname }: { pathname: string }) {
   const currentLocale = useCurrentLocale();
   const uiDictionary = useUiDictionary();
   const normalizedPathname = stripLocaleFromPath(pathname);
+  const [isExpanded, setIsExpanded] = useState(false);
+  const hasOverflow = MOBILE_OVERFLOW_NAV_LINKS.length > 0;
+  const hasActiveOverflowLink = MOBILE_OVERFLOW_NAV_LINKS.some((item) =>
+    isActive(normalizedPathname, item.href)
+  );
 
   return (
-    <nav
-      className="md:hidden fixed bottom-0 inset-x-0 z-50 flex items-center justify-around
-        border-t border-[rgba(255,255,255,0.07)]
-        bg-[rgba(10,6,20,0.90)] backdrop-blur-2xl
-        safe-area-inset-bottom px-2 pt-2 pb-safe"
-      style={{ paddingBottom: "max(8px, env(safe-area-inset-bottom))" }}
+    <div
+      className="md:hidden fixed bottom-0 inset-x-0 z-50"
     >
-      {MOBILE_NAV_LINKS.map((item) => {
-        const active = isActive(normalizedPathname, item.href);
-        return (
-          <Link
-            key={item.href}
-            href={localizePath(currentLocale, item.href)}
-            className={`flex flex-col items-center gap-0.5 px-2 py-1.5 rounded-xl
-              transition-all duration-200 active:scale-90 min-w-[44px]
-              ${active
+      {hasOverflow && (
+        <div
+          className={`mx-2 mb-2 overflow-hidden rounded-2xl border border-[rgba(255,255,255,0.09)] bg-[rgba(14,10,26,0.94)] shadow-[0_-10px_35px_rgba(0,0,0,0.28)] backdrop-blur-2xl transition-all duration-250 ${
+            isExpanded
+              ? "pointer-events-auto translate-y-0 opacity-100"
+              : "pointer-events-none translate-y-3 opacity-0"
+          }`}
+        >
+          <div className="grid grid-cols-3 gap-2 p-2">
+            {MOBILE_OVERFLOW_NAV_LINKS.map((item) => {
+              const active = isActive(normalizedPathname, item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={localizePath(currentLocale, item.href)}
+                  onClick={() => setIsExpanded(false)}
+                  className={`relative flex min-h-[60px] flex-col items-center justify-center gap-1 rounded-xl px-2 py-2 text-center transition-all duration-200 active:scale-95 ${
+                    active
+                      ? "border border-[rgba(240,192,96,0.28)] bg-[rgba(240,192,96,0.12)] text-[var(--accent-gold)]"
+                      : "border border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] text-[var(--text-muted)] hover:bg-[rgba(255,255,255,0.06)] hover:text-white"
+                  }`}
+                >
+                  <div className={`transition-transform duration-200 ${active ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.45)]" : ""}`}>
+                    <UIIcon src={item.iconSrc} className="h-5 w-5" scale={item.iconScale ?? 1} />
+                  </div>
+                  <span className="text-[10px] font-semibold leading-tight">
+                    {getNestedTranslation(uiDictionary, item.labelKey, item.label)}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      <nav
+        className="flex items-center justify-between rounded-t-2xl border-x border-t border-[rgba(255,255,255,0.07)]
+          bg-[rgba(10,6,20,0.90)] backdrop-blur-2xl px-1.5 pt-2 shadow-[0_-8px_24px_rgba(0,0,0,0.25)]"
+        style={{ paddingBottom: "max(8px, env(safe-area-inset-bottom))" }}
+      >
+        {MOBILE_PRIMARY_NAV_LINKS.map((item) => {
+          const active = isActive(normalizedPathname, item.href);
+          return (
+            <Link
+              key={item.href}
+              href={localizePath(currentLocale, item.href)}
+              onClick={() => setIsExpanded(false)}
+              className={`relative flex min-w-[52px] flex-1 flex-col items-center gap-0.5 rounded-xl px-2 py-1.5
+                transition-all duration-200 active:scale-90
+                ${active
+                  ? "text-[var(--accent-gold)]"
+                  : "text-[var(--text-faint)] hover:text-[var(--text-muted)]"
+                }`}
+            >
+              <div className={`transition-transform duration-200 ${active ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.5)]" : ""}`}>
+                <UIIcon src={item.iconSrc} className="w-5 h-5" scale={item.iconScale ?? 1} />
+              </div>
+              <span className="text-[9px] font-semibold tracking-wide leading-none">
+                {getNestedTranslation(uiDictionary, item.labelKey, item.label)}
+              </span>
+            </Link>
+          );
+        })}
+
+        {hasOverflow && (
+          <button
+            type="button"
+            onClick={() => setIsExpanded((current) => !current)}
+            aria-expanded={isExpanded}
+            aria-label={isExpanded ? "Close navigation" : "More navigation"}
+            className={`relative flex min-w-[52px] flex-1 flex-col items-center gap-0.5 rounded-xl px-2 py-1.5 transition-all duration-200 active:scale-90 ${
+              isExpanded || hasActiveOverflowLink
                 ? "text-[var(--accent-gold)]"
                 : "text-[var(--text-faint)] hover:text-[var(--text-muted)]"
-              }`}
+            }`}
           >
-            <div className={`transition-transform duration-200 ${active ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.5)]" : ""}`}>
-              <UIIcon src={item.iconSrc} className="w-5 h-5" scale={item.iconScale ?? 1} />
+            <div className={`transition-all duration-200 ${
+              isExpanded || hasActiveOverflowLink
+                ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.5)]"
+                : ""
+            }`}>
+              <svg viewBox="0 0 24 24" fill="none" className={`h-5 w-5 transition-transform duration-200 ${isExpanded ? "" : "rotate-180"}`}>
+                <path
+                  d="M6 9L12 15L18 9"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
             </div>
             <span className="text-[9px] font-semibold tracking-wide leading-none">
-              {getNestedTranslation(uiDictionary, item.labelKey, item.label)}
+              {getNestedTranslation(uiDictionary, "ui.labels.more", "More")}
             </span>
-            {active && (
-              <div className="absolute bottom-1.5 h-1 w-1 rounded-full bg-[var(--accent-gold)]" />
-            )}
-          </Link>
-        );
-      })}
-    </nav>
+          </button>
+        )}
+      </nav>
+    </div>
   );
 }
 
