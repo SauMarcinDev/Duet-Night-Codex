@@ -662,11 +662,11 @@ export function WedgeDetail({
 		              className="pointer-events-none absolute inset-0 mix-blend-screen"
 		              style={{ background: `radial-gradient(circle at 50% 60%, ${rarityAccent.panelBg} 0%, transparent 68%)` }}
 		            />
-                {trackWatermarkUrl && (
-                  <div
-                    className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[80%] w-[80%] -translate-x-1/2 -translate-y-1/2 opacity-[0.16] mix-blend-screen"
-                    style={{
-                      background: `linear-gradient(180deg, ${trackAccent.color} 0%, ${trackAccent.glow} 100%)`,
+	                {trackWatermarkUrl && (
+	                  <div
+	                    className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[70%] w-[70%] -translate-x-1/2 -translate-y-1/2 opacity-[0.16] mix-blend-screen"
+	                    style={{
+	                      background: `linear-gradient(180deg, ${trackAccent.color} 0%, ${trackAccent.glow} 100%)`,
                       maskImage: `url(${trackWatermarkUrl})`,
                       WebkitMaskImage: `url(${trackWatermarkUrl})`,
                       maskRepeat: "no-repeat",
