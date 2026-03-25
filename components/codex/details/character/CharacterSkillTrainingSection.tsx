@@ -463,6 +463,7 @@ export function CharacterSkillTrainingSection({
   const [hasHydrated, setHasHydrated] = useState(false);
   const [expandedScalingKeys, setExpandedScalingKeys] = useState<Record<string, boolean>>({});
   const [touchTooltipBoostId, setTouchTooltipBoostId] = useState<number | null>(null);
+  const levelShortLabel = t("ui.labels.levelShort") || "Lv.";
 
   useHydratingLayoutEffect(() => {
     setHasHydrated(true);
@@ -629,7 +630,7 @@ export function CharacterSkillTrainingSection({
                             {resolveSkillIconLabel(t, skill.category)}
                           </span>
                           <span className="text-sm font-mono font-bold text-white opacity-80">
-                            Lv. {currentSkillLvl}
+                            {levelShortLabel} {currentSkillLvl}
                           </span>
                         </div>
                       </div>

@@ -20,6 +20,9 @@
     "expNext": "EXP for NEXT level:",
     "levelingChar": "Leveling: Character ({name})",
     "source": "Sources",
+    "rarity": "Rarity",
+    "levelShort": "Lv.",
+    "base": "Base",
     "enhancement": "Enhancement",
     "enhancementLevel": "Enhancement Level",
     "attributes": "Attributes",
@@ -498,8 +501,6 @@
     }
   },
   "weaponDetail": {
-    "levelShort": "Lv.",
-    "base": "Base",
     "consonanceProfile": "Consonance Profile",
     "linkedCharacter": "Linked Character",
     "weaponSkill": "Weapon Skill",

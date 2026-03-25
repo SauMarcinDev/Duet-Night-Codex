@@ -49,7 +49,7 @@ export function CharacterConsonanceSection({
     `attackTypes.${weapon.attackType}`,
     weapon.attackType
   ) || weapon.attackType;
-  const levelShortLabel = t("ui.weaponDetail.levelShort") || "Lv.";
+  const levelShortLabel = t("ui.labels.levelShort") || "Lv.";
   const localizedCharacterName = t("name") || character.internalName;
   const imageBases = [
     ...getGenericEntityImageBases("weapons", weapon.image),

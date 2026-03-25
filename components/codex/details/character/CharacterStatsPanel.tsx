@@ -40,13 +40,15 @@ export function CharacterStatsPanel({
   elementAtkLabel,
   atkFractionDigits,
 }: CharacterStatsPanelProps) {
+  const levelShortLabel = t("ui.labels.levelShort") || "Lv.";
+
   return (
     <CollapsiblePanel title={t("ui.characterDetail.panels.stats") || "Stats & Overview"}>
       <div className="space-y-2 sm:space-y-4">
         <div className="rounded-lg border border-[rgba(255,255,255,0.15)] bg-[rgba(30,25,50,0.85)] p-2.5 sm:p-4 backdrop-blur-md shadow-2xl">
           <div className="mb-3 flex items-center justify-between sm:mb-4">
             <span className="text-2xl font-bold bg-gradient-to-r from-[var(--accent-gold)] to-white bg-clip-text text-transparent">
-              Lv. {level}
+              {levelShortLabel} {level}
             </span>
           </div>
 

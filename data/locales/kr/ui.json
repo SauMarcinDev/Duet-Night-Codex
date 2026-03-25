@@ -20,6 +20,9 @@
     "expNext": "다음 레벨 필요 EXP:",
     "levelingChar": "육성 중: 캐릭터 ({name})",
     "source": "아이디어 조각 출처",
+    "rarity": "희귀도",
+    "levelShort": "Lv.",
+    "base": "기본",
     "enhancement": "강화",
     "enhancementLevel": "강화 레벨",
     "attributes": "속성",
@@ -498,8 +501,6 @@
     }
   },
   "weaponDetail": {
-    "levelShort": "Lv.",
-    "base": "기본",
     "consonanceProfile": "콘소넌스 정보",
     "linkedCharacter": "연결 캐릭터",
     "weaponSkill": "무기 스킬",

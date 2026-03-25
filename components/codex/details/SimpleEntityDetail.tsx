@@ -477,7 +477,7 @@ export function WedgeDetail({
   const sourceLines = getLocalizedWedgeSources(dictionary, entity.source);
   const blueprintSourceLines = getLocalizedWedgeSources(dictionary, entity.blueprintSources);
   const localizedModType = getLocalizedWedgeModType(dictionary, entity.suitability.modType);
-  const rarityLabel = getNestedTranslation(dictionary ?? {}, "ui.archive.filters.rarity", "Rarity") ?? "Rarity";
+  const rarityLabel = getNestedTranslation(dictionary ?? {}, "ui.labels.rarity", "Rarity") ?? "Rarity";
   const toleranceCostLabel = getNestedTranslation(
     dictionary ?? {},
     "ui.labels.demonWedgeTolerance",

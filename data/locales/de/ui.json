@@ -20,6 +20,9 @@
     "expNext": "EXP für die NÄCHSTE Stufe:",
     "levelingChar": "Aufwertung: Charakter ({name})",
     "source": "Quelle",
+    "rarity": "Seltenheit",
+    "levelShort": "Lv.",
+    "base": "Basis",
     "enhancement": "Verstärkung",
     "enhancementLevel": "Verstärkungsstufe",
     "attributes": "Attribute",
@@ -498,8 +501,6 @@
     }
   },
   "weaponDetail": {
-    "levelShort": "Lv.",
-    "base": "Basis",
     "consonanceProfile": "Konsonanzprofil",
     "linkedCharacter": "Verknüpfter Charakter",
     "weaponSkill": "Waffenfähigkeit",

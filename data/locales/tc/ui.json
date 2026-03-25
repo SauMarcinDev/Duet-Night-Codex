@@ -20,6 +20,9 @@
     "expNext": "下一級所需 EXP：",
     "levelingChar": "養成中：角色（{name}）",
     "source": "思緒片段來源",
+    "rarity": "稀有度",
+    "levelShort": "Lv.",
+    "base": "基礎",
     "enhancement": "強化",
     "enhancementLevel": "強化等級",
     "attributes": "屬性",
@@ -498,8 +501,6 @@
     }
   },
   "weaponDetail": {
-    "levelShort": "Lv.",
-    "base": "基礎",
     "consonanceProfile": "共鳴資訊",
     "linkedCharacter": "關聯角色",
     "weaponSkill": "武器技能",

@@ -202,8 +202,8 @@ export function WeaponDetailClient({
     [isConsonanceWeapon, smelt, weapon.skill.params]
   );
   const enhancementLabel = t("ui.labels.enhancement") || "Enhancement";
-  const levelShortLabel = weaponDetailT("levelShort", "Lv.");
-  const baseLabel = weaponDetailT("base", "Base");
+  const levelShortLabel = t("ui.labels.levelShort") || "Lv.";
+  const baseLabel = t("ui.labels.base") || "Base";
   const consonanceProfileLabel = weaponDetailT("consonanceProfile", "Consonance Profile");
   const linkedCharacterLabel = weaponDetailT("linkedCharacter", "Linked Character");
   const weaponSkillLabel = weaponDetailT("weaponSkill", "Weapon Skill");

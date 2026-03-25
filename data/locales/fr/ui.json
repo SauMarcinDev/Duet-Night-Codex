@@ -20,6 +20,9 @@
     "expNext": "EXP pour le niveau SUIVANT :",
     "levelingChar": "Montée en niveau : personnage ({name})",
     "source": "Sources des Fragments de pensée",
+    "rarity": "Rareté",
+    "levelShort": "Niv.",
+    "base": "Base",
     "enhancement": "Amélioration",
     "enhancementLevel": "Niveau de renforcement",
     "attributes": "Attributs",
@@ -498,8 +501,6 @@
     }
   },
   "weaponDetail": {
-    "levelShort": "Niv.",
-    "base": "Base",
     "consonanceProfile": "Profil de consonance",
     "linkedCharacter": "Personnage lié",
     "weaponSkill": "Compétence d'arme",

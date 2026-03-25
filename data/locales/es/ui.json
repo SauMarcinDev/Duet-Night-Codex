@@ -20,6 +20,9 @@
     "expNext": "EXP para PRÓXIMO nivel:",
     "levelingChar": "Subiendo de Nivel: Personaje ({name})",
     "source": "Fuentes",
+    "rarity": "Rareza",
+    "levelShort": "Nv.",
+    "base": "Base",
     "enhancement": "Mejora",
     "enhancementLevel": "Nivel de mejora",
     "attributes": "Atributos",
@@ -498,8 +501,6 @@
     }
   },
   "weaponDetail": {
-    "levelShort": "Nv.",
-    "base": "Base",
     "consonanceProfile": "Perfil de consonancia",
     "linkedCharacter": "Personaje vinculado",
     "weaponSkill": "Habilidad de arma",
