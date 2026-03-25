@@ -91,19 +91,19 @@ export function CharacterConsonanceSection({
       isPreferenceModified: matchesPreference && applyPreference,
     },
     {
-      label: t("attributes.CritRate") || "Crit Rate",
+      label: t("attributes.CRI") || "CRIT Chance",
       value: formatValue(weapon.stats.critChance, 0, "%"),
     },
     {
-      label: t("attributes.CritDamage") || "Crit DMG",
+      label: t("attributes.CRD") || "CRIT Damage",
       value: formatValue(weapon.stats.critDamage, 0, "%"),
     },
     {
-      label: t("attributes.AtkSpeed") || "ATK Speed",
+      label: t("attributes.AttackSpeed") || "ATK Speed",
       value: formatValue(weapon.stats.atkSpeed),
     },
     {
-      label: t("attributes.TriggerProb") || "Trigger Prob.",
+      label: t("attributes.TriggerProbability") || "Trigger Probability",
       value: formatValue(weapon.stats.triggerProb, 0, "%"),
     },
   ];
@@ -117,28 +117,28 @@ export function CharacterConsonanceSection({
 
   if ("multishot" in weapon.stats && weapon.stats.multishot != null) {
     statCards.push({
-      label: t("attributes.Multishot") || "Multishot",
+      label: t("attributes.MultiShoot") || "Multishot",
       value: formatValue(weapon.stats.multishot),
     });
   }
 
   if ("magCapacity" in weapon.stats && weapon.stats.magCapacity != null) {
     statCards.push({
-      label: t("attributes.MagCapacity") || "Mag Capacity",
+      label: t("attributes.MagazineCapacity") || "Mag Capacity",
       value: formatValue(weapon.stats.magCapacity),
     });
   }
 
   if ("maxAmmo" in weapon.stats && weapon.stats.maxAmmo != null) {
     statCards.push({
-      label: t("attributes.MaxAmmo") || "Max Ammo",
+      label: t("attributes.BulletMax") || "Max Ammo",
       value: formatValue(weapon.stats.maxAmmo),
     });
   }
 
   if ("ammoConversion" in weapon.stats && weapon.stats.ammoConversion != null) {
     statCards.push({
-      label: t("attributes.AmmoConversion") || "Ammo Conv.",
+      label: t("attributes.BulletConver") || "Ammo Conversion Rate",
       value: formatValue(weapon.stats.ammoConversion, 0, "%"),
     });
   }

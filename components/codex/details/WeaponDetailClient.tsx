@@ -301,10 +301,15 @@ export function WeaponDetailClient({
       });
     };
 
-    pushStat("CritChance", t("attributes.CritRate") || "Crit Rate", weapon.stats.critChance, { suffix: "%" });
-    pushStat("CritDamage", t("attributes.CritDamage") || "Crit DMG", weapon.stats.critDamage, { suffix: "%" });
-    pushStat("ATKSpeed", t("attributes.AtkSpeed") || "ATK Speed", weapon.stats.atkSpeed);
-    pushStat("TriggerProb", t("attributes.TriggerProb") || "Trigger Prob.", weapon.stats.triggerProb, { suffix: "%" });
+    pushStat("CritChance", t("attributes.CRI") || "CRIT Chance", weapon.stats.critChance, { suffix: "%" });
+    pushStat("CritDamage", t("attributes.CRD") || "CRIT Damage", weapon.stats.critDamage, { suffix: "%" });
+    pushStat("ATKSpeed", t("attributes.AttackSpeed") || "ATK Speed", weapon.stats.atkSpeed);
+    pushStat(
+      "TriggerProb",
+      t("attributes.TriggerProbability") || "Trigger Probability",
+      weapon.stats.triggerProb,
+      { suffix: "%" }
+    );
 
     if ("atkRange" in weapon.stats) {
       const meleeStats = weapon.stats;
@@ -327,16 +332,25 @@ export function WeaponDetailClient({
     if ("multishot" in weapon.stats) {
       const rangedStats = weapon.stats;
       if (rangedStats.magCapacity != null) {
-        pushStat("MagCapacity", t("attributes.MagCapacity") || "Mag Capacity", rangedStats.magCapacity);
+        pushStat(
+          "MagCapacity",
+          t("attributes.MagazineCapacity") || "Mag Capacity",
+          rangedStats.magCapacity
+        );
       }
       if (rangedStats.maxAmmo != null) {
-        pushStat("MaxAmmo", t("attributes.MaxAmmo") || "Max Ammo", rangedStats.maxAmmo);
+        pushStat("MaxAmmo", t("attributes.BulletMax") || "Max Ammo", rangedStats.maxAmmo);
       }
       if (rangedStats.multishot != null) {
-        pushStat("Multishot", t("attributes.Multishot") || "Multishot", rangedStats.multishot);
+        pushStat("Multishot", t("attributes.MultiShoot") || "Multishot", rangedStats.multishot);
       }
       if (rangedStats.ammoConversion != null) {
-        pushStat("AmmoConversion", t("attributes.AmmoConversion") || "Ammo Conv.", rangedStats.ammoConversion, { suffix: "%" });
+        pushStat(
+          "AmmoConversion",
+          t("attributes.BulletConver") || "Ammo Conversion Rate",
+          rangedStats.ammoConversion,
+          { suffix: "%" }
+        );
       }
     }
 
