@@ -256,7 +256,8 @@
       "ascensionLevel": "Nivel de ascension",
       "activeSkill": "Habilidad Activa",
       "passiveSkill": "Habilidad Pasiva",
-      "traits": "Rasgos"
+      "traits": "Rasgos",
+      "fieldNotes": "Notas de campo"
     },
     "locations": {
       "Everywhere": "En todas partes"

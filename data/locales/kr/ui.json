@@ -256,7 +256,8 @@
       "ascensionLevel": "각성 단계",
       "activeSkill": "액티브 스킬",
       "passiveSkill": "패시브 스킬",
-      "traits": "특성"
+      "traits": "특성",
+      "fieldNotes": "〈관찰 기록〉"
     },
     "locations": {
       "Everywhere": "전 지역"

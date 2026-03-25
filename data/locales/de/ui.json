@@ -256,7 +256,8 @@
       "ascensionLevel": "Aufstiegsstufe",
       "activeSkill": "Aktive Fahigkeit",
       "passiveSkill": "Passive Fahigkeit",
-      "traits": "Merkmale"
+      "traits": "Merkmale",
+      "fieldNotes": "Feldnotizen"
     },
     "locations": {
       "Everywhere": "Uberall"

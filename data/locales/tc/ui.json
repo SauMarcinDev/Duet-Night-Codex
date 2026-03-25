@@ -256,7 +256,8 @@
       "ascensionLevel": "覺醒階段",
       "activeSkill": "主動技能",
       "passiveSkill": "被動技能",
-      "traits": "特質"
+      "traits": "特質",
+      "fieldNotes": "《觀察記錄》"
     },
     "locations": {
       "Everywhere": "全地區"

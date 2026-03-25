@@ -380,7 +380,9 @@ export function GeniemonDetail({
 
             {/* Flavor text / field notes */}
             <div className="rounded-xl border border-[rgba(255,255,255,0.05)] bg-[rgba(12,8,25,0.55)] px-4 py-4 shadow-inner backdrop-blur-md">
-              <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.24em] text-[var(--text-faint)]">Field Notes</p>
+              <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.24em] text-[var(--text-faint)]">
+                {getNestedTranslation(dictionary ?? {}, "ui.geniemons.labels.fieldNotes", "Field Notes")}
+              </p>
               <p className="text-sm italic leading-relaxed text-[var(--text-muted)]">
                 &ldquo;{flavorText}&rdquo;
               </p>

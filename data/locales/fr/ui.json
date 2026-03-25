@@ -256,7 +256,8 @@
       "ascensionLevel": "Niveau d'ascension",
       "activeSkill": "Competence active",
       "passiveSkill": "Competence passive",
-      "traits": "Traits"
+      "traits": "Traits",
+      "fieldNotes": "Notes de terrain"
     },
     "locations": {
       "Everywhere": "Partout"

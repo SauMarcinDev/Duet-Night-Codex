@@ -256,7 +256,8 @@
       "ascensionLevel": "覚醒段階",
       "activeSkill": "アクティブスキル",
       "passiveSkill": "パッシブスキル",
-      "traits": "特性"
+      "traits": "特性",
+      "fieldNotes": "『観察日記』"
     },
     "locations": {
       "Everywhere": "全域"
