@@ -57,6 +57,7 @@
       "preferredRanged": "遠程偏好",
       "weaponKind": "武器類型",
       "category": "類別",
+      "type": "類型",
       "meleeType": "近戰",
       "rangedType": "遠程",
       "attackType": "攻擊類型",

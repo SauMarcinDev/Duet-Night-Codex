@@ -57,6 +57,7 @@
       "preferredRanged": "원거리 선호",
       "weaponKind": "무기 유형",
       "category": "카테고리",
+      "type": "타입",
       "meleeType": "근접",
       "rangedType": "원거리",
       "attackType": "공격 타입",

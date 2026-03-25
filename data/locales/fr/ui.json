@@ -57,6 +57,7 @@
       "preferredRanged": "Distance préf.",
       "weaponKind": "Type d'arme",
       "category": "Catégorie",
+      "type": "Type",
       "meleeType": "Mêlée",
       "rangedType": "Distance",
       "attackType": "Type d'attaque",

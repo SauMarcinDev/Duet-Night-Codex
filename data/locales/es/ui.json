@@ -57,6 +57,7 @@
       "preferredRanged": "Rango pref.",
       "weaponKind": "Tipo de arma",
       "category": "Categoria",
+      "type": "Tipo",
       "meleeType": "Mele",
       "rangedType": "Rango",
       "attackType": "Tipo de ataque",

@@ -57,6 +57,7 @@
       "preferredRanged": "Ranged Pref.",
       "weaponKind": "Weapon Kind",
       "category": "Category",
+      "type": "Type",
       "meleeType": "Melee",
       "rangedType": "Ranged",
       "attackType": "Attack Type",

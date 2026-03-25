@@ -57,6 +57,7 @@
       "preferredRanged": "Fern-Präf.",
       "weaponKind": "Waffentyp",
       "category": "Kategorie",
+      "type": "Typ",
       "meleeType": "Nah",
       "rangedType": "Fern",
       "attackType": "Angriffstyp",
