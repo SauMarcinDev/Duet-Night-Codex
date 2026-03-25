@@ -492,6 +492,22 @@
       "descriptionPending": "説明準備中"
     }
   },
+  "weaponDetail": {
+    "enhancement": "強化",
+    "levelShort": "Lv.",
+    "base": "初期",
+    "consonanceProfile": "コンソナンス情報",
+    "linkedCharacter": "関連キャラクター",
+    "weaponSkill": "武器スキル",
+    "skillDescriptionPending": "スキル説明準備中",
+    "baseAttributes": "基礎ステータス",
+    "applySkill": "スキル適用",
+    "enableSkillEffects": "スキルによるステータス補正を有効化",
+    "disableSkillEffects": "スキルによるステータス補正を無効化",
+    "multipliers": "倍率",
+    "changeApplied": "適用中の変化",
+    "expToNext": "次のレベルまでのEXP"
+  },
   "release": {
     "badges": {
       "unreleased": "未実装",

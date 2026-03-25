@@ -492,6 +492,22 @@
       "descriptionPending": "Description en attente"
     }
   },
+  "weaponDetail": {
+    "enhancement": "Renforcement",
+    "levelShort": "Niv.",
+    "base": "Base",
+    "consonanceProfile": "Profil de consonance",
+    "linkedCharacter": "Personnage lié",
+    "weaponSkill": "Compétence d'arme",
+    "skillDescriptionPending": "Description de compétence en attente",
+    "baseAttributes": "Attributs de base",
+    "applySkill": "Appliquer la compétence",
+    "enableSkillEffects": "Activer les modificateurs de stats de la compétence",
+    "disableSkillEffects": "Désactiver les modificateurs de stats de la compétence",
+    "multipliers": "Multiplicateurs",
+    "changeApplied": "Modification appliquée",
+    "expToNext": "EXP avant le niveau suivant"
+  },
   "release": {
     "badges": {
       "unreleased": "Non publié",

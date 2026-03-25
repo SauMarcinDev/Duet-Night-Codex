@@ -492,6 +492,22 @@
       "descriptionPending": "설명 준비 중"
     }
   },
+  "weaponDetail": {
+    "enhancement": "강화",
+    "levelShort": "Lv.",
+    "base": "기본",
+    "consonanceProfile": "콘소넌스 정보",
+    "linkedCharacter": "연결 캐릭터",
+    "weaponSkill": "무기 스킬",
+    "skillDescriptionPending": "스킬 설명 준비 중",
+    "baseAttributes": "기본 속성",
+    "applySkill": "스킬 적용",
+    "enableSkillEffects": "스킬 기반 스탯 보정 활성화",
+    "disableSkillEffects": "스킬 기반 스탯 보정 비활성화",
+    "multipliers": "배율",
+    "changeApplied": "적용된 변경",
+    "expToNext": "다음 레벨까지 EXP"
+  },
   "release": {
     "badges": {
       "unreleased": "미출시",

@@ -12,12 +12,13 @@ import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { createTranslator, getNestedTranslation, localizePath } from "@/lib/i18n";
-import { getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
+import { getLocalizedWeaponAttackStatLabel, getLocalizedWeaponAttackType, getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
 import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { getWeaponMultipliers } from "@/data/weapons/_multipliers";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
 import { getNormalizedReleaseStatus } from "@/lib/release";
+import { getLocalizedArchiveWeaponCategory, getLocalizedArchiveWeaponKind } from "@/lib/archiveLocalization";
 
 type StatModifierBucket = {
   flat: number;
@@ -84,7 +85,13 @@ function formatModifierText(
   return parts.join(" and ");
 }
 
-function renderStatTooltipContent(label: string, baseValue: string, finalValue: string, modifierText: string) {
+function renderStatTooltipContent(
+  label: string,
+  baseValue: string,
+  finalValue: string,
+  modifierText: string,
+  changeAppliedLabel: string
+) {
   return (
     <div className="space-y-1.5">
       <p className="text-[10px] font-black uppercase tracking-[0.14em] text-[var(--accent-gold)]">
@@ -94,7 +101,7 @@ function renderStatTooltipContent(label: string, baseValue: string, finalValue: 
         {baseValue} {"->"} {finalValue}
       </p>
       <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.88)]">
-        Change applied: {modifierText}
+        {changeAppliedLabel}: {modifierText}
       </p>
     </div>
   );
@@ -140,7 +147,15 @@ export function WeaponDetailClient({
   const displayName = showInternalNames && weapon.internalName
     ? weapon.internalName
     : translatedName || `Weapon ${weapon.id}`;
+  const weaponDetailT = (key: string, fallback: string, params?: Record<string, string | number>) =>
+    t(`ui.weaponDetail.${key}`, params) || fallback;
   const localizedWeaponType = getLocalizedWeaponType(dictionary, weapon.type) || weapon.type;
+  const localizedWeaponCategory = getLocalizedArchiveWeaponCategory(dictionary, weapon.category);
+  const localizedAttackType = getLocalizedWeaponAttackType(dictionary, weapon.attackType) || weapon.attackType;
+  const localizedAttackStatLabel = getLocalizedWeaponAttackStatLabel(dictionary, weapon.attackType) || `ATK_${weapon.attackType}`;
+  const localizedWeaponKind = weapon.weaponKind
+    ? getLocalizedArchiveWeaponKind(dictionary, weapon.weaponKind)
+    : "";
   const weaponLore = loreKey ? (getNestedTranslation(dictionary, loreKey) || "") : "";
   const ownerCharacter = useMemo<Character | null>(
     () => (weapon.ownerCharacterId
@@ -182,6 +197,34 @@ export function WeaponDetailClient({
     () => (isConsonanceWeapon ? [] : weapon.skill.params.map((param) => resolveSkillParamValue(param, smelt))),
     [isConsonanceWeapon, smelt, weapon.skill.params]
   );
+  const enhancementLabel = weaponDetailT("enhancement", "Enhancement");
+  const levelShortLabel = weaponDetailT("levelShort", "Lv.");
+  const baseLabel = weaponDetailT("base", "Base");
+  const consonanceProfileLabel = weaponDetailT("consonanceProfile", "Consonance Profile");
+  const linkedCharacterLabel = weaponDetailT("linkedCharacter", "Linked Character");
+  const weaponSkillLabel = weaponDetailT("weaponSkill", "Weapon Skill");
+  const skillDescriptionPendingLabel = weaponDetailT("skillDescriptionPending", "Skill description pending");
+  const baseAttributesLabel = weaponDetailT("baseAttributes", "Base Attributes");
+  const applySkillLabel = weaponDetailT("applySkill", "Apply Skill");
+  const enableSkillEffectsLabel = weaponDetailT("enableSkillEffects", "Enable skill-based stat modifiers");
+  const disableSkillEffectsLabel = weaponDetailT("disableSkillEffects", "Disable skill-based stat modifiers");
+  const multipliersLabel = weaponDetailT("multipliers", "Multipliers");
+  const changeAppliedLabel = weaponDetailT("changeApplied", "Change applied");
+  const expToNextLabel = weaponDetailT("expToNext", "EXP to Next");
+  const descriptionPendingLabel = t("ui.characterDetail.consonance.descriptionPending") || "Description pending";
+  const preferenceBonusLabel = t("ui.characterDetail.consonance.preferenceBonus") || "Preference Bonus";
+  const preferenceDescriptionLabel = t("ui.characterDetail.consonance.preferenceDescription") || "Character weapon preference applies +20% ATK to this Consonance Weapon.";
+  const bonusAddedTemplate = t("ui.characterDetail.consonance.bonusAdded") || "Bonus added: +{value}";
+  const syncedNoteLabel = t("ui.characterDetail.consonance.syncedNote") || "Synced to character level. Cannot be swapped or enhanced separately.";
+  const weaponPreferenceLabel = t("ui.characterDetail.consonance.weaponPreference") || "Weapon Preference";
+  const applyPreferenceLabel = t("ui.characterDetail.consonance.applyPreference") || "Apply Preference";
+  const toggleOnLabel = t("ui.characterDetail.consonance.toggleOn") || "On";
+  const toggleOffLabel = t("ui.characterDetail.consonance.toggleOff") || "Off";
+  const enablePreferenceBonusLabel = t("ui.characterDetail.consonance.enablePreferenceBonus") || "Enable preference ATK bonus";
+  const disablePreferenceBonusLabel = t("ui.characterDetail.consonance.disablePreferenceBonus") || "Disable preference ATK bonus";
+  const preferenceSummaryLabel = t("ui.characterDetail.consonance.preferenceSummary", {
+    name: ownerCharacterDisplayName,
+  }) || `${ownerCharacterDisplayName} matches this weapon type and can gain +20% ATK.`;
 
   const skillDesc = useMemo(() => {
     if (isConsonanceWeapon) return "";
@@ -250,7 +293,7 @@ export function WeaponDetailClient({
         value: `${formatStatNumber(adjustedValue, skillAttributeDecimals)}${options?.suffix ?? ""}`,
         isSkillModified: isModified,
         modifierText,
-        tooltip: isModified ? `Base ${formatStatNumber(baseValue, skillAttributeDecimals)}${options?.suffix ?? ""} -> ${formatStatNumber(adjustedValue, skillAttributeDecimals)}${options?.suffix ?? ""} (${modifierText})` : undefined,
+        tooltip: isModified ? modifierText : undefined,
       });
     };
 
@@ -343,11 +386,11 @@ export function WeaponDetailClient({
                     )}
                   </div>
                   <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[10px] font-semibold uppercase tracking-widest">
-                    <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[#f3f4f6] backdrop-blur-sm">{weapon.category}</span>
+                    <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[#f3f4f6] backdrop-blur-sm">{localizedWeaponCategory}</span>
                     <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[#f3f4f6] backdrop-blur-sm">{localizedWeaponType}</span>
-                    <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[#f3f4f6] backdrop-blur-sm">{weapon.attackType}</span>
+                    <span className="rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[#f3f4f6] backdrop-blur-sm">{localizedAttackType}</span>
                     {isConsonanceWeapon && (
-                      <span className="rounded border border-[rgba(240,192,96,0.32)] bg-[rgba(240,192,96,0.14)] px-2 py-0.5 text-[#f3c975] backdrop-blur-sm" style={{ boxShadow: "0 0 8px rgba(240,192,96,0.12)" }}>Consonance</span>
+                      <span className="rounded border border-[rgba(240,192,96,0.32)] bg-[rgba(240,192,96,0.14)] px-2 py-0.5 text-[#f3c975] backdrop-blur-sm" style={{ boxShadow: "0 0 8px rgba(240,192,96,0.12)" }}>{localizedWeaponKind}</span>
                     )}
                   </div>
                 </div>
@@ -370,12 +413,12 @@ export function WeaponDetailClient({
             {/* Enhancement sliders card */}
             <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.65)] shadow-lg backdrop-blur-md">
               <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-2.5">
-                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[var(--text-muted)]">Enhancement</p>
+                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[var(--text-muted)]">{enhancementLabel}</p>
               </div>
               <div className="flex flex-col gap-3 p-4">
                 <div className="flex items-center gap-3">
                   <span className="w-[76px] shrink-0 rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.08)] px-2 py-1.5 text-center text-[12px] font-bold tracking-wide text-white shadow-sm">
-                    Lv.&nbsp;{level}
+                    {levelShortLabel}&nbsp;{level}
                   </span>
                   <div className="flex-1">
                     <DetailSlider min={1} max={80} value={level} onChange={setLevel} />
@@ -385,7 +428,7 @@ export function WeaponDetailClient({
                 {!isConsonanceWeapon && (
                   <div className="flex items-center gap-3">
                     <span className="w-[76px] shrink-0 rounded-lg border border-[rgba(203,132,46,0.35)] bg-[rgba(203,132,46,0.14)] px-2 py-1.5 text-center text-[12px] font-bold tracking-wide text-[#cb842e] shadow-sm">
-                      {smelt === 1 ? "Base" : `✦ ${smelt - 1}`}
+                      {smelt === 1 ? baseLabel : `✦ ${smelt - 1}`}
                     </span>
                     <div className="flex-1">
                       <DetailSlider min={1} max={6} value={smelt} onChange={setSmelt} />
@@ -399,7 +442,7 @@ export function WeaponDetailClient({
               <div className="rounded-xl border border-[rgba(240,192,96,0.18)] bg-[rgba(44,29,14,0.45)] p-4 shadow-lg backdrop-blur-md">
                 <h2 className="mb-3 flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-white">
                   <div className="h-3.5 w-1 rounded-full bg-[var(--accent-gold)]" />
-                  Consonance Profile
+                  {consonanceProfileLabel}
                 </h2>
                 <div className="space-y-3">
                   {ownerCharacter && ownerCharacterHref && (
@@ -417,7 +460,7 @@ export function WeaponDetailClient({
                       </div>
                       <div className="min-w-0 flex-1">
                         <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgba(255,255,255,0.5)]">
-                          Linked Character
+                          {linkedCharacterLabel}
                         </p>
                         <div className="flex flex-wrap items-center gap-2">
                           <p className="truncate text-sm font-bold text-white group-hover:text-[var(--accent-gold)]">
@@ -436,7 +479,7 @@ export function WeaponDetailClient({
                     {weaponLore ? (
                       <FormattedText text={weaponLore} />
                     ) : (
-                      <span className="italic opacity-50">Description pending</span>
+                      <span className="italic opacity-50">{descriptionPendingLabel}</span>
                     )}
                   </div>
                   {matchesPreference && (
@@ -444,10 +487,10 @@ export function WeaponDetailClient({
                       <div className="flex items-center justify-between gap-3">
                         <div>
                           <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[rgba(255,255,255,0.55)]">
-                            Weapon Preference
+                            {weaponPreferenceLabel}
                           </p>
                           <p className="mt-1 text-xs font-semibold text-[rgba(255,255,255,0.84)]">
-                            {ownerCharacterDisplayName} matches this weapon type and can gain +20% ATK.
+                            {preferenceSummaryLabel}
                           </p>
                         </div>
                         <button
@@ -462,9 +505,9 @@ export function WeaponDetailClient({
                             boxShadow: applyPreference ? "0 0 12px rgba(203,132,46,0.12)" : "none",
                             color: "white",
                           }}
-                          title={applyPreference ? "Disable preference ATK bonus" : "Enable preference ATK bonus"}
+                          title={applyPreference ? disablePreferenceBonusLabel : enablePreferenceBonusLabel}
                         >
-                          <span>Apply Preference</span>
+                          <span>{applyPreferenceLabel}</span>
                           <span
                             className="inline-flex min-w-[28px] items-center justify-center rounded px-1.5 py-0.5 text-[9px] font-black uppercase tracking-[0.12em]"
                             style={{
@@ -472,27 +515,27 @@ export function WeaponDetailClient({
                               background: applyPreference ? "rgba(255,214,112,0.95)" : "rgba(255,255,255,0.08)",
                             }}
                           >
-                            {applyPreference ? "On" : "Off"}
+                            {applyPreference ? toggleOnLabel : toggleOffLabel}
                           </span>
                         </button>
                       </div>
                     </div>
                   )}
                   <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[rgba(255,255,255,0.58)]">
-                    Synced to character level. Cannot be swapped or enhanced separately.
+                    {syncedNoteLabel}
                   </p>
                 </div>
               </div>
             ) : (
               <div className="overflow-hidden rounded-xl border border-[rgba(203,132,46,0.22)] bg-[rgba(25,18,45,0.65)] shadow-lg backdrop-blur-md">
                 <div className="flex items-center gap-2 border-b border-[rgba(203,132,46,0.15)] px-4 py-3" style={{ borderLeft: "3px solid rgba(203,132,46,0.8)" }}>
-                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">Weapon Skill</h2>
+                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">{weaponSkillLabel}</h2>
                 </div>
                 <div className="px-4 py-3 text-[13px] leading-relaxed text-[rgba(255,255,255,0.88)]">
                   {skillDesc ? (
                     <FormattedText text={skillDesc} />
                   ) : (
-                    <span className="italic opacity-50">Skill description pending</span>
+                    <span className="italic opacity-50">{skillDescriptionPendingLabel}</span>
                   )}
                 </div>
               </div>
@@ -500,7 +543,7 @@ export function WeaponDetailClient({
 
             <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.65)] shadow-lg backdrop-blur-md">
               <div className="flex items-center justify-between gap-3 border-b border-[rgba(255,255,255,0.06)] px-4 py-3" style={{ borderLeft: "3px solid rgba(203,132,46,0.8)" }}>
-                <h2 className="text-sm font-bold uppercase tracking-wider text-white">Base Attributes</h2>
+                <h2 className="text-sm font-bold uppercase tracking-wider text-white">{baseAttributesLabel}</h2>
 
                 {hasSkillBasedModifiers && (
                   <button
@@ -520,9 +563,9 @@ export function WeaponDetailClient({
                       boxShadow: shouldApplySkillEffects ? "0 0 12px rgba(203,132,46,0.18)" : "none",
                       color: "white",
                     }}
-                    title={shouldApplySkillEffects ? "Disable skill-based stat modifiers" : "Enable skill-based stat modifiers"}
+                    title={shouldApplySkillEffects ? disableSkillEffectsLabel : enableSkillEffectsLabel}
                   >
-                    <span>Apply Skill</span>
+                    <span>{applySkillLabel}</span>
                     <span
                       className="inline-flex min-w-[28px] items-center justify-center rounded px-1.5 py-0.5 text-[9px] font-black uppercase tracking-[0.12em]"
                       style={{
@@ -530,7 +573,7 @@ export function WeaponDetailClient({
                         background: shouldApplySkillEffects ? "rgba(255,214,112,0.95)" : "rgba(255,255,255,0.08)",
                       }}
                     >
-                      {shouldApplySkillEffects ? "On" : "Off"}
+                      {shouldApplySkillEffects ? toggleOnLabel : toggleOffLabel}
                     </span>
                   </button>
                 )}
@@ -545,21 +588,22 @@ export function WeaponDetailClient({
                       content={atkIsPreferenceModified
                         ? (
                           <div className="space-y-1.5">
-                            <p className="text-[10px] font-black uppercase tracking-[0.14em] text-[var(--accent-gold)]">Preference Bonus</p>
+                            <p className="text-[10px] font-black uppercase tracking-[0.14em] text-[var(--accent-gold)]">{preferenceBonusLabel}</p>
                             <p className="text-sm font-bold leading-snug text-white">{formatStatNumber(skillAdjustedAtkRaw, skillAttributeDecimals)} {"->"} {atkDisplay}</p>
-                            <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.88)]">Character weapon preference applies +20% ATK to this Consonance Weapon.</p>
-                            <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.74)]">Bonus added: +{formatStatNumber(preferenceBonus, skillAttributeDecimals)}</p>
+                            <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.88)]">{preferenceDescriptionLabel}</p>
+                            <p className="text-xs font-semibold leading-relaxed text-[rgba(235,228,255,0.74)]">{bonusAddedTemplate.replace("{value}", formatStatNumber(preferenceBonus, skillAttributeDecimals))}</p>
                           </div>
                         )
                         : renderStatTooltipContent(
-                          t(`attributes.ATK_${weapon.attackType}`) || `ATK_${weapon.attackType}`,
+                          localizedAttackStatLabel,
                           formatStatNumber(atkRaw, skillAttributeDecimals),
                           atkDisplay,
-                          formatModifierText(skillStatModifiers.ATK, skillAttributeDecimals)
+                          formatModifierText(skillStatModifiers.ATK, skillAttributeDecimals),
+                          changeAppliedLabel
                         )}
                     >
                       <div className="relative col-span-1 flex cursor-help flex-col gap-0.5 rounded-lg border border-[rgba(240,192,96,0.18)] bg-[rgba(203,132,46,0.08)] px-3 py-2 pr-8" style={{ boxShadow: "inset 0 0 0 1px rgba(203,132,46,0.12)" }}>
-                        <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{t(`attributes.ATK_${weapon.attackType}`) || `ATK_${weapon.attackType}`}</span>
+                        <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{localizedAttackStatLabel}</span>
                         <span className="inline-flex items-center gap-1 font-display text-2xl font-bold text-[#f3c975] drop-shadow-[0_0_10px_rgba(240,192,96,0.4)]">
                           {atkDisplay}
                           <span className="inline-flex h-4 w-4 items-center justify-center rounded-full border border-[rgba(240,192,96,0.35)] bg-[rgba(240,192,96,0.12)] text-[9px] font-black leading-none text-[var(--accent-gold)]">?</span>
@@ -568,13 +612,13 @@ export function WeaponDetailClient({
                     </FloatingTooltip>
                   ) : (
                     <div className="col-span-1 flex flex-col gap-0.5 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-2">
-                      <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{t(`attributes.ATK_${weapon.attackType}`) || `ATK_${weapon.attackType}`}</span>
+                      <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{localizedAttackStatLabel}</span>
                       <span className="font-display text-2xl font-bold text-[#f3c975] drop-shadow-[0_0_10px_rgba(240,192,96,0.3)]">{atkDisplay}</span>
                     </div>
                   )}
 
                   <div className="col-span-1 flex flex-col justify-center gap-0.5 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-2">
-                    <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">EXP to Next</span>
+                    <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{expToNextLabel}</span>
                     <span className="text-base font-bold text-[#e5e7eb]">{levelData.expMax.toLocaleString()}</span>
                   </div>
 
@@ -595,7 +639,7 @@ export function WeaponDetailClient({
                     );
                     if (!stat.isSkillModified || !stat.tooltip) return statCard;
                     return (
-                      <FloatingTooltip key={stat.label} preferredPlacement="left" tooltipClassName="w-64" content={renderStatTooltipContent(stat.label, stat.baseValue, stat.value, stat.modifierText ?? "")}>
+                      <FloatingTooltip key={stat.label} preferredPlacement="left" tooltipClassName="w-64" content={renderStatTooltipContent(stat.label, stat.baseValue, stat.value, stat.modifierText ?? "", changeAppliedLabel)}>
                         {statCard}
                       </FloatingTooltip>
                     );
@@ -607,7 +651,7 @@ export function WeaponDetailClient({
             {multipliers && multipliers.length > 0 && (
               <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.65)] shadow-lg backdrop-blur-md">
                 <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-3" style={{ borderLeft: "3px solid rgba(255,255,255,0.25)" }}>
-                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">Multipliers</h2>
+                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">{multipliersLabel}</h2>
                 </div>
                 <div className="grid grid-cols-1 gap-px bg-[rgba(255,255,255,0.03)] p-0 sm:grid-cols-2">
                   {multipliers.map((multiplier, index) => {

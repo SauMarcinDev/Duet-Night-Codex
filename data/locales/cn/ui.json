@@ -488,6 +488,22 @@
       "descriptionPending": "描述待补充"
     }
   },
+  "weaponDetail": {
+    "enhancement": "强化",
+    "levelShort": "Lv.",
+    "base": "基础",
+    "consonanceProfile": "共鸣信息",
+    "linkedCharacter": "关联角色",
+    "weaponSkill": "武器技能",
+    "skillDescriptionPending": "技能描述待补充",
+    "baseAttributes": "基础属性",
+    "applySkill": "应用技能",
+    "enableSkillEffects": "启用技能属性修正",
+    "disableSkillEffects": "禁用技能属性修正",
+    "multipliers": "倍率",
+    "changeApplied": "已应用变更",
+    "expToNext": "升至下一级所需 EXP"
+  },
   "release": {
     "badges": {
       "unreleased": "未实装",

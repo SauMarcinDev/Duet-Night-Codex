@@ -64,6 +64,44 @@ export function getLocalizedWeaponType(
 	return getNestedTranslation(dictionary ?? {}, key, fallback) || fallback;
 }
 
+function trimWeaponAttackTypeLabel(label: string): string {
+	return label
+		.replace(/^ATK\s+/i, "")
+		.replace(/^ATQ\s+/i, "")
+		.replace(/^ANG\s+/i, "")
+		.replace(/\s+ATK$/i, "")
+		.replace(/\s+ATQ$/i, "")
+		.replace(/\s+ANG$/i, "")
+		.replace(/-ANG$/i, "")
+		.trim();
+}
+
+export function getWeaponAttackStatTranslationKey(attackType: string): string {
+	return `attributes.ATK_${attackType}`;
+}
+
+export function getLocalizedWeaponAttackStatLabel(
+	dictionary: Dictionary | undefined,
+	attackType: string | undefined,
+): string | null {
+	if (!attackType) return null;
+	const fallback = `${attackType} ATK`;
+	return getNestedTranslation(
+		dictionary ?? {},
+		getWeaponAttackStatTranslationKey(attackType),
+		fallback,
+	) || fallback;
+}
+
+export function getLocalizedWeaponAttackType(
+	dictionary: Dictionary | undefined,
+	attackType: string | undefined,
+): string | null {
+	const label = getLocalizedWeaponAttackStatLabel(dictionary, attackType);
+	if (!label) return null;
+	return trimWeaponAttackTypeLabel(label) || label;
+}
+
 export function isAllWeaponPreference<T extends string>(
 	preference: WeaponPreferenceValue<T> | undefined,
 ): preference is "All" {

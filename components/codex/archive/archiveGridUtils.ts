@@ -16,8 +16,7 @@ import { getNestedTranslation } from "@/lib/i18n";
 import { getLocalizedItemCategory, getLocalizedItemNameById, getLocalizedItemType } from "@/lib/items";
 import { getCharacterImageBases, getGenericEntityImageBases } from "@/lib/media";
 import { getNormalizedReleaseStatus } from "@/lib/release";
-import { getLocalizedWeaponType } from "@/lib/weapons";
-import { ALL_WEAPON_PREFERENCE } from "@/lib/weapons";
+import { ALL_WEAPON_PREFERENCE, getLocalizedWeaponAttackType, getLocalizedWeaponType } from "@/lib/weapons";
 import {
   getLocalizedWedgeModType,
   getLocalizedWedgeName,
@@ -77,16 +76,6 @@ export function getWeaponIconLookupKey(option: string): string {
   }
 }
 
-function getLocalizedAttackType(dictionary: Dictionary | undefined, attackType: string): string {
-  const rawLabel = getNestedTranslation(dictionary ?? {}, `attributes.ATK_${attackType}.name`, attackType) || attackType;
-  return rawLabel
-    .replace(/^ATK\s+/i, "")
-    .replace(/^ATQ\s+/i, "")
-    .replace(/\s+ATK$/i, "")
-    .replace(/\s+ATQ$/i, "")
-    .trim();
-}
-
 export function getArchiveFilterOptionLabel(
   groupKey: string,
   option: string,
@@ -122,7 +111,7 @@ export function getArchiveFilterOptionLabel(
   }
 
   if (groupKey === "attackType") {
-    return getLocalizedAttackType(dictionary, option);
+    return getLocalizedWeaponAttackType(dictionary, option) || option;
   }
 
   if (groupKey === "element" || groupKey === "suitabilityElements") {
@@ -383,7 +372,7 @@ function getArchiveEntrySubtitle(
   const weaponKind = typeof entry.tags.weaponKind === "string" ? entry.tags.weaponKind : "";
   const localizedCategory = category ? getLocalizedArchiveWeaponCategory(dictionary, category) : "";
   const localizedType = rawType ? (getLocalizedWeaponType(dictionary, rawType) || rawType) : "";
-  const localizedAttackType = attackType ? getLocalizedAttackType(dictionary, attackType) : "";
+  const localizedAttackType = attackType ? (getLocalizedWeaponAttackType(dictionary, attackType) || attackType) : "";
   const localizedWeaponKind = weaponKind === "Consonance"
     ? getLocalizedArchiveWeaponKind(dictionary, weaponKind)
     : "";

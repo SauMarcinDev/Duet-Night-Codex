@@ -492,6 +492,22 @@
       "descriptionPending": "Description pending"
     }
   },
+  "weaponDetail": {
+    "enhancement": "Enhancement",
+    "levelShort": "Lv.",
+    "base": "Base",
+    "consonanceProfile": "Consonance Profile",
+    "linkedCharacter": "Linked Character",
+    "weaponSkill": "Weapon Skill",
+    "skillDescriptionPending": "Skill description pending",
+    "baseAttributes": "Base Attributes",
+    "applySkill": "Apply Skill",
+    "enableSkillEffects": "Enable skill-based stat modifiers",
+    "disableSkillEffects": "Disable skill-based stat modifiers",
+    "multipliers": "Multipliers",
+    "changeApplied": "Change applied",
+    "expToNext": "EXP to Next"
+  },
   "release": {
     "badges": {
       "unreleased": "Unreleased",

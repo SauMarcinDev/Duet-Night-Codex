@@ -492,6 +492,22 @@
       "descriptionPending": "Descripción pendiente"
     }
   },
+  "weaponDetail": {
+    "enhancement": "Mejora",
+    "levelShort": "Nv.",
+    "base": "Base",
+    "consonanceProfile": "Perfil de consonancia",
+    "linkedCharacter": "Personaje vinculado",
+    "weaponSkill": "Habilidad de arma",
+    "skillDescriptionPending": "Descripción de habilidad pendiente",
+    "baseAttributes": "Atributos base",
+    "applySkill": "Aplicar habilidad",
+    "enableSkillEffects": "Activar modificadores de estadísticas de la habilidad",
+    "disableSkillEffects": "Desactivar modificadores de estadísticas de la habilidad",
+    "multipliers": "Multiplicadores",
+    "changeApplied": "Cambio aplicado",
+    "expToNext": "EXP al siguiente nivel"
+  },
   "release": {
     "badges": {
       "unreleased": "Sin lanzar",

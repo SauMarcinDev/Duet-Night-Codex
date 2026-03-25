@@ -492,6 +492,22 @@
       "descriptionPending": "Beschreibung ausstehend"
     }
   },
+  "weaponDetail": {
+    "enhancement": "Verstärkung",
+    "levelShort": "Lv.",
+    "base": "Basis",
+    "consonanceProfile": "Konsonanzprofil",
+    "linkedCharacter": "Verknüpfter Charakter",
+    "weaponSkill": "Waffenfähigkeit",
+    "skillDescriptionPending": "Fähigkeitsbeschreibung ausstehend",
+    "baseAttributes": "Grundattribute",
+    "applySkill": "Fähigkeit anwenden",
+    "enableSkillEffects": "Fähigkeitsbasierte Statusmodifikatoren aktivieren",
+    "disableSkillEffects": "Fähigkeitsbasierte Statusmodifikatoren deaktivieren",
+    "multipliers": "Multiplikatoren",
+    "changeApplied": "Angewendete Änderung",
+    "expToNext": "EXP bis zur nächsten Stufe"
+  },
   "release": {
     "badges": {
       "unreleased": "Unveröffentlicht",
