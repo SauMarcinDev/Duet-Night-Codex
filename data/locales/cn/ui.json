@@ -20,6 +20,11 @@
     "expNext": "下一级所需 EXP：",
     "levelingChar": "养成中：角色（{name}）",
     "source": "思绪片段来源",
+    "enhancement": "强化",
+    "enhancementLevel": "强化等级",
+    "attributes": "属性",
+    "effect": "效果",
+    "demonWedgeTolerance": "魔之楔耐受值",
     "all": "全部"
   },
   "profile": {
@@ -489,7 +494,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "强化",
     "levelShort": "Lv.",
     "base": "基础",
     "consonanceProfile": "共鸣信息",

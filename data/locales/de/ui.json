@@ -20,6 +20,11 @@
     "expNext": "EXP für die NÄCHSTE Stufe:",
     "levelingChar": "Aufwertung: Charakter ({name})",
     "source": "Quelle",
+    "enhancement": "Verstärkung",
+    "enhancementLevel": "Verstärkungsstufe",
+    "attributes": "Attribute",
+    "effect": "Effekt",
+    "demonWedgeTolerance": "Dämonenkeil-Toleranz",
     "all": "Alle"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "Verstärkung",
     "levelShort": "Lv.",
     "base": "Basis",
     "consonanceProfile": "Konsonanzprofil",

@@ -201,7 +201,7 @@ export function WeaponDetailClient({
     () => (isConsonanceWeapon ? [] : weapon.skill.params.map((param) => resolveSkillParamValue(param, smelt))),
     [isConsonanceWeapon, smelt, weapon.skill.params]
   );
-  const enhancementLabel = weaponDetailT("enhancement", "Enhancement");
+  const enhancementLabel = t("ui.labels.enhancement") || "Enhancement";
   const levelShortLabel = weaponDetailT("levelShort", "Lv.");
   const baseLabel = weaponDetailT("base", "Base");
   const consonanceProfileLabel = weaponDetailT("consonanceProfile", "Consonance Profile");

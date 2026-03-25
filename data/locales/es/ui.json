@@ -20,6 +20,11 @@
     "expNext": "EXP para PRÓXIMO nivel:",
     "levelingChar": "Subiendo de Nivel: Personaje ({name})",
     "source": "Fuentes",
+    "enhancement": "Mejora",
+    "enhancementLevel": "Nivel de mejora",
+    "attributes": "Atributos",
+    "effect": "Efecto",
+    "demonWedgeTolerance": "Tolerancia de Cuña Demoníaca",
     "all": "Todos"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "Mejora",
     "levelShort": "Nv.",
     "base": "Base",
     "consonanceProfile": "Perfil de consonancia",

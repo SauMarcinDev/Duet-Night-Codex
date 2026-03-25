@@ -20,6 +20,11 @@
     "expNext": "다음 레벨 필요 EXP:",
     "levelingChar": "육성 중: 캐릭터 ({name})",
     "source": "아이디어 조각 출처",
+    "enhancement": "강화",
+    "enhancementLevel": "강화 레벨",
+    "attributes": "속성",
+    "effect": "효과",
+    "demonWedgeTolerance": "악마의 쐐기 내성",
     "all": "전체"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "강화",
     "levelShort": "Lv.",
     "base": "기본",
     "consonanceProfile": "콘소넌스 정보",

@@ -20,6 +20,11 @@
     "expNext": "EXP pour le niveau SUIVANT :",
     "levelingChar": "Montée en niveau : personnage ({name})",
     "source": "Sources des Fragments de pensée",
+    "enhancement": "Amélioration",
+    "enhancementLevel": "Niveau de renforcement",
+    "attributes": "Attributs",
+    "effect": "Effet",
+    "demonWedgeTolerance": "Tolérance du Sceau démoniaque",
     "all": "Tous"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "Renforcement",
     "levelShort": "Niv.",
     "base": "Base",
     "consonanceProfile": "Profil de consonance",

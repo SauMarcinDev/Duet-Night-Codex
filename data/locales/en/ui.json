@@ -20,6 +20,11 @@
     "expNext": "EXP for NEXT level:",
     "levelingChar": "Leveling: Character ({name})",
     "source": "Sources",
+    "enhancement": "Enhancement",
+    "enhancementLevel": "Enhancement Level",
+    "attributes": "Attributes",
+    "effect": "Effect",
+    "demonWedgeTolerance": "Demon Wedge Tolerance",
     "all": "All"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "Enhancement",
     "levelShort": "Lv.",
     "base": "Base",
     "consonanceProfile": "Consonance Profile",

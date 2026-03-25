@@ -20,6 +20,11 @@
     "expNext": "次のレベルに必要なEXP:",
     "levelingChar": "育成中: キャラクター ({name})",
     "source": "想いの欠片の出所",
+    "enhancement": "強化",
+    "enhancementLevel": "強化Lv.",
+    "attributes": "ステータス",
+    "effect": "効果",
+    "demonWedgeTolerance": "魔の楔コスト",
     "all": "すべて"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "強化",
     "levelShort": "Lv.",
     "base": "初期",
     "consonanceProfile": "コンソナンス情報",

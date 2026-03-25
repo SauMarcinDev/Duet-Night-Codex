@@ -20,6 +20,11 @@
     "expNext": "下一級所需 EXP：",
     "levelingChar": "養成中：角色（{name}）",
     "source": "思緒片段來源",
+    "enhancement": "強化",
+    "enhancementLevel": "強化等級",
+    "attributes": "屬性",
+    "effect": "效果",
+    "demonWedgeTolerance": "魔之楔耐受值",
     "all": "全部"
   },
   "profile": {
@@ -493,7 +498,6 @@
     }
   },
   "weaponDetail": {
-    "enhancement": "強化",
     "levelShort": "Lv.",
     "base": "基礎",
     "consonanceProfile": "共鳴資訊",

@@ -477,6 +477,19 @@ export function WedgeDetail({
   const sourceLines = getLocalizedWedgeSources(dictionary, entity.source);
   const blueprintSourceLines = getLocalizedWedgeSources(dictionary, entity.blueprintSources);
   const localizedModType = getLocalizedWedgeModType(dictionary, entity.suitability.modType);
+  const rarityLabel = getNestedTranslation(dictionary ?? {}, "ui.archive.filters.rarity", "Rarity") ?? "Rarity";
+  const toleranceCostLabel = getNestedTranslation(
+    dictionary ?? {},
+    "ui.labels.demonWedgeTolerance",
+    "Demon Wedge Tolerance"
+  ) ?? "Demon Wedge Tolerance";
+  const enhancementLevelLabel = getNestedTranslation(
+    dictionary ?? {},
+    "ui.labels.enhancementLevel",
+    "Enhancement Level"
+  ) ?? "Enhancement Level";
+  const attributesLabel = getNestedTranslation(dictionary ?? {}, "ui.labels.attributes", "Attributes") ?? "Attributes";
+  const effectLabel = getNestedTranslation(dictionary ?? {}, "ui.labels.effect", "Effect") ?? "Effect";
   const sourceLabel = getNestedTranslation(dictionary ?? {}, "ui.labels.source", "Source") ?? "Source";
   const blueprintSourceLabel = getNestedTranslation(
     dictionary ?? {},
@@ -801,7 +814,7 @@ export function WedgeDetail({
             {/* Bottom identity strip */}
             <div className="z-20 flex flex-wrap items-center justify-between gap-3 border-t border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.30)] px-4 py-3 backdrop-blur-md">
               <div className="flex flex-col gap-0.5">
-                <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">Rarity</span>
+                <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">{rarityLabel}</span>
                 <span 
                   className="text-sm font-bold leading-none tracking-tight"
                   style={{ color: rarityAccent.color, textShadow: `0 0 12px ${rarityAccent.shadow}` }}
@@ -811,7 +824,7 @@ export function WedgeDetail({
                 </span>
               </div>
 	              <div className="flex flex-col items-end gap-0.5">
-	                <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">Tolerance Cost</span>
+		                <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">{toleranceCostLabel}</span>
 	                <span className="text-sm font-bold leading-none" style={{ color: rarityAccent.color, textShadow: `0 0 10px ${rarityAccent.textGlow}` }}>
 	                  ◆ {toleranceCostValue}
 	                </span>
@@ -828,7 +841,7 @@ export function WedgeDetail({
                 style={{ borderColor: rarityAccent.panelBorder, boxShadow: `0 12px 30px -18px ${rarityAccent.shadow}` }}
               >
 	              <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-2.5">
-	                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[var(--text-muted)]">Enhancement Level</p>
+		                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[var(--text-muted)]">{enhancementLevelLabel}</p>
 	              </div>
 	              <div className="flex items-center gap-3 p-4">
 	                <span
@@ -856,7 +869,7 @@ export function WedgeDetail({
 		                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
 		                  style={{ borderLeft: `3px solid ${rarityAccent.color}` }}
 		                >
-		                  <h2 className="text-sm font-bold uppercase tracking-wider text-white" style={{ textShadow: `0 0 14px ${rarityAccent.textGlow}` }}>Attributes</h2>
+			                  <h2 className="text-sm font-bold uppercase tracking-wider text-white" style={{ textShadow: `0 0 14px ${rarityAccent.textGlow}` }}>{attributesLabel}</h2>
 		                </div>
 	                <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-2">
 	                  {entity.attributes.map((attribute) => {
@@ -899,7 +912,7 @@ export function WedgeDetail({
 	                  className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
 	                  style={{ borderLeft: `3px solid ${rarityAccent.color}` }}
 	                >
-	                  <h2 className="text-sm font-bold uppercase tracking-wider text-white" style={{ textShadow: `0 0 14px ${rarityAccent.textGlow}` }}>Effect</h2>
+		                  <h2 className="text-sm font-bold uppercase tracking-wider text-white" style={{ textShadow: `0 0 14px ${rarityAccent.textGlow}` }}>{effectLabel}</h2>
 	                  {entity.effect?.requiredCount != null && (
 	                    <span
 	                      className="rounded border px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em]"
