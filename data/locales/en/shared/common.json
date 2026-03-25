@@ -37,5 +37,10 @@
         "bow": "Bow",
         "shotgun": "Shotgun",
         "cannon": "Grenade Launcher"
+    },
+    "attackTypes": {
+        "Slash": "Slash",
+        "Smash": "Smash",
+        "Spike": "Spike"
     }
 }

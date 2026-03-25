@@ -9,7 +9,7 @@ import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { getGenericEntityImageBases } from "@/lib/media";
 import { getNestedTranslation, localizePath } from "@/lib/i18n";
-import { getLocalizedWeaponAttackType, getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
+import { getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
 import { Character, Weapon } from "@/types";
 import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 
@@ -44,7 +44,11 @@ export function CharacterConsonanceSection({
   const name = getNestedTranslation(dictionary, `weapon.${weapon.id}.name`) || (typeof weapon.name === "string" ? weapon.name : `Weapon ${weapon.id}`);
   const description = getNestedTranslation(dictionary, `weapon.${weapon.id}.description`) || "";
   const localizedWeaponType = getLocalizedWeaponType(dictionary, weapon.type) || weapon.type;
-  const localizedAttackType = getLocalizedWeaponAttackType(dictionary, weapon.attackType) || weapon.attackType;
+  const localizedAttackType = getNestedTranslation(
+    dictionary,
+    `attackTypes.${weapon.attackType}`,
+    weapon.attackType
+  ) || weapon.attackType;
   const levelShortLabel = t("ui.weaponDetail.levelShort") || "Lv.";
   const localizedCharacterName = t("name") || character.internalName;
   const imageBases = [

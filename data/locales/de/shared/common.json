@@ -30,5 +30,10 @@
         "bow": "Bogen",
         "shotgun": "Schrotflinte",
         "cannon": "Granatwerfer"
+    },
+    "attackTypes": {
+        "Slash": "Hieb",
+        "Smash": "Erschütterung",
+        "Spike": "Durchdringung"
     }
 }

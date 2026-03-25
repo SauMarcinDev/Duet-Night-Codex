@@ -30,5 +30,10 @@
         "bow": "활",
         "shotgun": "산탄총",
         "cannon": "핸드 캐논"
+    },
+    "attackTypes": {
+        "Slash": "베기",
+        "Smash": "진동",
+        "Spike": "관통"
     }
 }

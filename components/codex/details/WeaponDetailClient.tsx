@@ -12,7 +12,7 @@ import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { createTranslator, getNestedTranslation, localizePath } from "@/lib/i18n";
-import { getLocalizedWeaponAttackStatLabel, getLocalizedWeaponAttackType, getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
+import { getLocalizedWeaponAttackStatLabel, getLocalizedWeaponType, matchesWeaponPreference } from "@/lib/weapons";
 import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { getWeaponMultipliers } from "@/data/weapons/_multipliers";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
@@ -151,7 +151,11 @@ export function WeaponDetailClient({
     t(`ui.weaponDetail.${key}`, params) || fallback;
   const localizedWeaponType = getLocalizedWeaponType(dictionary, weapon.type) || weapon.type;
   const localizedWeaponCategory = getLocalizedArchiveWeaponCategory(dictionary, weapon.category);
-  const localizedAttackType = getLocalizedWeaponAttackType(dictionary, weapon.attackType) || weapon.attackType;
+  const localizedAttackType = getNestedTranslation(
+    dictionary,
+    `attackTypes.${weapon.attackType}`,
+    weapon.attackType
+  ) || weapon.attackType;
   const localizedAttackStatLabel = getLocalizedWeaponAttackStatLabel(dictionary, weapon.attackType) || `ATK_${weapon.attackType}`;
   const localizedWeaponKind = weapon.weaponKind
     ? getLocalizedArchiveWeaponKind(dictionary, weapon.weaponKind)

@@ -30,5 +30,10 @@
         "bow": "弓",
         "shotgun": "霰弹枪",
         "cannon": "榴炮"
+    },
+    "attackTypes": {
+        "Slash": "切割",
+        "Smash": "震荡",
+        "Spike": "贯穿"
     }
 }

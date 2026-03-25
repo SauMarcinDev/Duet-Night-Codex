@@ -16,7 +16,7 @@ import { getNestedTranslation } from "@/lib/i18n";
 import { getLocalizedItemCategory, getLocalizedItemNameById, getLocalizedItemType } from "@/lib/items";
 import { getCharacterImageBases, getGenericEntityImageBases } from "@/lib/media";
 import { getNormalizedReleaseStatus } from "@/lib/release";
-import { ALL_WEAPON_PREFERENCE, getLocalizedWeaponAttackType, getLocalizedWeaponType } from "@/lib/weapons";
+import { ALL_WEAPON_PREFERENCE, getLocalizedWeaponType } from "@/lib/weapons";
 import {
   getLocalizedWedgeModType,
   getLocalizedWedgeName,
@@ -111,7 +111,7 @@ export function getArchiveFilterOptionLabel(
   }
 
   if (groupKey === "attackType") {
-    return getLocalizedWeaponAttackType(dictionary, option) || option;
+    return getNestedTranslation(dictionary ?? {}, `attackTypes.${option}`, option) || option;
   }
 
   if (groupKey === "element" || groupKey === "suitabilityElements") {
@@ -372,7 +372,9 @@ function getArchiveEntrySubtitle(
   const weaponKind = typeof entry.tags.weaponKind === "string" ? entry.tags.weaponKind : "";
   const localizedCategory = category ? getLocalizedArchiveWeaponCategory(dictionary, category) : "";
   const localizedType = rawType ? (getLocalizedWeaponType(dictionary, rawType) || rawType) : "";
-  const localizedAttackType = attackType ? (getLocalizedWeaponAttackType(dictionary, attackType) || attackType) : "";
+  const localizedAttackType = attackType
+    ? (getNestedTranslation(dictionary ?? {}, `attackTypes.${attackType}`, attackType) || attackType)
+    : "";
   const localizedWeaponKind = weaponKind === "Consonance"
     ? getLocalizedArchiveWeaponKind(dictionary, weaponKind)
     : "";
