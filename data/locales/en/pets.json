@@ -1,4 +1,11 @@
 {
+    "variantLabels": {
+        "miraculous": "Miraculous",
+        "ardent": "Ardent",
+        "shiny": "Shiny",
+        "ethereal": "Ethereal",
+        "luminous": "Luminous"
+    },
     "401": {
         "name": "Equinex",
         "description": "Often found near battlefields, ruins, or graveyards, this Geniemon feeds on the remains of the fallen. Its twin horns and grim habits have earned it a reputation as an ill omen across many regions.",

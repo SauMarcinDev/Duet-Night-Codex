@@ -1,4 +1,11 @@
 {
+    "variantLabels": {
+        "miraculous": "Wunderbarer",
+        "ardent": "Leidenschaftlicher",
+        "shiny": "Glänzender",
+        "ethereal": "Ätherischer",
+        "luminous": "Leuchtender"
+    },
     "401": {
         "name": "Äquinex",
         "description": "Ein Geniemon, der häufig auf Schlachtfeldern, in Ruinen oder auf Friedhöfen auftaucht und sich von Kadavern ernährt. Mit seinen Zwillingshörnern und düsteren Gewohnheiten gilt er in vielen Gegenden als böses Omen.",

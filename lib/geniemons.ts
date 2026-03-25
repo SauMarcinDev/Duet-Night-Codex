@@ -21,6 +21,14 @@ const DEFAULT_VARIANT_META: Record<string, { label: string; accentColor: string 
 		label: "Shiny",
 		accentColor: "rgba(255, 195, 85, 0.72)",
 	},
+	ethereal: {
+		label: "Ethereal",
+		accentColor: "rgba(198, 210, 255, 0.72)",
+	},
+	luminous: {
+		label: "Luminous",
+		accentColor: "rgba(255, 226, 132, 0.72)",
+	},
 };
 
 const VARIANT_LOCALE_SUFFIX: Record<string, string> = {
@@ -113,7 +121,15 @@ export function getLocalizedGeniemonVariantName(
 
 	if (localizedVariantName) return localizedVariantName;
 
-	return `${getVariantLabel(variant.id, variant.label)} ${getLocalizedGeniemonBaseName(dictionary, entity)}`;
+	return `${getLocalizedGeniemonVariantLabel(dictionary, variant)} ${getLocalizedGeniemonBaseName(dictionary, entity)}`;
+}
+
+export function getLocalizedGeniemonVariantLabel(
+	dictionary: Record<string, unknown> | undefined,
+	variant: Pick<GeniemonVariant, "id" | "label">
+): string {
+	return getNestedTranslation(dictionary ?? {}, `variantLabels.${variant.id}`) ||
+		getVariantLabel(variant.id, variant.label);
 }
 
 export function getLocalizedGeniemonText(

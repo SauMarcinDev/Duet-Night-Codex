@@ -1,4 +1,11 @@
 {
+    "variantLabels": {
+        "miraculous": "奇跡",
+        "ardent": "銳意",
+        "shiny": "閃亮",
+        "ethereal": "閃亮",
+        "luminous": "燦爛"
+    },
     "401": {
         "name": "紫紗黑雲",
         "description": "常出現在戰場、廢墟或墓地，以生物屍體為食的魔靈。外加頭生雙角的形象，所以在許多地方被視為不祥的象徵。",

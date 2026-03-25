@@ -1,4 +1,11 @@
 {
+    "variantLabels": {
+        "miraculous": "Milagroso",
+        "ardent": "Ardiente",
+        "shiny": "Brillante",
+        "ethereal": "Onírico",
+        "luminous": "Resplandeciente"
+    },
     "401": {
         "name": "Purpínube",
         "description": "A menudo visto cerca de ruinas, campos de batalla o cementerios, este Geniemon se alimenta de los restos de los difuntos. Sus dos cuernos, al igual que sus hábitos funerarios, le han valido la reputación de presagio funesto.",

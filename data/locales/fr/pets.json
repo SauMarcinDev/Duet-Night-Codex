@@ -1,4 +1,11 @@
 {
+    "variantLabels": {
+        "miraculous": "Mystique",
+        "ardent": "Ardent",
+        "shiny": "Scintillant",
+        "ethereal": "Onirique",
+        "luminous": "Éclatant"
+    },
     "401": {
         "name": "Équinoxe",
         "description": "Souvent aperçu près des ruines, des champs de bataille ou des cimetières, ce Géniemon se nourrit des restes des défunts. Ses deux cornes, autant que ses habitudes funèbres, lui ont valu d’être tenu pour un funeste présage.",

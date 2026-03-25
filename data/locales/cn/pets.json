@@ -1,4 +1,11 @@
 {
+    "variantLabels": {
+        "miraculous": "奇迹",
+        "ardent": "锐意",
+        "shiny": "闪亮",
+        "ethereal": "梦幻",
+        "luminous": "灿烂"
+    },
     "401": {
         "name": "紫纱黑云",
         "description": "常出现在战场、废墟或墓地，以生物尸体为食的魔灵。外加头生双角的形象，所以在很多地方被视为不祥的象征。",

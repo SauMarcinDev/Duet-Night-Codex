@@ -10,6 +10,7 @@ import {
   getLocalizedGeniemonLocation,
   getLocalizedGeniemonText,
   getLocalizedGeniemonTraitName,
+  getLocalizedGeniemonVariantLabel,
   getLocalizedGeniemonVariantName,
 } from "@/lib/geniemons";
 import { DemonWedge, Geniemon, Item } from "@/types";
@@ -85,6 +86,7 @@ export function GeniemonDetail({
   const localizedCategoryName = getLocalizedGeniemonCategory(dictionary, entity.category);
   const localizedLocationName = getLocalizedGeniemonLocation(dictionary, entity.location);
   const selectedVariant = getGeniemonVariantById(entity, selectedVariantId);
+  const selectedVariantLabel = getLocalizedGeniemonVariantLabel(dictionary, selectedVariant);
   const displayName = getLocalizedGeniemonVariantName(dictionary, entity, selectedVariant);
   const shouldShowInternalIds = hasHydrated && showInternalIds;
   const shouldShowInternalNames = hasHydrated && showInternalNames;
@@ -202,7 +204,7 @@ export function GeniemonDetail({
                         color: "#ffffff",
                       }}
                     >
-                      {variants[0].label}
+                      {getLocalizedGeniemonVariantLabel(dictionary, variants[0])}
                     </span>
                   )}
 
@@ -233,7 +235,7 @@ export function GeniemonDetail({
             >
                 <SmartImage
                   bases={getGenericEntityImageBases("geniemons", selectedVariant.icon)}
-                  alt={typeof entity.name === "string" ? `${entity.name} ${selectedVariant.label}` : String(entity.id)}
+                  alt={typeof entity.name === "string" ? `${entity.name} ${selectedVariantLabel}` : String(entity.id)}
                   className="relative z-10 h-full w-full max-h-[250px] object-contain drop-shadow-[0_18px_36px_rgba(0,0,0,0.80)] transition-transform duration-500 ease-out"
                   formats={["webp"]}
                   fallback={<span className="text-white opacity-30">{selectedVariant.icon}</span>}
@@ -260,7 +262,7 @@ export function GeniemonDetail({
                               : "none",
                           }}
                         >
-                          {variant.label}
+                          {getLocalizedGeniemonVariantLabel(dictionary, variant)}
                         </button>
                       );
                     })}

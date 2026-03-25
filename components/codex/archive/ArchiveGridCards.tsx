@@ -26,6 +26,7 @@ import { localizePath } from "@/lib/i18n";
 import { getLocalizedArchiveWeaponCategory } from "@/lib/archiveLocalization";
 import {
   getLocalizedGeniemonBaseName,
+  getLocalizedGeniemonVariantLabel,
   getLocalizedGeniemonVariantName,
 } from "@/lib/geniemons";
 import { getLocalizedWedgeSimpleName, getWedgeTrackAssetKey } from "@/lib/wedges";
@@ -56,6 +57,9 @@ function ArchiveEntryCard({
   const [selectedVariantId, setSelectedVariantId] = useState(entry.defaultImageVariantId ?? imageVariants[0]?.id);
   const selectedVariant = imageVariants.find((variant) => variant.id === selectedVariantId) ?? imageVariants[0];
   const isShinyActiveGeniemon = isGeniemon && entry.tags.category === "Active" && selectedVariant?.id === "shiny";
+  const selectedVariantLabel = selectedVariant
+    ? getLocalizedGeniemonVariantLabel(dictionary, selectedVariant)
+    : "";
 
   const cardBg = isCharOrWeapon
     ? "linear-gradient(175deg, rgba(164,111,50,0.85) 0%, rgba(188,133,56,0.95) 100%)"
@@ -202,7 +206,7 @@ function ArchiveEntryCard({
           <div className="archive-card-overlay absolute inset-0 z-10 bg-gradient-to-t from-[rgba(0,0,0,0.38)] via-[rgba(0,0,0,0.08)] to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
           <SmartImage
             bases={selectedVariant?.icon ? resolveEntryImageBases(kind, entry, selectedVariant.icon) : imageBases}
-            alt={selectedVariant ? `${displayTitle} ${selectedVariant.label}` : displayTitle}
+            alt={selectedVariant ? `${displayTitle} ${selectedVariantLabel}` : displayTitle}
             className={`archive-card-media h-full w-full ${isCharOrWeapon ? "object-cover scale-105" : isGeniemon ? "object-contain p-5" : "object-contain p-3"} relative z-0 transition-transform duration-500 group-hover:scale-110`}
             formats={isChar ? getCharacterImageFormats(entry.head ?? entry.icon) : isGeniemon ? ["webp"] : ["webp", "png"]}
             fallback={
@@ -223,7 +227,7 @@ function ArchiveEntryCard({
                 <button
                   key={variant.id}
                   type="button"
-                  aria-label={`Show ${variant.label} ${displayTitle}`}
+                  aria-label={`Show ${getLocalizedGeniemonVariantLabel(dictionary, variant)} ${displayTitle}`}
                   onClick={() => setSelectedVariantId(variant.id)}
                   className="min-w-6 rounded-full px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.18em] transition-all"
                   style={{
@@ -232,7 +236,7 @@ function ArchiveEntryCard({
                     boxShadow: isSelected ? "0 0 18px rgba(255,255,255,0.18)" : "none",
                   }}
                 >
-                  {getVariantChipLabel(variant.label)}
+                  {getVariantChipLabel(variant.id, getLocalizedGeniemonVariantLabel(dictionary, variant))}
                 </button>
               );
             })}

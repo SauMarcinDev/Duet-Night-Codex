@@ -513,11 +513,12 @@ export function prepareArchiveEntry(
   };
 }
 
-export function getVariantChipLabel(label: string): string {
-  const normalized = label.trim().toLowerCase();
-  if (normalized === "miraculous") return "01";
-  if (normalized === "ardent") return "02";
-  if (normalized === "shiny") return "03";
+export function getVariantChipLabel(variantId: string, label: string): string {
+  const normalizedId = variantId.trim().toLowerCase();
+  if (normalizedId === "miraculous") return "01";
+  if (normalizedId === "ardent") return "02";
+  if (normalizedId === "shiny" || normalizedId === "ethereal") return "03";
+  if (normalizedId === "luminous") return "04";
   return label.length <= 4 ? label : label.slice(0, 3);
 }
 
