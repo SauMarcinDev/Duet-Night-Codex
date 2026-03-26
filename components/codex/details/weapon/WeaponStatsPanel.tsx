@@ -49,17 +49,17 @@ function WeaponMultipliersPanel({
   if (multipliers.length === 0) return null;
 
   return (
-    <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.65)] shadow-lg backdrop-blur-md">
+    <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.65)] pb-2 shadow-lg backdrop-blur-md">
       <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-3" style={{ borderLeft: "3px solid rgba(255,255,255,0.25)" }}>
         <h2 className="text-sm font-bold uppercase tracking-wider text-white">{multipliersLabel}</h2>
       </div>
-      <div className="grid grid-cols-1 gap-px bg-[rgba(255,255,255,0.03)] p-0 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-px bg-[rgba(255,255,255,0.03)] p-0 pb-2 sm:grid-cols-2">
         {multipliers.map((multiplier, index) => {
           const localized = getLabel(multiplier.label, multiplier.suffix);
           return (
             <div
               key={index}
-              className="group flex items-center justify-between bg-[rgba(25,18,45,0.65)] px-4 py-2.5 transition-colors hover:bg-[rgba(255,255,255,0.04)]"
+              className="group flex items-center justify-between bg-[rgba(25,18,45,0.65)] px-4 py-2 transition-colors hover:bg-[rgba(255,255,255,0.04)]"
             >
               <span className="mr-2 truncate text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)] transition-colors group-hover:text-white">
                 {localized.label}
