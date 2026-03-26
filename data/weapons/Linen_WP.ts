@@ -1,6 +1,5 @@
 import { ConsonanceWeapon } from "@/types";
 
-// Auto-generated draft from datamined consonance weapon snippets.
 // NOTE: Consonance weapons scale with the owner's level and cannot be enhanced or swapped separately.
 // NOTE: Skill and multiplier sections are intentionally omitted because these weapons only expose base stats in Armoury.
 

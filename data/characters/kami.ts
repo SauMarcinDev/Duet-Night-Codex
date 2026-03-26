@@ -1,7 +1,6 @@
 import { SHARED_NODES } from "../shared/statBoosts";
 import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
-// Auto-generated draft from datamined snippets.
 // TODO: review labels/order/scaling and fill metadata.
 
 const skill_320201: LevelableNode = {
@@ -151,7 +150,7 @@ export const KAMI: Character = {
 	id: 3202,
 	internalName: "Kami",
 	name: "name",
-	element: "Pyro", // TODO
+	element: "Pyro",
 	released: false,
 	images: {
 		icon: "T_Icon_Kami",
@@ -162,7 +161,7 @@ export const KAMI: Character = {
 		walnut: "T_Walnut_Char_Kami",
 		miniNormal: "T_Normal_Mini_Kami",
 	},
-	roles: ["DPS"], // TODO
+	roles: ["DPS"],
 	bestPlayStyle: "MainChar", // TODO
 	preferredMelee: "Sword", // TODO
 	preferredRanged: "Pistol", // TODO

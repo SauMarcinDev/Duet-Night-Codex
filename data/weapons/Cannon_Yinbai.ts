@@ -1,9 +1,6 @@
 ﻿import { RangedWeapon } from "@/types";
 import { getWeaponMultipliers } from "@/data/weapons/_multipliers";
 
-
-// Auto-generated draft from datamined weapon snippets.
-
 export const CANNON_YINBAI: RangedWeapon = {
 	id: 20305,
 	category: "Ranged",
@@ -18,7 +15,7 @@ export const CANNON_YINBAI: RangedWeapon = {
 	skill: {
 		description: "description",
 		params: [
-			{ value: { base: 25, incremental: 5 }, isPercentage: true },
+			{ value: { base: 25, incremental: 5 }, isPercentage: true, basedOn: "ATKSpeed" },
 			{ value: { base: 5, incremental: 1 }, isPercentage: true },
 			{ value: 12 },
 			{ value: 10 },
