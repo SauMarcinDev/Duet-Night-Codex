@@ -127,6 +127,8 @@ Contributions are welcome, especially:
 
 For data changes, please follow the folder-specific guides linked above so file names, export names, translation keys, and required fields stay consistent.
 
+For a fuller contributor guide, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Data Workflow
 
 - Raw content lives in the `data/` subfolders.

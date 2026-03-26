@@ -79,5 +79,4 @@ Before adding duplicate stat boosts or repeated labels, check:
 - [Shared Data](./shared/README.md)
 - [Timeline](./timeline/README.md)
 - [Localization](./locales/README.md)
-
-There is currently no dedicated guide for `mounts/` because the folder is reserved and does not yet contain live authored data.
+- [Mounts](./mounts/README.md)
