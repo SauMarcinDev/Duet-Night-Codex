@@ -64,6 +64,7 @@ export function GeniemonDetail({
   const [hasHydrated, setHasHydrated] = useState(false);
   const [ascension, setAscension] = useState(0);
   const variants = useMemo(() => getGeniemonVariants(entity), [entity]);
+  const hasVariantChoices = variants.length > 1;
   const resolvedInitialVariantId = useMemo(
     () => getGeniemonVariantById(entity, initialVariantId).id,
     [entity, initialVariantId]
@@ -86,7 +87,9 @@ export function GeniemonDetail({
   const localizedCategoryName = getLocalizedGeniemonCategory(dictionary, entity.category);
   const localizedLocationName = getLocalizedGeniemonLocation(dictionary, entity.location);
   const selectedVariant = getGeniemonVariantById(entity, selectedVariantId);
-  const selectedVariantLabel = getLocalizedGeniemonVariantLabel(dictionary, selectedVariant);
+  const selectedVariantLabel = hasVariantChoices
+    ? getLocalizedGeniemonVariantLabel(dictionary, selectedVariant)
+    : "";
   const displayName = getLocalizedGeniemonVariantName(dictionary, entity, selectedVariant);
   const shouldShowInternalIds = hasHydrated && showInternalIds;
   const shouldShowInternalNames = hasHydrated && showInternalNames;
@@ -190,24 +193,8 @@ export function GeniemonDetail({
                   )}
                 </div>
 
-                {/* Tags row: element + category + static variant label (if single) */}
+                {/* Tags row: element + category */}
                 <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-                  {/* Static variant label ONLY if it's the only one */}
-                  {variants.length === 1 && (
-                    <span
-                      className="rounded border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em]"
-                      style={{
-                        borderColor: variants[0].accentColor ?? "rgba(200,130,255,0.40)",
-                        backgroundColor: variants[0].accentColor
-                          ? `${variants[0].accentColor}18`
-                          : "rgba(168,100,220,0.18)",
-                        color: "#ffffff",
-                      }}
-                    >
-                      {getLocalizedGeniemonVariantLabel(dictionary, variants[0])}
-                    </span>
-                  )}
-
                   {/* Element badge */}
                   <span className="flex items-center gap-1 rounded border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.08)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f3f4f6] backdrop-blur-sm">
                     <SmartImage
@@ -233,16 +220,20 @@ export function GeniemonDetail({
             <div
               className={`relative flex h-full min-h-[360px] w-full flex-1 items-center justify-center p-12 pt-24 md:min-h-0${isShinyActiveGeniemon ? " geniemon-shiny-stage" : ""}`}
             >
-                <SmartImage
-                  bases={getGenericEntityImageBases("geniemons", selectedVariant.icon)}
-                  alt={typeof entity.name === "string" ? `${entity.name} ${selectedVariantLabel}` : String(entity.id)}
-                  className="relative z-10 h-full w-full max-h-[250px] object-contain drop-shadow-[0_18px_36px_rgba(0,0,0,0.80)] transition-transform duration-500 ease-out"
-                  formats={["webp"]}
-                  fallback={<span className="text-white opacity-30">{selectedVariant.icon}</span>}
+	                <SmartImage
+	                  bases={getGenericEntityImageBases("geniemons", selectedVariant.icon)}
+	                  alt={
+	                    typeof entity.name === "string"
+	                      ? (selectedVariantLabel ? `${entity.name} ${selectedVariantLabel}` : entity.name)
+	                      : String(entity.id)
+	                  }
+	                  className="relative z-10 h-full w-full max-h-[250px] object-contain drop-shadow-[0_18px_36px_rgba(0,0,0,0.80)] transition-transform duration-500 ease-out"
+	                  formats={["webp"]}
+	                  fallback={<span className="text-white opacity-30">{selectedVariant.icon}</span>}
                 />
 
                 {/* Variant Switcher — Bottom Center */}
-                {variants.length > 1 && (
+                {hasVariantChoices && (
                   <div className="absolute bottom-4 left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.45)] p-1 backdrop-blur-md shadow-xl">
                     {variants.map((variant) => {
                       const isSel = variant.id === selectedVariant.id;

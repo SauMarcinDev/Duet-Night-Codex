@@ -1,9 +1,10 @@
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { WEAPONS } from "@/data";
 import { CharacterDetailClient } from "@/components/codex/details/CharacterDetailClient";
 import { WeaponDetailClient } from "@/components/codex/details/WeaponDetailClient";
 import { GeniemonDetail, ItemDetail, WedgeDetail } from "@/components/codex/details/SimpleEntityDetail";
 import { ARCHIVE_KINDS, getArchiveEntries, getEntityByKindAndId, isArchiveKind } from "@/lib/archive";
+import { getCanonicalGeniemonVariantId } from "@/lib/geniemons";
 import { getCharacterLocaleEntry, getDictionary, getLocaleParams, isLocale } from "@/lib/i18n";
 import { Character, DemonWedge, Geniemon, Item, Weapon } from "@/types";
 
@@ -35,6 +36,15 @@ export default async function ArchiveEntityDetailPage({
   const entity = getEntityByKindAndId(kind, id);
   if (!entity) {
     notFound();
+  }
+
+  if (kind === "geniemons") {
+    const normalizedVariant = typeof variant === "string" && variant.trim() ? variant : null;
+    const canonicalVariantId = getCanonicalGeniemonVariantId(entity as Geniemon, normalizedVariant);
+    if (canonicalVariantId !== normalizedVariant) {
+      const query = canonicalVariantId ? `?variant=${encodeURIComponent(canonicalVariantId)}` : "";
+      redirect(`/${locale}/archive/${kind}/${id}${query}`);
+    }
   }
 
   let dictionary = {};

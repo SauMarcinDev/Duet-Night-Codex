@@ -25,6 +25,7 @@ import { getCharacterImageFormats } from "@/lib/media";
 import { localizePath } from "@/lib/i18n";
 import { getLocalizedArchiveWeaponCategory } from "@/lib/archiveLocalization";
 import {
+  getCanonicalGeniemonVariantId,
   getLocalizedGeniemonBaseName,
   getLocalizedGeniemonVariantLabel,
   getLocalizedGeniemonVariantName,
@@ -54,10 +55,11 @@ function ArchiveEntryCard({
   const usesRarityTheme = kind === "geniemons" || kind === "wedges" || kind === "items";
   const isConsonanceWeapon = kind === "weapons" && entry.tags.weaponKind === "Consonance";
   const imageVariants = kind === "geniemons" ? entry.imageVariants ?? [] : [];
+  const hasVariantChoices = imageVariants.length > 1;
   const [selectedVariantId, setSelectedVariantId] = useState(entry.defaultImageVariantId ?? imageVariants[0]?.id);
   const selectedVariant = imageVariants.find((variant) => variant.id === selectedVariantId) ?? imageVariants[0];
   const isShinyActiveGeniemon = isGeniemon && entry.tags.category === "Active" && selectedVariant?.id === "shiny";
-  const selectedVariantLabel = selectedVariant
+  const selectedVariantLabel = selectedVariant && hasVariantChoices
     ? getLocalizedGeniemonVariantLabel(dictionary, selectedVariant)
     : "";
 
@@ -83,8 +85,17 @@ function ArchiveEntryCard({
           name: entry.title,
         }) || displayName
         : displayName;
-  const detailHref = isGeniemon && selectedVariant?.id
-    ? localizePath(currentLocale, `/archive/${kind}/${entry.id}?variant=${encodeURIComponent(selectedVariant.id)}`)
+  const detailVariantId = isGeniemon
+    ? getCanonicalGeniemonVariantId(
+      {
+        defaultVariantId: entry.defaultImageVariantId,
+        variants: imageVariants,
+      },
+      selectedVariant?.id
+    )
+    : null;
+  const detailHref = detailVariantId
+    ? localizePath(currentLocale, `/archive/${kind}/${entry.id}?variant=${encodeURIComponent(detailVariantId)}`)
     : localizePath(currentLocale, `/archive/${kind}/${entry.id}`);
   const infoPanelClass = highContrast
     ? "border-t border-[rgba(255,176,88,0.24)] bg-[linear-gradient(180deg,rgba(38,26,19,0.98)_0%,rgba(24,17,13,0.99)_55%,rgba(13,10,10,1)_100%)] text-[rgba(255,197,110,0.98)]"
@@ -206,7 +217,7 @@ function ArchiveEntryCard({
           <div className="archive-card-overlay absolute inset-0 z-10 bg-gradient-to-t from-[rgba(0,0,0,0.38)] via-[rgba(0,0,0,0.08)] to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
           <SmartImage
             bases={selectedVariant?.icon ? resolveEntryImageBases(kind, entry, selectedVariant.icon) : imageBases}
-            alt={selectedVariant ? `${displayTitle} ${selectedVariantLabel}` : displayTitle}
+            alt={selectedVariant && selectedVariantLabel ? `${displayTitle} ${selectedVariantLabel}` : displayTitle}
             className={`archive-card-media h-full w-full ${isCharOrWeapon ? "object-cover scale-105" : isGeniemon ? "object-contain p-5" : "object-contain p-3"} relative z-0 transition-transform duration-500 group-hover:scale-110`}
             formats={isChar ? getCharacterImageFormats(entry.head ?? entry.icon) : isGeniemon ? ["webp"] : ["webp", "png"]}
             fallback={

@@ -101,6 +101,15 @@ export function getGeniemonVariantById(
 	};
 }
 
+export function getCanonicalGeniemonVariantId(
+	entity: Pick<Geniemon, "defaultVariantId" | "variants">,
+	variantId?: string | null
+): GeniemonVariantId | null {
+	const variants = getGeniemonVariants(entity);
+	if (variants.length <= 1) return null;
+	return variants.find((variant) => variant.id === variantId)?.id ?? variants[0]?.id ?? null;
+}
+
 export function getLocalizedGeniemonBaseName(
 	dictionary: Record<string, unknown> | undefined,
 	entity: { id: number | string; name: string | Geniemon["name"] }
