@@ -129,6 +129,28 @@ For data changes, please follow the folder-specific guides linked above so file 
 
 For a fuller contributor guide, see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
+## Security Notes
+
+If you only want to inspect the repository before trusting it locally, start with:
+
+```bash
+npm ci --ignore-scripts
+```
+
+If you later decide to run the app locally, reinstall normally only after reviewing the repository and lockfile:
+
+```bash
+npm ci
+```
+
+You can also run the built-in repository safety check locally:
+
+```bash
+npm run security:check
+```
+
+See [SECURITY.md](./SECURITY.md) for the full policy.
+
 ## Data Workflow
 
 - Raw content lives in the `data/` subfolders.

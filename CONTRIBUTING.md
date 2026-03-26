@@ -9,6 +9,7 @@ This project is community-built, data-heavy, and designed to stay approachable f
 - Read the main [README](./README.md).
 - If you are editing game data, start with [data/README.md](./data/README.md) and then the folder-specific guide.
 - If you are editing localized text, read [data/locales/README.md](./data/locales/README.md).
+- If you are reviewing the repository for the first time, consider starting with `npm ci --ignore-scripts` before a normal install.
 
 ## What Contributions Are Helpful
 
@@ -77,6 +78,7 @@ For UI or logic changes:
 Recommended minimum checks:
 
 ```bash
+npm run security:check
 npx tsc --noEmit --pretty false
 npx eslint app components lib types data --ext .ts,.tsx
 ```

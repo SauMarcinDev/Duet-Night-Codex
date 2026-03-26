@@ -13,6 +13,7 @@
 
 ## Verification
 
+- [ ] `npm run security:check`
 - [ ] `npx tsc --noEmit --pretty false`
 - [ ] `npx eslint app components lib types data --ext .ts,.tsx`
 - [ ] Tested affected page locally
