@@ -5,14 +5,14 @@ import { SmartImage } from "@/components/codex/media/SmartImage";
 
 export type DetailDictionary = Record<string, unknown>;
 
-type SkillBlockProps = {
+type DetailBlockProps = {
   title: string;
   description: string | number;
   iconBases?: string[];
   iconFormats?: string[];
 };
 
-type GeniemonSkillBlockProps = SkillBlockProps & {
+type GeniemonSkillBlockProps = DetailBlockProps & {
   accentColor: string;
   cooldown?: number | string;
 };
@@ -58,36 +58,6 @@ export function GeniemonSkillBlock({
 
       <div className="px-4 py-3">
         <FormattedText text={description} className="text-sm leading-relaxed text-[var(--text-muted)]" />
-      </div>
-    </div>
-  );
-}
-
-export function SkillBlock({
-  title,
-  description,
-  iconBases,
-  iconFormats,
-}: SkillBlockProps) {
-  return (
-    <div className="rounded-md bg-[rgba(255,255,255,0.06)] p-3">
-      <div className="flex items-center gap-2">
-        {iconBases && (
-          <div className="flex h-12 w-12 items-center justify-center rounded-md border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)]">
-            <SmartImage
-              bases={iconBases}
-              alt={title}
-              width={36}
-              height={36}
-              formats={iconFormats}
-              className="h-9 w-9 object-contain"
-            />
-          </div>
-        )}
-        <h3 className="text-lg font-semibold text-white">{title}</h3>
-      </div>
-      <div className="text-sm text-[var(--text-muted)]">
-        <FormattedText text={description} className="text-[var(--text-muted)]" />
       </div>
     </div>
   );
