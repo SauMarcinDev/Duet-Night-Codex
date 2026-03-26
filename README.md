@@ -143,17 +143,18 @@ For a fuller contributor guide, see [CONTRIBUTING.md](./CONTRIBUTING.md).
 This repository is shared under a custom community non-commercial license.
 
 - You may view, study, fork, modify, and share this code for personal, educational, archival, research, and community purposes.
-- You may not sell this project, sell modified versions of it, or use it as part of a paid commercial product or service without prior written permission.
+- You may not sell this project, sell modified versions of it, monetize a hosted copy with ads or similar commercial methods, or use it as part of a paid commercial product or service without prior written permission.
+- Public forks and modified hosted versions must share their source code under the same license and clearly identify themselves as unofficial.
 - Game assets, trademarks, logos, character names, and other third-party materials are not covered by this repository's code license.
 
 See [LICENSE.md](./LICENSE.md) and [DISCLAIMER.md](./DISCLAIMER.md) for details.
 
 Important note: because commercial use is restricted, this repository is not an OSI-style open source project in the strict legal sense. It is source-available for community use.
 
-The project license may be updated in future versions if the maintainer decides to relicense the project for broader community use.
+The maintainer may relicense future versions of the project under the same or more permissive terms, but not under more restrictive terms.
 
 ## Disclaimer
 
-Duet Night Codex is not affiliated with, endorsed by, sponsored by, or approved by Pan Studio, Hero Games, or any related rights holder.
+Duet Night Codex is not affiliated with, endorsed by, sponsored by, or approved by PAN STUDIO (潘神工作室), Hero Games (英雄游戏 / 上海英雄互娱网络科技有限公司), or any related rights holder.
 
-All Duet Night Abyss-related names, trademarks, logos, images, audio, video, and other official assets belong to their respective owners.
+All Duet Night Abyss (二重螺旋)-related names, trademarks, logos, images, audio, video, structured game data, and other official materials belong to their respective owners.

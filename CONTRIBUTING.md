@@ -30,6 +30,15 @@ Good contribution types include:
 - Reuse nearby helpers and feature modules before adding new monolithic files.
 - Avoid unrelated refactors in the same pull request unless they are necessary for the main change.
 
+## Contribution License
+
+By opening a pull request or otherwise submitting code, documentation, or data to this repository, you agree that your contribution may be distributed:
+
+- under the current project license
+- under future license versions published for this project by the maintainer, as long as those future terms are the same or more permissive for recipients
+
+Contributions are not accepted on the basis of future relicensing to more restrictive terms.
+
 ## Data Contributions
 
 If you add or remove files in `data/characters`, `data/weapons`, `data/geniemons`, `data/items`, or `data/wedges`, run:

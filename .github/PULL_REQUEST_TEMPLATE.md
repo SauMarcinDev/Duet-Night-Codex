@@ -24,3 +24,7 @@ Add screenshots for UI changes if relevant.
 ## Notes
 
 Anything reviewers should pay special attention to.
+
+## Licensing
+
+- [ ] I agree that my contribution may be distributed under the current project license and under future versions of that license only if they are the same or more permissive
