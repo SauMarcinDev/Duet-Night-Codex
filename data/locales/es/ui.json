@@ -27,6 +27,8 @@
     "enhancementLevel": "Nivel de mejora",
     "attributes": "Atributos",
     "effect": "Efecto",
+    "description": "Descripción",
+    "descriptionPending": "Descripción pendiente",
     "demonWedgeTolerance": "Tolerancia de Cuña Demoníaca",
     "all": "Todos"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "No",
       "openWeaponDetail": "Abrir detalle completo del arma",
       "baseStats": "Estadísticas base",
-      "preferenceAtkBadge": "Preferencia +20% ATQ",
-      "description": "Descripción",
-      "descriptionPending": "Descripción pendiente"
+      "preferenceAtkBadge": "Preferencia +20% ATQ"
     }
   },
   "weaponDetail": {

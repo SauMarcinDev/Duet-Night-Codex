@@ -215,7 +215,7 @@ export function WeaponDetailClient({
   const multipliersLabel = weaponDetailT("multipliers", "Multipliers");
   const changeAppliedLabel = weaponDetailT("changeApplied", "Change applied");
   const expToNextLabel = weaponDetailT("expToNext", "EXP to Next");
-  const descriptionPendingLabel = t("ui.characterDetail.consonance.descriptionPending") || "Description pending";
+  const descriptionPendingLabel = t("ui.labels.descriptionPending") || "Description pending";
   const preferenceBonusLabel = t("ui.characterDetail.consonance.preferenceBonus") || "Preference Bonus";
   const preferenceDescriptionLabel = t("ui.characterDetail.consonance.preferenceDescription") || "Character weapon preference applies +20% ATK to this Consonance Weapon.";
   const bonusAddedTemplate = t("ui.characterDetail.consonance.bonusAdded") || "Bonus added: +{value}";

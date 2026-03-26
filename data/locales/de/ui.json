@@ -27,6 +27,8 @@
     "enhancementLevel": "Verstärkungsstufe",
     "attributes": "Attribute",
     "effect": "Effekt",
+    "description": "Beschreibung",
+    "descriptionPending": "Beschreibung ausstehend",
     "demonWedgeTolerance": "Dämonenkeil-Toleranz",
     "all": "Alle"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "Aus",
       "openWeaponDetail": "Vollständige Waffendetails öffnen",
       "baseStats": "Basiswerte",
-      "preferenceAtkBadge": "Präferenz +20 % ANG",
-      "description": "Beschreibung",
-      "descriptionPending": "Beschreibung ausstehend"
+      "preferenceAtkBadge": "Präferenz +20 % ANG"
     }
   },
   "weaponDetail": {

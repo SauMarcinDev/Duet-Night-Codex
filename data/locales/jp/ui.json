@@ -27,6 +27,8 @@
     "enhancementLevel": "強化Lv.",
     "attributes": "ステータス",
     "effect": "効果",
+    "description": "説明",
+    "descriptionPending": "説明準備中",
     "demonWedgeTolerance": "魔の楔コスト",
     "all": "すべて"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "オフ",
       "openWeaponDetail": "武器詳細を開く",
       "baseStats": "基礎ステータス",
-      "preferenceAtkBadge": "適性 +20% ATK",
-      "description": "説明",
-      "descriptionPending": "説明準備中"
+      "preferenceAtkBadge": "適性 +20% ATK"
     }
   },
   "weaponDetail": {

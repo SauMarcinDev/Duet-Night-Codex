@@ -27,6 +27,8 @@
     "enhancementLevel": "강화 레벨",
     "attributes": "속성",
     "effect": "효과",
+    "description": "설명",
+    "descriptionPending": "설명 준비 중",
     "demonWedgeTolerance": "악마의 쐐기 내성",
     "all": "전체"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "끄기",
       "openWeaponDetail": "전체 무기 상세 열기",
       "baseStats": "기본 스탯",
-      "preferenceAtkBadge": "선호 +20% ATK",
-      "description": "설명",
-      "descriptionPending": "설명 준비 중"
+      "preferenceAtkBadge": "선호 +20% ATK"
     }
   },
   "weaponDetail": {

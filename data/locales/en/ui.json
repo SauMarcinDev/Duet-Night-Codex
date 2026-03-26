@@ -27,6 +27,8 @@
     "enhancementLevel": "Enhancement Level",
     "attributes": "Attributes",
     "effect": "Effect",
+    "description": "Description",
+    "descriptionPending": "Description pending",
     "demonWedgeTolerance": "Demon Wedge Tolerance",
     "all": "All"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "Off",
       "openWeaponDetail": "Open Full Weapon Detail",
       "baseStats": "Base Stats",
-      "preferenceAtkBadge": "Preference +20% ATK",
-      "description": "Description",
-      "descriptionPending": "Description pending"
+      "preferenceAtkBadge": "Preference +20% ATK"
     }
   },
   "weaponDetail": {

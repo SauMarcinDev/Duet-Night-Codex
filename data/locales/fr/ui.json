@@ -27,6 +27,8 @@
     "enhancementLevel": "Niveau de renforcement",
     "attributes": "Attributs",
     "effect": "Effet",
+    "description": "Description",
+    "descriptionPending": "Description en attente",
     "demonWedgeTolerance": "Tolérance du Sceau démoniaque",
     "all": "Tous"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "Non",
       "openWeaponDetail": "Ouvrir la fiche complète de l'arme",
       "baseStats": "Stats de base",
-      "preferenceAtkBadge": "Préférence +20 % ATQ",
-      "description": "Description",
-      "descriptionPending": "Description en attente"
+      "preferenceAtkBadge": "Préférence +20 % ATQ"
     }
   },
   "weaponDetail": {

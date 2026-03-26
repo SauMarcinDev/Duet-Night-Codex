@@ -27,6 +27,8 @@
     "enhancementLevel": "強化等級",
     "attributes": "屬性",
     "effect": "效果",
+    "description": "描述",
+    "descriptionPending": "描述待補充",
     "demonWedgeTolerance": "魔之楔耐受值",
     "all": "全部"
   },
@@ -496,9 +498,7 @@
       "toggleOff": "關",
       "openWeaponDetail": "打開完整武器詳情",
       "baseStats": "基礎屬性",
-      "preferenceAtkBadge": "偏好 +20% ATK",
-      "description": "描述",
-      "descriptionPending": "描述待補充"
+      "preferenceAtkBadge": "偏好 +20% ATK"
     }
   },
   "weaponDetail": {

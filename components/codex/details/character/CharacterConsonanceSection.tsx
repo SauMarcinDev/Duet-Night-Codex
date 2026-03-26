@@ -300,12 +300,12 @@ export function CharacterConsonanceSection({
 
           <div className="rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(20,14,35,0.72)] p-4">
             <h3 className="mb-3 text-sm font-bold uppercase tracking-[0.16em] text-white">
-              {t("ui.characterDetail.consonance.description") || "Description"}
+              {t("ui.labels.description") || "Description"}
             </h3>
             <div className="rounded-lg border border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.22)] px-4 py-3 text-[13px] leading-relaxed text-[rgba(255,255,255,0.85)]">
               {description
                 ? <FormattedText text={description} />
-                : <span className="italic opacity-50">{t("ui.characterDetail.consonance.descriptionPending") || "Description pending"}</span>}
+                : <span className="italic opacity-50">{t("ui.labels.descriptionPending") || "Description pending"}</span>}
             </div>
           </div>
         </div>

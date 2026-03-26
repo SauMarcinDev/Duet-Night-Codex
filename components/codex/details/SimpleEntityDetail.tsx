@@ -983,6 +983,13 @@ export function ItemDetail({
   const typeLabel = getLocalizedItemLabel(dictionary, "type", "Type");
   const sourceLabel = getLocalizedItemLabel(dictionary, "source", "Source");
   const effectLabel = getLocalizedItemLabel(dictionary, "effect", "Effect");
+  const rarityLabel = getNestedTranslation(dictionary ?? {}, "ui.labels.rarity", "Rarity") ?? "Rarity";
+  const descriptionLabel = getNestedTranslation(dictionary ?? {}, "ui.labels.description", "Description") ?? "Description";
+  const descriptionPendingLabel = getNestedTranslation(
+    dictionary ?? {},
+    "ui.labels.descriptionPending",
+    "Description pending"
+  ) ?? "Description pending";
   const localizedCategory = getLocalizedItemCategory(dictionary, entity.category);
   const localizedType = entity.type ? getLocalizedItemType(dictionary, entity.type) : null;
 
@@ -1020,7 +1027,7 @@ export function ItemDetail({
           {localizedType ? (
             <p className="text-sm text-[var(--text-muted)]">{typeLabel}: {localizedType}</p>
           ) : null}
-          <p className="text-sm text-[var(--accent-gold)]">Rarity: {entity.rarity} Star</p>
+          <p className="text-sm text-[var(--accent-gold)]">{rarityLabel}: {entity.rarity}★</p>
           {effectText ? (
             <div className="mt-3 rounded border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] p-3">
               <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-faint)]">{effectLabel}</p>
@@ -1042,9 +1049,9 @@ export function ItemDetail({
         </div>
 
         <div className="rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] p-4">
-          <h2 className="text-xl font-semibold text-white">Description</h2>
+          <h2 className="text-xl font-semibold text-white">{descriptionLabel}</h2>
           <p className="mt-2 text-base text-[var(--text-muted)]">
-            {description || "Description pending."}
+            {description || descriptionPendingLabel}
           </p>
         </div>
       </div>
