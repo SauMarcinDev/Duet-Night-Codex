@@ -5,7 +5,7 @@ import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators"
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import type { DetailDictionary } from "@/components/codex/details/simple-entity/common";
-import { useHydratedFlag } from "@/components/codex/details/simple-entity/useHydratedFlag";
+import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
 import {
   buildWedgePolarityMap,
   getWedgeRarityAccent,

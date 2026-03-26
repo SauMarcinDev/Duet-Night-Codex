@@ -2,7 +2,7 @@
 
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import type { DetailDictionary } from "@/components/codex/details/simple-entity/common";
-import { useHydratedFlag } from "@/components/codex/details/simple-entity/useHydratedFlag";
+import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { getItemRarityAccent } from "@/components/codex/details/simple-entity/itemDetailUtils";
 import { getNestedTranslation } from "@/lib/i18n";

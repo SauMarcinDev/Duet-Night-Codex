@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
 import { GeniemonSkillBlock, type DetailDictionary } from "@/components/codex/details/simple-entity/common";
-import { useHydratedFlag } from "@/components/codex/details/simple-entity/useHydratedFlag";
+import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import { getElementAssetKey, getLocalizedElementName } from "@/lib/elements";
