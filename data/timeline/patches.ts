@@ -9,6 +9,7 @@ export const TIMELINE_PATCHES: TimelineEvent[] = [
     startDate: "28-10-2025",
     endDate: "22-12-2025",
     color: "#d8e7ff",
+    image: "T_Patch_V1_0",
   },
   {
     id: "patch-major-v1-1",
@@ -18,6 +19,7 @@ export const TIMELINE_PATCHES: TimelineEvent[] = [
     startDate: "23-12-2025",
     endDate: "09-02-2026",
     color: "#b7f0e2",
+    image: "T_Patch_V1_1",
   },
   {
     id: "patch-major-v1-2",
@@ -27,6 +29,7 @@ export const TIMELINE_PATCHES: TimelineEvent[] = [
     startDate: "10-02-2026",
     endDate: "06-04-2026",
     color: "#ffe2a8",
+    image: "T_Patch_V1_2",
   },
   {
     id: "patch-major-v1-3",
@@ -36,6 +39,7 @@ export const TIMELINE_PATCHES: TimelineEvent[] = [
     startDate: "07-04-2026",
     endDate: "01-06-2026",
     color: "#ffd3b0",
+    image: "T_Patch_V1_3",
   },
   /* {
      id: "patch-major-v1-4",
