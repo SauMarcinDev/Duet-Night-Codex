@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Changeling's'
-// Archives: 1660 Changeling: Anemo, 1661 Changeling: Electro
-// Group: Changeling's
 export const CHANGELING_WEDGES = createDemonWedgeGroup([
-	// Archive: Changeling: Electro
-	// MOD_DESC_6143
 	{
 		id: 56143,
 		typeKey: 'MOD_Type_Name_Changeling01',
@@ -30,8 +26,6 @@ export const CHANGELING_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8007_dungeon91133', kind: 'drop' }],
 	},
-	// Archive: Changeling: Anemo
-	// MOD_DESC_6153
 	{
 		id: 56153,
 		typeKey: 'MOD_Type_Name_Changeling01',
@@ -56,8 +50,6 @@ export const CHANGELING_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8003_dungeon91145', kind: 'drop' }],
 	},
-	// Archive: Changeling: Electro
-	// MOD_DESC_6141
 	{
 		id: 56141,
 		typeKey: 'MOD_Type_Name_Changeling01',
@@ -82,8 +74,6 @@ export const CHANGELING_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8006_dungeon91132', kind: 'drop' }],
 	},
-	// Archive: Changeling: Anemo
-	// MOD_DESC_6151
 	{
 		id: 56151,
 		typeKey: 'MOD_Type_Name_Changeling01',

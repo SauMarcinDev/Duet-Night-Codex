@@ -7,7 +7,7 @@ const deadlyBlossom: LevelableNode = {
 	category: "DMG",
 	skillFlags: ["HighDamage", "AOE"],
 	icon: "T_Skill_Linen01",
-	video: "Video_Linen_Skill01.mp4", // Optional video demonstration URL
+		video: "Video_Linen_Skill01.mp4",
 	name: "skills.310101.name",
 	description: "skills.310101.description",
 	descriptionSections: [
@@ -58,7 +58,7 @@ const gunpowderReverly: LevelableNode = {
 	category: "DMG",
 	skillFlags: ["HighDamage", "AOE"],
 	icon: "T_Skill_Linen02_On",
-	video: "Video_Linen_Skill02.mp4", // Optional video demonstration URL
+		video: "Video_Linen_Skill02.mp4",
 	name: "skills.310102.name",
 	description: "skills.310102.description",
 	attributes: [

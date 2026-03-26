@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Eldritch Cerberus's'
-// Archives: 900000002 Eldritch Cerberus's Rarity I (Unarchived), 4010 Eldritch Cerberus Ⅰ, 4020 Eldritch Cerberus Ⅱ, 4030 Eldritch Cerberus Ⅲ, 4040 Eldritch Cerberus Ⅳ, 4050 Eldritch Cerberus Ⅴ, 4060 Eldritch Cerberus Ⅵ, 4070 Eldritch Cerberus Ⅶ, 4080 Eldritch Cerberus Ⅷ, 4090 Eldritch Cerberus Ⅸ, 4100 Eldritch Cerberus Ⅹ, 4110 Eldritch Cerberus Ⅺ
-// Group: Eldritch Cerberus's
 export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
-	// Archive: Eldritch Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 14004,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -24,8 +20,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 14002,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -44,8 +38,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 14001,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -64,8 +56,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 14003,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -84,8 +74,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 14006,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -104,8 +92,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 24004,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -124,8 +110,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 24103,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -144,8 +128,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 24101,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -164,8 +146,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 24002,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -184,8 +164,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 24001,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -204,8 +182,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 24102,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -224,8 +200,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 24003,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -244,8 +218,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 24005,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -264,8 +236,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 24006,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -284,8 +254,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 34004,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -304,8 +272,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅲ
-	// MOD_DES_1001
 	{
 		id: 34103,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -324,8 +290,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅲ
-	// MOD_DES_1001
 	{
 		id: 34101,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -344,8 +308,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 34002,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -364,8 +326,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 34001,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -384,8 +344,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅲ
-	// MOD_DES_1001
 	{
 		id: 34102,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -404,8 +362,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 34003,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -424,8 +380,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 34005,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -444,8 +398,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 34006,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -464,8 +416,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 44004,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -485,8 +435,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅶ
-	// MOD_DES_1001
 	{
 		id: 44103,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -506,8 +454,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅶ
-	// MOD_DES_1001
 	{
 		id: 44101,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -527,8 +473,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 44002,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -548,8 +492,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 44001,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -569,8 +511,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅶ
-	// MOD_DES_1001
 	{
 		id: 44102,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -590,8 +530,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 44003,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -611,8 +549,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅵ
-	// MOD_DES_1001
 	{
 		id: 44005,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -632,8 +568,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅵ
-	// MOD_DES_1001
 	{
 		id: 44006,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -653,8 +587,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Cerberus Ⅺ
-	// MOD_DES_1001
 	{
 		id: 54203,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -675,8 +607,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅷ
-	// MOD_DES_1001
 	{
 		id: 54004,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -697,8 +627,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅹ
-	// MOD_DES_1001
 	{
 		id: 54103,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -719,8 +647,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅺ
-	// MOD_DES_1001
 	{
 		id: 54202,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -741,8 +667,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅹ
-	// MOD_DES_1001
 	{
 		id: 54101,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -763,8 +687,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅺ
-	// MOD_DESC_4205
 	{
 		id: 54205,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -782,8 +704,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅷ
-	// MOD_DES_1001
 	{
 		id: 54002,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -804,8 +724,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅺ
-	// MOD_DES_1001
 	{
 		id: 54201,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -826,8 +744,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅷ
-	// MOD_DES_1001
 	{
 		id: 54001,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -848,8 +764,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅹ
-	// MOD_DES_1001
 	{
 		id: 54102,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -870,8 +784,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅷ
-	// MOD_DES_1001
 	{
 		id: 54003,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -892,8 +804,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅺ
-	// MOD_DESC_4204
 	{
 		id: 54204,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -911,8 +821,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅸ
-	// MOD_DES_1001
 	{
 		id: 54005,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -933,8 +841,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅸ
-	// MOD_DES_1001
 	{
 		id: 54006,
 		typeKey: 'MOD_Type_Name_Cerberus02',
@@ -955,8 +861,6 @@ export const ELDRITCH_CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Cerberus Ⅸ
-	// MOD_DES_1001
 	{
 		id: 54009,
 		typeKey: 'MOD_Type_Name_Cerberus02',

@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Fafnir's'
-// Archives: 3030 Fafnir Ⅰ, 3040 Fafnir Ⅱ, 3070 Fafnir Ⅲ, 3090 Fafnir Ⅳ, 3100 Fafnir Ⅴ, 3110 Fafnir Ⅵ, 3120 Fafnir Ⅶ, 3121 Fafnir Ⅷ, 3122 Fafnir Ⅸ
-// Group: Fafnir's
 export const FAFNIR_WEDGES = createDemonWedgeGroup([
-	// Archive: Fafnir Ⅰ
-	// MOD_DES_1001
 	{
 		id: 33204,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -24,8 +20,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Fafnir Ⅰ
-	// MOD_DES_1001
 	{
 		id: 33202,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -44,8 +38,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Fafnir Ⅱ
-	// MOD_DESC_3332
 	{
 		id: 33332,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -61,8 +53,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward4004_dungeon91110', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅱ
-	// MOD_DES_1001
 	{
 		id: 33411,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -81,8 +71,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward4005_dungeon91111', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅱ
-	// MOD_DESC_3322
 	{
 		id: 33322,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -98,8 +86,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward4003_dungeon91109', kind: 'drop' }, { text: 'sources.entries.drop.reward4001_dungeon91107', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅰ
-	// MOD_DES_1001
 	{
 		id: 33203,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -118,8 +104,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Fafnir Ⅱ
-	// MOD_DESC_3331
 	{
 		id: 33331,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -135,8 +119,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward4005_dungeon91111', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅱ
-	// MOD_DESC_3311
 	{
 		id: 33311,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -152,8 +134,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward4003_dungeon91109', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅰ
-	// MOD_DES_1001
 	{
 		id: 33201,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -172,8 +152,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Fafnir Ⅱ
-	// MOD_DESC_3321
 	{
 		id: 33321,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -189,8 +167,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward4002_dungeon91108', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅴ
-	// MOD_DES_1001
 	{
 		id: 43403,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -203,8 +179,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 12, incremental: 1 },
 		source: [{ text: 'sources.entries.drop.reward6007_dungeon91124', kind: 'drop' }, { text: 'sources.entries.drop.reward6001_dungeon91118', kind: 'drop' }, { text: 'sources.entries.drop.reward5506_dungeon91117', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅷ
-	// MOD_DESC_3703
 	{
 		id: 43703,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -221,8 +195,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5005_dungeon90169', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅸ
-	// MOD_DESC_3343
 	{
 		id: 43343,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -239,8 +211,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5006_dungeon90170', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅶ
-	// MOD_DESC_2503
 	{
 		id: 43503,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -257,8 +227,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6509_dungeon90188', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅸ
-	// MOD_DESC_3312
 	{
 		id: 43312,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -275,8 +243,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5006_dungeon90170', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅶ
-	// MOD_DESC_2501
 	{
 		id: 43501,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -293,8 +259,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6507_dungeon90186', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅷ
-	// MOD_DESC_3702
 	{
 		id: 43702,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -311,8 +275,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5005_dungeon90169', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅶ
-	// MOD_DESC_2504
 	{
 		id: 43504,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -329,8 +291,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6005_dungeon91122', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅲ
-	// MOD_DESC_3341
 	{
 		id: 43341,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -347,8 +307,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5002_dungeon90164', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅴ
-	// MOD_DESC_3402
 	{
 		id: 43402,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -365,8 +323,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5505_dungeon91116', kind: 'drop' }, { text: 'sources.entries.drop.reward5502_dungeon91113', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅴ
-	// MOD_DESC_3401
 	{
 		id: 43401,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -383,8 +339,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5504_dungeon91115', kind: 'drop' }, { text: 'sources.entries.drop.reward5501_dungeon91112', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅶ
-	// MOD_DESC_2502
 	{
 		id: 43502,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -401,8 +355,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6508_dungeon90187', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅲ
-	// MOD_DESC_3301
 	{
 		id: 43301,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -419,8 +371,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5003_dungeon90165', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅳ
-	// MOD_DES_1001
 	{
 		id: 43511,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -433,8 +383,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 9, incremental: 1 },
 		source: [{ text: 'sources.entries.drop.reward6010_dungeon91127', kind: 'drop' }, { text: 'sources.entries.drop.reward6006_dungeon91123', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅸ
-	// MOD_DESC_3342
 	{
 		id: 43342,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -451,8 +399,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5006_dungeon90170', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅳ
-	// MOD_DES_1001
 	{
 		id: 43512,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -465,8 +411,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 9, incremental: 1 },
 		source: [{ text: 'sources.entries.drop.reward5503_dungeon91114', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅷ
-	// MOD_DESC_3701
 	{
 		id: 43701,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -483,8 +427,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5005_dungeon90169', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅵ
-	// MOD_DES_1001
 	{
 		id: 43404,
 		typeKey: 'MOD_Type_Name_Fafnir01',
@@ -497,8 +439,6 @@ export const FAFNIR_WEDGES = createDemonWedgeGroup([
 		toleranceCost: { base: 10, incremental: 1 },
 		source: [{ text: 'sources.entries.drop.reward6009_dungeon91126', kind: 'drop' }, { text: 'sources.entries.drop.reward6002_dungeon91119', kind: 'drop' }],
 	},
-	// Archive: Fafnir Ⅵ
-	// MOD_DES_1001
 	{
 		id: 43405,
 		typeKey: 'MOD_Type_Name_Fafnir01',

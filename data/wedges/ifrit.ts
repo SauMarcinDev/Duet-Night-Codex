@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Ifrit's'
-// Archives: 1330 Ifrit, 1610 Ifrit
-// Group: Ifrit's
 export const IFRIT_WEDGES = createDemonWedgeGroup([
-	// Archive: Ifrit
-	// MOD_DESC_1931
 	{
 		id: 41931,
 		typeKey: 'MOD_Type_Name_Ifrit01',
@@ -29,8 +25,6 @@ export const IFRIT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6504_dungeon90183', kind: 'drop' }],
 	},
-	// Archive: Ifrit
-	// MOD_DESC_1931
 	{
 		id: 51931,
 		typeKey: 'MOD_Type_Name_Ifrit01',

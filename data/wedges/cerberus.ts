@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Cerberus's'
-// Archives: 900000001 Cerberus's Rarity I (Unarchived), 2010 Cerberus Ⅰ, 2020 Cerberus Ⅱ, 2021 Cerberus Ⅲ, 2040 Cerberus Ⅳ, 2170 Cerberus Ⅴ, 2180 Cerberus Ⅵ, 2190 Cerberus Ⅶ
-// Group: Cerberus's
 export const CERBERUS_WEDGES = createDemonWedgeGroup([
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12103,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -24,8 +20,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12101,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -44,8 +38,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12002,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -64,8 +56,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1002_dungeon91102', kind: 'drop' }],
 	},
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12001,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -84,8 +74,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1001_dungeon91101', kind: 'drop' }],
 	},
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12102,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -104,8 +92,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12003,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -124,8 +110,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1002_dungeon91102', kind: 'drop' }],
 	},
-	// Archive: Cerberus's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 12006,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -144,8 +128,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1001_dungeon91101', kind: 'drop' }],
 	},
-	// Archive: Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 22113,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -169,8 +151,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 22111,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -194,8 +174,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 22007,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -219,8 +197,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward2001_dungeon91105', kind: 'drop' }],
 	},
-	// Archive: Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 22112,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -244,8 +220,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅰ
-	// MOD_DES_1001
 	{
 		id: 22008,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -269,8 +243,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward2002_dungeon91106', kind: 'drop' }],
 	},
-	// Archive: Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 32004,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -289,8 +261,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3003_dungeon90167', kind: 'drop' }, { text: 'sources.entries.drop.reward3001_dungeon90161', kind: 'drop' }],
 	},
-	// Archive: Cerberus Ⅲ
-	// MOD_DES_1001
 	{
 		id: 32103,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -309,8 +279,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅲ
-	// MOD_DES_1001
 	{
 		id: 32101,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -329,8 +297,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅲ
-	// MOD_DES_1001
 	{
 		id: 32102,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -349,8 +315,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅱ
-	// MOD_DES_1001
 	{
 		id: 32005,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -369,8 +333,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3004_dungeon90168', kind: 'drop' }, { text: 'sources.entries.drop.reward3002_dungeon90162', kind: 'drop' }],
 	},
-	// Archive: Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 42002,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -390,8 +352,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 42001,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -411,8 +371,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 42003,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -432,8 +390,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅳ
-	// MOD_DES_1001
 	{
 		id: 42006,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -453,8 +409,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅵ
-	// MOD_DES_1001
 	{
 		id: 52004,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -475,8 +429,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅶ
-	// MOD_DES_1001
 	{
 		id: 52103,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -497,8 +449,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅶ
-	// MOD_DES_1001
 	{
 		id: 52101,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -519,8 +469,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 52001,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -541,8 +489,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 52007,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -568,8 +514,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅶ
-	// MOD_DES_1001
 	{
 		id: 52102,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -590,8 +534,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅴ
-	// MOD_DES_1001
 	{
 		id: 52008,
 		typeKey: 'MOD_Type_Name_Cerberus01',
@@ -617,8 +559,6 @@ export const CERBERUS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Cerberus Ⅵ
-	// MOD_DES_1001
 	{
 		id: 52005,
 		typeKey: 'MOD_Type_Name_Cerberus01',

@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Phoenix's'
-// Archives: 900000005 Phoenix's Rarity I (Unarchived), 1010 Phoenix Ⅰ, 1040 Phoenix Ⅱ, 1060 Phoenix Ⅲ, 1120 Phoenix Ⅳ, 1360 Phoenix Ⅴ
-// Group: Phoenix's
 export const PHOENIX_WEDGES = createDemonWedgeGroup([
-	// Archive: Phoenix's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11001,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -24,8 +20,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1003_dungeon91103', kind: 'drop' }, { text: 'sources.entries.drop.reward1001_dungeon91101', kind: 'drop' }],
 	},
-	// Archive: Phoenix's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11003,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -44,8 +38,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Phoenix's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11002,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -64,8 +56,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Phoenix's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11007,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -84,8 +74,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Phoenix's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11004,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -104,8 +92,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1004_dungeon91104', kind: 'drop' }, { text: 'sources.entries.drop.reward1002_dungeon91102', kind: 'drop' }],
 	},
-	// Archive: Phoenix Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21005,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -129,8 +115,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward2001_dungeon91105', kind: 'drop' }],
 	},
-	// Archive: Phoenix Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21006,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -154,8 +138,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward2002_dungeon91106', kind: 'drop' }],
 	},
-	// Archive: Phoenix Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31001,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -174,8 +156,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31009,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -199,8 +179,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31008,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -224,8 +202,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31010,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -249,8 +225,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31005,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -274,8 +248,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31003,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -294,8 +266,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31014,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -319,8 +289,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31013,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -344,8 +312,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31002,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -364,8 +330,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31006,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -389,8 +353,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31012,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -414,8 +376,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31011,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -439,8 +399,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31007,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -459,8 +417,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31004,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -479,8 +435,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31015,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -504,8 +458,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅳ
-	// MOD_DES_1001
 	{
 		id: 41001,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -525,8 +477,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅳ
-	// MOD_DES_1001
 	{
 		id: 41003,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -546,8 +496,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅳ
-	// MOD_DES_1001
 	{
 		id: 41002,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -567,8 +515,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅳ
-	// MOD_DES_1001
 	{
 		id: 41007,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -588,8 +534,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅳ
-	// MOD_DES_1001
 	{
 		id: 41004,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -609,8 +553,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Phoenix Ⅴ
-	// MOD_DES_1001
 	{
 		id: 51003,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -631,8 +573,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8009_dungeon91135', kind: 'drop' }, { text: 'sources.entries.drop.reward8008_dungeon91134', kind: 'drop' }, { text: 'sources.entries.drop.reward8007_dungeon91133', kind: 'drop' }, { text: 'sources.entries.drop.reward8006_dungeon91132', kind: 'drop' }, { text: 'sources.entries.drop.reward8005_dungeon91147', kind: 'drop' }, { text: 'sources.entries.drop.reward8004_dungeon91146', kind: 'drop' }, { text: 'sources.entries.drop.reward8003_dungeon91145', kind: 'drop' }, { text: 'sources.entries.drop.reward8002_dungeon91144', kind: 'drop' }, { text: 'sources.entries.drop.reward8001_dungeon91143', kind: 'drop' }],
 	},
-	// Archive: Phoenix Ⅴ
-	// MOD_DES_1001
 	{
 		id: 51002,
 		typeKey: 'MOD_Type_Name_Phoenix01',
@@ -653,8 +593,6 @@ export const PHOENIX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8009_dungeon91135', kind: 'drop' }, { text: 'sources.entries.drop.reward8008_dungeon91134', kind: 'drop' }, { text: 'sources.entries.drop.reward8007_dungeon91133', kind: 'drop' }, { text: 'sources.entries.drop.reward8006_dungeon91132', kind: 'drop' }, { text: 'sources.entries.drop.reward8005_dungeon91147', kind: 'drop' }, { text: 'sources.entries.drop.reward8004_dungeon91146', kind: 'drop' }, { text: 'sources.entries.drop.reward8003_dungeon91145', kind: 'drop' }, { text: 'sources.entries.drop.reward8002_dungeon91144', kind: 'drop' }, { text: 'sources.entries.drop.reward8001_dungeon91143', kind: 'drop' }],
 	},
-	// Archive: Phoenix Ⅴ
-	// MOD_DES_1001
 	{
 		id: 51007,
 		typeKey: 'MOD_Type_Name_Phoenix01',

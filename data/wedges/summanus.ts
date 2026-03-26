@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Summanus's'
-// Archives: 1320 Summanus, 1600 Summanus
-// Group: Summanus's
 export const SUMMANUS_WEDGES = createDemonWedgeGroup([
-	// Archive: Summanus
-	// MOD_DESC_1941
 	{
 		id: 41941,
 		typeKey: 'MOD_Type_Name_Summanus01',
@@ -29,8 +25,6 @@ export const SUMMANUS_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6505_dungeon90184', kind: 'drop' }],
 	},
-	// Archive: Summanus
-	// MOD_DESC_1941
 	{
 		id: 51941,
 		typeKey: 'MOD_Type_Name_Summanus01',

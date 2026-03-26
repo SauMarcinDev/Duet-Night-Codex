@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Typhon's'
-// Archives: 900000006 Typhon's Rarity I (Unarchived), 1020 Typhon Ⅰ, 1030 Typhon Ⅱ, 1140 Typhon: Anemo, 1150 Typhon: Electro, 1170 Typhon: Hydro, 1130 Typhon: Lumino, 1160 Typhon: Pyro, 1180 Typhon: Umbro, 1460 Typhon: Anemo, 1470 Typhon: Electro, 1490 Typhon: Hydro, 1450 Typhon: Lumino, 1480 Typhon: Pyro, 1500 Typhon: Umbro
-// Group: Typhon's
 export const TYPHON_WEDGES = createDemonWedgeGroup([
-	// Archive: Typhon's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11401,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -34,8 +30,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11402,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -64,8 +58,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11403,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -94,8 +86,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11404,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -124,8 +114,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11405,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -154,8 +142,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 11406,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -184,8 +170,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21401,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -214,8 +198,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21402,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -244,8 +226,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21403,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -274,8 +254,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21404,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -304,8 +282,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21405,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -334,8 +310,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅰ
-	// MOD_DES_1001
 	{
 		id: 21406,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -364,8 +338,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31401,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -394,8 +366,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31402,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -424,8 +394,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31403,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -454,8 +422,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31404,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -484,8 +450,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31405,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -514,8 +478,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Typhon Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31406,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -544,8 +506,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DESC_1420
 	{
 		id: 41413,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -584,8 +544,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DESC_1420
 	{
 		id: 41423,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -624,8 +582,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DESC_1420
 	{
 		id: 41433,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -664,8 +620,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DESC_1420
 	{
 		id: 41443,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -704,8 +658,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DESC_1420
 	{
 		id: 41453,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -744,8 +696,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DESC_1420
 	{
 		id: 41463,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -784,8 +734,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DES_1001
 	{
 		id: 41411,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -820,8 +768,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DES_1001
 	{
 		id: 41421,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -856,8 +802,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DES_1001
 	{
 		id: 41431,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -892,8 +836,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DES_1001
 	{
 		id: 41441,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -928,8 +870,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DES_1001
 	{
 		id: 41451,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -964,8 +904,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DES_1001
 	{
 		id: 41461,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1000,8 +938,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DES_1001
 	{
 		id: 41412,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1036,8 +972,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DES_1001
 	{
 		id: 41422,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1072,8 +1006,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DES_1001
 	{
 		id: 41432,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1108,8 +1040,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DES_1001
 	{
 		id: 41442,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1144,8 +1074,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DES_1001
 	{
 		id: 41452,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1180,8 +1108,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DES_1001
 	{
 		id: 41462,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1216,8 +1142,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DESC_1430
 	{
 		id: 41414,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1251,8 +1175,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DESC_1430
 	{
 		id: 41424,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1286,8 +1208,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DESC_1430
 	{
 		id: 41434,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1321,8 +1241,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DESC_1430
 	{
 		id: 41444,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1356,8 +1274,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DESC_1430
 	{
 		id: 41454,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1391,8 +1307,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DESC_1430
 	{
 		id: 41464,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1426,8 +1340,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DESC_1440
 	{
 		id: 41415,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1461,8 +1373,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DESC_1440
 	{
 		id: 41425,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1496,8 +1406,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DESC_1440
 	{
 		id: 41435,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1531,8 +1439,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DESC_1440
 	{
 		id: 41445,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1566,8 +1472,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DESC_1440
 	{
 		id: 41455,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1601,8 +1505,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DESC_1440
 	{
 		id: 41465,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1636,8 +1538,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.manual.lv50', kind: 'manual' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DESC_1420
 	{
 		id: 51413,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1677,8 +1577,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DESC_1420
 	{
 		id: 51423,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1718,8 +1616,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DESC_1420
 	{
 		id: 51433,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1759,8 +1655,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DESC_1420
 	{
 		id: 51443,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1800,8 +1694,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DESC_1420
 	{
 		id: 51453,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1841,8 +1733,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DESC_1420
 	{
 		id: 51463,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1882,8 +1772,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DES_1001
 	{
 		id: 51411,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1919,8 +1807,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DES_1001
 	{
 		id: 51421,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1956,8 +1842,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DES_1001
 	{
 		id: 51431,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -1993,8 +1877,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DES_1001
 	{
 		id: 51441,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2030,8 +1912,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DES_1001
 	{
 		id: 51451,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2067,8 +1947,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DES_1001
 	{
 		id: 51461,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2104,8 +1982,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DES_1001
 	{
 		id: 51412,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2141,8 +2017,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DES_1001
 	{
 		id: 51422,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2178,8 +2052,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DES_1001
 	{
 		id: 51432,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2215,8 +2087,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DES_1001
 	{
 		id: 51442,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2252,8 +2122,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DES_1001
 	{
 		id: 51452,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2289,8 +2157,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DES_1001
 	{
 		id: 51462,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2326,8 +2192,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DESC_1430
 	{
 		id: 51414,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2362,8 +2226,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DESC_1430
 	{
 		id: 51424,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2398,8 +2260,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DESC_1430
 	{
 		id: 51434,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2434,8 +2294,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DESC_1430
 	{
 		id: 51444,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2470,8 +2328,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DESC_1430
 	{
 		id: 51454,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2506,8 +2362,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DESC_1430
 	{
 		id: 51464,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2542,8 +2396,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Umbro
-	// MOD_DESC_1440
 	{
 		id: 51415,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2578,8 +2430,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Hydro
-	// MOD_DESC_1440
 	{
 		id: 51425,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2614,8 +2464,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Pyro
-	// MOD_DESC_1440
 	{
 		id: 51435,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2650,8 +2498,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Electro
-	// MOD_DESC_1440
 	{
 		id: 51445,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2686,8 +2532,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Anemo
-	// MOD_DESC_1440
 	{
 		id: 51455,
 		typeKey: 'MOD_Type_Name_Typhon01',
@@ -2722,8 +2566,6 @@ export const TYPHON_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv20', kind: 'manual' }, { text: 'sources.entries.shop.weeklydungeonshop', kind: 'shop' }],
 	},
-	// Archive: Typhon: Lumino
-	// MOD_DESC_1440
 	{
 		id: 51465,
 		typeKey: 'MOD_Type_Name_Typhon01',

@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Arbiter's'
-// Archives: 1350 Arbiter, 1630 Arbiter
-// Group: Arbiter's
 export const ARBITER_WEDGES = createDemonWedgeGroup([
-	// Archive: Arbiter
-	// MOD_DESC_1911
 	{
 		id: 41911,
 		typeKey: 'MOD_Type_Name_Anubis01',
@@ -29,8 +25,6 @@ export const ARBITER_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6501_dungeon90180', kind: 'drop' }],
 	},
-	// Archive: Arbiter
-	// MOD_DESC_1911
 	{
 		id: 51911,
 		typeKey: 'MOD_Type_Name_Anubis01',

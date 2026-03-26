@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Eldritch Lilith's'
-// Archives: 900000004 Eldritch Lilith's Rarity I (Unarchived), 5010 Eldritch Lilith Ⅰ, 5020 Eldritch Lilith Ⅱ, 5030 Eldritch Lilith Ⅲ, 5040 Eldritch Lilith Ⅳ, 5050 Eldritch Lilith Ⅴ, 5060 Eldritch Lilith Ⅵ, 5070 Eldritch Lilith Ⅶ, 5080 Eldritch Lilith Ⅷ, 5090 Eldritch Lilith Ⅸ, 5100 Eldritch Lilith Ⅹ
-// Group: Eldritch Lilith's
 export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
-	// Archive: Eldritch Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 15004,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -24,8 +20,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 15002,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -44,8 +38,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 15001,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -64,8 +56,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 15003,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -84,8 +74,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 15006,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -104,8 +92,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 25004,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -124,8 +110,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 25103,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -144,8 +128,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 25101,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -164,8 +146,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 25002,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -184,8 +164,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 25005,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -204,8 +182,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 25001,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -224,8 +200,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 25102,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -244,8 +218,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 25003,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -264,8 +236,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 25006,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -284,8 +254,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 35004,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -304,8 +272,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅲ
-	// MOD_DES_1001
 	{
 		id: 35103,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -324,8 +290,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅲ
-	// MOD_DES_1001
 	{
 		id: 35101,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -344,8 +308,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 35002,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -364,8 +326,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 35005,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -384,8 +344,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 35001,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -404,8 +362,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅲ
-	// MOD_DES_1001
 	{
 		id: 35102,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -424,8 +380,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 35003,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -444,8 +398,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 35006,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -464,8 +416,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅴ
-	// MOD_DES_1001
 	{
 		id: 45004,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -485,8 +435,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 45103,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -506,8 +454,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 45101,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -527,8 +473,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅴ
-	// MOD_DES_1001
 	{
 		id: 45002,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -548,8 +492,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅵ
-	// MOD_DES_1001
 	{
 		id: 45005,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -569,8 +511,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅴ
-	// MOD_DES_1001
 	{
 		id: 45001,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -590,8 +530,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 45102,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -611,8 +549,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅴ
-	// MOD_DES_1001
 	{
 		id: 45003,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -632,8 +568,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅵ
-	// MOD_DES_1001
 	{
 		id: 45006,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -653,8 +587,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Eldritch Lilith Ⅷ
-	// MOD_DES_1001
 	{
 		id: 55004,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -675,8 +607,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅹ
-	// MOD_DES_1001
 	{
 		id: 55103,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -697,8 +627,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅹ
-	// MOD_DES_1001
 	{
 		id: 55101,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -719,8 +647,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅷ
-	// MOD_DES_1001
 	{
 		id: 55002,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -741,8 +667,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅸ
-	// MOD_DES_1001
 	{
 		id: 55005,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -763,8 +687,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅷ
-	// MOD_DES_1001
 	{
 		id: 55001,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -785,8 +707,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅹ
-	// MOD_DES_1001
 	{
 		id: 55102,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -807,8 +727,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅷ
-	// MOD_DES_1001
 	{
 		id: 55003,
 		typeKey: 'MOD_Type_Name_Lilith02',
@@ -829,8 +747,6 @@ export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.shop.rouge_exchangeshop', kind: 'shop' }],
 	},
-	// Archive: Eldritch Lilith Ⅸ
-	// MOD_DES_1001
 	{
 		id: 55006,
 		typeKey: 'MOD_Type_Name_Lilith02',

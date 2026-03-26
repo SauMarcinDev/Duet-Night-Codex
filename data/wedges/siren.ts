@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Siren's'
-// Archives: 1080 Siren Ⅰ, 1370 Siren Ⅱ, 1680 Siren: Anemo, 1681 Siren: Electro
-// Group: Siren's
 export const SIREN_WEDGES = createDemonWedgeGroup([
-	// Archive: Siren Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31301,
 		typeKey: 'MOD_Type_Name_Siren01',
@@ -29,8 +25,6 @@ export const SIREN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward4001_dungeon91107', kind: 'drop' }],
 	},
-	// Archive: Siren Ⅱ
-	// MOD_DES_1001
 	{
 		id: 51301,
 		typeKey: 'MOD_Type_Name_Siren01',
@@ -56,8 +50,6 @@ export const SIREN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8001_dungeon91143', kind: 'drop' }],
 	},
-	// Archive: Siren: Electro
-	// MOD_DESC_6143
 	{
 		id: 56144,
 		typeKey: 'MOD_Type_Name_Siren01',
@@ -92,8 +84,6 @@ export const SIREN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8009_dungeon91135', kind: 'drop' }],
 	},
-	// Archive: Siren: Anemo
-	// MOD_DESC_6153
 	{
 		id: 56154,
 		typeKey: 'MOD_Type_Name_Siren01',
@@ -128,8 +118,6 @@ export const SIREN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8005_dungeon91147', kind: 'drop' }],
 	},
-	// Archive: Siren: Electro
-	// MOD_DESC_6141
 	{
 		id: 56142,
 		typeKey: 'MOD_Type_Name_Siren01',
@@ -164,8 +152,6 @@ export const SIREN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward8008_dungeon91134', kind: 'drop' }],
 	},
-	// Archive: Siren: Anemo
-	// MOD_DESC_6151
 	{
 		id: 56152,
 		typeKey: 'MOD_Type_Name_Siren01',

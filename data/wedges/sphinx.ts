@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Sphinx's'
-// Archives: 1200 Sphinx Ⅰ, 1380 Sphinx Ⅱ
-// Group: Sphinx's
 export const SPHINX_WEDGES = createDemonWedgeGroup([
-	// Archive: Sphinx Ⅰ
-	// MOD_DESC_1313
 	{
 		id: 41313,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -22,8 +18,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6003_dungeon91120', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅰ
-	// MOD_DESC_1312
 	{
 		id: 41312,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -52,8 +46,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6002_dungeon91119', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅰ
-	// MOD_DESC_1311
 	{
 		id: 41311,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -70,8 +62,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6001_dungeon91118', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅰ
-	// MOD_DESC_1316
 	{
 		id: 41316,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -88,8 +78,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6006_dungeon91123', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅰ
-	// MOD_DESC_1315
 	{
 		id: 41315,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -106,8 +94,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6005_dungeon91122', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅰ
-	// MOD_DESC_1314
 	{
 		id: 41314,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -124,8 +110,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6004_dungeon91121', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅱ
-	// MOD_DESC_1313
 	{
 		id: 51313,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -143,8 +127,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7003_dungeon91139', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅱ
-	// MOD_DESC_1312
 	{
 		id: 51312,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -174,8 +156,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7002_dungeon91138', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅱ
-	// MOD_DESC_1311
 	{
 		id: 51311,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -193,8 +173,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7001_dungeon91137', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅱ
-	// MOD_DESC_1316
 	{
 		id: 51316,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -212,8 +190,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7006_dungeon91142', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅱ
-	// MOD_DESC_1315
 	{
 		id: 51315,
 		typeKey: 'MOD_Type_Name_Sphinx01',
@@ -231,8 +207,6 @@ export const SPHINX_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7005_dungeon91141', kind: 'drop' }],
 	},
-	// Archive: Sphinx Ⅱ
-	// MOD_DESC_1314
 	{
 		id: 51314,
 		typeKey: 'MOD_Type_Name_Sphinx01',

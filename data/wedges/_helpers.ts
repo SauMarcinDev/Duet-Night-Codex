@@ -1,4 +1,4 @@
-import { DemonWedge, Rarity, ReleaseMetadata, TranslationKey, WedgeAttribute, WedgeCategory, WedgeSuitability, WedgeTrack } from "@/types";
+﻿import { DemonWedge, Rarity, ReleaseMetadata, TranslationKey, WedgeAttribute, WedgeCategory, WedgeSuitability, WedgeTrack } from "@/types";
 
 type WedgeScaleByOverride = {
 	levelOverride: number[];

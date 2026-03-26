@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Hastur's'
-// Archives: 1310 Hastur, 1590 Hastur
-// Group: Hastur's
 export const HASTUR_WEDGES = createDemonWedgeGroup([
-	// Archive: Hastur
-	// MOD_DESC_1952
 	{
 		id: 41952,
 		typeKey: 'MOD_Type_Name_Hastur01',
@@ -29,8 +25,6 @@ export const HASTUR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6507_dungeon90186', kind: 'drop' }],
 	},
-	// Archive: Hastur
-	// MOD_DESC_1951
 	{
 		id: 41951,
 		typeKey: 'MOD_Type_Name_Hastur01',
@@ -54,8 +48,6 @@ export const HASTUR_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6506_dungeon90185', kind: 'drop' }],
 	},
-	// Archive: Hastur
-	// MOD_DESC_1952
 	{
 		id: 51952,
 		typeKey: 'MOD_Type_Name_Hastur01',
@@ -80,8 +72,6 @@ export const HASTUR_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151952', kind: 'secretLetter' }],
 	},
-	// Archive: Hastur
-	// MOD_DESC_1951
 	{
 		id: 51951,
 		typeKey: 'MOD_Type_Name_Hastur01',

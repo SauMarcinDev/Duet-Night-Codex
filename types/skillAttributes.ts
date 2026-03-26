@@ -272,10 +272,10 @@ export const SKILL_ATTR = {
 	/** Melee Weapon Trigger Probability */
 	MeleeTriggerProb: "attributes.MeleeTriggerProb",
 
-	/** m */
+	/** Meter */
 	Meter: "attributes.Meter",
 
-	/** × */
+	/** Multiplication symbol */
 	Multi: "attributes.Multi",
 
 	/** Multishot Boost per stack */
@@ -323,7 +323,7 @@ export const SKILL_ATTR = {
 	/** Ricochet Distance */
 	ReboundDis: "attributes.ReboundDis",
 
-	/** s */
+	/** Second */
 	Second: "attributes.Second",
 
 	/** Shooting DMG */
@@ -332,7 +332,7 @@ export const SKILL_ATTR = {
 	/** Shooting DMG Radius */
 	ShootingDamageRadius: "attributes.ShootingDamageRadius",
 
-	/** shots/s */
+	/** Shots per second */
 	ShootingPerSecond: "attributes.ShootingPerSecond",
 
 	/** Firing Interval */

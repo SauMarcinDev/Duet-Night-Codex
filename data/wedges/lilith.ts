@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Lilith's'
-// Archives: 900000003 Lilith's Rarity I (Unarchived), 3010 Lilith Ⅰ, 3011 Lilith Ⅱ, 3020 Lilith Ⅲ, 3050 Lilith Ⅳ, 3060 Lilith Ⅴ, 3080 Lilith Ⅵ, 3130 Lilith Ⅶ, 3140 Lilith Ⅷ, 3150 Lilith Ⅸ
-// Group: Lilith's
 export const LILITH_WEDGES = createDemonWedgeGroup([
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13103,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -24,8 +20,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13101,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -44,8 +38,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13002,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -64,8 +56,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1004_dungeon91104', kind: 'drop' }],
 	},
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13001,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -84,8 +74,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1003_dungeon91103', kind: 'drop' }],
 	},
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13102,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -104,8 +92,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13003,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -124,8 +110,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1004_dungeon91104', kind: 'drop' }],
 	},
-	// Archive: Lilith's Rarity I (Unarchived)
-	// MOD_DES_1001
 	{
 		id: 13006,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -144,8 +128,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward1003_dungeon91103', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 23113,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -169,8 +151,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 23111,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -194,8 +174,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 23007,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -219,8 +197,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward2001_dungeon91105', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 23112,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -244,8 +220,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv10', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅰ
-	// MOD_DES_1001
 	{
 		id: 23008,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -269,8 +243,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward2002_dungeon91106', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 33004,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -289,8 +261,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3003_dungeon90167', kind: 'drop' }, { text: 'sources.entries.drop.reward3001_dungeon90161', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅲ
-	// MOD_DES_1001
 	{
 		id: 33103,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -309,8 +279,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅲ
-	// MOD_DES_1001
 	{
 		id: 33101,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -329,8 +297,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅱ
-	// MOD_DES_1001
 	{
 		id: 33005,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -349,8 +315,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3004_dungeon90168', kind: 'drop' }, { text: 'sources.entries.drop.reward3002_dungeon90162', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅲ
-	// MOD_DES_1001
 	{
 		id: 33102,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -369,8 +333,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅵ
-	// MOD_DES_1001
 	{
 		id: 43602,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -395,8 +357,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward5504_dungeon91115', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅴ
-	// MOD_DES_1001
 	{
 		id: 43123,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -421,8 +381,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward5004_dungeon90166', kind: 'drop' }, { text: 'sources.entries.drop.reward5003_dungeon90165', kind: 'drop' }, { text: 'sources.entries.drop.reward5002_dungeon90164', kind: 'drop' }, { text: 'sources.entries.drop.reward5001_dungeon90163', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 43002,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -442,8 +400,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅵ
-	// MOD_DES_1001
 	{
 		id: 43601,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -468,8 +424,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward5503_dungeon91114', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 43001,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -489,8 +443,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅵ
-	// MOD_DES_1001
 	{
 		id: 43603,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -515,8 +467,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward5505_dungeon91116', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 43003,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -536,8 +486,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅴ
-	// MOD_DES_1001
 	{
 		id: 43008,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -562,8 +510,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward5004_dungeon90166', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅵ
-	// MOD_DESC_3604
 	{
 		id: 43604,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -587,8 +533,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward5506_dungeon91117', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅳ
-	// MOD_DES_1001
 	{
 		id: 43006,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -608,8 +552,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv40', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53013,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -635,8 +577,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_153013', kind: 'secretLetter' }],
 	},
-	// Archive: Lilith Ⅷ
-	// MOD_DES_1001
 	{
 		id: 53004,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -657,8 +597,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53012,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -684,8 +622,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7007_dungeon91136', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅸ
-	// MOD_DES_1001
 	{
 		id: 53103,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -706,8 +642,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅸ
-	// MOD_DES_1001
 	{
 		id: 53101,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -728,8 +662,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53009,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -755,8 +687,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7007_dungeon91136', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅷ
-	// MOD_DES_1001
 	{
 		id: 53005,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -777,8 +707,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53011,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -804,8 +732,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_153011', kind: 'secretLetter' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53001,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -826,8 +752,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53007,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -853,8 +777,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅸ
-	// MOD_DES_1001
 	{
 		id: 53102,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -875,8 +797,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.manual.lv70', kind: 'manual' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53010,
 		typeKey: 'MOD_Type_Name_Lilith01',
@@ -897,8 +817,6 @@ export const LILITH_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.drop.reward7007_dungeon91136', kind: 'drop' }],
 	},
-	// Archive: Lilith Ⅶ
-	// MOD_DES_1001
 	{
 		id: 53008,
 		typeKey: 'MOD_Type_Name_Lilith01',

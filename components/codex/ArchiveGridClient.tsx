@@ -137,8 +137,7 @@ export function ArchiveGridClient({
       <section ref={sectionRef} className="relative isolate overflow-visible rounded-2xl border border-[var(--panel-border)]
       glass-panel-solid p-5 md:p-6 shadow-2xl fade-up">
 
-        {/* Ambient blobs */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl">
+	        <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl">
           <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full
           bg-[rgba(140,80,220,0.12)] blur-3xl" />
           <div className="absolute -right-24 -bottom-24 h-64 w-64 rounded-full
@@ -178,8 +177,7 @@ export function ArchiveGridClient({
             onToggleFiltersOpen={() => setIsFilterOpen((current) => !current)}
           />
 
-          {/* ── Grid / Empty state ───────────────────────────────── */}
-          {sortedPreparedEntries.length === 0 ? (
+	          {sortedPreparedEntries.length === 0 ? (
             <div className="flex flex-col items-center justify-center rounded-2xl
 	            border-2 border-dashed border-[rgba(255,255,255,0.08)]
 	            bg-[rgba(255,255,255,0.01)] py-20 text-[var(--text-muted)]">
@@ -217,5 +215,4 @@ export function ArchiveGridClient({
     </>
   );
 }
-
 

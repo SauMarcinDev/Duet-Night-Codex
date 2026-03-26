@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Helios's'
-// Archives: 1300 Helios, 1580 Helios
-// Group: Helios's
 export const HELIOS_WEDGES = createDemonWedgeGroup([
-	// Archive: Helios
-	// MOD_DESC_1962
 	{
 		id: 41962,
 		typeKey: 'MOD_Type_Name_Yatagarasu01',
@@ -29,8 +25,6 @@ export const HELIOS_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6508_dungeon90187', kind: 'drop' }],
 	},
-	// Archive: Helios
-	// MOD_DESC_1961
 	{
 		id: 41961,
 		typeKey: 'MOD_Type_Name_Yatagarasu01',
@@ -54,8 +48,6 @@ export const HELIOS_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6509_dungeon90188', kind: 'drop' }],
 	},
-	// Archive: Helios
-	// MOD_DESC_1962
 	{
 		id: 51962,
 		typeKey: 'MOD_Type_Name_Yatagarasu01',
@@ -80,8 +72,6 @@ export const HELIOS_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151962', kind: 'secretLetter' }],
 	},
-	// Archive: Helios
-	// MOD_DESC_1961
 	{
 		id: 51961,
 		typeKey: 'MOD_Type_Name_Yatagarasu01',

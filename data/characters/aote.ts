@@ -7,7 +7,7 @@ const stealthyProwl: LevelableNode = {
 	category: "DMG",
 	skillFlags: ["HighDamage", "AOE"],
 	icon: "T_Skill_Aote01",
-	video: "Video_Aote_Skill01.mp4", // Optional video demonstration URL
+		video: "Video_Aote_Skill01.mp4",
 	name: "skills.510201.name",
 	description: "skills.510201.description",
 	descriptionSections: [
@@ -35,7 +35,7 @@ const predatorPounce: LevelableNode = {
 	category: "DMG",
 	skillFlags: ["HighDamage", "AOE"],
 	icon: "T_Skill_Aote02",
-	video: "Video_Aote_Skill02.mp4", // Optional video demonstration URL
+		video: "Video_Aote_Skill02.mp4",
 	name: "skills.510202.name",
 	description: "skills.510202.description",
 	descriptionSections: [

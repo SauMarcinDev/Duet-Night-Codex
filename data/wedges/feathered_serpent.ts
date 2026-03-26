@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Feathered Serpent's'
-// Archives: 1090 Kukulkan Ⅰ, 1100 Kukulkan Ⅱ, 1110 Kukulkan Ⅲ, 1111 Kukulkan: Anemo, 1112 Kukulkan: Electro, 1640 Kukulkan: Anemo, 1641 Kukulkan: Electro
-// Group: Feathered Serpent's
 export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
-	// Archive: Kukulkan Ⅰ
-	// MOD_DESC_1513
 	{
 		id: 31513,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -24,8 +20,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅱ
-	// MOD_DESC_1522
 	{
 		id: 31522,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -44,8 +38,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅰ
-	// MOD_DESC_1502
 	{
 		id: 31502,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -64,8 +56,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅲ
-	// MOD_DESC_1532
 	{
 		id: 31532,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -84,8 +74,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅰ
-	// MOD_DESC_1512
 	{
 		id: 31512,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -104,8 +92,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31521,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -127,8 +113,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅱ
-	// MOD_DESC_1525
 	{
 		id: 31525,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -147,8 +131,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅲ
-	// MOD_DES_1001
 	{
 		id: 31531,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -170,8 +152,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅲ
-	// MOD_DESC_1526
 	{
 		id: 31526,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -190,8 +170,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅱ
-	// MOD_DESC_1523
 	{
 		id: 31523,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -210,8 +188,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan Ⅱ
-	// MOD_DESC_1524
 	{
 		id: 31524,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -230,8 +206,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.unknown.todo', kind: 'unknown' }],
 	},
-	// Archive: Kukulkan: Anemo
-	// MOD_DESC_1710
 	{
 		id: 41756,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -257,8 +231,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6008_dungeon91125', kind: 'drop' }],
 	},
-	// Archive: Kukulkan: Anemo
-	// MOD_DESC_1710
 	{
 		id: 41755,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -284,8 +256,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6007_dungeon91124', kind: 'drop' }],
 	},
-	// Archive: Kukulkan: Electro
-	// MOD_DESC_1710
 	{
 		id: 41745,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -311,8 +281,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6009_dungeon91126', kind: 'drop' }],
 	},
-	// Archive: Kukulkan: Electro
-	// MOD_DESC_1710
 	{
 		id: 41746,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -338,8 +306,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		},
 		source: [{ text: 'sources.entries.drop.reward6010_dungeon91127', kind: 'drop' }],
 	},
-	// Archive: Kukulkan: Anemo
-	// MOD_DESC_1710
 	{
 		id: 51756,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -366,8 +332,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151756', kind: 'secretLetter' }],
 	},
-	// Archive: Kukulkan: Anemo
-	// MOD_DESC_1710
 	{
 		id: 51755,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -394,8 +358,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151755', kind: 'secretLetter' }],
 	},
-	// Archive: Kukulkan: Electro
-	// MOD_DESC_1710
 	{
 		id: 51745,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',
@@ -422,8 +384,6 @@ export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151745', kind: 'secretLetter' }],
 	},
-	// Archive: Kukulkan: Electro
-	// MOD_DESC_1710
 	{
 		id: 51746,
 		typeKey: 'MOD_Type_Name_FeatheredSnake01',

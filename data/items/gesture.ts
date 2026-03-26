@@ -472,23 +472,9 @@ export const GESTURE: Item[] = [
 			value: 41032,
 		},
 	},
-	/* 	{
-			id: 41033,
-			name: '41033.name',
-			rarity: 4,
-			icon: 'T_Resource_Gesture_Electronscreen',
-			description: '41033.description',
-			category: 'Gesture',
-			source: [
-				{
-					text: 'sources.entries.access.shop_main',
-					kind: 'shop',
-				},
-			],
-		}, */
-	{
-		id: 41034,
-		name: '41034.name',
+		{
+			id: 41034,
+			name: '41034.name',
 		rarity: 4,
 		icon: 'T_Resource_Gesture_PeachBlossom',
 		description: '41034.description',

@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Griffin's'
-// Archives: 1050 Griffin Ⅰ, 1210 Griffin Ⅱ, 1220 Griffin Ⅲ, 1400 Griffin: Anemo, 1410 Griffin: Electro, 1430 Griffin: Hydro, 1390 Griffin: Lumino, 1420 Griffin: Pyro, 1440 Griffin: Umbro
-// Group: Griffin's
 export const GRIFFIN_WEDGES = createDemonWedgeGroup([
-	// Archive: Griffin Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31323,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -29,8 +25,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31321,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -54,8 +48,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31322,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -79,8 +71,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31326,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -104,8 +94,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31325,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -129,8 +117,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31324,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -154,8 +140,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv30', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41333,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -185,8 +169,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅱ
-	// MOD_DES_1001
 	{
 		id: 41323,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -216,8 +198,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41331,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -247,8 +227,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅱ
-	// MOD_DES_1001
 	{
 		id: 41321,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -278,8 +256,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41332,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -309,8 +285,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅱ
-	// MOD_DES_1001
 	{
 		id: 41322,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -340,8 +314,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41336,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -371,8 +343,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅱ
-	// MOD_DES_1001
 	{
 		id: 41326,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -402,8 +372,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41335,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -433,8 +401,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅱ
-	// MOD_DES_1001
 	{
 		id: 41325,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -464,8 +430,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41334,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -495,8 +459,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin Ⅱ
-	// MOD_DES_1001
 	{
 		id: 41324,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -526,8 +488,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.manual.lv60', kind: 'manual' }],
 	},
-	// Archive: Griffin: Pyro
-	// MOD_DES_1001
 	{
 		id: 51333,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -558,8 +518,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151333', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Pyro
-	// MOD_DES_1001
 	{
 		id: 51323,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -590,8 +548,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151323', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Umbro
-	// MOD_DES_1001
 	{
 		id: 51331,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -622,8 +578,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151331', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Umbro
-	// MOD_DES_1001
 	{
 		id: 51321,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -654,8 +608,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151321', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Hydro
-	// MOD_DES_1001
 	{
 		id: 51332,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -686,8 +638,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151332', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Hydro
-	// MOD_DES_1001
 	{
 		id: 51322,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -718,8 +668,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151322', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Lumino
-	// MOD_DES_1001
 	{
 		id: 51336,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -750,8 +698,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151336', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Lumino
-	// MOD_DES_1001
 	{
 		id: 51326,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -782,8 +728,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151326', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Anemo
-	// MOD_DES_1001
 	{
 		id: 51335,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -814,8 +758,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151335', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Anemo
-	// MOD_DES_1001
 	{
 		id: 51325,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -846,8 +788,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151325', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Electro
-	// MOD_DES_1001
 	{
 		id: 51334,
 		typeKey: 'MOD_Type_Name_Griffin01',
@@ -878,8 +818,6 @@ export const GRIFFIN_WEDGES = createDemonWedgeGroup([
 		source: [{ text: 'sources.entries.forge', kind: 'forge' }],
 		blueprintSources: [{ text: 'sources.entries.secretLetter.ui_name_walnut_151334', kind: 'secretLetter' }],
 	},
-	// Archive: Griffin: Electro
-	// MOD_DES_1001
 	{
 		id: 51324,
 		typeKey: 'MOD_Type_Name_Griffin01',

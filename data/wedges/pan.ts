@@ -1,11 +1,7 @@
-import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
+﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
 // Auto-generated draft from wedge_snippets for group 'Pan's'
-// Archives: 1021 Pan Ⅰ, 1070 Pan Ⅱ, 1190 Pan Ⅲ
-// Group: Pan's
 export const PAN_WEDGES = createDemonWedgeGroup([
-	// Archive: Pan Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31204,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -24,8 +20,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward4005_dungeon91111', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31202,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -44,8 +38,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward4003_dungeon91109', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31215,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -69,8 +61,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3003_dungeon90167', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31216,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -94,8 +84,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3001_dungeon90161', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31203,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -114,8 +102,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward4004_dungeon91110', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅱ
-	// MOD_DES_1001
 	{
 		id: 31201,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -134,8 +120,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward4002_dungeon91108', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31217,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -159,8 +143,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3004_dungeon90168', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅰ
-	// MOD_DES_1001
 	{
 		id: 31218,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -184,8 +166,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward3002_dungeon90162', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41213,
 		typeKey: 'MOD_Type_Name_Pan01',
@@ -210,8 +190,6 @@ export const PAN_WEDGES = createDemonWedgeGroup([
 		],
 		source: [{ text: 'sources.entries.drop.reward5501_dungeon91112', kind: 'drop' }],
 	},
-	// Archive: Pan Ⅲ
-	// MOD_DES_1001
 	{
 		id: 41214,
 		typeKey: 'MOD_Type_Name_Pan01',
