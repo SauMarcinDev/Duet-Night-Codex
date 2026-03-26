@@ -953,8 +953,83 @@ export function WedgeDetail({
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// ItemDetail
+// ItemDetail — "Collector's Display Case" layout
+// A centered showcase card that lets the item art breathe, with rarity-reactive
+// ambient glows, glassmorphism info chips, and source-kind icon mapping.
+// Intentionally more compact than character/weapon/wedge pages.
 // ─────────────────────────────────────────────────────────────────────────────
+
+/** Maps ItemSourceKind to a unicode glyph used as a small icon chip. */
+const SOURCE_KIND_GLYPH: Record<string, string> = {
+  dungeon:     "⚔",
+  shop:        "🛒",
+  forge:       "🔨",
+  quest:       "📜",
+  fishing:     "🎣",
+  collection:  "📦",
+  gacha:       "🎰",
+  achievement: "🏆",
+  challenge:   "🏅",
+  event:       "🎉",
+  walnut:      "🌰",
+  unknown:     "❓",
+};
+
+/** Rarity → accent colours (mirrors WedgeDetail's system). */
+function getItemRarityAccent(rarity: number) {
+  switch (rarity) {
+    case 5: return {
+      color: "#f6c85d",
+      border: "rgba(246,200,93,0.48)",
+      shadow: "rgba(246,200,93,0.28)",
+      glow:   "rgba(246,200,93,0.14)",
+      panelBg: "rgba(246,200,93,0.08)",
+      badgeBg: "rgba(246,200,93,0.16)",
+      textGlow: "rgba(246,200,93,0.24)",
+      sheen: "rgba(255,244,205,0.20)",
+    };
+    case 4: return {
+      color: "#b68cff",
+      border: "rgba(182,140,255,0.42)",
+      shadow: "rgba(182,140,255,0.24)",
+      glow:   "rgba(182,140,255,0.11)",
+      panelBg: "rgba(182,140,255,0.08)",
+      badgeBg: "rgba(182,140,255,0.14)",
+      textGlow: "rgba(182,140,255,0.22)",
+      sheen: "rgba(226,210,255,0.14)",
+    };
+    case 3: return {
+      color: "#79b4ff",
+      border: "rgba(121,180,255,0.42)",
+      shadow: "rgba(121,180,255,0.24)",
+      glow:   "rgba(121,180,255,0.12)",
+      panelBg: "rgba(121,180,255,0.09)",
+      badgeBg: "rgba(121,180,255,0.15)",
+      textGlow: "rgba(121,180,255,0.24)",
+      sheen: "rgba(214,231,255,0.14)",
+    };
+    case 2: return {
+      color: "#57dcc8",
+      border: "rgba(87,220,200,0.42)",
+      shadow: "rgba(87,220,200,0.22)",
+      glow:   "rgba(87,220,200,0.11)",
+      panelBg: "rgba(87,220,200,0.08)",
+      badgeBg: "rgba(87,220,200,0.14)",
+      textGlow: "rgba(87,220,200,0.22)",
+      sheen: "rgba(198,246,238,0.12)",
+    };
+    default: return {
+      color: "#d4d7de",
+      border: "rgba(212,215,222,0.36)",
+      shadow: "rgba(212,215,222,0.18)",
+      glow:   "rgba(212,215,222,0.10)",
+      panelBg: "rgba(212,215,222,0.07)",
+      badgeBg: "rgba(212,215,222,0.12)",
+      textGlow: "rgba(212,215,222,0.20)",
+      sheen: "rgba(245,247,250,0.10)",
+    };
+  }
+}
 
 export function ItemDetail({
   entity,
@@ -984,67 +1059,276 @@ export function ItemDetail({
   const localizedCategory = getLocalizedItemCategory(dictionary, entity.category);
   const localizedType = entity.type ? getLocalizedItemType(dictionary, entity.type) : null;
 
+  const accent = getItemRarityAccent(entity.rarity);
+  const rarityFilled = entity.rarity;
+  const rarityEmpty  = Math.max(0, 5 - rarityFilled);
+  const isLegendary  = entity.rarity >= 5;
+
   useEffect(() => {
     setHasHydrated(true);
   }, []);
 
   return (
-    <section className="rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] p-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <h1 className="font-display text-4xl text-white">
-          {displayName}
-        </h1>
-        {shouldShowInternalIds && (
-          <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
-            {entity.id}
-          </span>
+    <section
+      className="relative mx-auto mt-2 overflow-hidden rounded-xl bg-[var(--panel-bg)] md:mt-4 transition-all duration-300"
+      style={{
+        border: `1px solid ${accent.border}`,
+        boxShadow: `0 10px 40px -12px ${accent.shadow}`,
+        backgroundImage: `linear-gradient(155deg, ${accent.panelBg} 0%, transparent 40%)`,
+      }}
+    >
+      {/* ── Ambient background glows ── */}
+      <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+        {/* Corner sparkles driven by rarity */}
+        <div
+          className="absolute inset-[-10%] opacity-70 mix-blend-screen"
+          style={{
+            background: `
+              radial-gradient(circle at 15% 15%, ${accent.glow} 0%, transparent 28%),
+              radial-gradient(circle at 85% 85%, ${accent.glow} 0%, transparent 28%),
+              radial-gradient(circle at 50% 50%, ${accent.glow} 0%, transparent 40%)
+            `,
+          }}
+        />
+        {/* Legendary diagonal sheen sweep */}
+        {isLegendary && (
+          <div
+            className="absolute inset-x-[-15%] top-[-18%] h-[38%] rotate-[-6deg] blur-3xl"
+            style={{
+              background: `linear-gradient(90deg, transparent 0%, ${accent.sheen} 22%, transparent 55%)`,
+            }}
+          />
         )}
       </div>
-      <div className="mt-3 grid grid-cols-1 gap-3 xl:grid-cols-[320px_minmax(0,1fr)]">
-        <div className="rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] p-3">
-          <div className="flex h-[250px] items-center justify-center overflow-hidden rounded border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.06)] text-sm text-[var(--text-muted)]">
-	            <SmartImage
-	              bases={getGenericEntityImageBases("items", entity.icon, {
-	                category: entity.category,
-	                type: entity.type,
-	              })}
-	              alt={displayName}
-	              className="h-full w-full object-contain"
-	              formats={["webp"]}
-	              fallback={<span>{entity.icon}</span>}
-	            />
+
+      {/* ── Main content ── */}
+      <div className="relative z-10 flex flex-col items-center gap-0">
+
+        {/* ══════════════════════════════════════════
+            TOP BAND — identity strip
+        ══════════════════════════════════════════ */}
+        <div className="flex w-full items-start justify-between gap-3 border-b border-[rgba(255,255,255,0.06)] px-5 py-4">
+
+          {/* Left: name + ID + badges */}
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="font-display text-2xl font-bold text-white drop-shadow-sm md:text-3xl">
+                {displayName}
+              </h1>
+              {shouldShowInternalIds && (
+                <span className="rounded border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-2 py-1 font-mono text-[11px] font-bold leading-none text-[rgba(255,255,255,0.78)]">
+                  {entity.id}
+                </span>
+              )}
+            </div>
+
+            {/* Tag row */}
+            <div className="mt-2 flex flex-wrap items-center gap-1.5">
+              {/* Category */}
+              <span className="rounded border border-[rgba(255,255,255,0.10)] bg-[rgba(255,255,255,0.06)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f3f4f6] backdrop-blur-sm">
+                {localizedCategory}
+              </span>
+              {/* Type (if present) */}
+              {localizedType && (
+                <span className="rounded border border-[rgba(255,255,255,0.10)] bg-[rgba(255,255,255,0.06)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f3f4f6] backdrop-blur-sm">
+                  {localizedType}
+                </span>
+              )}
+              {/* Rarity badge */}
+              <span
+                className="rounded border px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.18em]"
+                style={{
+                  borderColor: accent.border,
+                  backgroundColor: accent.badgeBg,
+                  color: accent.color,
+                  boxShadow: `0 0 12px ${accent.textGlow}`,
+                }}
+              >
+                {rarityFilled}★
+              </span>
+            </div>
           </div>
-          <p className="mt-3 text-sm text-[var(--text-muted)]">{categoryLabel}: {localizedCategory}</p>
-          {localizedType ? (
-            <p className="text-sm text-[var(--text-muted)]">{typeLabel}: {localizedType}</p>
-          ) : null}
-          <p className="text-sm text-[var(--accent-gold)]">{rarityLabel}: {entity.rarity}★</p>
-          {effectText ? (
-            <div className="mt-3 rounded border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] p-3">
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-faint)]">{effectLabel}</p>
-              <p className="mt-1 text-sm text-[var(--text-muted)]">{effectText}</p>
-            </div>
-          ) : null}
-          {sourceLines.length > 0 ? (
-            <div className="mt-3 rounded border border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.04)] p-3">
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-faint)]">{sourceLabel}</p>
-              <div className="mt-1 space-y-1">
-                {sourceLines.map((line, index) => (
-                  <p key={`item-source-${index}-${line}`} className="text-sm text-[var(--text-muted)]">
-                    {line}
-                  </p>
-                ))}
-              </div>
-            </div>
-          ) : null}
+
+          {/* Right: rarity stars */}
+          <div className="flex shrink-0 flex-col items-end gap-0.5 pt-1">
+            <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">
+              {rarityLabel}
+            </span>
+            <span
+              className="text-sm font-bold leading-none tracking-tight"
+              style={{ color: accent.color, textShadow: `0 0 12px ${accent.shadow}` }}
+            >
+              {"★".repeat(rarityFilled)}
+              <span style={{ opacity: 0.32 }}>{"☆".repeat(rarityEmpty)}</span>
+            </span>
+          </div>
         </div>
 
-        <div className="rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] p-4">
-          <h2 className="text-xl font-semibold text-white">{descriptionLabel}</h2>
-          <p className="mt-2 text-base text-[var(--text-muted)]">
-            {description || descriptionPendingLabel}
-          </p>
+        {/* ══════════════════════════════════════════
+            SHOWCASE — large centered item art
+        ══════════════════════════════════════════ */}
+        <div className="relative flex w-full items-center justify-center overflow-hidden bg-[rgba(0,0,0,0.12)] py-10">
+
+          {/* Radial pedestal glow behind the icon */}
+          <div
+            className="pointer-events-none absolute inset-0 mix-blend-screen"
+            style={{
+              background: `radial-gradient(ellipse 60% 60% at 50% 55%, ${accent.glow} 0%, transparent 70%)`,
+            }}
+          />
+
+          {/* Item icon — large showcase size */}
+          <div className="relative z-10 flex h-[200px] w-[200px] items-center justify-center md:h-[240px] md:w-[240px]">
+            <SmartImage
+              bases={getGenericEntityImageBases("items", entity.icon, {
+                category: entity.category,
+                type: entity.type,
+              })}
+              alt={displayName}
+              className="h-full w-full object-contain drop-shadow-[0_16px_32px_rgba(0,0,0,0.80)] transition-transform duration-500 ease-out hover:scale-[1.04]"
+              formats={["webp"]}
+              fallback={
+                <span className="font-mono text-sm text-white opacity-30">{entity.icon}</span>
+              }
+            />
+          </div>
+
+          {/* Bottom subtle gradient line under showcase */}
+          <div
+            className="pointer-events-none absolute bottom-0 left-[10%] right-[10%] h-px"
+            style={{ background: `linear-gradient(90deg, transparent, ${accent.border}, transparent)` }}
+          />
         </div>
+
+        {/* ══════════════════════════════════════════
+            INFO GRID — description / effect / source
+        ══════════════════════════════════════════ */}
+        <div className="grid w-full grid-cols-1 gap-3 p-4 md:grid-cols-2">
+
+          {/* Description panel — spans full width if no effect or source */}
+          <div
+            className={`overflow-hidden rounded-xl border backdrop-blur-md${
+              !effectText && sourceLines.length === 0 ? " md:col-span-2" : ""
+            }`}
+            style={{
+              borderColor: "rgba(255,255,255,0.07)",
+              backgroundColor: "rgba(25,18,45,0.60)",
+              boxShadow: `0 8px 24px -12px ${accent.shadow}`,
+            }}
+          >
+            <div
+              className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
+              style={{ borderLeft: `3px solid ${accent.color}` }}
+            >
+              <h2
+                className="text-sm font-bold uppercase tracking-wider text-white"
+                style={{ textShadow: `0 0 12px ${accent.textGlow}` }}
+              >
+                {descriptionLabel}
+              </h2>
+            </div>
+            <div className="px-4 py-4">
+              <p className="text-sm italic leading-relaxed text-[var(--text-muted)]">
+                {description
+                  ? <>&ldquo;{description}&rdquo;</>
+                  : <span className="not-italic opacity-50">{descriptionPendingLabel}</span>
+                }
+              </p>
+            </div>
+          </div>
+
+          {/* Effect panel (conditional) */}
+          {effectText && (
+            <div
+              className="overflow-hidden rounded-xl border backdrop-blur-md"
+              style={{
+                borderColor: "rgba(255,255,255,0.07)",
+                backgroundColor: "rgba(25,18,45,0.60)",
+                boxShadow: `0 8px 24px -12px ${accent.shadow}`,
+              }}
+            >
+              <div
+                className="flex items-center gap-2 border-b border-[rgba(255,255,255,0.06)] px-4 py-3"
+                style={{ borderLeft: `3px solid ${accent.color}` }}
+              >
+                <h2
+                  className="text-sm font-bold uppercase tracking-wider text-white"
+                  style={{ textShadow: `0 0 12px ${accent.textGlow}` }}
+                >
+                  {effectLabel}
+                </h2>
+              </div>
+              <div className="px-4 py-4">
+                <p
+                  className="text-sm font-semibold leading-relaxed"
+                  style={{ color: accent.color }}
+                >
+                  {effectText}
+                </p>
+              </div>
+            </div>
+          )}
+
+          {/* Source panel (conditional) */}
+          {sourceLines.length > 0 && (
+            <div
+              className="overflow-hidden rounded-xl border backdrop-blur-md"
+              style={{
+                borderColor: "rgba(255,255,255,0.05)",
+                backgroundColor: "rgba(12,8,25,0.55)",
+                boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.03)",
+              }}
+            >
+              <div className="border-b border-[rgba(255,255,255,0.05)] px-4 py-3">
+                <p className="text-[9px] font-bold uppercase tracking-[0.24em] text-[var(--text-faint)]">
+                  {sourceLabel}
+                </p>
+              </div>
+              <div className="space-y-1.5 px-4 py-4">
+                {(entity.source ?? []).map((src, index) => {
+                  const glyph = SOURCE_KIND_GLYPH[src.kind ?? "unknown"] ?? "•";
+                  const text = sourceLines[index] ?? String(src.text);
+                  return (
+                    <div
+                      key={`item-source-${index}-${text}`}
+                      className="flex items-center gap-2"
+                    >
+                      <span
+                        className="flex h-6 w-6 shrink-0 items-center justify-center rounded border border-[rgba(255,255,255,0.10)] bg-[rgba(255,255,255,0.06)] text-[11px] leading-none"
+                        title={src.kind ?? "unknown"}
+                        aria-label={src.kind ?? "unknown"}
+                      >
+                        {glyph}
+                      </span>
+                      <span className="text-sm font-semibold text-[var(--text-muted)]">
+                        {text}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* ── Metadata footer strip ── */}
+        <div className="flex w-full flex-wrap items-center gap-4 border-t border-[rgba(255,255,255,0.05)] px-5 py-3">
+          <div className="flex flex-col gap-0.5">
+            <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">
+              {categoryLabel}
+            </span>
+            <span className="text-xs font-semibold text-white">{localizedCategory}</span>
+          </div>
+          {localizedType && (
+            <div className="flex flex-col gap-0.5">
+              <span className="text-[9px] font-bold uppercase tracking-[0.20em] text-[var(--text-muted)]">
+                {typeLabel}
+              </span>
+              <span className="text-xs font-semibold text-white">{localizedType}</span>
+            </div>
+          )}
+        </div>
+
       </div>
     </section>
   );
