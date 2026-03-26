@@ -213,7 +213,7 @@ export function WeaponStatsPanel({
             </button>
           )}
         </div>
-        <div className="p-4">
+        <div className="px-4 pt-4 pb-6">
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 md:grid-cols-2">
             {atkIsModified ? (
               <FloatingTooltip
@@ -238,7 +238,7 @@ export function WeaponStatsPanel({
                     />
                   )}
               >
-                <div className="relative col-span-1 flex cursor-help flex-col gap-0.5 rounded-lg border border-[rgba(240,192,96,0.18)] bg-[rgba(203,132,46,0.08)] px-3 py-2 pr-8" style={{ boxShadow: "inset 0 0 0 1px rgba(203,132,46,0.12)" }}>
+                <div className="relative col-span-1 flex cursor-help flex-col gap-0.5 rounded-lg border border-[rgba(240,192,96,0.18)] bg-[rgba(203,132,46,0.08)] px-3 py-1.5 pr-8" style={{ boxShadow: "inset 0 0 0 1px rgba(203,132,46,0.12)" }}>
                   <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{localizedAttackStatLabel}</span>
                   <span className="inline-flex items-center gap-1 font-display text-2xl font-bold text-[#f3c975] drop-shadow-[0_0_10px_rgba(240,192,96,0.4)]">
                     {atkDisplay}
@@ -247,13 +247,13 @@ export function WeaponStatsPanel({
                 </div>
               </FloatingTooltip>
             ) : (
-              <div className="col-span-1 flex flex-col gap-0.5 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-2">
+              <div className="col-span-1 flex flex-col gap-0.5 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-1.5">
                 <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{localizedAttackStatLabel}</span>
                 <span className="font-display text-2xl font-bold text-[#f3c975] drop-shadow-[0_0_10px_rgba(240,192,96,0.3)]">{atkDisplay}</span>
               </div>
             )}
 
-            <div className="col-span-1 flex flex-col justify-center gap-0.5 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-2">
+            <div className="col-span-1 flex flex-col justify-center gap-0.5 rounded-lg border border-[rgba(255,255,255,0.06)] bg-[rgba(0,0,0,0.28)] px-3 py-1.5">
               <span className="text-[9px] uppercase tracking-widest text-[var(--text-muted)] opacity-80">{expToNextLabel}</span>
               <span className="text-base font-bold text-[#e5e7eb]">{levelExpMax.toLocaleString()}</span>
             </div>
@@ -262,7 +262,7 @@ export function WeaponStatsPanel({
               const statCard = (
                 <div
                   key={stat.label}
-                  className={`relative flex flex-col gap-0.5 rounded-lg border px-3 py-2 transition-colors ${stat.isSkillModified ? "cursor-help border-[rgba(240,192,96,0.16)] bg-[rgba(203,132,46,0.06)]" : "border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.22)] hover:bg-[rgba(255,255,255,0.03)]"}`}
+                  className={`relative flex flex-col gap-0.5 rounded-lg border px-3 py-1.5 transition-colors ${stat.isSkillModified ? "cursor-help border-[rgba(240,192,96,0.16)] bg-[rgba(203,132,46,0.06)]" : "border-[rgba(255,255,255,0.05)] bg-[rgba(0,0,0,0.22)] hover:bg-[rgba(255,255,255,0.03)]"}`}
                 >
                   <span className="truncate text-[9px] uppercase tracking-wider text-[var(--text-muted)] opacity-80">{stat.label}</span>
                   <span className={`inline-flex items-center gap-1 text-base font-bold ${stat.isSkillModified ? "text-[#f3c975]" : "text-[#f3f4f6]"}`}>
