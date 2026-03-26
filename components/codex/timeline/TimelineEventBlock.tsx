@@ -121,6 +121,7 @@ function TimelineEventContent({
                 alt=""
                 width={512}
                 height={128}
+                formats={["webp"]}
                 className="h-full w-full object-cover object-right opacity-40 mix-blend-overlay transition-opacity group-hover/event:opacity-60"
               />
             </div>
