@@ -46,34 +46,22 @@ function clampDecimals(value: number): number {
   return Math.min(MAX_DECIMALS, Math.max(MIN_DECIMALS, Math.round(value)));
 }
 
-function getInitialCodexSettings(): PersistedCodexSettings {
-  if (typeof window === "undefined") return DEFAULT_CODEX_SETTINGS;
-
-  try {
-    const raw = window.localStorage.getItem(SETTINGS_STORAGE_KEY);
-    return raw ? parsePersistedCodexSettings(JSON.parse(raw)) : DEFAULT_CODEX_SETTINGS;
-  } catch {
-    return DEFAULT_CODEX_SETTINGS;
-  }
-}
-
 export function CodexSettingsProvider({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const resolvedInitialSettings = getInitialCodexSettings();
-  const [skillAttributeDecimals, setSkillAttributeDecimalsState] = useState(resolvedInitialSettings.skillAttributeDecimals);
-  const [applyWeaponSkillEffectsByDefault, setApplyWeaponSkillEffectsByDefault] = useState(resolvedInitialSettings.applyWeaponSkillEffectsByDefault);
-  const [showUnreleasedContent, setShowUnreleasedContent] = useState(resolvedInitialSettings.showUnreleasedContent);
-  const [showInternalIds, setShowInternalIds] = useState(resolvedInitialSettings.showInternalIds);
-  const [showInternalNames, setShowInternalNames] = useState(resolvedInitialSettings.showInternalNames);
-  const [showWedgesSimpleName, setShowWedgesSimpleName] = useState(resolvedInitialSettings.showWedgesSimpleName);
-  const [useTrackShapeAsName, setUseTrackShapeAsName] = useState(resolvedInitialSettings.useTrackShapeAsName);
-  const [useVividRarityTheme, setUseVividRarityTheme] = useState(resolvedInitialSettings.useVividRarityTheme);
-  const [highContrast, setHighContrast] = useState(resolvedInitialSettings.highContrast);
-  const [compactCards, setCompactCards] = useState(resolvedInitialSettings.compactCards);
-  const [hasLoadedSettings, setHasLoadedSettings] = useState(typeof window !== "undefined");
+  const [skillAttributeDecimals, setSkillAttributeDecimalsState] = useState(DEFAULT_CODEX_SETTINGS.skillAttributeDecimals);
+  const [applyWeaponSkillEffectsByDefault, setApplyWeaponSkillEffectsByDefault] = useState(DEFAULT_CODEX_SETTINGS.applyWeaponSkillEffectsByDefault);
+  const [showUnreleasedContent, setShowUnreleasedContent] = useState(DEFAULT_CODEX_SETTINGS.showUnreleasedContent);
+  const [showInternalIds, setShowInternalIds] = useState(DEFAULT_CODEX_SETTINGS.showInternalIds);
+  const [showInternalNames, setShowInternalNames] = useState(DEFAULT_CODEX_SETTINGS.showInternalNames);
+  const [showWedgesSimpleName, setShowWedgesSimpleName] = useState(DEFAULT_CODEX_SETTINGS.showWedgesSimpleName);
+  const [useTrackShapeAsName, setUseTrackShapeAsName] = useState(DEFAULT_CODEX_SETTINGS.useTrackShapeAsName);
+  const [useVividRarityTheme, setUseVividRarityTheme] = useState(DEFAULT_CODEX_SETTINGS.useVividRarityTheme);
+  const [highContrast, setHighContrast] = useState(DEFAULT_CODEX_SETTINGS.highContrast);
+  const [compactCards, setCompactCards] = useState(DEFAULT_CODEX_SETTINGS.compactCards);
+  const [hasLoadedSettings, setHasLoadedSettings] = useState(false);
 
   const setSkillAttributeDecimals = (value: number) => {
     const nextValue = clampDecimals(value);
