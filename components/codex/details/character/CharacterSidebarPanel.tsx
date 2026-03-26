@@ -1,10 +1,10 @@
-import { useEffect, useLayoutEffect, useState } from "react";
 import { Character } from "@/types";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { getCharacterImageBases } from "@/lib/media";
 import { ROLE_ICON_MAP, WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
+import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
 import {
   ALL_WEAPON_PREFERENCE,
@@ -24,7 +24,6 @@ type CharacterSidebarPanelProps = {
   setActiveTab: (tab: string) => void;
 };
 
-const useHydratingLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 const SOON_TABS = new Set(["Profile", "Ascension"]);
 
 function getPreferenceLabel(
@@ -50,11 +49,7 @@ export function CharacterSidebarPanel({
   setActiveTab,
 }: CharacterSidebarPanelProps) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
-  const [hasHydrated, setHasHydrated] = useState(false);
-
-  useHydratingLayoutEffect(() => {
-    setHasHydrated(true);
-  }, []);
+  const hasHydrated = useHydratedFlag();
 
   const shouldShowInternalIds = hasHydrated && showInternalIds;
   const shouldShowInternalNames = hasHydrated && showInternalNames;
