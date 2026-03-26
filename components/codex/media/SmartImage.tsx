@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
+import { getAssetPath } from "@/lib/assets";
 import { getImageFormats } from "@/lib/media";
 
 type SmartImageProps = {
@@ -32,14 +33,17 @@ export function SmartImage({
   formats: customFormats,
   loading = "lazy",
 }: SmartImageProps) {
-  const formats = useMemo(() => {
-    if (customFormats && customFormats.length > 0) {
-      return customFormats;
-    }
-    return getImageFormats();
-  }, [customFormats]);
-  const safeBases = bases.filter(Boolean);
-  const cacheKey = `${safeBases.join("|")}::${formats.join("|")}`;
+	const formats = useMemo(() => {
+		if (customFormats && customFormats.length > 0) {
+			return customFormats;
+		}
+		return getImageFormats();
+	}, [customFormats]);
+	const safeBases = useMemo(
+		() => bases.filter(Boolean).map((base) => getAssetPath(base)),
+		[bases]
+	);
+	const cacheKey = `${safeBases.join("|")}::${formats.join("|")}`;
   const cachedSource = resolvedSourceCache.get(cacheKey);
   const [baseIndex, setBaseIndex] = useState(() => cachedSource?.baseIndex ?? 0);
   const [formatIndex, setFormatIndex] = useState(() => cachedSource?.formatIndex ?? 0);

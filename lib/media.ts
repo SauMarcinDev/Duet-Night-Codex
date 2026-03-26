@@ -1,3 +1,5 @@
+import { getAssetPath } from "@/lib/assets";
+
 type ImageFormat = "avif" | "webp" | "png" | "jpg" | "jpeg" | "svg";
 
 function sanitizeFormat(value: string): ImageFormat | null {
@@ -61,12 +63,12 @@ export function getCharacterImageFormats(fileName: string): ImageFormat[] {
 export function getCharacterImageBases(internalName: string, fileName: string): string[] {
   const baseName = stripExtension(fileName);
   const subDir = isSkillIcon(fileName) ? "skills/" : "";
-  return getCharacterDirectories().map((dir) => `/${dir}/${internalName}/${subDir}${baseName}`);
+  return getCharacterDirectories().map((dir) => getAssetPath(`/${dir}/${internalName}/${subDir}${baseName}`));
 }
 
 export function getCharacterVideoPaths(internalName: string, fileName: string): string[] {
   const normalized = fileName.replace(/^\/+/, "");
-  return getCharacterDirectories().map((dir) => `/${dir}/${internalName}/videos/${normalized}`);
+  return getCharacterDirectories().map((dir) => getAssetPath(`/${dir}/${internalName}/videos/${normalized}`));
 }
 
 type ItemImageHints = {
@@ -115,8 +117,8 @@ function getItemImageBases(fileName: string, hints?: ItemImageHints): string[] {
   }
 
   return [
-    ...new Set(candidateDirectories.map((directory) => `/items/${directory}/${baseName}`)),
-    `/items/${baseName}`,
+    ...new Set(candidateDirectories.map((directory) => getAssetPath(`/items/${directory}/${baseName}`))),
+    getAssetPath(`/items/${baseName}`),
   ];
 }
 
@@ -127,15 +129,15 @@ export function getGenericEntityImageBases(
 ): string[] {
   const baseName = stripExtension(fileName);
   if (folder === "weapons" && baseName.startsWith("T_Head_")) {
-    return [`/${folder}/head/${baseName}`];
+    return [getAssetPath(`/${folder}/head/${baseName}`)];
   }
   if (folder === "items") {
     return getItemImageBases(fileName, hints);
   }
-  return [`/${folder}/${baseName}`];
+  return [getAssetPath(`/${folder}/${baseName}`)];
 }
 
 export function getGeniemonSkillImageBases(fileName: string): string[] {
-  return [`/geniemons/icon/${stripExtension(fileName)}`];
+  return [getAssetPath(`/geniemons/icon/${stripExtension(fileName)}`)];
 }
 

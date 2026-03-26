@@ -158,8 +158,8 @@ export function CharacterConsonanceSection({
               </div>
               {WEAPON_ICON_MAP[weapon.type] && (
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.32)]">
-                  <SmartImage
-                    bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weapon.type]}`]}
+                    <SmartImage
+                      bases={[`/common/weapon_type/${WEAPON_ICON_MAP[weapon.type]}`]}
 	                    alt={localizedWeaponType}
                     width={28}
                     height={28}

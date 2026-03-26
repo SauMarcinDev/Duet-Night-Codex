@@ -59,6 +59,29 @@ Run a strict TypeScript check:
 npx tsc --noEmit --pretty false
 ```
 
+## Asset Delivery
+
+Static assets still live in `public/` during development.
+
+By default:
+
+- local development serves assets from the local `public/` folder
+- production builds use jsDelivr for files stored in this repository's `public/` folder
+
+The default CDN target is:
+
+```text
+https://cdn.jsdelivr.net/gh/SauMarcinDev/Duet-Night-Codex@main/public/
+```
+
+If needed, you can override it with:
+
+- `NEXT_PUBLIC_ASSET_MODE=local|cdn`
+- `NEXT_PUBLIC_CDN_BASE_URL=...`
+- `NEXT_PUBLIC_CDN_GITHUB_OWNER=...`
+- `NEXT_PUBLIC_CDN_GITHUB_REPO=...`
+- `NEXT_PUBLIC_CDN_GITHUB_REF=...`
+
 Regenerate the auto-generated data index manually:
 
 ```bash

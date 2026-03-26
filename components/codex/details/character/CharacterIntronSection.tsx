@@ -55,8 +55,8 @@ export function CharacterIntronSection({
 							>
 								<div className="flex items-center gap-3 w-full border-b border-[rgba(255,255,255,0.05)] pb-3">
 									<div className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--accent-gold)] bg-[rgba(184,158,103,0.15)] shadow-[0_0_10px_rgba(184,158,103,0.2)] overflow-hidden">
-										<SmartImage
-											bases={[`/common/intron/IntronNum_${level}`]}
+											<SmartImage
+												bases={[`/common/intron/IntronNum_${level}`]}
 											alt={`Intron Level ${level}`}
 											width={40}
 											height={40}

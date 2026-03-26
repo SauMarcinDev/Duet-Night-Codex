@@ -19,6 +19,7 @@ import { getElementAssetKey, getLocalizedElementName } from "@/lib/elements";
 import { getNestedTranslation } from "@/lib/i18n";
 import { getGenericEntityImageBases } from "@/lib/media";
 import { getNormalizedReleaseStatus } from "@/lib/release";
+import { getAssetPath } from "@/lib/assets";
 import {
   formatSignedWedgeValue,
   formatWedgeValue,
@@ -87,7 +88,7 @@ export function WedgeDetail({ entity, dictionary }: WedgeDetailProps) {
   const rarityEmpty = Math.max(0, 5 - rarityFilled);
   const toleranceCostValue = formatWedgeValue(entity.toleranceCost[normalizedLevel] ?? entity.toleranceCost[0]);
   const isLegendaryWedge = entity.rarity >= 5;
-  const trackWatermarkUrl = entity.trackType ? `/common/polarity/${trackAssetKey}.svg` : null;
+  const trackWatermarkUrl = entity.trackType ? getAssetPath(`/common/polarity/${trackAssetKey}.svg`) : null;
 
   return (
     <>
@@ -160,8 +161,8 @@ export function WedgeDetail({ entity, dictionary }: WedgeDetailProps) {
                   className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border bg-[rgba(0,0,0,0.50)] shadow backdrop-blur-md"
                   style={{ borderColor: trackAccent.border, boxShadow: `0 0 16px ${trackAccent.glow}` }}
                 >
-                  <SmartImage
-                    bases={[`/common/polarity/${trackAssetKey}`]}
+                    <SmartImage
+                      bases={[`/common/polarity/${trackAssetKey}`]}
                     alt={entity.trackType}
                     width={26}
                     height={26}

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { getAssetPath } from "@/lib/assets";
 
 /**
  * Global StatIcon component to display SVG icons for character and item stats.
@@ -43,10 +44,10 @@ export function StatIcon({ stat, className = "h-5 w-5", alt }: StatIconProps) {
 
 	return (
 		<div className={`relative inline-block ${className}`} title={alt || stat}>
-			<Image
-				src={`/common/stat_icon/${iconBaseName}.svg`}
-				alt={alt || stat}
-				fill
+				<Image
+					src={getAssetPath(`/common/stat_icon/${iconBaseName}.svg`)}
+					alt={alt || stat}
+					fill
 				className="object-contain"
 				unoptimized // SVGs are already efficient and don't need Next.js Image Optimization
 			/>
