@@ -48,28 +48,43 @@ function WeaponMultipliersPanel({
 }) {
   if (multipliers.length === 0) return null;
 
+  const splitIndex = Math.ceil(multipliers.length / 2);
+  const firstColumn = multipliers.slice(0, splitIndex);
+  const secondColumn = multipliers.slice(splitIndex);
+
+  const renderMultiplierItem = (
+    multiplier: { label: string; value: number; isPercentage?: boolean; suffix?: string },
+    index: number
+  ) => {
+    const localized = getLabel(multiplier.label, multiplier.suffix);
+
+    return (
+      <div
+        key={`${multiplier.label}-${index}`}
+        className="group flex items-center justify-between bg-[rgba(25,18,45,0.65)] px-4 py-2 transition-colors hover:bg-[rgba(255,255,255,0.04)]"
+      >
+        <span className="mr-2 truncate text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)] transition-colors group-hover:text-white">
+          {localized.label}
+        </span>
+        <span className="shrink-0 text-sm font-bold text-white drop-shadow-sm group-hover:text-[var(--accent-gold)]">
+          {multiplier.value}{multiplier.isPercentage ? "%" : ""}{localized.suffix ? ` ${localized.suffix}` : ""}
+        </span>
+      </div>
+    );
+  };
+
   return (
     <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.65)] pb-2 shadow-lg backdrop-blur-md">
       <div className="border-b border-[rgba(255,255,255,0.06)] px-4 py-3" style={{ borderLeft: "3px solid rgba(255,255,255,0.25)" }}>
         <h2 className="text-sm font-bold uppercase tracking-wider text-white">{multipliersLabel}</h2>
       </div>
       <div className="grid grid-cols-1 gap-px bg-[rgba(255,255,255,0.03)] p-0 pb-2 sm:grid-cols-2">
-        {multipliers.map((multiplier, index) => {
-          const localized = getLabel(multiplier.label, multiplier.suffix);
-          return (
-            <div
-              key={index}
-              className="group flex items-center justify-between bg-[rgba(25,18,45,0.65)] px-4 py-2 transition-colors hover:bg-[rgba(255,255,255,0.04)]"
-            >
-              <span className="mr-2 truncate text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)] transition-colors group-hover:text-white">
-                {localized.label}
-              </span>
-              <span className="shrink-0 text-sm font-bold text-white drop-shadow-sm group-hover:text-[var(--accent-gold)]">
-                {multiplier.value}{multiplier.isPercentage ? "%" : ""}{localized.suffix ? ` ${localized.suffix}` : ""}
-              </span>
-            </div>
-          );
-        })}
+        <div className="grid gap-px">
+          {firstColumn.map((multiplier, index) => renderMultiplierItem(multiplier, index))}
+        </div>
+        <div className="grid gap-px">
+          {secondColumn.map((multiplier, index) => renderMultiplierItem(multiplier, splitIndex + index))}
+        </div>
       </div>
     </div>
   );
