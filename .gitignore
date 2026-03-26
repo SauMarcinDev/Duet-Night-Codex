@@ -46,5 +46,3 @@ next-env.d.ts
 
 # Folders to ignore
 /public/*
-/xDATACOLLECTION/*
-/xDATARAW/*
