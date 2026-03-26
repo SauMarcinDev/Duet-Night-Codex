@@ -10,7 +10,7 @@ data/
   geniemons/    Active and inactive geniemons
   items/        Item catalogs grouped by category
   locales/      UI and content dictionaries
-  mounts/       Mount-related data
+  mounts/       Reserved for future mount-related data
   shared/       Shared reusable nodes and helpers for data authoring
   timeline/     Patch, banner, and event entries
   weapons/      Standard and consonance weapon entries
@@ -79,3 +79,5 @@ Before adding duplicate stat boosts or repeated labels, check:
 - [Shared Data](./shared/README.md)
 - [Timeline](./timeline/README.md)
 - [Localization](./locales/README.md)
+
+There is currently no dedicated guide for `mounts/` because the folder is reserved and does not yet contain live authored data.

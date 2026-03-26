@@ -1,4 +1,4 @@
-# Localization System (i18n)
+# Localization System
 
 This project uses a modular localization structure designed to keep shared game terms separate from per-entity copy.
 
@@ -6,20 +6,28 @@ This project uses a modular localization structure designed to keep shared game 
 
 ```text
 data/locales/
-├── en/
-│   ├── characters/
-│   │   ├── 3101.json
-│   │   └── 9999.json
-│   ├── shared/
-│   │   ├── common.json
-│   │   ├── attributes.json
-│   │   ├── skills.json
-│   │   └── sources.json
-│   ├── ui.json
-│   ├── weapons.json
-│   └── ...
-├── es/
-└── fr/
+  en/
+    characters/
+      3101.json
+      9999.json
+    shared/
+      attributes.json
+      common.json
+      skills.json
+      sources.json
+    items.json
+    pets.json
+    timeline.json
+    ui.json
+    weapons.json
+    wedge.json
+  cn/
+  de/
+  es/
+  fr/
+  jp/
+  kr/
+  tc/
 ```
 
 ## What Goes Where
@@ -64,18 +72,37 @@ Character-specific localized content such as:
 - introns
 - profile text
 
-## Using Translation Keys in Code
+### Top-level locale files
 
-In character data files (for example [`data/characters/dafu.ts`](../characters/dafu.ts)), use translation keys instead of embedding UI copy directly:
+Common top-level files currently include:
+
+- `ui.json` for interface text
+- `weapons.json` for weapon names and descriptions
+- `items.json` for item names and descriptions
+- `pets.json` for geniemons
+- `wedge.json` for wedge names and descriptions
+- `timeline.json` for timeline event copy
+
+## Using Translation Keys in Data Files
+
+In character data files such as [`data/characters/dafu.ts`](../characters/dafu.ts), prefer translation keys instead of embedding stable UI copy directly.
+
+Examples:
 
 - Character name: `"name"`
 - Skill name: `"skills.540101.name"`
 - Intron: `"introns.iLvl1"`
 - Shared generic skill attribute: `"attributes.AtkDown"`
 
+The same idea applies to other entity types:
+
+- weapons usually resolve through `weapon.<id>.*`
+- items usually resolve through `items.<id>.*` or the item-specific file structure already used in the locale files
+- geniemons usually resolve through `pets.*`
+
 ## Runtime Merge Behavior
 
-`lib/i18n.ts` loads and merges several dictionaries together. For characters, the main layers are:
+`lib/i18n.ts` loads and merges several dictionaries together. For character pages, the main layers are:
 
 1. `shared/common.json`
 2. `shared/attributes.json`
@@ -90,11 +117,12 @@ That means both of these can work at runtime:
 - `attributes.SkillIntensity` from `shared/attributes.json`
 - `attributes.AtkDown` from `shared/skills.json.attributes`
 
-This keeps the source files separated by raw origin without forcing different lookup patterns in the UI code.
+This keeps the source files separated by raw origin without forcing different lookup patterns in UI code.
 
 ## Contribution Advice
 
 - Prefer shared files when a label is reused across multiple entries.
-- Prefer character-specific files when the text is tied to a particular character skill or profile.
+- Prefer per-entity files when the text is tied to a specific character, weapon, or item.
 - Do not move `Skill_DESC_*` labels into `attributes.json` just because they look similar to attributes.
 - If a label comes from raw `Skill_DESC_*` and is generic, add it to `shared/skills.json -> attributes`.
+- Keep keys stable once they are used in data files or UI components.

@@ -1,6 +1,6 @@
 # Timeline Data Guide
 
-This folder contains the data that powers the timeline page.
+This folder contains the source data that powers the timeline page and related home notices.
 
 ## Main Files
 
@@ -19,31 +19,43 @@ Supporting files:
 
 ## Type Reference
 
-Timeline entries use the timeline-related types in `types/timeline`.
+Timeline entries use [`types/timeline.ts`](../../types/timeline.ts).
+
+The main shape is `TimelineEvent`.
 
 ## Common Event Shape
 
-Most timeline entries define:
+Timeline entries currently use:
 
 - `id`
 - `category`
 - `title`
+- optional `titleSuffix`
 - optional `subtitle`
+- optional `subtitleSuffix`
+- optional `subtitleSuffixColor`
 - optional `description`
 - `startDate`
-- optional `endDate`
+- `endDate`
 - optional `color`
-- optional `href`
+- optional `image`
+- optional `imageDetail`
+- optional `link`
+- optional `localeKey`
+
+Notes:
+
+- `endDate` is required by the current type, even for short windows.
+- The optional external/internal URL field is `link`, not `href`.
 
 ## Date Format
 
-Timeline dates are stored in:
+The parser in `utils.ts` currently supports:
 
-```text
-DD-MM-YYYY
-```
+- `DD-MM-YYYY`
+- `DD-MM-YYYY HH:mm`
 
-Keep that format consistent unless the timeline parser is changed.
+Some helper builders also reason around server-reset windows, so keep date formatting consistent unless you are intentionally extending the parser.
 
 ## Categories
 
@@ -55,21 +67,26 @@ Current timeline groups include:
 - `Progression`
 - `Other`
 
+These categories are also used by the rendered lane layout, so keep the category names aligned with the type.
+
 ## Localization Pairing
 
-Timeline UI labels live in:
+Timeline copy usually lives in:
 
 ```text
 data/locales/<locale>/timeline.json
 data/locales/<locale>/ui.json
 ```
 
-Use localized strings when the event title or subtitle is user-facing and should differ by locale.
+Use localized strings when the event title, subtitle, or description is user-facing and should differ by locale.
+
+`localeKey` can be useful when a generated or recurring entry should reuse a stable localization key instead of hardcoding visible text in the source file.
 
 ## Recommended Workflow
 
 1. Add the event to the correct category file.
 2. Keep `id` unique and stable.
-3. Verify the date window carefully.
-4. Add localization if the text should vary by language.
+3. Verify `startDate` and `endDate` carefully.
+4. Add localization if the copy should vary by language.
 5. Check the timeline page locally on both desktop and mobile.
+6. Check related home surfaces if the same event should appear in notices or countdown areas.
