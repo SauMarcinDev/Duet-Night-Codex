@@ -55,20 +55,22 @@ export interface AdvancedStats {
 	morale: number;
 	resolve: number;
 }
-export type AdvancedStatScaling = Exclude<keyof AdvancedStats, "morale" | "resolve">; // Only the first 4 stats can be used for scaling
+/** Advanced stats that can be used as scaling references. */
+export type AdvancedStatScaling = Exclude<keyof AdvancedStats, "morale" | "resolve">;
 export interface Character extends ReleaseMetadata {
 	id: number;
 	internalName: string;
 	name: string | TranslationKey;
 	element: Exclude<Element, "Non">;
+	/** Asset names follow the original game naming convention. */
 	images: {
-		icon: string; // T_Icon_{internalName}
-		head: string; // T_Head_{internalName}
-		splash: string; // T_Bust_{internalName}
-		miniSplash: string; // T_Menu_{internalName}
-		piece: string; // T_CharPiece_{internalName}
-		walnut: string; // T_Walnut_Char_{internalName}
-		miniNormal: string; // T_Normal_Mini_{internalName}
+		icon: string;
+		head: string;
+		splash: string;
+		miniSplash: string;
+		piece: string;
+		walnut: string;
+		miniNormal: string;
 	}
 	roles: CharacterRole | CharacterRole[];
 	bestPlayStyle: PlayStyle;
@@ -97,7 +99,8 @@ export interface Character extends ReleaseMetadata {
 	profileStats: {
 		gender: "Male" | "Female";
 		birthplace: string | TranslationKey;
-		birthday: string; // MM-DD format
+		/** Uses `MM-DD`. */
+		birthday: string;
 		allegiance: string | TranslationKey;
 		traits: CharacterTraits[];
 	}
@@ -105,23 +108,29 @@ export interface Character extends ReleaseMetadata {
 }
 
 
-// ------------------------- Skill Node -------------------------
+/** Metadata used to describe skill tree nodes and formulas. */
 export type SkillFlag = "HighDamage" | "Healing" | "Shielding" | "AOE" | "Summon" | "Buff" | "Debuff" | "LongDuration" | "ShortCooldown" | "Utility" | "Transform";
 export interface TeamBuffCondition {
-	elementRestriction?: Element[]; // e.g., ["Pyro"]
-	roleRestriction?: CharacterRole[]; // e.g., ["DPS"]
-	weaponRestriction?: AllWeaponType[]; // e.g., ["Katana"]
-	resonanceCount?: number; // e.g., "Need 2 of same element"
-	descriptionOverride?: string; // For weird conditions like "If HP > 50%"
+	/** Restricts the buff to specific elements. */
+	elementRestriction?: Element[];
+	/** Restricts the buff to specific roles. */
+	roleRestriction?: CharacterRole[];
+	/** Restricts the buff to specific weapon types. */
+	weaponRestriction?: AllWeaponType[];
+	/** Minimum matching party members required to activate the buff. */
+	resonanceCount?: number;
+	/** Optional freeform condition for cases that do not fit the structured filters. */
+	descriptionOverride?: string;
 }
 /**
- * @param base - The base value of the skill (Level 1)
- * @param incremental - The incremental value of the skill (Level 2-12)
- * @param skillOverride - Optional array of values to override the incremental values (Level 1-12)
+ * Numeric values used by skill formulas from level 1 to level 12.
  */
 export type SkillValues = {
+	/** Value at level 1. */
 	base: number;
+	/** Increment applied from level 2 onward. */
 	incremental: number;
+	/** Explicit values for irregular level curves. */
 	skillOverride?: number[];
 }
 export interface DescriptionSection {
@@ -129,10 +138,7 @@ export interface DescriptionSection {
 	description: string | TranslationKey;
 }
 /**
- * @param label - The label of the attribute
- * @param isPercentage - Whether the attribute is a percentage
- * @param suffix - Optional suffix for the attribute
- * @param scalingWith - Optional array of advanced stats that the attribute scales with
+ * Supports plain strings, translation keys, or pre-split mixed content.
  */
 export type LocalizableValue = string | TranslationKey | (string | TranslationKey)[];
 export const SKILL_FORMULA = {
@@ -319,7 +325,8 @@ interface BaseAttribute {
 	stat?: GameAttribute | AllGameAttribute;
 	label: LocalizableValue;
 	group?: LocalizableValue;
-	scalingWith?: AdvancedStatScaling[]; // If this attribute scales with an advanced stat, specify which one
+	/** Advanced stats that influence this attribute. */
+	scalingWith?: AdvancedStatScaling[];
 	basedOn?: AttributeFormulaReference;
 	showBasedOn?: boolean;
 }
@@ -333,37 +340,44 @@ interface FormulaAttributeFields {
 	formula: AttributeFormulaPart[];
 }
 
-// For active skills (12 values)
+/** Level-scaled attribute used by active or upgradeable skill nodes. */
 interface SimpleLevelableAttribute extends BaseAttribute, SimpleAttributeFields {
 	values: number | SkillValues;
-	extraValues?: number | SkillValues; // Optional secondary value used by formula expressions or compound displays
+	/** Optional secondary value used by compound displays or formulas. */
+	extraValues?: number | SkillValues;
 }
 
 interface FormulaLevelableAttribute extends BaseAttribute, FormulaAttributeFields {}
 
 type LevelableAttribute = SimpleLevelableAttribute | FormulaLevelableAttribute;
 
-// For passive/stat boosts (1 value)
+/** Single-value attribute used by passive and stat-boost nodes. */
 interface SimpleStaticAttribute extends BaseAttribute, SimpleAttributeFields {
 	value: number;
-	extraValue?: number; // Optional secondary value used by formula expressions or compound displays
+	/** Optional secondary value used by compound displays or formulas. */
+	extraValue?: number;
 }
 
 interface FormulaStaticAttribute extends BaseAttribute, FormulaAttributeFields {}
 
 type StaticAttribute = SimpleStaticAttribute | FormulaStaticAttribute;
-// Common fields every node has
+
+/** Shared fields present on every skill tree node. */
 interface BaseNode {
 	id: number;
 	name: LocalizableValue;
 	icon: string;
-	description: LocalizableValue;// Skill Info Tab
-	descriptionSections?: DescriptionSection[]; // Additional description blocks (e.g., multiple formula sections)
-	skillFlags?: SkillFlag[]; // e.g., ["HighDamage", "AOE"]
+	/** Main description shown in the skill panel. */
+	description: LocalizableValue;
+	/** Optional extra description blocks for complex skills. */
+	descriptionSections?: DescriptionSection[];
+	/** Tags used for filters, summaries, and visual indicators. */
+	skillFlags?: SkillFlag[];
 }
 export interface LevelableNode extends BaseNode {
-	video?: string; // Optional video demonstration
-	category: "DMG" | "Buff" | "Summon" | "Support" | "Passive"; // These have 12 levels
+	video?: string;
+	/** Upgradeable node categories that scale up to level 12. */
+	category: "DMG" | "Buff" | "Summon" | "Support" | "Passive";
 	attributes: LevelableAttribute[];
 	levelCosts?: {
 		itemId: string;
@@ -371,9 +385,11 @@ export interface LevelableNode extends BaseNode {
 	}[][];
 }
 export interface StaticNode extends BaseNode {
-	category: "StatBoost" | "ExtraPassive" | "TeamBuff"; // These are "Buy and forget"
+	/** Non-upgradeable node categories unlocked once. */
+	category: "StatBoost" | "ExtraPassive" | "TeamBuff";
 	attributes?: StaticAttribute[];
-	teamCondition?: TeamBuffCondition; // Only relevant for TeamBuff
+	/** Extra restriction data used by `TeamBuff` nodes. */
+	teamCondition?: TeamBuffCondition;
 	levelCosts?: {
 		itemId: string;
 		amount: number;
@@ -381,25 +397,25 @@ export interface StaticNode extends BaseNode {
 }
 
 export interface SkillTree {
-	// Line 1: Main Active Combat Skill
+	/** Primary combat skill branch. */
 	combatLine: {
-		combatSkill: LevelableNode;        // Node 1 (Levelable 1-10 or 12 with introns)
-		statBoost1: StaticNode;     // Node 2 (Stat Boost e.g., ATK +20%)
-		statBoost2: StaticNode;     // Node 3 (Stat Boost)
+		combatSkill: LevelableNode;
+		statBoost1: StaticNode;
+		statBoost2: StaticNode;
 	};
 
-	// Line 2: Ultimate
+	/** Ultimate skill branch. */
 	ultimateLine: {
-		ultimateSkill: LevelableNode;        // Node 1 (Levelable 1-10 or 12 with introns)
-		statBoost1: StaticNode;     // Node 2 (Stat Boost e.g., Skill Duration)
-		statBoost2: StaticNode;     // Node 3 (Stat Boost)
+		ultimateSkill: LevelableNode;
+		statBoost1: StaticNode;
+		statBoost2: StaticNode;
 	};
 
-	// Line 3: Passive / Mechanics
+	/** Passive and team-support branch. */
 	passiveLine: {
-		corePassive: LevelableNode;        // Node 1 (Kit mechanic) (Levelable 1-10 or 12 with introns)
-		extraEffect: StaticNode;       // Node 2 (Modification e.g., "The Unforgivable")
-		teamBuff: StaticNode;        // Node 3 (Team Buff when Combat Partner)
+		corePassive: LevelableNode;
+		extraEffect: StaticNode;
+		teamBuff: StaticNode;
 	};
 }
 export interface Intron {

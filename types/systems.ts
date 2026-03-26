@@ -1,40 +1,43 @@
 import { Rarity, AllWeaponType, AttackType, WeaponElement, SmeltValues, AscensionValues, WedgeTrack, TranslationKey, Element, ReleaseMetadata } from "./shared";
 import { WedgeModType } from "./wedgeModTypes";
 
-// #region -----------------------------WEAPONS-----------------------------
-
-// --- WEAPON SKILLS ---
+/** Weapon skill text with placeholder values for each smelt tier. */
 export interface WeaponSkill {
-	description: string | TranslationKey; // e.g. "Increases ATK by {0}"
-	// Each entry in the array corresponds to a {0}, {1} placeholder in description
+	/** Supports placeholders such as `{0}` and `{1}`. */
+	description: string | TranslationKey;
+	/** One entry per placeholder used in `description`. */
 	params: SmeltValues[];
 }
 
 export type WeaponKind = "Standard" | "Consonance";
-// --- WEAPON MULTIPLIERS (The bottom list) ---
+
+/** Bottom-of-page multiplier entry shown in the weapon detail panel. */
 export interface WeaponMultipliers {
 	label: string;
 	value: number;
 	isPercentage?: boolean;
-	suffix?: string | TranslationKey; // e.g. "x 2", "shots/s", "m" or a translation key
-}
-// --- STAT BLOCKS ---
-interface BaseStats {
-	atk: number;        // Scales 1-80
-	critChance: number;      // Static percentage
-	critDamage: number;      // Static percentage
-	atkSpeed: number;        // Always 1
-	triggerProb: number;     // Percentage
+	/** Units or extra text such as `x 2`, `shots/s`, `m`, or a translation key. */
+	suffix?: string | TranslationKey;
 }
 
+/** Base combat stats shared by all weapons. */
+interface BaseStats {
+	atk: number;
+	critChance: number;
+	critDamage: number;
+	atkSpeed: number;
+	triggerProb: number;
+}
+
+/** Extra stats used by ranged weapons only. */
 interface RangedExtraStats {
 	multishot: number;
 	magCapacity?: number;
 	maxAmmo?: number;
-	ammoConversion?: number; // e.g. 60% -> 60
+	/** Stored as a raw percent value, for example `60` for `60%`. */
+	ammoConversion?: number;
 }
 
-// --- DISCRIMINATED UNIONS ---
 export interface MeleeWeapon extends BaseWeapon {
 	category: "Melee";
 	stats: BaseStats & { atkRange?: number };
@@ -55,7 +58,8 @@ interface BaseWeapon extends ReleaseMetadata {
 	element?: WeaponElement;
 	attackType: AttackType;
 	skill: WeaponSkill;
-	multipliers?: WeaponMultipliers[]; // Defaulted by weapon type if not provided, almost all ranged weapons have its own custom values instead of this defaults
+	/** Falls back to weapon-type defaults when omitted. */
+	multipliers?: WeaponMultipliers[];
 	weaponKind?: WeaponKind;
 	ownerCharacterId?: number;
 	ownerInternalName?: string;
@@ -69,10 +73,7 @@ export type ConsonanceWeapon = Weapon & {
 	ownerInternalName: string;
 	scalesWithCharacterLevel: true;
 };
-// #endregion -----------------------------WEAPONS-----------------------------
 
-
-// #region ----------------------------- Wedges -----------------------------
 export type WedgeType =
 	| "Character"
 	| "Melee"
@@ -82,18 +83,13 @@ export type WedgeType =
 
 export type WedgeCategory = "Standard" | "Core";
 
-/** 
-* Wedges have 11 possible states (Level 0 to Level 10).
-* Even if a lower rarity is capped at 3 or 5, we use the same array structure.
-*/
+/** Uses a fixed 11-slot structure for level 0 through level 10. */
 export type WedgeValues = number[];
 
-/** 
- * Represents the restrictions shown in "Suitable for" 
- */
+/** Restrictions shown in the "Suitable for" row. */
 export interface WedgeSuitability {
-	type: WedgeType; // e.g., "Character" or "Melee Weapon"
-	elements?: Element[];        // e.g., ["Anemo"]
+	type: WedgeType;
+	elements?: Element[];
 	modType?: WedgeModType;
 }
 
@@ -126,27 +122,16 @@ export interface DemonWedge extends ReleaseMetadata {
 	icon: string;
 	maxLevel: number;
 
-	/** 
-	 * The Tolerance cost (the number in the diamond).
-	 * Includes one entry per upgrade state from level 0 to maxLevel.
-	 */
+	/** Diamond cost for each upgrade state. */
 	toleranceCost: WedgeValues;
 
-	/** 
-	 * Suitable for: Characters, Anemo, etc. 
-	 */
+	/** Usage restrictions such as characters, elements, or weapon types. */
 	suitability: WedgeSuitability;
 
-	/** 
-	 * Main stats. 
-	 * Note: "Tolerance Cap +50" is treated as an attribute here.
-	 */
+	/** Main stat lines shown on the wedge card. */
 	attributes: WedgeAttribute[];
 
-	/** 
-	 * Effect shown on the wedge card.
-	 * Some effects use numeric placeholders, others inject text such as track names.
-	 */
+	/** Optional effect text shown on the wedge card. */
 	effect?: {
 		requiredCount?: number;
 		description: string | TranslationKey;
@@ -156,9 +141,7 @@ export interface DemonWedge extends ReleaseMetadata {
 	source: DemonWedgeSourceEntry[];
 	blueprintSources?: DemonWedgeSourceEntry[];
 }
-// #endregion ----------------------------- Wedges -----------------------------
 
-// #region ----------------------------- Geniemons -----------------------------
 export interface GeniemonSkill {
 	description: string | TranslationKey;
 	/** Cooldown in seconds. Use string for "To Be Updated" if data is missing. */
@@ -175,7 +158,7 @@ export type GeniemonVariantId =
 
 export interface GeniemonVariant {
 	id: GeniemonVariantId;
-	/** Optional override for the localized variant entry id, e.g. "4012". */
+	/** Optional override for the localized variant entry id. */
 	localeId?: string | number;
 	label?: string;
 	icon: string;
@@ -216,57 +199,55 @@ export interface ActiveGeniemon extends BaseGeniemon {
  */
 export interface InactiveGeniemon extends BaseGeniemon {
 	category: "Inactive";
-	/** List of potential traits this Geniemon can possess */
+	/** Potential traits this Geniemon can possess. */
 	traits: string[];
 }
 
 export type Geniemon = ActiveGeniemon | InactiveGeniemon;
-// #endregion ----------------------------- Geniemons -----------------------------
 
-// #region ----------------------------- Items -----------------------------
 export type ItemCategory =
-		| "Character"
-		| "Consumable"
-		| "Currency"
-		| "Fishing"
-		| "Gesture"
-		| "Material"
-		| "Music"
-		| "Pet"
-		| "Phantom"
-		| "Read"
-		| "Skill"
-		| "Weapon"
-		| (string & {});
+	| "Character"
+	| "Consumable"
+	| "Currency"
+	| "Fishing"
+	| "Gesture"
+	| "Material"
+	| "Music"
+	| "Pet"
+	| "Phantom"
+	| "Read"
+	| "Skill"
+	| "Weapon"
+	| (string & {});
 
 export type ItemType =
-		| "ActionPoint"
-		| "BattleItem"
-		| "CharExp"
-		| "Coin"
-		| "DraftConsume"
-		| "Dyeing"
-		| "EducationCharacter"
-		| "EducationSkill"
-		| "Fish"
-		| "FishingItem"
-		| "Impression"
-		| "Mod"
-		| "MountItem"
-		| "PetBreak"
-		| "PetExp"
-		| "PetFood"
-		| "Polarization"
-		| "QuestItem"
-		| "RareItem"
-		| "ReputationExp"
-		| "SelectionBox"
-		| "TreasureMap"
-		| "WeaponExp"
-		| "WeaponMaterial"
-		| "WeaponPolarization"
-		| "WeaponRecast"
-		| (string & {});
+	| "ActionPoint"
+	| "BattleItem"
+	| "CharExp"
+	| "Coin"
+	| "DraftConsume"
+	| "Dyeing"
+	| "EducationCharacter"
+	| "EducationSkill"
+	| "Fish"
+	| "FishingItem"
+	| "Impression"
+	| "Mod"
+	| "MountItem"
+	| "PetBreak"
+	| "PetExp"
+	| "PetFood"
+	| "Polarization"
+	| "QuestItem"
+	| "RareItem"
+	| "ReputationExp"
+	| "SelectionBox"
+	| "TreasureMap"
+	| "WeaponExp"
+	| "WeaponMaterial"
+	| "WeaponPolarization"
+	| "WeaponRecast"
+	| (string & {});
 
 export type ItemSourceKind =
 	| "dungeon"
@@ -325,4 +306,3 @@ export interface Item {
 	source?: ItemSourceEntry[];
 	effect?: ItemEffect;
 }
-// #endregion ----------------------------- Items -----------------------------

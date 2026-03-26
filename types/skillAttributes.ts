@@ -1,10 +1,8 @@
 /**
- * Centralized Skill Attribute keys from skills.json.
- * 
- * Using these constants provides:
- * 1. Autocomplete in IDE.
- * 2. Documentation (English description) on hover.
- * 3. Centralized translation keys (change once in JSON to reflect everywhere).
+ * Centralized translation keys for skill attributes from `skills.json`.
+ *
+ * Keeping the keys here gives contributors autocomplete, hover docs, and a
+ * single place to update aliases that map to the same localized entry.
  */
 export const SKILL_ATTR = {
 	/** ATK */
