@@ -1,6 +1,5 @@
 ﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
-// Auto-generated draft from wedge_snippets for group 'Eldritch Lilith's'
 export const ELDRITCH_LILITH_WEDGES = createDemonWedgeGroup([
 	{
 		id: 15004,

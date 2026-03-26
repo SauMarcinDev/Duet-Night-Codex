@@ -1,6 +1,5 @@
 ﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
-// Auto-generated draft from wedge_snippets for group 'Pan's'
 export const PAN_WEDGES = createDemonWedgeGroup([
 	{
 		id: 31204,

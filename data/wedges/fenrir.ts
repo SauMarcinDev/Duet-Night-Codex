@@ -1,6 +1,5 @@
 ﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
-// Auto-generated draft from wedge_snippets for group 'Fenrir's'
 export const FENRIR_WEDGES = createDemonWedgeGroup([
 	{
 		id: 32201,

@@ -1,6 +1,5 @@
 ﻿import { createDemonWedgeGroup } from '@/data/wedges/_helpers';
 
-// Auto-generated draft from wedge_snippets for group 'Feathered Serpent's'
 export const FEATHERED_SERPENT_WEDGES = createDemonWedgeGroup([
 	{
 		id: 31513,
