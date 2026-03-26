@@ -15,5 +15,5 @@ export function getLocalizedElementName(
 export function getElementAssetKey(
   element: WeaponElement | Element | string | undefined,
 ): string {
-  return element === "Non" ? "Neutral" : String(element ?? "");
+  return element === "Non" ? "Non" : String(element ?? "");
 }

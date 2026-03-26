@@ -48,7 +48,7 @@ export type AllGameAttribute =
 	| "AmmoConversion"
 	| "Damage";
 
-/** Includes the weapon-only neutral element. */
+/** Includes the weapon-only Non element. */
 export type WeaponElement = Element | "Non";
 
 export type Rarity = 1 | 2 | 3 | 4 | 5;
