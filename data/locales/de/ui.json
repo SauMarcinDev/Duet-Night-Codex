@@ -471,17 +471,19 @@
       "stepExp": "EXP pro Stufe",
       "totalCumulativeExp": "Gesamte kumulative EXP"
     },
-    "introns": {
-      "level": "Intron-Stufe {level}",
-      "levels": {
-        "1": "Intron I",
-        "2": "Intron II",
-        "3": "Intron III",
-        "4": "Intron IV",
-        "5": "Intron V",
-        "6": "Intron VI"
-      }
-    },
+	    "introns": {
+	      "level": "Intron-Stufe {level}",
+	      "soon": "Demnächst",
+	      "levels": {
+	        "1": "Intron I",
+	        "2": "Intron II",
+	        "3": "Intron III",
+	        "4": "Intron IV",
+	        "5": "Intron V",
+	        "6": "Intron VI",
+	        "7": "Intron VII"
+	      }
+	    },
     "skillTraining": {
       "extraEffect": "Zusatzeffekt",
       "teamSynergy": "Team-Synergie",

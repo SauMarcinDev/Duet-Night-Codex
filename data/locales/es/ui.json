@@ -471,17 +471,19 @@
       "stepExp": "EXP por nivel",
       "totalCumulativeExp": "EXP acumulada total"
     },
-    "introns": {
-      "level": "Intron nivel {level}",
-      "levels": {
-        "1": "Intron I",
-        "2": "Intron II",
-        "3": "Intron III",
-        "4": "Intron IV",
-        "5": "Intron V",
-        "6": "Intron VI"
-      }
-    },
+	    "introns": {
+	      "level": "Intron nivel {level}",
+	      "soon": "Próximamente",
+	      "levels": {
+	        "1": "Intron I",
+	        "2": "Intron II",
+	        "3": "Intron III",
+	        "4": "Intron IV",
+	        "5": "Intron V",
+	        "6": "Intron VI",
+	        "7": "Intron VII"
+	      }
+	    },
     "skillTraining": {
       "extraEffect": "Efecto extra",
       "teamSynergy": "Sinergia de equipo",

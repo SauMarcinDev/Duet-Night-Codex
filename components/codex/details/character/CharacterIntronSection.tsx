@@ -51,7 +51,7 @@ export function CharacterIntronSection({
 							const intronDescriptionKey = String(intron.description);
 							const rawDescription =
 								intronDescriptionKey.trim().length === 0 && level === 7
-									? "Soon"
+									? t("ui.characterDetail.introns.soon") || "Soon"
 									: t(intronDescriptionKey, params) || intronDescriptionKey;
 
 						return (

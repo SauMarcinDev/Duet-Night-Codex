@@ -471,7 +471,8 @@
       "stepExp": "EXP par palier",
       "totalCumulativeExp": "EXP cumulée totale"
     },
-    "introns": {
+	    "introns": {
+	      "soon": "Bientôt",
       "level": "Niveau d’Intron {level}",
       "levels": {
         "1": "Intron I",
@@ -479,7 +480,8 @@
         "3": "Intron III",
         "4": "Intron IV",
         "5": "Intron V",
-        "6": "Intron VI"
+	        "6": "Intron VI",
+	        "7": "Intron VII"
       }
     },
     "skillTraining": {
