@@ -139,7 +139,10 @@ export function GeniemonDetail({
   const visibleInactiveTraits = useMemo(
     () => "activeSkill" in entity
       ? []
-      : entity.traits.filter((trait) => isInactiveGeniemonTraitAvailableAtRarity(trait, selectedTraitRarity)),
+      : entity.traits
+        .filter((trait) => isInactiveGeniemonTraitAvailableAtRarity(trait, selectedTraitRarity))
+        .slice()
+        .reverse(),
     [entity, selectedTraitRarity]
   );
   const handleVariantSelect = useCallback((variantId: string) => {
