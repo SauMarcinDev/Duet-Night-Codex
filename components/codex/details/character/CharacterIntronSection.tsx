@@ -1,9 +1,13 @@
-import { Character, Intron } from "@/types";
+import { CHARACTER_INTRON_LEVELS, Character, Intron } from "@/types";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 
 type Translator = (key: string, params?: Record<string, string | number>) => string | null;
+type CharacterIntronEntry = {
+	level: (typeof CHARACTER_INTRON_LEVELS)[number];
+	intron: Intron;
+};
 
 export function CharacterIntronSection({
 	character,
@@ -12,14 +16,12 @@ export function CharacterIntronSection({
 	character: Character;
 	t: Translator;
 }) {
-	const introns = [
-		{ level: 1, intron: character.introns?.iLvl1 },
-		{ level: 2, intron: character.introns?.iLvl2 },
-		{ level: 3, intron: character.introns?.iLvl3 },
-		{ level: 4, intron: character.introns?.iLvl4 },
-		{ level: 5, intron: character.introns?.iLvl5 },
-		{ level: 6, intron: character.introns?.iLvl6 },
-	].filter(item => item.intron !== undefined) as Array<{ level: number, intron: Intron }>;
+	const introns = CHARACTER_INTRON_LEVELS
+		.map<CharacterIntronEntry | null>(level => {
+			const intron = character.introns[level];
+			return intron ? { level, intron } : null;
+		})
+		.filter((item): item is CharacterIntronEntry => item !== null);
 
 	if (introns.length === 0) return null;
 
@@ -29,14 +31,14 @@ export function CharacterIntronSection({
 				<h2 className="heading-bar text-2xl mb-4">
           {t("ui.characterDetail.panels.introns") || "Introns"}
         </h2>
-				<div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2 lg:grid-cols-3">
-					{introns.map(({ level, intron }) => {
-						const params: Record<string, string | number> = {};
-						if (Array.isArray(intron.values)) {
-							intron.values.forEach((val, idx) => {
-								const isPct = Array.isArray(intron.isPercentage)
-									? intron.isPercentage[idx]
-									: !!intron.isPercentage;
+					<div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2 lg:grid-cols-3">
+						{introns.map(({ level, intron }) => {
+							const params: Record<string, string | number> = {};
+							if (Array.isArray(intron.values)) {
+								intron.values.forEach((val: number, idx: number) => {
+									const isPct = Array.isArray(intron.isPercentage)
+										? intron.isPercentage[idx]
+										: !!intron.isPercentage;
 								params[idx.toString()] = isPct ? `${val}%` : val;
 							});
 						} else if (intron.values !== undefined) {
@@ -46,7 +48,11 @@ export function CharacterIntronSection({
 							params["0"] = isPct ? `${intron.values}%` : intron.values;
 						}
 
-						const rawDescription = t(String(intron.description), params) || String(intron.description);
+							const intronDescriptionKey = String(intron.description);
+							const rawDescription =
+								intronDescriptionKey.trim().length === 0 && level === 7
+									? "Soon"
+									: t(intronDescriptionKey, params) || intronDescriptionKey;
 
 						return (
 							<div

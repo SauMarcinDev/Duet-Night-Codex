@@ -241,28 +241,28 @@ export const HEITAO: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: [8, 12],
 			isPercentage: [true, false]
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 30,
 			isPercentage: true
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: 20,
 			isPercentage: true
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: 25,
 			isPercentage: true

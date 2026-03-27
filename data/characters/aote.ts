@@ -197,28 +197,28 @@ export const AOTE: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: [60, 24],
 			isPercentage: [true, false]
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 50,
 			isPercentage: true
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: 35,
 			isPercentage: true
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: 20,
 			isPercentage: true

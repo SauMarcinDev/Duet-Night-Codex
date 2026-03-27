@@ -219,26 +219,26 @@ export const FEINA: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: 6,
 			isPercentage: true
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: [2, 1],
 			isPercentage: true
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: 24,
 			isPercentage: true

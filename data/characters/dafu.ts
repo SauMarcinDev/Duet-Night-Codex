@@ -211,26 +211,26 @@ export const DAFU: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: 10,
 			isPercentage: true
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 3
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: 1
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: [7, 12, 3],
 			isPercentage: [true, false]

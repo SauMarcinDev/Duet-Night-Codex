@@ -349,6 +349,7 @@ Common character-side translation keys:
 - `skills.<skillId>.description`
 - `introns.iLvl1`
 - `introns.iLvl2`
+- Character data now maps introns by numeric level keys: `introns: { 1: {...}, 2: {...} }`
 
 See [`../locales/README.md`](../locales/README.md) for the localization workflow.
 

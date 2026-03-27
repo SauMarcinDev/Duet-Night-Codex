@@ -198,29 +198,32 @@ export const SHUIMU: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: 30,
 			isPercentage: true,
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
-			description: "introns.iLvl6",
-			values: [3, 15, 50],
-			isPercentage: [true, false]
+			6: {
+				description: "introns.iLvl6",
+				values: [3, 15, 50],
+				isPercentage: [true, false]
+			},
+			7: {
+				description: "",
+			},
 		},
-	},
 	profileStats: {
 		gender: "Female",
 		birthplace: "profile.birthplace",

@@ -1,4 +1,4 @@
-﻿import { SHARED_NODES } from "../shared/statBoosts";
+import { SHARED_NODES } from "../shared/statBoosts";
 import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const driftOfYouth: LevelableNode = {
@@ -260,28 +260,28 @@ export const KEZHOU: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: 0.7,
 			isPercentage: true,
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: [90, 5, 2, 1],
 			isPercentage: [true, false],
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: [25, 25],
 			isPercentage: [true, false],
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: [3, 12],
 			isPercentage: [true, false],

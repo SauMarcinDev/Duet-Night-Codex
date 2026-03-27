@@ -198,12 +198,12 @@ export const KAMI: Character = {
 		},
 	},
 	introns: {
-		iLvl1: { description: "introns.iLvl1" },
-		iLvl2: { description: "introns.iLvl2" },
-		iLvl3: { description: "introns.iLvl3" },
-		iLvl4: { description: "introns.iLvl4" },
-		iLvl5: { description: "introns.iLvl5" },
-		iLvl6: { description: "introns.iLvl6" },
+		1: { description: "introns.iLvl1" },
+		2: { description: "introns.iLvl2" },
+		3: { description: "introns.iLvl3" },
+		4: { description: "introns.iLvl4" },
+		5: { description: "introns.iLvl5" },
+		6: { description: "introns.iLvl6" },
 	},
 	profileStats: {
 		gender: "Female",

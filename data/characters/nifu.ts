@@ -232,28 +232,28 @@ export const NIFU: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: [15, 65],
 			isPercentage: true
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 75,
 			isPercentage: true
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: [50, 25],
 			isPercentage: true
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: 25,
 			isPercentage: true

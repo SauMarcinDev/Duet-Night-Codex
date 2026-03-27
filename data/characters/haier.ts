@@ -210,30 +210,33 @@ export const HAIER: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: 30,
 			isPercentage: true
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 0.4,
 			isPercentage: true
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
-			description: "introns.iLvl6",
-			values: [5]
+			6: {
+				description: "introns.iLvl6",
+				values: [5]
+			},
+			7: {
+				description: "",
+			},
 		},
-	},
 	profileStats: {
 		gender: "Female",
 		birthplace: "profile.birthplace",

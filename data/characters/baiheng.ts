@@ -236,27 +236,27 @@ export const BAIHENG: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: 30,
 			isPercentage: true
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 3,
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: [3, 12],
 			isPercentage: [false, true]
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: 220,
 			isPercentage: true

@@ -226,28 +226,28 @@ export const YUMING: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: [0.6, 30, 8],
 			isPercentage: [false, true, false],
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 			values: 160,
 			isPercentage: true,
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: [12, 36],
 			isPercentage: true,
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: [25, 6, 130, 6],
 			isPercentage: [true, false, true, false],

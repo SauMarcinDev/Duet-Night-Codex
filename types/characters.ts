@@ -74,6 +74,9 @@ export interface AdvancedStats {
 	morale: number;
 	resolve: number;
 }
+export const CHARACTER_INTRON_LEVELS = [1, 2, 3, 4, 5, 6, 7] as const;
+export type IntronLevel = typeof CHARACTER_INTRON_LEVELS[number];
+export type CharacterIntrons = Partial<Record<IntronLevel, Intron>>;
 /** Advanced stats that can be used as scaling references. */
 export type AdvancedStatScaling = Exclude<keyof AdvancedStats, "morale" | "resolve">;
 export interface Character extends ReleaseMetadata {
@@ -101,14 +104,7 @@ export interface Character extends ReleaseMetadata {
 	};
 	advancedStats: AdvancedStats;
 	characterSkillTree: SkillTree;
-	introns: {
-		iLvl1: Intron;
-		iLvl2: Intron;
-		iLvl3: Intron;
-		iLvl4: Intron;
-		iLvl5: Intron;
-		iLvl6: Intron;
-	}
+	introns: CharacterIntrons;
 	profileStats: {
 		gender: "Male" | "Female";
 		birthplace: string | TranslationKey;
@@ -118,7 +114,7 @@ export interface Character extends ReleaseMetadata {
 		traits: CharacterTraits[];
 	}
 	recommendedAttr: GameAttribute[]
-}
+	}
 
 
 /** Metadata used to describe skill tree nodes and formulas. */

@@ -1,4 +1,4 @@
-﻿import { SHARED_NODES } from "../shared/statBoosts";
+import { SHARED_NODES } from "../shared/statBoosts";
 import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const inTheNameOfPatience: LevelableNode = {
@@ -290,25 +290,25 @@ export const BAONU: Character = {
 		}
 	},
 	introns: {
-		iLvl1: {
+		1: {
 			description: "introns.iLvl1",
 			values: [35, 15],
 			isPercentage: [true, false]
 		},
-		iLvl2: {
+		2: {
 			description: "introns.iLvl2",
 		},
-		iLvl3: {
+		3: {
 			description: "introns.iLvl3",
 		},
-		iLvl4: {
+		4: {
 			description: "introns.iLvl4",
 			values: 5
 		},
-		iLvl5: {
+		5: {
 			description: "introns.iLvl5",
 		},
-		iLvl6: {
+		6: {
 			description: "introns.iLvl6",
 			values: [30, 15],
 			isPercentage: [true, false]
