@@ -19,6 +19,8 @@ type CodexSettingsContextValue = {
   maxSkillAttributeDecimals: number;
   applyWeaponSkillEffectsByDefault: boolean;
   setApplyWeaponSkillEffectsByDefault: (value: boolean) => void;
+  showCharacterSkinSelectors: boolean;
+  setShowCharacterSkinSelectors: (value: boolean) => void;
   showUnreleasedContent: boolean;
   setShowUnreleasedContent: (value: boolean) => void;
   showInternalIds: boolean;
@@ -53,6 +55,7 @@ export function CodexSettingsProvider({
 }) {
   const [skillAttributeDecimals, setSkillAttributeDecimalsState] = useState(DEFAULT_CODEX_SETTINGS.skillAttributeDecimals);
   const [applyWeaponSkillEffectsByDefault, setApplyWeaponSkillEffectsByDefault] = useState(DEFAULT_CODEX_SETTINGS.applyWeaponSkillEffectsByDefault);
+  const [showCharacterSkinSelectors, setShowCharacterSkinSelectors] = useState(DEFAULT_CODEX_SETTINGS.showCharacterSkinSelectors);
   const [showUnreleasedContent, setShowUnreleasedContent] = useState(DEFAULT_CODEX_SETTINGS.showUnreleasedContent);
   const [showInternalIds, setShowInternalIds] = useState(DEFAULT_CODEX_SETTINGS.showInternalIds);
   const [showInternalNames, setShowInternalNames] = useState(DEFAULT_CODEX_SETTINGS.showInternalNames);
@@ -80,6 +83,7 @@ export function CodexSettingsProvider({
 
       setSkillAttributeDecimalsState(clampDecimals(parsedSettings.skillAttributeDecimals));
       setApplyWeaponSkillEffectsByDefault(parsedSettings.applyWeaponSkillEffectsByDefault);
+      setShowCharacterSkinSelectors(parsedSettings.showCharacterSkinSelectors);
       setShowUnreleasedContent(parsedSettings.showUnreleasedContent);
       setShowInternalIds(parsedSettings.showInternalIds);
       setShowInternalNames(parsedSettings.showInternalNames);
@@ -102,6 +106,7 @@ export function CodexSettingsProvider({
       const persistedSettings: PersistedCodexSettings = {
         skillAttributeDecimals,
         applyWeaponSkillEffectsByDefault,
+        showCharacterSkinSelectors,
         showUnreleasedContent,
         showInternalIds,
         showInternalNames,
@@ -116,7 +121,7 @@ export function CodexSettingsProvider({
     } catch {
       // Ignore persistence errors (e.g. private mode or storage quota).
     }
-  }, [applyWeaponSkillEffectsByDefault, compactCards, hasLoadedSettings, highContrast, showInternalIds, showInternalNames, showUnreleasedContent, showWedgesSimpleName, skillAttributeDecimals, useTrackShapeAsName, useVividRarityTheme]);
+  }, [applyWeaponSkillEffectsByDefault, compactCards, hasLoadedSettings, highContrast, showCharacterSkinSelectors, showInternalIds, showInternalNames, showUnreleasedContent, showWedgesSimpleName, skillAttributeDecimals, useTrackShapeAsName, useVividRarityTheme]);
 
   const value = useMemo<CodexSettingsContextValue>(
     () => ({
@@ -126,6 +131,8 @@ export function CodexSettingsProvider({
       maxSkillAttributeDecimals: MAX_DECIMALS,
       applyWeaponSkillEffectsByDefault,
       setApplyWeaponSkillEffectsByDefault,
+      showCharacterSkinSelectors,
+      setShowCharacterSkinSelectors,
       showUnreleasedContent,
       setShowUnreleasedContent,
       showInternalIds,
@@ -144,7 +151,7 @@ export function CodexSettingsProvider({
       setCompactCards,
       hasLoadedSettings,
     }),
-    [applyWeaponSkillEffectsByDefault, compactCards, hasLoadedSettings, highContrast, showInternalIds, showInternalNames, showUnreleasedContent, showWedgesSimpleName, skillAttributeDecimals, useTrackShapeAsName, useVividRarityTheme]
+    [applyWeaponSkillEffectsByDefault, compactCards, hasLoadedSettings, highContrast, showCharacterSkinSelectors, showInternalIds, showInternalNames, showUnreleasedContent, showWedgesSimpleName, skillAttributeDecimals, useTrackShapeAsName, useVividRarityTheme]
   );
 
   return <CodexSettingsContext.Provider value={value}>{children}</CodexSettingsContext.Provider>;

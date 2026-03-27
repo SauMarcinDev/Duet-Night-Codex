@@ -60,7 +60,7 @@ export function CharacterSidebarPanel({
   activeSkinName,
   activeSkinDescription,
 }: CharacterSidebarPanelProps) {
-  const { showInternalIds, showInternalNames } = useCodexSettings();
+  const { showCharacterSkinSelectors, showInternalIds, showInternalNames } = useCodexSettings();
   const hasHydrated = useHydratedFlag();
 
   const shouldShowInternalIds = hasHydrated && showInternalIds;
@@ -118,7 +118,7 @@ export function CharacterSidebarPanel({
             </span>
           </p>
 
-          {skinOptions.length > 1 && (
+          {showCharacterSkinSelectors && skinOptions.length > 1 && (
             <div className="mt-2.5 flex flex-col gap-2 sm:mt-3">
               <CharacterSkinSelector
                 options={skinOptions}

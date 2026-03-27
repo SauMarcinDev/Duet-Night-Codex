@@ -357,6 +357,8 @@ export function CodexSettingsDialog({ onClose }: CodexSettingsDialogProps) {
     maxSkillAttributeDecimals,
     applyWeaponSkillEffectsByDefault,
     setApplyWeaponSkillEffectsByDefault,
+    showCharacterSkinSelectors,
+    setShowCharacterSkinSelectors,
     showUnreleasedContent,
     setShowUnreleasedContent,
     showInternalIds,
@@ -526,6 +528,18 @@ export function CodexSettingsDialog({ onClose }: CodexSettingsDialogProps) {
               )}
               value={applyWeaponSkillEffectsByDefault}
               onChange={setApplyWeaponSkillEffectsByDefault}
+            />
+            <ToggleRow
+              label={tt(
+                "ui.codexSettings.toggles.showCharacterSkinSelectors.label",
+                "Show character skin selectors"
+              )}
+              description={tt(
+                "ui.codexSettings.toggles.showCharacterSkinSelectors.description",
+                "Display the skin switcher on character cards and detail pages."
+              )}
+              value={showCharacterSkinSelectors}
+              onChange={setShowCharacterSkinSelectors}
             />
             <ToggleRow
               label={tt(

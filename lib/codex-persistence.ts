@@ -17,6 +17,7 @@ export type PersistedArchiveState = {
 export type PersistedCodexSettings = {
   skillAttributeDecimals: number;
   applyWeaponSkillEffectsByDefault: boolean;
+  showCharacterSkinSelectors: boolean;
   showUnreleasedContent: boolean;
   showInternalIds: boolean;
   showInternalNames: boolean;
@@ -33,6 +34,7 @@ export const ARCHIVE_STATE_STORAGE_PREFIX = "archive-grid-state:v1";
 export const DEFAULT_CODEX_SETTINGS: PersistedCodexSettings = {
   skillAttributeDecimals: 2,
   applyWeaponSkillEffectsByDefault: true,
+  showCharacterSkinSelectors: true,
   showUnreleasedContent: false,
   showInternalIds: false,
   showInternalNames: false,
@@ -119,6 +121,10 @@ export function parsePersistedCodexSettings(value: unknown): PersistedCodexSetti
     applyWeaponSkillEffectsByDefault: sanitizeBoolean(
       parsed.applyWeaponSkillEffectsByDefault,
       DEFAULT_CODEX_SETTINGS.applyWeaponSkillEffectsByDefault
+    ),
+    showCharacterSkinSelectors: sanitizeBoolean(
+      parsed.showCharacterSkinSelectors,
+      DEFAULT_CODEX_SETTINGS.showCharacterSkinSelectors
     ),
     showUnreleasedContent: sanitizeBoolean(parsed.showUnreleasedContent, DEFAULT_CODEX_SETTINGS.showUnreleasedContent),
     showInternalIds: sanitizeBoolean(parsed.showInternalIds, DEFAULT_CODEX_SETTINGS.showInternalIds),

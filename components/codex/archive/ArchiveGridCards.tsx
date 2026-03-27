@@ -54,7 +54,7 @@ function ArchiveEntryCard({
 }) {
   const { entry, displayName, displaySubtitle, imageBases, internalName, releaseStatus } = preparedEntry;
   const currentLocale = useCurrentLocale();
-  const { highContrast, showInternalIds, showInternalNames, showWedgesSimpleName, useVividRarityTheme } = useCodexSettings();
+  const { highContrast, showCharacterSkinSelectors, showInternalIds, showInternalNames, showWedgesSimpleName, useVividRarityTheme } = useCodexSettings();
   const rarityColor = getRarityColor(entry.rarity);
   const isChar = kind === "characters";
   const isGeniemon = kind === "geniemons";
@@ -271,6 +271,18 @@ function ArchiveEntryCard({
             }
           />
         </Link>
+
+      {isChar && hasCharacterSkinChoices && showCharacterSkinSelectors && (
+        <div className="pointer-events-none absolute inset-x-0 bottom-3 z-30 flex justify-center px-2">
+          <CharacterSkinSelector
+            options={skinSelectorOptions}
+              selectedId={selectedSkinId}
+              onSelect={setSelectedSkinId}
+              className="pointer-events-auto"
+              compact
+            />
+          </div>
+        )}
       </div>
 
       {imageVariants.length > 1 && (
@@ -296,17 +308,6 @@ function ArchiveEntryCard({
               );
             })}
           </div>
-        </div>
-      )}
-
-      {isChar && hasCharacterSkinChoices && (
-        <div className="absolute inset-x-0 z-30 flex justify-center px-2" style={{ top: 12 }}>
-          <CharacterSkinSelector
-            options={skinSelectorOptions}
-            selectedId={selectedSkinId}
-            onSelect={setSelectedSkinId}
-            compact
-          />
         </div>
       )}
 
