@@ -86,7 +86,8 @@ export function createCodexPageMetadata({
 }: CodexPageMetadataOptions): Metadata {
   const codexBrandName = getCodexBrandName(locale);
   const gameFullName = getGameFullName(locale);
-  const pageTitle = title?.trim() || codexBrandName;
+  const normalizedTitle = title?.trim() || null;
+  const pageTitle = normalizedTitle || codexBrandName;
   const pageDescription =
     description?.trim()
     || `Community-driven ${gameFullName} database and codex.`;
@@ -95,7 +96,7 @@ export function createCodexPageMetadata({
   const resolvedImage = image?.trim() ? resolveAbsoluteUrl(siteUrl, image.trim()) : null;
 
   return {
-    title: title?.trim() || undefined,
+    ...(normalizedTitle ? { title: normalizedTitle } : {}),
     description: pageDescription,
     alternates: {
       canonical: canonicalPath,

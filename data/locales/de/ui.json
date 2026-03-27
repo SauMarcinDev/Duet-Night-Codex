@@ -369,6 +369,10 @@
     }
   },
   "home": {
+    "page": {
+      "title": "Start",
+      "description": "Dein offener Guide für Duet Night Abyss - Charaktere, Waffen, Zeitleisten und alles dazwischen."
+    },
     "hero": {
       "badge": "Community-Kodex",
       "subtitle": "Dein Open-Source-Guide für Duet Night Abyss - Charaktere, Waffen, Zeitleisten und alles dazwischen."

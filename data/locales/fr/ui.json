@@ -369,6 +369,10 @@
     }
   },
   "home": {
+    "page": {
+      "title": "Accueil",
+      "description": "Votre guide ouvert de Duet Night Abyss : personnages, armes, chronologies et tout le reste."
+    },
     "hero": {
       "badge": "Codex communautaire",
       "subtitle": "Votre guide open source de Duet Night Abyss : personnages, armes, chronologies et tout le reste."

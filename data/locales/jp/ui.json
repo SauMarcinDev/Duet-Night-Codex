@@ -369,6 +369,10 @@
     }
   },
   "home": {
+    "page": {
+      "title": "ホーム",
+      "description": "Duet Night Abyssのキャラクター、武器、タイムラインなどをまとめた公開ガイドです。"
+    },
     "hero": {
       "badge": "コミュニティコーデックス",
       "subtitle": "Duet Night Abyssのキャラクター、武器、タイムラインなどをまとめたオープンソースガイド。"

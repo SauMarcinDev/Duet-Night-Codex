@@ -144,10 +144,11 @@ export async function generateMetadata({
   const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
   return createCodexPageMetadata({
     locale,
+    title: getNestedTranslation(uiDictionary, "ui.home.page.title", "Home") || "Home",
     path: "/",
     description: getNestedTranslation(
       uiDictionary,
-      "ui.home.hero.subtitle",
+      "ui.home.page.description",
       `Your source-available guide to ${getGameFullName(locale)} - characters, weapons, timelines, and everything in between.`
     ),
   });

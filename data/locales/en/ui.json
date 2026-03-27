@@ -369,6 +369,10 @@
     }
   },
   "home": {
+    "page": {
+      "title": "Home",
+      "description": "Your source-available guide to Duet Night Abyss - characters, weapons, timelines, and everything in between."
+    },
     "hero": {
       "badge": "Community Codex",
       "subtitle": "Your open-source guide to Duet Night Abyss - characters, weapons, timelines, and everything in between."
