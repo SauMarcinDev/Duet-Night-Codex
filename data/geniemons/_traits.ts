@@ -6,8 +6,12 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     description: "description",
     iconKey: "Trait_World",
     availableRarities: [5, 4, 3],
-    valueKind: "meters",
-    values: {},
+    valueKind: "flat",
+    values: {
+      5: 6,
+      4: 4,
+      3: 2
+    },
   },
   // Frugal
   {
@@ -17,7 +21,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_World",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 15,
+      4: 10,
+      3: 5
+    },
   },
   // Wise
   {
@@ -26,8 +34,12 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     description: "description",
     iconKey: "Trait_Battle",
     availableRarities: [5, 4, 3],
-    valueKind: "flat",
-    values: {},
+    valueKind: "percent",
+    values: {
+      5: 15,
+      4: 10,
+      3: 5
+    },
   },
   // Tenacious
   {
@@ -37,10 +49,10 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Battle",
     availableRarities: [5],
     valueKind: "flat",
-    values: {},
+    values: { 5: 1 },
   },
-  // Agile
-  {
+  // Agile (UNRELEASED)
+  /*{
     id: 1005,
     name: "name",
     description: "description",
@@ -48,7 +60,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     availableRarities: [5, 4, 3],
     valueKind: "percent",
     values: {},
-  },
+  },*/
   // Impatient
   {
     id: 1006,
@@ -57,7 +69,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Speed",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 6,
+      4: 4,
+      3: 2
+    },
   },
   // Swift
   {
@@ -67,7 +83,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Speed",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 6,
+      4: 4,
+      3: 2
+    },
   },
   // Chubby
   {
@@ -77,7 +97,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Speed",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 12,
+      4: 8,
+      3: 4
+    },
   },
   // Vigilant
   {
@@ -86,8 +110,12 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     description: "description",
     iconKey: "Trait_Speed",
     availableRarities: [5, 4, 3],
-    valueKind: "seconds",
-    values: {},
+    valueKind: "percent",
+    values: {
+      5: 15,
+      4: 10,
+      3: 5
+    },
   },
   // Fierce
   {
