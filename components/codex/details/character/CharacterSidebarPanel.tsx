@@ -118,15 +118,22 @@ export function CharacterSidebarPanel({
             </span>
           </p>
 
-          {showCharacterSkinSelectors && skinOptions.length > 1 && (
-            <div className="mt-2.5 flex flex-col gap-2 sm:mt-3">
-              <CharacterSkinSelector
-                options={skinOptions}
-                selectedId={selectedSkinId}
-                onSelect={onSkinSelect}
-              />
-              {(activeSkinName || activeSkinDescription) ? (
-                <div className="rounded-lg border border-[rgba(229,180,92,0.18)] bg-[linear-gradient(180deg,rgba(66,45,17,0.22)_0%,rgba(37,25,11,0.18)_100%)] px-3 py-2.5">
+	          {showCharacterSkinSelectors && skinOptions.length > 1 && (
+	            <div className="mt-2.5 flex flex-col gap-2 sm:mt-3">
+	              <div className="flex flex-wrap items-center gap-2">
+	                <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+	                  {t("ui.characterDetail.skinSelector.label") || "Skin:"}
+	                </p>
+	                <CharacterSkinSelector
+	                  options={skinOptions}
+	                  selectedId={selectedSkinId}
+	                  onSelect={onSkinSelect}
+	                  compact
+	                  className="self-start"
+	                />
+	              </div>
+	              {(activeSkinName || activeSkinDescription) ? (
+	                <div className="rounded-lg border border-[rgba(229,180,92,0.18)] bg-[linear-gradient(180deg,rgba(66,45,17,0.22)_0%,rgba(37,25,11,0.18)_100%)] px-3 py-2.5">
                   {activeSkinName ? (
                     <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[rgba(244,208,129,0.94)]">
                       {activeSkinName}

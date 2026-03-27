@@ -519,6 +519,9 @@
       "openWeaponDetail": "打開完整武器詳情",
       "baseStats": "基礎屬性",
       "preferenceAtkBadge": "偏好 +20% ATK"
+    },
+    "skinSelector": {
+      "label": "???"
     }
   },
   "weaponDetail": {

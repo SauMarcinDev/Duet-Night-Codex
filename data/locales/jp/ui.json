@@ -519,6 +519,9 @@
       "openWeaponDetail": "武器詳細を開く",
       "baseStats": "基礎ステータス",
       "preferenceAtkBadge": "適性 +20% ATK"
+    },
+    "skinSelector": {
+      "label": "???:"
     }
   },
   "weaponDetail": {

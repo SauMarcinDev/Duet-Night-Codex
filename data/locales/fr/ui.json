@@ -485,8 +485,8 @@
       "stepExp": "EXP par palier",
       "totalCumulativeExp": "EXP cumulée totale"
     },
-	    "introns": {
-	      "soon": "Bientôt",
+    "introns": {
+      "soon": "Bientôt",
       "level": "Niveau d’Intron {level}",
       "levels": {
         "1": "Intron I",
@@ -494,8 +494,8 @@
         "3": "Intron III",
         "4": "Intron IV",
         "5": "Intron V",
-	        "6": "Intron VI",
-	        "7": "Intron VII"
+        "6": "Intron VI",
+        "7": "Intron VII"
       }
     },
     "skillTraining": {
@@ -519,6 +519,9 @@
       "openWeaponDetail": "Ouvrir la fiche complète de l'arme",
       "baseStats": "Stats de base",
       "preferenceAtkBadge": "Préférence +20 % ATQ"
+    },
+    "skinSelector": {
+      "label": "Skin :"
     }
   },
   "weaponDetail": {

@@ -485,19 +485,19 @@
       "stepExp": "Step EXP",
       "totalCumulativeExp": "Total Cumulative EXP"
     },
-	    "introns": {
-	      "level": "Intron Level {level}",
-	      "soon": "Soon",
-	      "levels": {
-	        "1": "Intron I",
-	        "2": "Intron II",
-	        "3": "Intron III",
-	        "4": "Intron IV",
-	        "5": "Intron V",
-	        "6": "Intron VI",
-	        "7": "Intron VII"
-	      }
-	    },
+    "introns": {
+      "level": "Intron Level {level}",
+      "soon": "Soon",
+      "levels": {
+        "1": "Intron I",
+        "2": "Intron II",
+        "3": "Intron III",
+        "4": "Intron IV",
+        "5": "Intron V",
+        "6": "Intron VI",
+        "7": "Intron VII"
+      }
+    },
     "skillTraining": {
       "extraEffect": "Extra Effect",
       "teamSynergy": "Team Synergy",
@@ -519,6 +519,9 @@
       "openWeaponDetail": "Open Full Weapon Detail",
       "baseStats": "Base Stats",
       "preferenceAtkBadge": "Preference +20% ATK"
+    },
+    "skinSelector": {
+      "label": "Skin:"
     }
   },
   "weaponDetail": {

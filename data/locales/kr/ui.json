@@ -519,6 +519,9 @@
       "openWeaponDetail": "전체 무기 상세 열기",
       "baseStats": "기본 스탯",
       "preferenceAtkBadge": "선호 +20% ATK"
+    },
+    "skinSelector": {
+      "label": "??:"
     }
   },
   "weaponDetail": {
