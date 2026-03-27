@@ -9,63 +9,63 @@
     "inactiveTraits": {
         "1001": {
             "name": "탐식",
-            "description": "습득 범위+#1m"
+            "description": "습득 범위+{0}m"
         },
         "1002": {
             "name": "절검",
-            "description": "아이템 드롭 확률 #1 상승"
+            "description": "아이템 드롭 확률 {0} 상승"
         },
         "1003": {
             "name": "총명",
-            "description": "적 처치 시 획득하는 경험치+#1"
+            "description": "적 처치 시 획득하는 경험치+{0}"
         },
         "1004": {
             "name": "완강",
-            "description": "부활 횟수+#1"
+            "description": "부활 횟수+{0}"
         },
         "1005": {
             "name": "민첩",
-            "description": "이동 속도+#1"
+            "description": "이동 속도+{0}"
         },
         "1006": {
             "name": "조급",
-            "description": "점프 속도+#1"
+            "description": "점프 속도+{0}"
         },
         "1007": {
             "name": "신행",
-            "description": "스파이럴 점프 속도+#1"
+            "description": "스파이럴 점프 속도+{0}"
         },
         "1008": {
             "name": "윤택",
-            "description": "슬라이딩 속도+#1"
+            "description": "슬라이딩 속도+{0}"
         },
         "1009": {
             "name": "경계",
-            "description": "회피 쿨타임 시간 감소 #1"
+            "description": "회피 쿨타임 시간 감소 {0}"
         },
         "1010": {
             "name": "흉맹",
-            "description": "공격+#1"
+            "description": "공격+{0}"
         },
         "1011": {
             "name": "갑주",
-            "description": "방어력+#1"
+            "description": "방어력+{0}"
         },
         "1012": {
             "name": "튼실",
-            "description": "최대 HP+#1"
+            "description": "최대 HP+{0}"
         },
         "1013": {
             "name": "소심",
-            "description": "최대 실드+#1"
+            "description": "최대 실드+{0}"
         },
         "1014": {
             "name": "예민",
-            "description": "지원 스킬 쿨타임 시간 감소 #1"
+            "description": "지원 스킬 쿨타임 시간 감소 {0}"
         },
         "1015": {
             "name": "해박",
-            "description": "재료로 제공되는 경험치 #1 상승"
+            "description": "재료로 제공되는 경험치 {0} 상승"
         },
         "1016": {
             "name": "능수",

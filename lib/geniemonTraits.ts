@@ -53,7 +53,7 @@ function getInactiveGeniemonTraitIconPath(iconKey: InactiveGeniemonTraitIconKey)
 }
 
 function formatInactiveGeniemonTraitFallbackDescription(
-	meta: Pick<InactiveGeniemonTraitMeta, "description" | "values">,
+	meta: Pick<InactiveGeniemonTraitMeta, "description" | "values" | "valueKind">,
 	rarity: InactiveGeniemonTraitRarity
 ): string {
 	if (meta.description === "description") {
@@ -64,7 +64,26 @@ function formatInactiveGeniemonTraitFallbackDescription(
 		return meta.description;
 	}
 
-	return meta.description.split("#1").join(String(value));
+	return formatInactiveGeniemonTraitDescriptionTemplate(meta.description, formatInactiveGeniemonTraitValue(meta, value));
+}
+
+function formatInactiveGeniemonTraitDescriptionTemplate(
+	description: string,
+	value: string | number
+): string {
+	const resolvedValue = String(value);
+	return description.split("{0}").join(resolvedValue);
+}
+
+function formatInactiveGeniemonTraitValue(
+	meta: Pick<InactiveGeniemonTraitMeta, "valueKind">,
+	value: string | number
+): string {
+	if (meta.valueKind === "percent") {
+		return `${value}%`;
+	}
+
+	return String(value);
 }
 
 export function getInactiveGeniemonTraitMeta(
@@ -108,9 +127,24 @@ export function getLocalizedInactiveGeniemonTraitDescription(
 	const meta = getInactiveGeniemonTraitMeta(trait);
 	if (!meta) return "";
 
-	return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.id}.descriptions.${rarity}`) ||
-		getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.id}.description`) ||
-		formatInactiveGeniemonTraitFallbackDescription(meta, rarity);
+	const localizedDescription = getNestedTranslation(
+		dictionary ?? {},
+		`inactiveTraits.${meta.id}.descriptions.${rarity}`
+	) || getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.id}.description`);
+
+	if (localizedDescription) {
+		const value = meta.values?.[rarity];
+		if (value === undefined || value === null || value === "") {
+			return localizedDescription;
+		}
+
+		return formatInactiveGeniemonTraitDescriptionTemplate(
+			localizedDescription,
+			formatInactiveGeniemonTraitValue(meta, value)
+		);
+	}
+
+	return formatInactiveGeniemonTraitFallbackDescription(meta, rarity);
 }
 
 export function isInactiveGeniemonTraitAvailableAtRarity(

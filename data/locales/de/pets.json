@@ -9,63 +9,63 @@
     "inactiveTraits": {
         "1001": {
             "name": "Gefräßig",
-            "description": "Sammelradius +#1 m"
+            "description": "Sammelradius +{0} m"
         },
         "1002": {
             "name": "Sparsam",
-            "description": "Erhöht Beute-Droprate um #1"
+            "description": "Erhöht Beute-Droprate um {0}"
         },
         "1003": {
             "name": "Weise",
-            "description": "Erhaltene EP durch das Besiegen von Gegnern +#1"
+            "description": "Erhaltene EP durch das Besiegen von Gegnern +{0}"
         },
         "1004": {
             "name": "Zäh",
-            "description": "Wiederbelebungsversuch +#1"
+            "description": "Wiederbelebungsversuch +{0}"
         },
         "1005": {
             "name": "Agil",
-            "description": "Bewegungs-GES +#1"
+            "description": "Bewegungs-GES +{0}"
         },
         "1006": {
             "name": "Ungeduldig",
-            "description": "Sprung-GES +#1"
+            "description": "Sprung-GES +{0}"
         },
         "1007": {
             "name": "Flink",
-            "description": "Spiralsprung-GES +#1"
+            "description": "Spiralsprung-GES +{0}"
         },
         "1008": {
             "name": "Pummelig",
-            "description": "Gleitungs-GES +#1"
+            "description": "Gleitungs-GES +{0}"
         },
         "1009": {
             "name": "Wachsam",
-            "description": "Ausweichen-Abk. -#1"
+            "description": "Ausweichen-Abk. -{0}"
         },
         "1010": {
             "name": "Wild",
-            "description": "ANG +#1"
+            "description": "ANG +{0}"
         },
         "1011": {
             "name": "Stahlhart",
-            "description": "VTD +#1"
+            "description": "VTD +{0}"
         },
         "1012": {
             "name": "Kräftig",
-            "description": "Max. LP +#1"
+            "description": "Max. LP +{0}"
         },
         "1013": {
             "name": "Schüchtern",
-            "description": "Max. Schild +#1"
+            "description": "Max. Schild +{0}"
         },
         "1014": {
             "name": "Scharfsinnig",
-            "description": "Abk. der Unterstützungsfähigkeit -#1"
+            "description": "Abk. der Unterstützungsfähigkeit -{0}"
         },
         "1015": {
             "name": "Gelehrt",
-            "description": "Gewährt bei der Verwendung als Material zusätzlich #1 Punkte EP"
+            "description": "Gewährt bei der Verwendung als Material zusätzlich {0} Punkte EP"
         },
         "1016": {
             "name": "Gewandt",

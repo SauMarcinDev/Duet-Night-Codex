@@ -9,63 +9,63 @@
     "inactiveTraits": {
         "1001": {
             "name": "貪吃",
-            "description": "拾取範圍+#1米"
+            "description": "拾取範圍+{0}米"
         },
         "1002": {
             "name": "節儉",
-            "description": "物品掉落率提高#1"
+            "description": "物品掉落率提高{0}"
         },
         "1003": {
             "name": "聰慧",
-            "description": "擊倒敵人獲得的經驗+#1"
+            "description": "擊倒敵人獲得的經驗+{0}"
         },
         "1004": {
             "name": "頑強",
-            "description": "復蘇次數+#1"
+            "description": "復蘇次數+{0}"
         },
         "1005": {
             "name": "靈活",
-            "description": "移動速度+#1"
+            "description": "移動速度+{0}"
         },
         "1006": {
             "name": "急躁",
-            "description": "跳躍速度+#1"
+            "description": "跳躍速度+{0}"
         },
         "1007": {
             "name": "神行",
-            "description": "螺旋飛躍速度+#1"
+            "description": "螺旋飛躍速度+{0}"
         },
         "1008": {
             "name": "圓潤",
-            "description": "滑行速度+#1"
+            "description": "滑行速度+{0}"
         },
         "1009": {
             "name": "警惕",
-            "description": "閃避冷卻時間減少#1"
+            "description": "閃避冷卻時間減少{0}"
         },
         "1010": {
             "name": "兇猛",
-            "description": "攻擊+#1"
+            "description": "攻擊+{0}"
         },
         "1011": {
             "name": "甲冑",
-            "description": "防禦+#1"
+            "description": "防禦+{0}"
         },
         "1012": {
             "name": "壯實",
-            "description": "最大生命+#1"
+            "description": "最大生命+{0}"
         },
         "1013": {
             "name": "膽小",
-            "description": "最大護盾+#1"
+            "description": "最大護盾+{0}"
         },
         "1014": {
             "name": "敏銳",
-            "description": "支援技能冷卻時間減少#1"
+            "description": "支援技能冷卻時間減少{0}"
         },
         "1015": {
             "name": "淵博",
-            "description": "作為素材提供的經驗值提高#1"
+            "description": "作為素材提供的經驗值提高{0}"
         },
         "1016": {
             "name": "巧手",

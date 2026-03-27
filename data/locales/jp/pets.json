@@ -9,63 +9,63 @@
     "inactiveTraits": {
         "1001": {
             "name": "大食い",
-            "description": "回収範囲+#1メートル"
+            "description": "回収範囲+{0}メートル"
         },
         "1002": {
             "name": "倹約家",
-            "description": "アイテムドロップ率#1アップ"
+            "description": "アイテムドロップ率{0}アップ"
         },
         "1003": {
             "name": "聡明",
-            "description": "敵撃破による経験値+#1"
+            "description": "敵撃破による経験値+{0}"
         },
         "1004": {
             "name": "不屈",
-            "description": "復活回数+#1"
+            "description": "復活回数+{0}"
         },
         "1005": {
             "name": "身軽",
-            "description": "移動速度+#1"
+            "description": "移動速度+{0}"
         },
         "1006": {
             "name": "短気",
-            "description": "ジャンプ速度+#1"
+            "description": "ジャンプ速度+{0}"
         },
         "1007": {
             "name": "神速",
-            "description": "スピンジャンプ速度+#1"
+            "description": "スピンジャンプ速度+{0}"
         },
         "1008": {
             "name": "円満",
-            "description": "スライディング速度+#1"
+            "description": "スライディング速度+{0}"
         },
         "1009": {
             "name": "警戒心",
-            "description": "回避のクールダウン#1減少"
+            "description": "回避のクールダウン{0}減少"
         },
         "1010": {
             "name": "獰猛",
-            "description": "攻撃力+#1"
+            "description": "攻撃力+{0}"
         },
         "1011": {
             "name": "甲冑",
-            "description": "防御力+#1"
+            "description": "防御力+{0}"
         },
         "1012": {
             "name": "頑健",
-            "description": "最大HP+#1"
+            "description": "最大HP+{0}"
         },
         "1013": {
             "name": "臆病",
-            "description": "最大シールド+#1"
+            "description": "最大シールド+{0}"
         },
         "1014": {
             "name": "鋭敏",
-            "description": "支援スキルのクールダウン#1減少"
+            "description": "支援スキルのクールダウン{0}減少"
         },
         "1015": {
             "name": "博識",
-            "description": "素材として提供する経験値#1アップ"
+            "description": "素材として提供する経験値{0}アップ"
         },
         "1016": {
             "name": "器用",

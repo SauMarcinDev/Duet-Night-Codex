@@ -9,63 +9,63 @@
     "inactiveTraits": {
         "1001": {
             "name": "Gluttonous",
-            "description": "Auto-Pickup Range +#1m"
+            "description": "Auto-Pickup Range +{0}m"
         },
         "1002": {
             "name": "Frugal",
-            "description": "Increases loot drop rate by #1"
+            "description": "Increases loot drop rate by {0}"
         },
         "1003": {
             "name": "Wise",
-            "description": "EXP gained by defeating enemies +#1"
+            "description": "EXP gained by defeating enemies +{0}"
         },
         "1004": {
             "name": "Tenacious",
-            "description": "Revival Attempt +#1"
+            "description": "Revival Attempt +{0}"
         },
         "1005": {
             "name": "Agile",
-            "description": "Movement Speed +#1"
+            "description": "Movement Speed +{0}"
         },
         "1006": {
             "name": "Impatient",
-            "description": "Jump Speed +#1"
+            "description": "Jump Speed +{0}"
         },
         "1007": {
             "name": "Swift",
-            "description": "Helix Leap Speed +#1"
+            "description": "Helix Leap Speed +{0}"
         },
         "1008": {
             "name": "Chubby",
-            "description": "Slide Speed +#1"
+            "description": "Slide Speed +{0}"
         },
         "1009": {
             "name": "Vigilant",
-            "description": "Dodge CD -#1"
+            "description": "Dodge CD -{0}"
         },
         "1010": {
             "name": "Fierce",
-            "description": "ATK +#1"
+            "description": "ATK +{0}"
         },
         "1011": {
             "name": "Ironclad",
-            "description": "DEF +#1"
+            "description": "DEF +{0}"
         },
         "1012": {
             "name": "Beefy",
-            "description": "Max HP +#1"
+            "description": "Max HP +{0}"
         },
         "1013": {
             "name": "Timid",
-            "description": "Max Shield +#1"
+            "description": "Max Shield +{0}"
         },
         "1014": {
             "name": "Keen",
-            "description": "Support Skill CD -#1"
+            "description": "Support Skill CD -{0}"
         },
         "1015": {
             "name": "Erudite",
-            "description": "Grants an additional #1 EXP when used as material"
+            "description": "Grants an additional {0} EXP when used as material"
         },
         "1016": {
             "name": "Deft",

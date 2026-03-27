@@ -125,7 +125,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Base",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 24,
+      4: 16,
+      3: 8
+    },
   },
   // Ironclad
   {
@@ -135,7 +139,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Base",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 24,
+      4: 16,
+      3: 8
+    },
   },
   // Beefy
   {
@@ -145,7 +153,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Base",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 24,
+      4: 16,
+      3: 8
+    },
   },
   // Timid
   {
@@ -155,7 +167,11 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     iconKey: "Trait_Base",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+    values: {
+      5: 24,
+      4: 16,
+      3: 8
+    },
   },
   // Keen
   {
