@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Timeline } from "@/components/codex/timeline/Timeline";
 import { getLocalizedTimelineEvents } from "@/data/timeline";
 import { getDictionary, getLocaleParams, getNestedTranslation, isLocale } from "@/lib/i18n";
+import { createCodexPageMetadata } from "@/lib/metadata";
 
 export function generateStaticParams() {
   return getLocaleParams();
@@ -19,9 +20,16 @@ export async function generateMetadata({
   }
 
   const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
-  return {
+  return createCodexPageMetadata({
+    locale,
     title: getNestedTranslation(uiDictionary, "ui.timeline.page.title", "Timeline") || "Timeline",
-  };
+    description: getNestedTranslation(
+      uiDictionary,
+      "ui.timeline.page.description",
+      "Track ongoing events, upcoming banners, and important progression resets."
+    ),
+    path: "/timeline",
+  });
 }
 
 export default async function TimelinePage({

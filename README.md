@@ -82,6 +82,7 @@ If needed, you can override it with:
 - `NEXT_PUBLIC_CDN_GITHUB_OWNER=...`
 - `NEXT_PUBLIC_CDN_GITHUB_REPO=...`
 - `NEXT_PUBLIC_CDN_GITHUB_REF=...`
+- `NEXT_PUBLIC_SITE_URL=...` for canonical URLs and social preview metadata
 
 Regenerate the auto-generated data index manually:
 

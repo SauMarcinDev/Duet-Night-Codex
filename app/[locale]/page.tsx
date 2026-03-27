@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ServerReset } from "@/components/codex/home/ServerReset";
 import { HomeNotices } from "@/components/codex/home/HomeNotices";
@@ -19,6 +20,7 @@ import {
 } from "@/lib/i18n";
 import { HOME_NAV_LINKS } from "@/components/codex/codexNavLinks";
 import { getGameBrandName, getGameFullName } from "@/lib/gameBrand";
+import { createCodexPageMetadata } from "@/lib/metadata";
 
 export const revalidate = 3600;
 
@@ -127,6 +129,28 @@ function getUpcomingBirthdays(
 
 export function generateStaticParams() {
   return getLocaleParams();
+}
+
+export async function generateMetadata({
+  params,
+}: Readonly<{
+  params: Promise<{ locale: string }>;
+}>): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) {
+    return {};
+  }
+
+  const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
+  return createCodexPageMetadata({
+    locale,
+    path: "/",
+    description: getNestedTranslation(
+      uiDictionary,
+      "ui.home.hero.subtitle",
+      `Your source-available guide to ${getGameFullName(locale)} - characters, weapons, timelines, and everything in between.`
+    ),
+  });
 }
 
 export default async function HomePage({

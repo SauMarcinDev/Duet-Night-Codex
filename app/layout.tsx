@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Cinzel, Sora } from "next/font/google";
+import { getMetadataBase } from "@/lib/metadata";
 import "./globals.css";
 
 const sora = Sora({
@@ -21,6 +22,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: getMetadataBase(),
   title: {
     default: "Duet Night Codex",
     template: "%s · Duet Night Codex",

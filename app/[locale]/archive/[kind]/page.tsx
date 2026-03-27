@@ -1,13 +1,47 @@
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import { ArchiveGridSlot } from "@/components/codex/ArchiveGridSlot";
 import { CHARACTERS } from "@/data";
 import { ARCHIVE_KINDS, getArchiveEntries, getFilterGroups, isArchiveKind } from "@/lib/archive";
-import { getCharacterLocaleEntry, getDictionary, getLocaleParams, isLocale } from "@/lib/i18n";
+import { getCharacterLocaleEntry, getDictionary, getLocaleParams, getNestedTranslation, isLocale } from "@/lib/i18n";
+import { createCodexPageMetadata } from "@/lib/metadata";
+
+const ARCHIVE_DESCRIPTION_KEYS: Record<string, string> = {
+  characters: "ui.home.quickLinks.descriptions.characters",
+  weapons: "ui.home.quickLinks.descriptions.weapons",
+  geniemons: "ui.home.quickLinks.descriptions.geniemons",
+  wedges: "ui.home.quickLinks.descriptions.wedges",
+  items: "ui.home.quickLinks.descriptions.items",
+};
 
 export function generateStaticParams() {
   return getLocaleParams().flatMap(({ locale }) =>
     ARCHIVE_KINDS.map((kind) => ({ locale, kind }))
   );
+}
+
+export async function generateMetadata({
+  params,
+}: Readonly<{ params: Promise<{ locale: string; kind: string }> }>): Promise<Metadata> {
+  const { locale, kind } = await params;
+  if (!isLocale(locale) || !isArchiveKind(kind)) {
+    return {};
+  }
+
+  const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
+  const title = getNestedTranslation(uiDictionary, `ui.navigation.links.${kind}`, kind) || kind;
+  const description = getNestedTranslation(
+    uiDictionary,
+    ARCHIVE_DESCRIPTION_KEYS[kind],
+    `Browse ${title.toLowerCase()} in Duet Night Codex.`
+  );
+
+  return createCodexPageMetadata({
+    locale,
+    title,
+    description,
+    path: `/archive/${kind}`,
+  });
 }
 
 export default async function ArchiveKindPage({
