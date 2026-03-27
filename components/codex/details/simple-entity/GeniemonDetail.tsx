@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
 import { GeniemonSkillBlock, type DetailDictionary } from "@/components/codex/details/simple-entity/common";
 import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
@@ -41,6 +42,9 @@ export function GeniemonDetail({
   dictionary,
   initialVariantId,
 }: GeniemonDetailProps) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
   const { showInternalIds, showInternalNames } = useCodexSettings();
   const hasHydrated = useHydratedFlag();
   const [now] = useState<Date | null>(() => new Date());
@@ -113,6 +117,19 @@ export function GeniemonDetail({
   const categoryIcon = `/common/geniemon/${entity.category}`;
   const rarityFilled = entity.rarity;
   const rarityEmpty = Math.max(0, 5 - rarityFilled);
+  const handleVariantSelect = useCallback((variantId: string) => {
+    setSelectedVariantId(variantId);
+
+    const params = new URLSearchParams(searchParams.toString());
+    if (hasVariantChoices) {
+      params.set("variant", variantId);
+    } else {
+      params.delete("variant");
+    }
+
+    const query = params.toString();
+    router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+  }, [hasVariantChoices, pathname, router, searchParams]);
 
   return (
     <>
@@ -205,7 +222,7 @@ export function GeniemonDetail({
                       <button
                         key={variant.id}
                         type="button"
-                        onClick={() => setSelectedVariantId(variant.id)}
+                        onClick={() => handleVariantSelect(variant.id)}
                         className="rounded-full px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.2em] transition-all"
                         style={{
                           backgroundColor: isSelected

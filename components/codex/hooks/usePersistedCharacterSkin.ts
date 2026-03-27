@@ -5,6 +5,7 @@ import { getCanonicalCharacterSkinId } from "@/lib/characters";
 import { CharacterSkin } from "@/types";
 
 const CHARACTER_SKIN_STORAGE_PREFIX = "dnacodex.character-skin:v1:";
+const BASE_SKIN_MARKER = "__base__";
 const skinSelectionListeners = new Map<string, Set<() => void>>();
 
 function getCharacterSkinStorageKey(characterKey: string): string {
@@ -86,18 +87,24 @@ export function usePersistedCharacterSkin(
     () => null
   );
   const selectedSkinId = useMemo(
-    () => canonicalPreferredSkinId ?? getCanonicalCharacterSkinId({ skins }, persistedSkinId),
+    () => {
+      if (persistedSkinId === BASE_SKIN_MARKER) return null;
+      if (persistedSkinId !== null) {
+        return getCanonicalCharacterSkinId({ skins }, persistedSkinId);
+      }
+      return canonicalPreferredSkinId;
+    },
     [canonicalPreferredSkinId, persistedSkinId, skins]
   );
 
   const setSelectedSkinId = useCallback((nextSkinId: string | null) => {
     const canonicalNextSkinId = getCanonicalCharacterSkinId({ skins }, nextSkinId);
-    writePersistedCharacterSkin(storageKey, canonicalNextSkinId);
+    writePersistedCharacterSkin(storageKey, canonicalNextSkinId ?? BASE_SKIN_MARKER);
   }, [skins, storageKey]);
 
   useEffect(() => {
     if (canonicalPreferredSkinId === null) return;
-    if (persistedSkinId === canonicalPreferredSkinId) return;
+    if (persistedSkinId !== null) return;
     writePersistedCharacterSkin(storageKey, canonicalPreferredSkinId);
   }, [canonicalPreferredSkinId, persistedSkinId, storageKey]);
 

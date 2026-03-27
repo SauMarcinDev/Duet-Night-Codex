@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { Character, Weapon } from "@/types";
 import { getLevelData, CHAR_EXP_TABLE } from "@/data/shared/GameLevelData";
 import { SmartImage } from "@/components/codex/media/SmartImage";
@@ -52,6 +53,9 @@ export function CharacterDetailClient({
   dictionary: Record<string, unknown>;
   initialSkinId?: string | null;
 }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
   const t = createTranslator(dictionary);
   const { skillAttributeDecimals } = useCodexSettings();
   const [activeTab, setActiveTab] = useState("Skills");
@@ -172,6 +176,19 @@ export function CharacterDetailClient({
       [id]: !current[id],
     }));
   };
+  const handleSkinSelect = useCallback((skinId: string | null) => {
+    setSelectedSkinId(skinId);
+
+    const params = new URLSearchParams(searchParams.toString());
+    if (skinId) {
+      params.set("skin", skinId);
+    } else {
+      params.delete("skin");
+    }
+
+    const query = params.toString();
+    router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+  }, [pathname, router, searchParams, setSelectedSkinId]);
 
   return (
     <>
@@ -202,7 +219,7 @@ export function CharacterDetailClient({
             setActiveTab={setActiveTab}
             skinOptions={skinOptions}
             selectedSkinId={selectedSkinId}
-            onSkinSelect={setSelectedSkinId}
+            onSkinSelect={handleSkinSelect}
             activeSkinName={activeSkinName}
             activeSkinDescription={activeSkinDescription}
         />
