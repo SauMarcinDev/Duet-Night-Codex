@@ -389,6 +389,54 @@ body {
   50%       { box-shadow: 0 0 20px 4px var(--accent-purple-glow); }
 }
 
+@keyframes intron-seven-sheen-drift {
+  0% {
+    opacity: 0.08;
+    transform: translate3d(-56%, 0, 0) skewX(-18deg);
+  }
+  50% {
+    opacity: 0.26;
+  }
+  100% {
+    opacity: 0.08;
+    transform: translate3d(56%, 0, 0) skewX(-18deg);
+  }
+}
+
+@keyframes intron-seven-spark-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.85);
+  }
+  18% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(4px, -18px, 0) scale(1.08);
+  }
+}
+
+@keyframes intron-seven-halo-breathe {
+  0%, 100% {
+    transform: scale(0.98);
+    opacity: 0.86;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+}
+
+@keyframes intron-seven-ring-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 @keyframes geniemon-shiny-breathe {
   0%, 100% {
     opacity: 0.62;
@@ -427,6 +475,88 @@ body {
 .stagger-3 { animation-delay: 0.15s; }
 .stagger-4 { animation-delay: 0.20s; }
 .stagger-5 { animation-delay: 0.25s; }
+
+.intron-seven-card {
+  transition:
+    transform 220ms var(--ease-smooth),
+    box-shadow 220ms var(--ease-smooth),
+    border-color 220ms var(--ease-smooth),
+    background 220ms var(--ease-smooth);
+}
+
+.intron-seven-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 226, 206, 0.14),
+    0 18px 36px rgba(30, 10, 14, 0.34),
+    0 0 30px rgba(255, 126, 92, 0.14);
+}
+
+.intron-seven-icon {
+  animation: intron-seven-halo-breathe 3.6s ease-in-out infinite;
+}
+
+.intron-seven-card:hover .intron-seven-icon {
+  transform: scale(1.04);
+}
+
+.intron-seven-sheen {
+  position: absolute;
+  inset: -30% -42%;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 36%,
+    rgba(255, 245, 214, 0.04) 46%,
+    rgba(255, 233, 172, 0.16) 50%,
+    rgba(255, 245, 214, 0.04) 54%,
+    transparent 64%
+  );
+  animation: intron-seven-sheen-drift 5.8s linear infinite;
+}
+
+.intron-seven-spark {
+  position: absolute;
+  z-index: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 235, 182, 0.95) 0%, rgba(255, 158, 78, 0.82) 55%, transparent 100%);
+  box-shadow: 0 0 10px rgba(255, 143, 64, 0.36);
+  opacity: 0;
+  animation: intron-seven-spark-rise 4.2s ease-out infinite;
+}
+
+.intron-seven-spark-delay-1 {
+  animation-delay: 1.05s;
+}
+
+.intron-seven-ring {
+  position: absolute;
+  inset: 5px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 192, 164, 0.22);
+  opacity: 0.85;
+  animation: intron-seven-ring-spin 8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intron-seven-icon,
+  .intron-seven-sheen,
+  .intron-seven-spark,
+  .intron-seven-ring {
+    animation: none !important;
+  }
+
+  .intron-seven-card:hover {
+    transform: none;
+  }
+
+  .intron-seven-spark {
+    opacity: 0.24;
+  }
+}
 
 /* Loading shimmer (skeleton) */
 .shimmer {
