@@ -15,6 +15,13 @@ import { CharacterConsonanceSection } from "@/components/codex/details/character
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
 import { getNormalizedReleaseStatus } from "@/lib/release";
 import { getCharacterActiveBoostTotals } from "@/components/codex/details/character/skillTrainingBoosts";
+import {
+  getCanonicalCharacterSkinId,
+  getCharacterSkinChipLabel,
+  getCharacterSkinImages,
+  getLocalizedCharacterSkinDescription,
+  getLocalizedCharacterSkinName,
+} from "@/lib/characters";
 
 const ELEMENT_ATK_MAP: Record<string, string> = {
   Pyro: "ATK_Fire.name",
@@ -38,16 +45,23 @@ export function CharacterDetailClient({
   character,
   consonanceWeapon,
   dictionary,
+  initialSkinId,
 }: {
   character: Character;
   consonanceWeapon?: Weapon | null;
   dictionary: Record<string, unknown>;
+  initialSkinId?: string | null;
 }) {
   const t = createTranslator(dictionary);
   const { skillAttributeDecimals } = useCodexSettings();
   const [activeTab, setActiveTab] = useState("Skills");
   const [level, setLevel] = useState(80);
   const [now, setNow] = useState<Date | null>(null);
+  const normalizedInitialSkinId = useMemo(
+    () => getCanonicalCharacterSkinId(character, initialSkinId),
+    [character, initialSkinId]
+  );
+  const [selectedSkinId, setSelectedSkinId] = useState<string | null>(normalizedInitialSkinId);
   const [skillLevels, setSkillLevels] = useState<Record<number, number>>({
     [character.characterSkillTree.combatLine.combatSkill.id]: 10,
     [character.characterSkillTree.ultimateLine.ultimateSkill.id]: 10,
@@ -63,9 +77,22 @@ export function CharacterDetailClient({
     return sum;
   }, [level]);
 
+  useEffect(() => {
+    setSelectedSkinId(normalizedInitialSkinId);
+  }, [normalizedInitialSkinId]);
+
+  const selectedImages = useMemo(
+    () => getCharacterSkinImages(character, selectedSkinId),
+    [character, selectedSkinId]
+  );
+
   const miniSplashBases = useMemo(
     () => getCharacterImageBases(character.internalName, character.images.miniSplash),
-    [character.internalName, character.images.miniSplash]
+    [character.images.miniSplash, character.internalName]
+  );
+  const splashBases = useMemo(
+    () => getCharacterImageBases(character.internalName, selectedImages.splash),
+    [character.internalName, selectedImages.splash]
   );
   const profileTabs = useMemo(
     () => (character.consonanceWeapon && consonanceWeapon
@@ -102,6 +129,33 @@ export function CharacterDetailClient({
     () => getNormalizedReleaseStatus(character, now),
     [character, now]
   );
+  const activeSkin = useMemo(
+    () => character.skins?.find((skin) => skin.id === selectedSkinId) ?? null,
+    [character.skins, selectedSkinId]
+  );
+  const activeSkinName = useMemo(
+    () => (activeSkin ? getLocalizedCharacterSkinName(dictionary, activeSkin) : null),
+    [activeSkin, dictionary]
+  );
+  const activeSkinDescription = useMemo(
+    () => (activeSkin ? getLocalizedCharacterSkinDescription(dictionary, activeSkin) : null),
+    [activeSkin, dictionary]
+  );
+  const skinOptions = useMemo(
+    () => [
+      {
+        id: null,
+        label: t("ui.labels.base") || "Base",
+        title: t("ui.labels.base") || "Base",
+      },
+      ...((character.skins ?? []).map((skin) => ({
+        id: skin.id,
+        label: getCharacterSkinChipLabel(skin.id),
+        title: getLocalizedCharacterSkinName(dictionary, skin) || getCharacterSkinChipLabel(skin.id),
+      }))),
+    ],
+    [character.skins, dictionary, t]
+  );
 
   useEffect(() => {
     const frameId = window.requestAnimationFrame(() => {
@@ -131,7 +185,7 @@ export function CharacterDetailClient({
       <div className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden overflow-hidden xl:flex" style={{ height: "calc(100vh - 70px)" }}>
         <div className="relative h-full w-full">
           <SmartImage
-            bases={getCharacterImageBases(character.internalName, character.images.splash)}
+            bases={splashBases}
             alt={`${character.internalName} splash`}
             className="h-full w-full object-contain object-center scale-110"
             fallback={null}
@@ -145,10 +199,16 @@ export function CharacterDetailClient({
             character={character}
             t={t}
             miniSplashBases={miniSplashBases}
+            iconBases={getCharacterImageBases(character.internalName, character.images.icon)}
             profileTabs={profileTabs}
             tabLabelKeys={TAB_LABEL_KEYS}
             activeTab={activeTab}
             setActiveTab={setActiveTab}
+            skinOptions={skinOptions}
+            selectedSkinId={selectedSkinId}
+            onSkinSelect={setSelectedSkinId}
+            activeSkinName={activeSkinName}
+            activeSkinDescription={activeSkinDescription}
         />
 
         <div className="hidden xl:block" />

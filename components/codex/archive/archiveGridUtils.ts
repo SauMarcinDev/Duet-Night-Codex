@@ -442,7 +442,7 @@ export function comparePreparedArchiveEntries(
 export function resolveEntryImageBases(kind: ArchiveKind, entry: ArchiveListEntry, imageName?: string): string[] {
   if (kind === "characters") {
     const name = typeof entry.tags.internalName === "string" ? entry.tags.internalName : entry.title;
-    return getCharacterImageBases(name, entry.head ?? entry.icon);
+    return getCharacterImageBases(name, imageName ?? entry.head ?? entry.icon);
   }
   if (kind === "weapons") return getGenericEntityImageBases("weapons", entry.icon);
   if (kind === "wedges") return getGenericEntityImageBases("wedges", entry.icon);

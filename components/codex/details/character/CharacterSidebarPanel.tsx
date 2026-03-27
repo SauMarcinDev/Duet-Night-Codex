@@ -1,6 +1,6 @@
 import { Character } from "@/types";
+import { CharacterSkinSelector, type CharacterSkinSelectorOption } from "@/components/codex/common/CharacterSkinSelector";
 import { SmartImage } from "@/components/codex/media/SmartImage";
-import { getCharacterImageBases } from "@/lib/media";
 import { ROLE_ICON_MAP, WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { FloatingTooltip } from "@/components/codex/details/common/FloatingTooltip";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
@@ -18,10 +18,16 @@ type CharacterSidebarPanelProps = {
   character: Character;
   t: Translator;
   miniSplashBases: string[];
+  iconBases: string[];
   profileTabs: string[];
   tabLabelKeys: Record<string, string>;
   activeTab: string;
   setActiveTab: (tab: string) => void;
+  skinOptions: CharacterSkinSelectorOption[];
+  selectedSkinId: string | null;
+  onSkinSelect: (skinId: string | null) => void;
+  activeSkinName?: string | null;
+  activeSkinDescription?: string | null;
 };
 
 const SOON_TABS = new Set(["Profile", "Ascension"]);
@@ -43,10 +49,16 @@ export function CharacterSidebarPanel({
   character,
   t,
   miniSplashBases,
+  iconBases,
   profileTabs,
   tabLabelKeys,
   activeTab,
   setActiveTab,
+  skinOptions,
+  selectedSkinId,
+  onSkinSelect,
+  activeSkinName,
+  activeSkinDescription,
 }: CharacterSidebarPanelProps) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
   const hasHydrated = useHydratedFlag();
@@ -91,7 +103,7 @@ export function CharacterSidebarPanel({
             </div>
             <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-[rgba(255,255,255,0.2)] bg-[rgba(0,0,0,0.45)] shadow-lg xl:hidden sm:h-14 sm:w-14">
               <SmartImage
-                bases={getCharacterImageBases(character.internalName, character.images.icon)}
+                bases={iconBases}
                 alt={`${character.internalName} icon`}
                 className="h-full w-full object-cover"
                 formats={["svg"]}
@@ -105,6 +117,30 @@ export function CharacterSidebarPanel({
               {t(`ui.playStyles.${character.bestPlayStyle}`) || character.bestPlayStyle}
             </span>
           </p>
+
+          {skinOptions.length > 1 && (
+            <div className="mt-2.5 flex flex-col gap-2 sm:mt-3">
+              <CharacterSkinSelector
+                options={skinOptions}
+                selectedId={selectedSkinId}
+                onSelect={onSkinSelect}
+              />
+              {(activeSkinName || activeSkinDescription) ? (
+                <div className="rounded-lg border border-[rgba(229,180,92,0.18)] bg-[linear-gradient(180deg,rgba(66,45,17,0.22)_0%,rgba(37,25,11,0.18)_100%)] px-3 py-2.5">
+                  {activeSkinName ? (
+                    <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[rgba(244,208,129,0.94)]">
+                      {activeSkinName}
+                    </p>
+                  ) : null}
+                  {activeSkinDescription ? (
+                    <p className="mt-1 text-xs leading-relaxed text-[rgba(255,241,214,0.78)]">
+                      {activeSkinDescription}
+                    </p>
+                  ) : null}
+                </div>
+              ) : null}
+            </div>
+          )}
 
           <div className="mt-2.5 overflow-hidden rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.25)] xl:hidden sm:mt-3">
             <SmartImage

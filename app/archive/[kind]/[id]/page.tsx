@@ -16,10 +16,10 @@ export default async function ArchiveEntityDetailPage({
   searchParams,
 }: Readonly<{
   params: Promise<{ kind: string; id: string }>;
-  searchParams: Promise<{ variant?: string }>;
+  searchParams: Promise<{ variant?: string; skin?: string }>;
 }>) {
   const { kind, id } = await params;
-  const { variant } = await searchParams;
+  const { variant, skin } = await searchParams;
   if (!isArchiveKind(kind)) {
     notFound();
   }
@@ -29,6 +29,9 @@ export default async function ArchiveEntityDetailPage({
     notFound();
   }
 
-  const query = variant ? `?variant=${encodeURIComponent(variant)}` : "";
-  return <LocaleRedirect targetPath={`/archive/${kind}/${id}${query}`} />;
+  const paramsString = new URLSearchParams();
+  if (variant) paramsString.set("variant", variant);
+  if (skin) paramsString.set("skin", skin);
+  const query = paramsString.toString();
+  return <LocaleRedirect targetPath={`/archive/${kind}/${id}${query ? `?${query}` : ""}`} />;
 }

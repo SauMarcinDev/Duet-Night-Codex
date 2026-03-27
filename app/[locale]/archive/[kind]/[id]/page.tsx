@@ -4,6 +4,7 @@ import { CharacterDetailClient } from "@/components/codex/details/CharacterDetai
 import { WeaponDetailClient } from "@/components/codex/details/WeaponDetailClient";
 import { GeniemonDetail, ItemDetail, WedgeDetail } from "@/components/codex/details/SimpleEntityDetail";
 import { ARCHIVE_KINDS, getArchiveEntries, getEntityByKindAndId, isArchiveKind } from "@/lib/archive";
+import { getCanonicalCharacterSkinId } from "@/lib/characters";
 import { getCanonicalGeniemonVariantId } from "@/lib/geniemons";
 import { getCharacterLocaleEntry, getDictionary, getLocaleParams, isLocale } from "@/lib/i18n";
 import { Character, DemonWedge, Geniemon, Item, Weapon } from "@/types";
@@ -25,10 +26,10 @@ export default async function ArchiveEntityDetailPage({
   searchParams,
 }: Readonly<{
   params: Promise<{ locale: string; kind: string; id: string }>;
-  searchParams: Promise<{ variant?: string }>;
+  searchParams: Promise<{ variant?: string; skin?: string }>;
 }>) {
   const { locale, kind, id } = await params;
-  const { variant } = await searchParams;
+  const { variant, skin } = await searchParams;
   if (!isLocale(locale) || !isArchiveKind(kind)) {
     notFound();
   }
@@ -43,6 +44,15 @@ export default async function ArchiveEntityDetailPage({
     const canonicalVariantId = getCanonicalGeniemonVariantId(entity as Geniemon, normalizedVariant);
     if (canonicalVariantId !== normalizedVariant) {
       const query = canonicalVariantId ? `?variant=${encodeURIComponent(canonicalVariantId)}` : "";
+      redirect(`/${locale}/archive/${kind}/${id}${query}`);
+    }
+  }
+
+  if (kind === "characters") {
+    const normalizedSkin = typeof skin === "string" && skin.trim() ? skin : null;
+    const canonicalSkinId = getCanonicalCharacterSkinId(entity as Character, normalizedSkin);
+    if (canonicalSkinId !== normalizedSkin) {
+      const query = canonicalSkinId ? `?skin=${encodeURIComponent(canonicalSkinId)}` : "";
       redirect(`/${locale}/archive/${kind}/${id}${query}`);
     }
   }
@@ -81,6 +91,7 @@ export default async function ArchiveEntityDetailPage({
               : null
           }
           dictionary={dictionary}
+          initialSkinId={typeof skin === "string" ? skin : null}
         />
       ) : null}
       {kind === "weapons" ? <WeaponDetailClient weapon={entity as Weapon} dictionary={dictionary} /> : null}

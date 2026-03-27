@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { memo, useMemo, useState } from "react";
+import { CharacterSkinSelector } from "@/components/codex/common/CharacterSkinSelector";
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
 import { VirtualizedCardGrid } from "@/components/codex/archive/VirtualizedCardGrid";
 import { SmartImage } from "@/components/codex/media/SmartImage";
@@ -22,8 +23,13 @@ import {
   resolveEntryImageBases,
 } from "@/components/codex/archive/archiveGridUtils";
 import { getCharacterImageFormats } from "@/lib/media";
-import { localizePath } from "@/lib/i18n";
+import { getNestedTranslation, localizePath } from "@/lib/i18n";
 import { getLocalizedArchiveWeaponCategory } from "@/lib/archiveLocalization";
+import {
+  getCharacterSkinAssetName,
+  getCharacterSkinChipLabel,
+  getLocalizedCharacterSkinName,
+} from "@/lib/characters";
 import {
   getCanonicalGeniemonVariantId,
   getLocalizedGeniemonBaseName,
@@ -52,16 +58,23 @@ function ArchiveEntryCard({
   const rarityColor = getRarityColor(entry.rarity);
   const isChar = kind === "characters";
   const isGeniemon = kind === "geniemons";
+  const characterSkins = kind === "characters" ? entry.characterSkins ?? [] : [];
   const usesRarityTheme = kind === "geniemons" || kind === "wedges" || kind === "items";
   const isConsonanceWeapon = kind === "weapons" && entry.tags.weaponKind === "Consonance";
   const imageVariants = kind === "geniemons" ? entry.imageVariants ?? [] : [];
   const hasVariantChoices = imageVariants.length > 1;
+  const hasCharacterSkinChoices = characterSkins.length > 0;
   const [selectedVariantId, setSelectedVariantId] = useState(entry.defaultImageVariantId ?? imageVariants[0]?.id);
+  const [selectedSkinId, setSelectedSkinId] = useState<string | null>(null);
   const selectedVariant = imageVariants.find((variant) => variant.id === selectedVariantId) ?? imageVariants[0];
+  const selectedSkin = characterSkins.find((skin) => skin.id === selectedSkinId) ?? null;
   const isShinyActiveGeniemon = isGeniemon && entry.tags.category === "Active" && selectedVariant?.id === "shiny";
   const selectedVariantLabel = selectedVariant && hasVariantChoices
     ? getLocalizedGeniemonVariantLabel(dictionary, selectedVariant)
     : "";
+  const selectedCharacterSkinName = selectedSkin
+    ? getLocalizedCharacterSkinName(dictionary, selectedSkin)
+    : null;
 
   const cardBg = isCharOrWeapon
     ? "linear-gradient(175deg, rgba(164,111,50,0.85) 0%, rgba(188,133,56,0.95) 100%)"
@@ -94,9 +107,28 @@ function ArchiveEntryCard({
       selectedVariant?.id
     )
     : null;
-  const detailHref = detailVariantId
-    ? localizePath(currentLocale, `/archive/${kind}/${entry.id}?variant=${encodeURIComponent(detailVariantId)}`)
-    : localizePath(currentLocale, `/archive/${kind}/${entry.id}`);
+  const detailHref = useMemo(() => {
+    const params = new URLSearchParams();
+    if (detailVariantId) params.set("variant", detailVariantId);
+    if (isChar && selectedSkinId) params.set("skin", selectedSkinId);
+    const query = params.toString();
+    return localizePath(currentLocale, `/archive/${kind}/${entry.id}${query ? `?${query}` : ""}`);
+  }, [currentLocale, detailVariantId, entry.id, isChar, kind, selectedSkinId]);
+  const selectedCharacterImageName = isChar && selectedSkin
+    ? getCharacterSkinAssetName(entry.head ?? entry.icon, selectedSkin.id, selectedSkin.images?.head)
+    : undefined;
+  const skinSelectorOptions = [
+    {
+      id: null,
+      label: getNestedTranslation(dictionary ?? {}, "ui.labels.base", "Base") || "Base",
+      title: getNestedTranslation(dictionary ?? {}, "ui.labels.base", "Base") || "Base",
+    },
+    ...characterSkins.map((skin) => ({
+      id: skin.id,
+      label: getCharacterSkinChipLabel(skin.id),
+      title: getLocalizedCharacterSkinName(dictionary, skin) || getCharacterSkinChipLabel(skin.id),
+    })),
+  ];
   const infoPanelClass = highContrast
     ? "border-t border-[rgba(255,176,88,0.24)] bg-[linear-gradient(180deg,rgba(38,26,19,0.98)_0%,rgba(24,17,13,0.99)_55%,rgba(13,10,10,1)_100%)] text-[rgba(255,197,110,0.98)]"
     : "border-t border-[rgba(255,255,255,0.1)] bg-[rgba(234,230,218,0.98)] text-[#2c2940]";
@@ -216,8 +248,20 @@ function ArchiveEntryCard({
         <Link href={detailHref} className="absolute inset-0 z-10 block">
           <div className="archive-card-overlay absolute inset-0 z-10 bg-gradient-to-t from-[rgba(0,0,0,0.38)] via-[rgba(0,0,0,0.08)] to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
           <SmartImage
-            bases={selectedVariant?.icon ? resolveEntryImageBases(kind, entry, selectedVariant.icon) : imageBases}
-            alt={selectedVariant && selectedVariantLabel ? `${displayTitle} ${selectedVariantLabel}` : displayTitle}
+            bases={
+              isChar
+                ? resolveEntryImageBases(kind, entry, selectedCharacterImageName)
+                : selectedVariant?.icon
+                  ? resolveEntryImageBases(kind, entry, selectedVariant.icon)
+                  : imageBases
+            }
+            alt={
+              isChar && selectedCharacterSkinName
+                ? `${displayTitle} ${selectedCharacterSkinName}`
+                : selectedVariant && selectedVariantLabel
+                  ? `${displayTitle} ${selectedVariantLabel}`
+                  : displayTitle
+            }
             className={`archive-card-media h-full w-full ${isCharOrWeapon ? "object-cover scale-105" : isGeniemon ? "object-contain p-5" : "object-contain p-3"} relative z-0 transition-transform duration-500 group-hover:scale-110`}
             formats={isChar ? getCharacterImageFormats(entry.head ?? entry.icon) : isGeniemon ? ["webp"] : ["webp", "png"]}
             fallback={
@@ -252,6 +296,17 @@ function ArchiveEntryCard({
               );
             })}
           </div>
+        </div>
+      )}
+
+      {isChar && hasCharacterSkinChoices && (
+        <div className="absolute inset-x-0 z-30 flex justify-center px-2" style={{ top: 12 }}>
+          <CharacterSkinSelector
+            options={skinSelectorOptions}
+            selectedId={selectedSkinId}
+            onSelect={setSelectedSkinId}
+            compact
+          />
         </div>
       )}
 

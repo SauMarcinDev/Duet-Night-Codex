@@ -33,6 +33,25 @@ export type CharacterTraits =
 
 export type PlayStyle = "MainChar" | "CombatPartner" | "Any";
 export type WeaponPreferenceValue<T extends string> = T | T[] | "All";
+export type CharacterImageSet = {
+	icon: string;
+	head: string;
+	splash: string;
+	miniSplash: string;
+	piece: string;
+	walnut: string;
+	miniNormal: string;
+};
+export type CharacterSkin = {
+	/** Visual suffix appended to the base asset names, such as `01` or `02`. */
+	id: string;
+	/** Optional localized or raw display name for the skin. */
+	name?: TranslationKey;
+	/** Optional localized or raw description for the skin. */
+	description?: TranslationKey;
+	/** Optional overrides when a skin does not follow the simple head/splash suffix rule. */
+	images?: Partial<Pick<CharacterImageSet, "head" | "splash">>;
+};
 export const PLAY_STYLE_DATA: Record<PlayStyle, { label: string; description: string }> = {
 	MainChar: {
 		label: "Main Character",
@@ -63,15 +82,9 @@ export interface Character extends ReleaseMetadata {
 	name: string | TranslationKey;
 	element: Exclude<Element, "Non">;
 	/** Asset names follow the original game naming convention. */
-	images: {
-		icon: string;
-		head: string;
-		splash: string;
-		miniSplash: string;
-		piece: string;
-		walnut: string;
-		miniNormal: string;
-	}
+	images: CharacterImageSet;
+	/** Optional visual-only skins that reuse the same gameplay data. */
+	skins?: CharacterSkin[];
 	roles: CharacterRole | CharacterRole[];
 	bestPlayStyle: PlayStyle;
 	preferredMelee: WeaponPreferenceValue<MeleeWeaponType>;

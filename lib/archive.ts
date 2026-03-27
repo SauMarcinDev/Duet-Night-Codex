@@ -3,6 +3,7 @@ import { getGeniemonVariants, ResolvedGeniemonVariant } from "@/lib/geniemons";
 import { getLocalizedWedgeName } from "@/lib/wedges";
 import {
   Character,
+  CharacterSkin,
   DemonWedge,
   Geniemon,
   GeniemonVariantId,
@@ -32,6 +33,7 @@ export type ArchiveListEntry = {
   imageVariants?: ResolvedGeniemonVariant[];
   defaultImageVariantId?: GeniemonVariantId;
   head?: string;
+  characterSkins?: CharacterSkin[];
   trackType?: string;
   modType?: string;
   roles?: string[];
@@ -230,6 +232,7 @@ function toListEntry(kind: ArchiveKind, entity: ArchiveEntity): ArchiveListEntry
       subtitle: roles.join(" / "),
       icon: character.images.icon,
       head: character.images.head,
+      characterSkins: character.skins,
       roles: roles.map(String),
       element: character.element,
       release: {
