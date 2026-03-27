@@ -5,6 +5,7 @@ import { memo, useMemo, useState } from "react";
 import { CharacterSkinSelector } from "@/components/codex/common/CharacterSkinSelector";
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
 import { VirtualizedCardGrid } from "@/components/codex/archive/VirtualizedCardGrid";
+import { usePersistedCharacterSkin } from "@/components/codex/hooks/usePersistedCharacterSkin";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { ReleaseCornerBadge } from "@/components/codex/ReleaseStatusIndicators";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
@@ -65,7 +66,11 @@ function ArchiveEntryCard({
   const hasVariantChoices = imageVariants.length > 1;
   const hasCharacterSkinChoices = characterSkins.length > 0;
   const [selectedVariantId, setSelectedVariantId] = useState(entry.defaultImageVariantId ?? imageVariants[0]?.id);
-  const [selectedSkinId, setSelectedSkinId] = useState<string | null>(null);
+  const { selectedSkinId, setSelectedSkinId } = usePersistedCharacterSkin(
+    entry.id,
+    characterSkins,
+    null
+  );
   const selectedVariant = imageVariants.find((variant) => variant.id === selectedVariantId) ?? imageVariants[0];
   const selectedSkin = characterSkins.find((skin) => skin.id === selectedSkinId) ?? null;
   const isShinyActiveGeniemon = isGeniemon && entry.tags.category === "Active" && selectedVariant?.id === "shiny";

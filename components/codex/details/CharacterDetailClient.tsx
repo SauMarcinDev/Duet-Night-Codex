@@ -12,11 +12,11 @@ import { CharacterStatsPanel } from "@/components/codex/details/character/Charac
 import { CharacterSkillTrainingSection } from "@/components/codex/details/character/CharacterSkillTrainingSection";
 import { CharacterIntronSection } from "@/components/codex/details/character/CharacterIntronSection";
 import { CharacterConsonanceSection } from "@/components/codex/details/character/CharacterConsonanceSection";
+import { usePersistedCharacterSkin } from "@/components/codex/hooks/usePersistedCharacterSkin";
 import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
 import { getNormalizedReleaseStatus } from "@/lib/release";
 import { getCharacterActiveBoostTotals } from "@/components/codex/details/character/skillTrainingBoosts";
 import {
-  getCanonicalCharacterSkinId,
   getCharacterSkinChipLabel,
   getCharacterSkinImages,
   getLocalizedCharacterSkinDescription,
@@ -57,11 +57,11 @@ export function CharacterDetailClient({
   const [activeTab, setActiveTab] = useState("Skills");
   const [level, setLevel] = useState(80);
   const [now, setNow] = useState<Date | null>(null);
-  const normalizedInitialSkinId = useMemo(
-    () => getCanonicalCharacterSkinId(character, initialSkinId),
-    [character, initialSkinId]
+  const { selectedSkinId, setSelectedSkinId } = usePersistedCharacterSkin(
+    character.internalName.toLowerCase(),
+    character.skins,
+    initialSkinId
   );
-  const [selectedSkinId, setSelectedSkinId] = useState<string | null>(normalizedInitialSkinId);
   const [skillLevels, setSkillLevels] = useState<Record<number, number>>({
     [character.characterSkillTree.combatLine.combatSkill.id]: 10,
     [character.characterSkillTree.ultimateLine.ultimateSkill.id]: 10,
@@ -76,10 +76,6 @@ export function CharacterDetailClient({
     for (let i = 1; i <= level; i++) sum += CHAR_EXP_TABLE[i] || 0;
     return sum;
   }, [level]);
-
-  useEffect(() => {
-    setSelectedSkinId(normalizedInitialSkinId);
-  }, [normalizedInitialSkinId]);
 
   const selectedImages = useMemo(
     () => getCharacterSkinImages(character, selectedSkinId),

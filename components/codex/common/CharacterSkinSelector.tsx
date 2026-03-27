@@ -40,7 +40,11 @@ export function CharacterSkinSelector({
             type="button"
             title={option.title ?? option.label}
             aria-pressed={isSelected}
-            onClick={() => onSelect(option.id)}
+            onClick={(event) => {
+              event.preventDefault();
+              event.stopPropagation();
+              onSelect(option.id);
+            }}
             className={`rounded-full border font-bold uppercase tracking-[0.18em] transition-all ${
               compact ? "min-w-6 px-2 py-0.5 text-[9px]" : "min-w-9 px-3 py-1.5 text-[11px]"
             }`}
