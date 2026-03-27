@@ -39,14 +39,14 @@ const IMMERSIVE_THEATRE_SEASONS: TimelineEvent[] = createImmersiveTheatreSeasons
 		nextResetDate: "06-04-2026 16:00",
 	},
 	{
-		id: "hilda",
-		subtitle: "Featured: Hilda / Firearm Feast",
+		id: "suyi",
+		subtitle: "Featured: Su Yi / Fledgling's Gleam",
 		startDate: "06-04-2026 16:00",
 		nextResetDate: "04-05-2026 16:00",
 	},
 	{
 		id: "camila",
-		subtitle: "Featured: Camila / UnknownWeapon",
+		subtitle: "Featured: Camila / Dregs of Glimmer",
 		startDate: "04-05-2026 16:00",
 		nextResetDate: "01-06-2026 16:00",
 	},
@@ -56,7 +56,6 @@ const MYSTIC_MAZE_RESETS = createMysticMazeWeeklyResets({
 	startDate: "28-10-2025 04:00",
 	untilDate: "31-12-2099",
 	wedgeShopReset: {
-		// 20-03-2026 12:00 -> next wedge reset in 23d 16h, so anchor this cycle at 13-04-2026 04:00.
 		anchorDate: "13-04-2026 04:00",
 		everyResets: 4,
 		color: "#f0c96d",
