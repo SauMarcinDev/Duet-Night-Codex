@@ -33,6 +33,7 @@ const ELEMENT_ATK_MAP: Record<string, string> = {
   Umbro: "ATK_Dark.name",
 };
 
+const CHARACTER_SECTION_STORAGE_KEY = "dnacodex.character-sections:v1";
 const PROFILE_TABS = ["Skills", "Introns", "Profile", "Ascension"];
 const TAB_LABEL_KEYS: Record<string, string> = {
   Profile: "ui.characterDetail.tabs.Profile",
@@ -41,6 +42,42 @@ const TAB_LABEL_KEYS: Record<string, string> = {
   Introns: "ui.characterDetail.tabs.Introns",
   Ascension: "ui.characterDetail.tabs.Ascension",
 };
+const TAB_TO_SECTION_PARAM: Record<string, string> = {
+  Skills: "skills",
+  Consonance: "consonance",
+  Introns: "introns",
+  Profile: "profile",
+  Ascension: "ascension",
+};
+const SECTION_PARAM_TO_TAB: Record<string, string> = Object.fromEntries(
+  Object.entries(TAB_TO_SECTION_PARAM).map(([tab, section]) => [section, tab]),
+);
+
+function getStoredCharacterSections(): Record<string, string> {
+  if (typeof window === "undefined") return {};
+
+  try {
+    const raw = window.localStorage.getItem(CHARACTER_SECTION_STORAGE_KEY);
+    if (!raw) return {};
+
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed as Record<string, string> : {};
+  } catch {
+    return {};
+  }
+}
+
+function persistCharacterSection(internalName: string, section: string) {
+  if (typeof window === "undefined") return;
+
+  try {
+    const current = getStoredCharacterSections();
+    current[internalName.toLowerCase()] = section;
+    window.localStorage.setItem(CHARACTER_SECTION_STORAGE_KEY, JSON.stringify(current));
+  } catch {
+    // Ignore storage write failures such as private mode quota errors.
+  }
+}
 
 export function CharacterDetailClient({
   character,
@@ -176,19 +213,55 @@ export function CharacterDetailClient({
       [id]: !current[id],
     }));
   };
-  const handleSkinSelect = useCallback((skinId: string | null) => {
-    setSelectedSkinId(skinId);
-
+  const updateDetailQuery = useCallback((updates: { skinId?: string | null; sectionTab?: string | null }) => {
     const params = new URLSearchParams(searchParams.toString());
-    if (skinId) {
-      params.set("skin", skinId);
-    } else {
-      params.delete("skin");
+
+    if (updates.skinId !== undefined) {
+      if (updates.skinId) {
+        params.set("skin", updates.skinId);
+      } else {
+        params.delete("skin");
+      }
+    }
+
+    if (updates.sectionTab !== undefined) {
+      const section = updates.sectionTab ? TAB_TO_SECTION_PARAM[updates.sectionTab] : null;
+      if (section) {
+        params.set("section", section);
+      } else {
+        params.delete("section");
+      }
     }
 
     const query = params.toString();
     router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
-  }, [pathname, router, searchParams, setSelectedSkinId]);
+  }, [pathname, router, searchParams]);
+
+  const handleSkinSelect = useCallback((skinId: string | null) => {
+    setSelectedSkinId(skinId);
+    updateDetailQuery({ skinId });
+  }, [setSelectedSkinId, updateDetailQuery]);
+
+  const handleTabSelect = useCallback((tab: string) => {
+    setActiveTab(tab);
+    const section = TAB_TO_SECTION_PARAM[tab];
+    if (section) {
+      persistCharacterSection(character.internalName, section);
+    }
+    updateDetailQuery({ sectionTab: tab });
+  }, [character.internalName, updateDetailQuery]);
+
+  useEffect(() => {
+    const requestedSection = searchParams.get("section")?.toLowerCase() ?? null;
+    const tabFromQuery = requestedSection ? SECTION_PARAM_TO_TAB[requestedSection] : null;
+    const storedSections = getStoredCharacterSections();
+    const storedSection = storedSections[character.internalName.toLowerCase()];
+    const tabFromStorage = storedSection ? SECTION_PARAM_TO_TAB[storedSection] : null;
+    const preferredTab = tabFromQuery ?? tabFromStorage ?? "Skills";
+    const nextTab = profileTabs.includes(preferredTab) ? preferredTab : (profileTabs[0] ?? "Skills");
+
+    setActiveTab((current) => (current === nextTab ? current : nextTab));
+  }, [character.internalName, profileTabs, searchParams]);
 
   return (
     <>
@@ -216,7 +289,7 @@ export function CharacterDetailClient({
             profileTabs={profileTabs}
             tabLabelKeys={TAB_LABEL_KEYS}
             activeTab={activeTab}
-            setActiveTab={setActiveTab}
+            setActiveTab={handleTabSelect}
             skinOptions={skinOptions}
             selectedSkinId={selectedSkinId}
             onSkinSelect={handleSkinSelect}
