@@ -7,23 +7,74 @@
         "luminous": "Leuchtender"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "Gefräßig", "description": "Sammelradius +#1 m" },
-        "frugal": { "name": "Sparsam", "description": "Erhöht Beute-Droprate um #1" },
-        "wise": { "name": "Weise", "description": "Erhaltene EP durch das Besiegen von Gegnern +#1" },
-        "tenacious": { "name": "Zäh", "description": "Wiederbelebungsversuch +#1" },
-        "agile": { "name": "Agil", "description": "Bewegungs-GES +#1" },
-        "impatient": { "name": "Ungeduldig", "description": "Sprung-GES +#1" },
-        "swift": { "name": "Flink", "description": "Spiralsprung-GES +#1" },
-        "chubby": { "name": "Pummelig", "description": "Gleitungs-GES +#1" },
-        "vigilant": { "name": "Wachsam", "description": "Ausweichen-Abk. -#1" },
-        "fierce": { "name": "Wild", "description": "ANG +#1" },
-        "ironclad": { "name": "Stahlhart", "description": "VTD +#1" },
-        "beefy": { "name": "Kräftig", "description": "Max. LP +#1" },
-        "timid": { "name": "Schüchtern", "description": "Max. Schild +#1" },
-        "keen": { "name": "Scharfsinnig", "description": "Abk. der Unterstützungsfähigkeit -#1" },
-        "erudite": { "name": "Gelehrt", "description": "Gewährt bei der Verwendung als Material zusätzlich #1 Punkte EP" },
-        "deft": { "name": "Gewandt", "description": "Schnellbruch-Mechanismus" },
-        "atPeace": { "name": "Gelassen", "description": "Automatisches Einholen aktiviert" }
+        "1001": {
+            "name": "Gefräßig",
+            "description": "Sammelradius +#1 m"
+        },
+        "1002": {
+            "name": "Sparsam",
+            "description": "Erhöht Beute-Droprate um #1"
+        },
+        "1003": {
+            "name": "Weise",
+            "description": "Erhaltene EP durch das Besiegen von Gegnern +#1"
+        },
+        "1004": {
+            "name": "Zäh",
+            "description": "Wiederbelebungsversuch +#1"
+        },
+        "1005": {
+            "name": "Agil",
+            "description": "Bewegungs-GES +#1"
+        },
+        "1006": {
+            "name": "Ungeduldig",
+            "description": "Sprung-GES +#1"
+        },
+        "1007": {
+            "name": "Flink",
+            "description": "Spiralsprung-GES +#1"
+        },
+        "1008": {
+            "name": "Pummelig",
+            "description": "Gleitungs-GES +#1"
+        },
+        "1009": {
+            "name": "Wachsam",
+            "description": "Ausweichen-Abk. -#1"
+        },
+        "1010": {
+            "name": "Wild",
+            "description": "ANG +#1"
+        },
+        "1011": {
+            "name": "Stahlhart",
+            "description": "VTD +#1"
+        },
+        "1012": {
+            "name": "Kräftig",
+            "description": "Max. LP +#1"
+        },
+        "1013": {
+            "name": "Schüchtern",
+            "description": "Max. Schild +#1"
+        },
+        "1014": {
+            "name": "Scharfsinnig",
+            "description": "Abk. der Unterstützungsfähigkeit -#1"
+        },
+        "1015": {
+            "name": "Gelehrt",
+            "description": "Gewährt bei der Verwendung als Material zusätzlich #1 Punkte EP"
+        },
+        "1016": {
+            "name": "Gewandt",
+            "description": "Schnellbruch-Mechanismus"
+        },
+        "1017": {
+            "name": "Gelassen",
+            "description": "Automatisches Einholen aktiviert"
+        }
     },
     "401": {
         "name": "Äquinex",

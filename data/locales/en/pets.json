@@ -7,23 +7,74 @@
         "luminous": "Luminous"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "Gluttonous", "description": "Auto-Pickup Range +#1m" },
-        "frugal": { "name": "Frugal", "description": "Increases loot drop rate by #1" },
-        "wise": { "name": "Wise", "description": "EXP gained by defeating enemies +#1" },
-        "tenacious": { "name": "Tenacious", "description": "Revival Attempt +#1" },
-        "agile": { "name": "Agile", "description": "Movement Speed +#1" },
-        "impatient": { "name": "Impatient", "description": "Jump Speed +#1" },
-        "swift": { "name": "Swift", "description": "Helix Leap Speed +#1" },
-        "chubby": { "name": "Chubby", "description": "Slide Speed +#1" },
-        "vigilant": { "name": "Vigilant", "description": "Dodge CD -#1" },
-        "fierce": { "name": "Fierce", "description": "ATK +#1" },
-        "ironclad": { "name": "Ironclad", "description": "DEF +#1" },
-        "beefy": { "name": "Beefy", "description": "Max HP +#1" },
-        "timid": { "name": "Timid", "description": "Max Shield +#1" },
-        "keen": { "name": "Keen", "description": "Support Skill CD -#1" },
-        "erudite": { "name": "Erudite", "description": "Grants an additional #1 EXP when used as material" },
-        "deft": { "name": "Deft", "description": "Quick Crack Mechanism" },
-        "atPeace": { "name": "At peace", "description": "Auto reel-in enabled" }
+        "1001": {
+            "name": "Gluttonous",
+            "description": "Auto-Pickup Range +#1m"
+        },
+        "1002": {
+            "name": "Frugal",
+            "description": "Increases loot drop rate by #1"
+        },
+        "1003": {
+            "name": "Wise",
+            "description": "EXP gained by defeating enemies +#1"
+        },
+        "1004": {
+            "name": "Tenacious",
+            "description": "Revival Attempt +#1"
+        },
+        "1005": {
+            "name": "Agile",
+            "description": "Movement Speed +#1"
+        },
+        "1006": {
+            "name": "Impatient",
+            "description": "Jump Speed +#1"
+        },
+        "1007": {
+            "name": "Swift",
+            "description": "Helix Leap Speed +#1"
+        },
+        "1008": {
+            "name": "Chubby",
+            "description": "Slide Speed +#1"
+        },
+        "1009": {
+            "name": "Vigilant",
+            "description": "Dodge CD -#1"
+        },
+        "1010": {
+            "name": "Fierce",
+            "description": "ATK +#1"
+        },
+        "1011": {
+            "name": "Ironclad",
+            "description": "DEF +#1"
+        },
+        "1012": {
+            "name": "Beefy",
+            "description": "Max HP +#1"
+        },
+        "1013": {
+            "name": "Timid",
+            "description": "Max Shield +#1"
+        },
+        "1014": {
+            "name": "Keen",
+            "description": "Support Skill CD -#1"
+        },
+        "1015": {
+            "name": "Erudite",
+            "description": "Grants an additional #1 EXP when used as material"
+        },
+        "1016": {
+            "name": "Deft",
+            "description": "Quick Crack Mechanism"
+        },
+        "1017": {
+            "name": "At peace",
+            "description": "Auto reel-in enabled"
+        }
     },
     "401": {
         "name": "Equinex",

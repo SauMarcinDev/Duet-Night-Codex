@@ -7,23 +7,74 @@
         "luminous": "Resplandeciente"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "Glotón", "description": "Rango de recogida automática +#1 m" },
-        "frugal": { "name": "Frugal", "description": "Aumenta la tasa de obtención de botín en #1" },
-        "wise": { "name": "Sabio", "description": "EXP obtenida al derrotar enemigos +#1" },
-        "tenacious": { "name": "Tenaz", "description": "Intento de Resurrección +#1" },
-        "agile": { "name": "Ágil", "description": "Velocidad de Movimiento +#1" },
-        "impatient": { "name": "Impaciente", "description": "Velocidad de Salto +#1" },
-        "swift": { "name": "Rápido", "description": "Vel. de Salto Espiral +#1" },
-        "chubby": { "name": "Regordete", "description": "Velocidad de Deslizamiento +#1" },
-        "vigilant": { "name": "Vigilante", "description": "Tiempo de Recarga de Esquiva -#1" },
-        "fierce": { "name": "Feroz", "description": "ATQ +#1" },
-        "ironclad": { "name": "Blindado", "description": "DEF +#1" },
-        "beefy": { "name": "Forzudo", "description": "PV Máx. +#1" },
-        "timid": { "name": "Tímido", "description": "Escudo Máx. +#1" },
-        "keen": { "name": "Perspicaz", "description": "Tiempo de Recarga de Habilidad de Apoyo -#1" },
-        "erudite": { "name": "Erudito", "description": "Otorga #1 EXP adicional al usarse como material" },
-        "deft": { "name": "Diestro", "description": "Descifrar mecanismo rápida" },
-        "atPeace": { "name": "En paz", "description": "Recogida automática habilitada" }
+        "1001": {
+            "name": "Glotón",
+            "description": "Rango de recogida automática +#1 m"
+        },
+        "1002": {
+            "name": "Frugal",
+            "description": "Aumenta la tasa de obtención de botín en #1"
+        },
+        "1003": {
+            "name": "Sabio",
+            "description": "EXP obtenida al derrotar enemigos +#1"
+        },
+        "1004": {
+            "name": "Tenaz",
+            "description": "Intento de Resurrección +#1"
+        },
+        "1005": {
+            "name": "Ágil",
+            "description": "Velocidad de Movimiento +#1"
+        },
+        "1006": {
+            "name": "Impaciente",
+            "description": "Velocidad de Salto +#1"
+        },
+        "1007": {
+            "name": "Rápido",
+            "description": "Vel. de Salto Espiral +#1"
+        },
+        "1008": {
+            "name": "Regordete",
+            "description": "Velocidad de Deslizamiento +#1"
+        },
+        "1009": {
+            "name": "Vigilante",
+            "description": "Tiempo de Recarga de Esquiva -#1"
+        },
+        "1010": {
+            "name": "Feroz",
+            "description": "ATQ +#1"
+        },
+        "1011": {
+            "name": "Blindado",
+            "description": "DEF +#1"
+        },
+        "1012": {
+            "name": "Forzudo",
+            "description": "PV Máx. +#1"
+        },
+        "1013": {
+            "name": "Tímido",
+            "description": "Escudo Máx. +#1"
+        },
+        "1014": {
+            "name": "Perspicaz",
+            "description": "Tiempo de Recarga de Habilidad de Apoyo -#1"
+        },
+        "1015": {
+            "name": "Erudito",
+            "description": "Otorga #1 EXP adicional al usarse como material"
+        },
+        "1016": {
+            "name": "Diestro",
+            "description": "Descifrar mecanismo rápida"
+        },
+        "1017": {
+            "name": "En paz",
+            "description": "Recogida automática habilitada"
+        }
     },
     "401": {
         "name": "Purpínube",

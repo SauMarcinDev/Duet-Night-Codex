@@ -1,6 +1,6 @@
 import {
-	INACTIVE_GENIEMON_TRAIT_BY_NAME,
-	type InactiveGeniemonTraitName,
+	INACTIVE_GENIEMON_TRAIT_BY_ID,
+	type InactiveGeniemonTraitId,
 } from "@/data/geniemons/_traits";
 import { getNestedTranslation } from "@/lib/i18n";
 import type {
@@ -53,57 +53,68 @@ function getInactiveGeniemonTraitIconPath(iconKey: InactiveGeniemonTraitIconKey)
 }
 
 function formatInactiveGeniemonTraitFallbackDescription(
-	meta: Pick<InactiveGeniemonTraitMeta, "descriptionTemplate" | "values">,
+	meta: Pick<InactiveGeniemonTraitMeta, "description" | "values">,
 	rarity: InactiveGeniemonTraitRarity
 ): string {
+	if (meta.description === "description") {
+		return "";
+	}
 	const value = meta.values?.[rarity];
 	if (value === undefined || value === null || value === "") {
-		return meta.descriptionTemplate;
+		return meta.description;
 	}
 
-	return meta.descriptionTemplate.split("#1").join(String(value));
+	return meta.description.split("#1").join(String(value));
 }
 
 export function getInactiveGeniemonTraitMeta(
-	trait: InactiveGeniemonTraitName | string
+	trait: InactiveGeniemonTraitId | string | number
 ): InactiveGeniemonTraitMeta | null {
-	const definition = INACTIVE_GENIEMON_TRAIT_BY_NAME[trait as InactiveGeniemonTraitName];
+	const normalizedId = typeof trait === "number"
+		? trait
+		: Number.parseInt(String(trait), 10);
+	const definition = Number.isFinite(normalizedId)
+		? INACTIVE_GENIEMON_TRAIT_BY_ID[normalizedId as InactiveGeniemonTraitId]
+		: undefined;
 	if (!definition) return null;
 
 	return {
 		...definition,
 		iconPath: getInactiveGeniemonTraitIconPath(definition.iconKey),
-		fallbackDescription: definition.descriptionTemplate,
+		fallbackDescription: definition.description,
 	};
 }
 
 export function getLocalizedInactiveGeniemonTraitName(
 	dictionary: Record<string, unknown> | undefined,
-	trait: InactiveGeniemonTraitName | string
+	trait: InactiveGeniemonTraitId | string | number
 ): string {
 	const meta = getInactiveGeniemonTraitMeta(trait);
 	if (meta) {
-		return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.slug}.name`) || meta.name;
+		const fallbackName = meta.name !== "name"
+			? meta.name
+			: (typeof trait === "string" && Number.isNaN(Number.parseInt(trait, 10)) ? trait : String(meta.id));
+		return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.id}.name`) || fallbackName;
 	}
 
-	return trait;
+	return typeof trait === "string" ? trait : String(trait);
 }
 
 export function getLocalizedInactiveGeniemonTraitDescription(
 	dictionary: Record<string, unknown> | undefined,
-	trait: InactiveGeniemonTraitName | string,
+	trait: InactiveGeniemonTraitId | string | number,
 	rarity: InactiveGeniemonTraitRarity
 ): string {
 	const meta = getInactiveGeniemonTraitMeta(trait);
 	if (!meta) return "";
 
-	return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.slug}.descriptions.${rarity}`) ||
-		getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.slug}.description`) ||
+	return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.id}.descriptions.${rarity}`) ||
+		getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.id}.description`) ||
 		formatInactiveGeniemonTraitFallbackDescription(meta, rarity);
 }
 
 export function isInactiveGeniemonTraitAvailableAtRarity(
-	trait: InactiveGeniemonTraitName | string,
+	trait: InactiveGeniemonTraitId | string | number,
 	rarity: InactiveGeniemonTraitRarity
 ): boolean {
 	const meta = getInactiveGeniemonTraitMeta(trait);

@@ -7,23 +7,74 @@
         "luminous": "灿烂"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "贪吃", "description": "拾取范围+#1米" },
-        "frugal": { "name": "节俭", "description": "物品掉落率提高#1" },
-        "wise": { "name": "聪慧", "description": "击倒敌人获得的经验+#1" },
-        "tenacious": { "name": "顽强", "description": "复苏次数+#1" },
-        "agile": { "name": "灵活", "description": "移动速度+#1" },
-        "impatient": { "name": "急躁", "description": "跳跃速度+#1" },
-        "swift": { "name": "神行", "description": "螺旋飞跃速度+#1" },
-        "chubby": { "name": "圆润", "description": "滑行速度+#1" },
-        "vigilant": { "name": "警惕", "description": "闪避冷却时间减少#1" },
-        "fierce": { "name": "凶猛", "description": "攻击+#1" },
-        "ironclad": { "name": "甲胄", "description": "防御+#1" },
-        "beefy": { "name": "壮实", "description": "最大生命+#1" },
-        "timid": { "name": "胆小", "description": "最大护盾+#1" },
-        "keen": { "name": "敏锐", "description": "支援技能冷却时间减少#1" },
-        "erudite": { "name": "渊博", "description": "作为素材提供的经验值提高#1" },
-        "deft": { "name": "巧手", "description": "可快速破解机关" },
-        "atPeace": { "name": "悠闲", "description": "可自动进行钓鱼收杆" }
+        "1001": {
+            "name": "贪吃",
+            "description": "拾取范围+#1米"
+        },
+        "1002": {
+            "name": "节俭",
+            "description": "物品掉落率提高#1"
+        },
+        "1003": {
+            "name": "聪慧",
+            "description": "击倒敌人获得的经验+#1"
+        },
+        "1004": {
+            "name": "顽强",
+            "description": "复苏次数+#1"
+        },
+        "1005": {
+            "name": "灵活",
+            "description": "移动速度+#1"
+        },
+        "1006": {
+            "name": "急躁",
+            "description": "跳跃速度+#1"
+        },
+        "1007": {
+            "name": "神行",
+            "description": "螺旋飞跃速度+#1"
+        },
+        "1008": {
+            "name": "圆润",
+            "description": "滑行速度+#1"
+        },
+        "1009": {
+            "name": "警惕",
+            "description": "闪避冷却时间减少#1"
+        },
+        "1010": {
+            "name": "凶猛",
+            "description": "攻击+#1"
+        },
+        "1011": {
+            "name": "甲胄",
+            "description": "防御+#1"
+        },
+        "1012": {
+            "name": "壮实",
+            "description": "最大生命+#1"
+        },
+        "1013": {
+            "name": "胆小",
+            "description": "最大护盾+#1"
+        },
+        "1014": {
+            "name": "敏锐",
+            "description": "支援技能冷却时间减少#1"
+        },
+        "1015": {
+            "name": "渊博",
+            "description": "作为素材提供的经验值提高#1"
+        },
+        "1016": {
+            "name": "巧手",
+            "description": "可快速破解机关"
+        },
+        "1017": {
+            "name": "悠闲",
+            "description": "可自动进行钓鱼收杆"
+        }
     },
     "401": {
         "name": "紫纱黑云",

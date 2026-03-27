@@ -7,23 +7,74 @@
         "luminous": "찬란한"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "탐식", "description": "습득 범위+#1m" },
-        "frugal": { "name": "절검", "description": "아이템 드롭 확률 #1 상승" },
-        "wise": { "name": "총명", "description": "적 처치 시 획득하는 경험치+#1" },
-        "tenacious": { "name": "완강", "description": "부활 횟수+#1" },
-        "agile": { "name": "민첩", "description": "이동 속도+#1" },
-        "impatient": { "name": "조급", "description": "점프 속도+#1" },
-        "swift": { "name": "신행", "description": "스파이럴 점프 속도+#1" },
-        "chubby": { "name": "윤택", "description": "슬라이딩 속도+#1" },
-        "vigilant": { "name": "경계", "description": "회피 쿨타임 시간 감소 #1" },
-        "fierce": { "name": "흉맹", "description": "공격+#1" },
-        "ironclad": { "name": "갑주", "description": "방어력+#1" },
-        "beefy": { "name": "튼실", "description": "최대 HP+#1" },
-        "timid": { "name": "소심", "description": "최대 실드+#1" },
-        "keen": { "name": "예민", "description": "지원 스킬 쿨타임 시간 감소 #1" },
-        "erudite": { "name": "해박", "description": "재료로 제공되는 경험치 #1 상승" },
-        "deft": { "name": "능수", "description": "빠르게 장치 해제 가능" },
-        "atPeace": { "name": "느긋", "description": "낚시대로 자동 낚시 가능" }
+        "1001": {
+            "name": "탐식",
+            "description": "습득 범위+#1m"
+        },
+        "1002": {
+            "name": "절검",
+            "description": "아이템 드롭 확률 #1 상승"
+        },
+        "1003": {
+            "name": "총명",
+            "description": "적 처치 시 획득하는 경험치+#1"
+        },
+        "1004": {
+            "name": "완강",
+            "description": "부활 횟수+#1"
+        },
+        "1005": {
+            "name": "민첩",
+            "description": "이동 속도+#1"
+        },
+        "1006": {
+            "name": "조급",
+            "description": "점프 속도+#1"
+        },
+        "1007": {
+            "name": "신행",
+            "description": "스파이럴 점프 속도+#1"
+        },
+        "1008": {
+            "name": "윤택",
+            "description": "슬라이딩 속도+#1"
+        },
+        "1009": {
+            "name": "경계",
+            "description": "회피 쿨타임 시간 감소 #1"
+        },
+        "1010": {
+            "name": "흉맹",
+            "description": "공격+#1"
+        },
+        "1011": {
+            "name": "갑주",
+            "description": "방어력+#1"
+        },
+        "1012": {
+            "name": "튼실",
+            "description": "최대 HP+#1"
+        },
+        "1013": {
+            "name": "소심",
+            "description": "최대 실드+#1"
+        },
+        "1014": {
+            "name": "예민",
+            "description": "지원 스킬 쿨타임 시간 감소 #1"
+        },
+        "1015": {
+            "name": "해박",
+            "description": "재료로 제공되는 경험치 #1 상승"
+        },
+        "1016": {
+            "name": "능수",
+            "description": "빠르게 장치 해제 가능"
+        },
+        "1017": {
+            "name": "느긋",
+            "description": "낚시대로 자동 낚시 가능"
+        }
     },
     "401": {
         "name": "보랏빛 먹구름",

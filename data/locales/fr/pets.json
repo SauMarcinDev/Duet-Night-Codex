@@ -7,23 +7,74 @@
         "luminous": "Éclatant"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "Gourmand", "description": "Portée ramassage auto +#1 m" },
-        "frugal": { "name": "Économe", "description": "Taux de butin augmenté de #1" },
-        "wise": { "name": "Sage", "description": "EXP obtenue en vainquant des ennemis +#1" },
-        "tenacious": { "name": "Tenace", "description": "Tentatives de réanimation +#1" },
-        "agile": { "name": "Agile", "description": "Vitesse de déplacement +#1" },
-        "impatient": { "name": "Impulsif", "description": "Vitesse de saut +#1" },
-        "swift": { "name": "Rapide", "description": "Vitesse de bond cyclonique +#1" },
-        "chubby": { "name": "Dodu", "description": "Vitesse de glissade +#1" },
-        "vigilant": { "name": "Vigilant", "description": "Temps de recharge d’esquive -#1" },
-        "fierce": { "name": "Féroce", "description": "ATQ +#1" },
-        "ironclad": { "name": "Cuirassé", "description": "DÉF +#1" },
-        "beefy": { "name": "Robuste", "description": "PV max +#1" },
-        "timid": { "name": "Timide", "description": "Bouclier max +#1" },
-        "keen": { "name": "Perspicace", "description": "Temps de recharge des compétences de soutien -#1" },
-        "erudite": { "name": "Érudit", "description": "EXP octroyée lorsqu’utilisé comme matériau +#1" },
-        "deft": { "name": "Habile", "description": "Permet de décrypter rapidement des mécanismes." },
-        "atPeace": { "name": "Sérénité", "description": "Récupération automatique en pêche" }
+        "1001": {
+            "name": "Gourmand",
+            "description": "Portée ramassage auto +#1 m"
+        },
+        "1002": {
+            "name": "Économe",
+            "description": "Taux de butin augmenté de #1"
+        },
+        "1003": {
+            "name": "Sage",
+            "description": "EXP obtenue en vainquant des ennemis +#1"
+        },
+        "1004": {
+            "name": "Tenace",
+            "description": "Tentatives de réanimation +#1"
+        },
+        "1005": {
+            "name": "Agile",
+            "description": "Vitesse de déplacement +#1"
+        },
+        "1006": {
+            "name": "Impulsif",
+            "description": "Vitesse de saut +#1"
+        },
+        "1007": {
+            "name": "Rapide",
+            "description": "Vitesse de bond cyclonique +#1"
+        },
+        "1008": {
+            "name": "Dodu",
+            "description": "Vitesse de glissade +#1"
+        },
+        "1009": {
+            "name": "Vigilant",
+            "description": "Temps de recharge d’esquive -#1"
+        },
+        "1010": {
+            "name": "Féroce",
+            "description": "ATQ +#1"
+        },
+        "1011": {
+            "name": "Cuirassé",
+            "description": "DÉF +#1"
+        },
+        "1012": {
+            "name": "Robuste",
+            "description": "PV max +#1"
+        },
+        "1013": {
+            "name": "Timide",
+            "description": "Bouclier max +#1"
+        },
+        "1014": {
+            "name": "Perspicace",
+            "description": "Temps de recharge des compétences de soutien -#1"
+        },
+        "1015": {
+            "name": "Érudit",
+            "description": "EXP octroyée lorsqu’utilisé comme matériau +#1"
+        },
+        "1016": {
+            "name": "Habile",
+            "description": "Permet de décrypter rapidement des mécanismes."
+        },
+        "1017": {
+            "name": "Sérénité",
+            "description": "Récupération automatique en pêche"
+        }
     },
     "401": {
         "name": "Équinoxe",

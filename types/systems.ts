@@ -1,6 +1,6 @@
 import { Rarity, AllWeaponType, AttackType, WeaponElement, SmeltValues, AscensionValues, WedgeTrack, TranslationKey, Element, ReleaseMetadata } from "./shared";
 import { WedgeModType } from "./wedgeModTypes";
-import type { InactiveGeniemonTraitName } from "@/data/geniemons/_traits";
+import type { InactiveGeniemonTraitId } from "@/data/geniemons/_traits";
 
 /** Weapon skill text with placeholder values for each smelt tier. */
 export interface WeaponSkill {
@@ -170,12 +170,8 @@ export type InactiveGeniemonTraitValue = string | number;
 
 export interface InactiveGeniemonTraitDefinition {
 	id: number;
-	entryId?: number | null;
-	nameTextMapId?: string;
-	descriptionTextMapId?: string;
-	slug: string;
 	name: string;
-	descriptionTemplate: string;
+	description: string;
 	iconKey: InactiveGeniemonTraitIconKey;
 	availableRarities: readonly InactiveGeniemonTraitRarity[];
 	valueKind?: InactiveGeniemonTraitValueKind;
@@ -232,7 +228,7 @@ export interface ActiveGeniemon extends BaseGeniemon {
 export interface InactiveGeniemon extends BaseGeniemon {
 	category: "Inactive";
 	/** Potential traits this Geniemon can possess. */
-	traits: InactiveGeniemonTraitName[];
+	traits: InactiveGeniemonTraitId[];
 }
 
 export type Geniemon = ActiveGeniemon | InactiveGeniemon;

@@ -7,23 +7,74 @@
         "luminous": "キラメキ"
     },
     "inactiveTraits": {
-        "gluttonous": { "name": "大食い", "description": "回収範囲+#1メートル" },
-        "frugal": { "name": "倹約家", "description": "アイテムドロップ率#1アップ" },
-        "wise": { "name": "聡明", "description": "敵撃破による経験値+#1" },
-        "tenacious": { "name": "不屈", "description": "復活回数+#1" },
-        "agile": { "name": "身軽", "description": "移動速度+#1" },
-        "impatient": { "name": "短気", "description": "ジャンプ速度+#1" },
-        "swift": { "name": "神速", "description": "スピンジャンプ速度+#1" },
-        "chubby": { "name": "円満", "description": "スライディング速度+#1" },
-        "vigilant": { "name": "警戒心", "description": "回避のクールダウン#1減少" },
-        "fierce": { "name": "獰猛", "description": "攻撃力+#1" },
-        "ironclad": { "name": "甲冑", "description": "防御力+#1" },
-        "beefy": { "name": "頑健", "description": "最大HP+#1" },
-        "timid": { "name": "臆病", "description": "最大シールド+#1" },
-        "keen": { "name": "鋭敏", "description": "支援スキルのクールダウン#1減少" },
-        "erudite": { "name": "博識", "description": "素材として提供する経験値#1アップ" },
-        "deft": { "name": "器用", "description": "速やかにトラップを解除できる" },
-        "atPeace": { "name": "のんびり", "description": "自動で釣り上げを行うことができる" }
+        "1001": {
+            "name": "大食い",
+            "description": "回収範囲+#1メートル"
+        },
+        "1002": {
+            "name": "倹約家",
+            "description": "アイテムドロップ率#1アップ"
+        },
+        "1003": {
+            "name": "聡明",
+            "description": "敵撃破による経験値+#1"
+        },
+        "1004": {
+            "name": "不屈",
+            "description": "復活回数+#1"
+        },
+        "1005": {
+            "name": "身軽",
+            "description": "移動速度+#1"
+        },
+        "1006": {
+            "name": "短気",
+            "description": "ジャンプ速度+#1"
+        },
+        "1007": {
+            "name": "神速",
+            "description": "スピンジャンプ速度+#1"
+        },
+        "1008": {
+            "name": "円満",
+            "description": "スライディング速度+#1"
+        },
+        "1009": {
+            "name": "警戒心",
+            "description": "回避のクールダウン#1減少"
+        },
+        "1010": {
+            "name": "獰猛",
+            "description": "攻撃力+#1"
+        },
+        "1011": {
+            "name": "甲冑",
+            "description": "防御力+#1"
+        },
+        "1012": {
+            "name": "頑健",
+            "description": "最大HP+#1"
+        },
+        "1013": {
+            "name": "臆病",
+            "description": "最大シールド+#1"
+        },
+        "1014": {
+            "name": "鋭敏",
+            "description": "支援スキルのクールダウン#1減少"
+        },
+        "1015": {
+            "name": "博識",
+            "description": "素材として提供する経験値#1アップ"
+        },
+        "1016": {
+            "name": "器用",
+            "description": "速やかにトラップを解除できる"
+        },
+        "1017": {
+            "name": "のんびり",
+            "description": "自動で釣り上げを行うことができる"
+        }
     },
     "401": {
         "name": "ユカリウマ",
