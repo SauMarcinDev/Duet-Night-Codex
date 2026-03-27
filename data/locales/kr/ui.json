@@ -405,6 +405,16 @@
         "current": "진행 중",
         "upcoming": "예정"
       },
+      "relative": {
+        "left": "{duration} 남음",
+        "ago": "{duration} 전",
+        "in": "{duration} 후",
+        "units": {
+          "day": "일",
+          "hour": "시간",
+          "minute": "분"
+        }
+      },
       "empty": "현재 활성화된 {tab} 항목이 없습니다."
     },
     "quickLinks": {

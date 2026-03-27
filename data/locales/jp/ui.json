@@ -405,6 +405,16 @@
         "current": "開催中",
         "upcoming": "予告"
       },
+      "relative": {
+        "left": "残り{duration}",
+        "ago": "{duration}前",
+        "in": "{duration}後",
+        "units": {
+          "day": "日",
+          "hour": "時間",
+          "minute": "分"
+        }
+      },
       "empty": "現在{tab}はありません。"
     },
     "quickLinks": {

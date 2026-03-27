@@ -405,6 +405,16 @@
         "current": "進行中",
         "upcoming": "即將開始"
       },
+      "relative": {
+        "left": "剩餘{duration}",
+        "ago": "{duration}前",
+        "in": "{duration}後",
+        "units": {
+          "day": "天",
+          "hour": "時",
+          "minute": "分"
+        }
+      },
       "empty": "目前沒有{tab}內容。"
     },
     "quickLinks": {

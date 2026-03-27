@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { formatTimelineDisplayDate, parseTimelineInput } from "@/data/timeline/utils";
@@ -31,13 +31,70 @@ interface HomeNoticesProps {
 	events: TimelineEvent[];
 }
 
+type RelativeUnitLabels = {
+	day: string;
+	hour: string;
+	minute: string;
+};
+
+function formatNoticeDuration(
+	totalMs: number,
+	units: RelativeUnitLabels,
+	options?: {
+		includeMinutes?: boolean;
+	}
+): string {
+	const safeMs = Math.max(0, totalMs);
+	if (safeMs <= 0) {
+		return `0${units.minute}`;
+	}
+
+	const totalMinutes = Math.max(1, Math.ceil(safeMs / 60_000));
+	const days = Math.floor(totalMinutes / (24 * 60));
+	const hours = Math.floor((totalMinutes % (24 * 60)) / 60);
+	const minutes = totalMinutes % 60;
+	const parts: string[] = [];
+	const includeMinutes = options?.includeMinutes ?? true;
+
+	if (days > 0) parts.push(`${days}${units.day}`);
+	if (hours > 0) parts.push(`${hours}${units.hour}`);
+	if (includeMinutes && (minutes > 0 || parts.length === 0)) parts.push(`${minutes}${units.minute}`);
+	if (!includeMinutes && parts.length === 0) parts.push(`0${units.hour}`);
+
+	return parts.join(" ");
+}
+
+function injectDuration(template: string, duration: string): string {
+	return template.replace("{duration}", duration);
+}
+
 export function HomeNotices({ events }: HomeNoticesProps) {
 	const [activeTab, setActiveTab] = useState<NoticeTab>("Banners");
-	const now = new Date();
+	const [nowMs, setNowMs] = useState(() => Date.now());
 	const uiDictionary = useUiDictionary();
+	const now = useMemo(() => new Date(nowMs), [nowMs]);
+
+	useEffect(() => {
+		const updateNow = () => setNowMs(Date.now());
+		updateNow();
+
+		const intervalId = window.setInterval(updateNow, 60_000);
+		return () => window.clearInterval(intervalId);
+	}, []);
+
+	const relativeUnits = useMemo<RelativeUnitLabels>(() => ({
+		day: getNestedTranslation(uiDictionary, "ui.home.notices.relative.units.day", "d") || "d",
+		hour: getNestedTranslation(uiDictionary, "ui.home.notices.relative.units.hour", "h") || "h",
+		minute: getNestedTranslation(uiDictionary, "ui.home.notices.relative.units.minute", "m") || "m",
+	}), [uiDictionary]);
+
+	const relativeTemplates = useMemo(() => ({
+		left: getNestedTranslation(uiDictionary, "ui.home.notices.relative.left", "{duration} left") || "{duration} left",
+		ago: getNestedTranslation(uiDictionary, "ui.home.notices.relative.ago", "{duration} ago") || "{duration} ago",
+		in: getNestedTranslation(uiDictionary, "ui.home.notices.relative.in", "in {duration}") || "in {duration}",
+	}), [uiDictionary]);
 
 	const filteredNotices = useMemo(() => {
-		const now = new Date();
 		const noticesForTab = events
 			.filter((event) => event.category === activeTab)
 			.map((event) => ({
@@ -77,7 +134,7 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 		return [...combined, ...fillers]
 			.slice(0, 5)
 			.map(({ event }) => event);
-	}, [activeTab, events]);
+		}, [activeTab, events, nowMs]);
 
 	return (
 		<div>
@@ -107,20 +164,39 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 					const parsedStart = parseTimelineInput(notice.startDate, "startOfDay").date;
 					const parsedEnd = parseTimelineInput(notice.endDate, "endOfDay").date;
 					const isPast = parsedEnd.getTime() < now.getTime();
-					const isCurrent = parsedStart.getTime() <= now.getTime() && parsedEnd.getTime() >= now.getTime();
-					const statusLabel = isPast
-						? getNestedTranslation(uiDictionary, "ui.home.notices.status.past", "Past")
-						: isCurrent
+						const isCurrent = parsedStart.getTime() <= now.getTime() && parsedEnd.getTime() >= now.getTime();
+						const relativeText = isPast
+							? injectDuration(
+								relativeTemplates.ago,
+								formatNoticeDuration(now.getTime() - parsedEnd.getTime(), relativeUnits, { includeMinutes: false })
+							)
+							: isCurrent
+								? injectDuration(
+									relativeTemplates.left,
+									formatNoticeDuration(parsedEnd.getTime() - now.getTime(), relativeUnits)
+								)
+								: injectDuration(
+									relativeTemplates.in,
+									formatNoticeDuration(parsedStart.getTime() - now.getTime(), relativeUnits)
+								);
+						const statusLabel = isPast
+							? getNestedTranslation(uiDictionary, "ui.home.notices.status.past", "Past")
+							: isCurrent
 							? getNestedTranslation(uiDictionary, "ui.home.notices.status.current", "Current")
 							: getNestedTranslation(uiDictionary, "ui.home.notices.status.upcoming", "Upcoming");
-					const statusClasses = isPast
-						? "border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.05)] text-[rgba(255,255,255,0.55)]"
-						: isCurrent
-							? "border-[rgba(240,201,109,0.28)] bg-[rgba(240,201,109,0.12)] text-[var(--accent-gold)]"
-							: "border-[rgba(123,200,255,0.24)] bg-[rgba(123,200,255,0.1)] text-[#9edbff]";
-					const cardClasses = isPast
-						? "border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.02)] opacity-75"
-						: isCurrent
+						const statusClasses = isPast
+							? "border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.05)] text-[rgba(255,255,255,0.55)]"
+							: isCurrent
+								? "border-[rgba(240,201,109,0.28)] bg-[rgba(240,201,109,0.12)] text-[var(--accent-gold)]"
+								: "border-[rgba(123,200,255,0.24)] bg-[rgba(123,200,255,0.1)] text-[#9edbff]";
+						const relativeClasses = isPast
+							? "border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.05)] text-[rgba(255,255,255,0.62)]"
+							: isCurrent
+								? "border-[rgba(240,201,109,0.24)] bg-[rgba(240,201,109,0.09)] text-[var(--accent-gold)]"
+								: "border-[rgba(123,200,255,0.2)] bg-[rgba(123,200,255,0.08)] text-[#9edbff]";
+						const cardClasses = isPast
+							? "border-[rgba(255,255,255,0.05)] bg-[rgba(255,255,255,0.02)] opacity-75"
+							: isCurrent
 							? "border-[rgba(240,201,109,0.18)] bg-[rgba(255,255,255,0.04)]"
 							: "border-[rgba(123,200,255,0.14)] bg-[rgba(255,255,255,0.035)]";
 					const hasImage = Boolean(notice.image);
@@ -182,14 +258,19 @@ export function HomeNotices({ events }: HomeNoticesProps) {
 										)}
 									</div>
 								</div>
-								<span className="mt-0.5 block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-faint)]">
-									{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
-									{notice.endDate !== notice.startDate
-										? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
-										: ""}
-								</span>
+									<div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[10px] tracking-[0.12em] text-[var(--text-faint)]">
+										<span>
+										{formatTimelineDisplayDate(notice.startDate, "startOfDay")}
+										{notice.endDate !== notice.startDate
+											? ` - ${formatTimelineDisplayDate(notice.endDate, "endOfDay")}`
+											: ""}
+										</span>
+										<span className={`inline-flex items-center rounded-full border px-1.5 py-0.5 text-[9px] font-semibold normal-case tracking-[0.04em] ${relativeClasses}`}>
+											{relativeText}
+										</span>
+									</div>
+								</div>
 							</div>
-						</div>
 					);
 				})}
 

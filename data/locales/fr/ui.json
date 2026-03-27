@@ -405,6 +405,16 @@
         "current": "En cours",
         "upcoming": "À venir"
       },
+      "relative": {
+        "left": "Encore {duration}",
+        "ago": "Il y a {duration}",
+        "in": "Dans {duration}",
+        "units": {
+          "day": "j",
+          "hour": "h",
+          "minute": "m"
+        }
+      },
       "empty": "Aucun {tab} actif pour le moment."
     },
     "quickLinks": {

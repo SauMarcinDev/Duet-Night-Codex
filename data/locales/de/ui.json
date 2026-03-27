@@ -405,6 +405,16 @@
         "current": "Aktuell",
         "upcoming": "Bevorstehend"
       },
+      "relative": {
+        "left": "Noch {duration}",
+        "ago": "Vor {duration}",
+        "in": "In {duration}",
+        "units": {
+          "day": "T",
+          "hour": "h",
+          "minute": "m"
+        }
+      },
       "empty": "Derzeit keine aktiven {tab}."
     },
     "quickLinks": {
