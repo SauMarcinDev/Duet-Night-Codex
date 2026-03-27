@@ -15,10 +15,14 @@ import {
   getLocalizedGeniemonCategory,
   getLocalizedGeniemonLocation,
   getLocalizedGeniemonText,
-  getLocalizedGeniemonTraitName,
   getLocalizedGeniemonVariantLabel,
   getLocalizedGeniemonVariantName,
 } from "@/lib/geniemons";
+import {
+  getInactiveGeniemonTraitMeta,
+  getLocalizedInactiveGeniemonTraitDescription,
+  getLocalizedInactiveGeniemonTraitName,
+} from "@/lib/geniemonTraits";
 import { getNestedTranslation } from "@/lib/i18n";
 import { getGenericEntityImageBases, getGeniemonSkillImageBases } from "@/lib/media";
 import { getNormalizedReleaseStatus } from "@/lib/release";
@@ -317,15 +321,42 @@ export function GeniemonDetail({
                   <div className="h-3.5 w-1 rounded-full bg-[var(--accent-purple)]" />
                   {getNestedTranslation(dictionary ?? {}, "ui.geniemons.labels.traits", "Traits")}
                 </h2>
-                <div className="flex flex-wrap gap-2">
-                  {entity.traits.map((trait, index) => (
-                    <span
-                      key={`${trait}-${index}`}
-                      className="rounded-md border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.06)] px-3 py-1 text-sm text-white"
-                    >
-                      {getLocalizedGeniemonTraitName(dictionary, trait)}
-                    </span>
-                  ))}
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  {entity.traits.map((trait, index) => {
+                    const traitMeta = getInactiveGeniemonTraitMeta(trait);
+                    const localizedTrait = getLocalizedInactiveGeniemonTraitName(dictionary, trait);
+                    const localizedDescription = getLocalizedInactiveGeniemonTraitDescription(dictionary, trait);
+
+                    return (
+                      <div
+                        key={`${trait}-${index}`}
+                        className="group rounded-xl border border-[rgba(255,255,255,0.09)] bg-[rgba(255,255,255,0.04)] px-3 py-3 shadow-sm transition-all hover:border-[rgba(255,255,255,0.16)] hover:bg-[rgba(255,255,255,0.06)]"
+                      >
+                        <div className="flex min-w-0 items-start gap-3">
+                          <TraitIconBadge
+                            iconPath={traitMeta?.iconPath}
+                            accentColor={traitMeta?.accentColor}
+                            glowColor={traitMeta?.glowColor}
+                            label={localizedTrait}
+                          />
+
+                          <div className="min-w-0 flex-1">
+                            <p
+                              className="line-clamp-1 text-sm font-semibold tracking-[0.01em]"
+                              style={{ color: traitMeta?.accentColor ?? "#ffffff" }}
+                            >
+                              {localizedTrait}
+                            </p>
+                            {localizedDescription ? (
+                              <p className="mt-1 line-clamp-2 text-[11px] leading-5 text-[rgba(255,255,255,0.68)]">
+                                {localizedDescription}
+                              </p>
+                            ) : null}
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             )}
@@ -349,5 +380,47 @@ export function GeniemonDetail({
         </div>
       </section>
     </>
+  );
+}
+
+function TraitIconBadge({
+  iconPath,
+  accentColor,
+  glowColor,
+  label,
+}: {
+  iconPath?: string;
+  accentColor?: string;
+  glowColor?: string;
+  label: string;
+}) {
+  return (
+    <div
+      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-[rgba(255,255,255,0.12)] bg-[rgba(0,0,0,0.22)]"
+      style={{ boxShadow: glowColor ? `0 0 18px ${glowColor}` : undefined }}
+      aria-hidden="true"
+      title={label}
+    >
+      {iconPath && accentColor ? (
+        <span
+          className="block h-6 w-6"
+          style={{
+            backgroundColor: accentColor,
+            WebkitMaskImage: `url(${iconPath})`,
+            maskImage: `url(${iconPath})`,
+            WebkitMaskPosition: "center",
+            maskPosition: "center",
+            WebkitMaskRepeat: "no-repeat",
+            maskRepeat: "no-repeat",
+            WebkitMaskSize: "contain",
+            maskSize: "contain",
+          }}
+        />
+      ) : (
+        <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+          {label.slice(0, 3)}
+        </span>
+      )}
+    </div>
   );
 }
