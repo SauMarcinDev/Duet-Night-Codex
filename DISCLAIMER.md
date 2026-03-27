@@ -8,7 +8,7 @@ All Duet Night Abyss (二重螺旋)-related assets, names, logos, trademarks, ch
 
 This repository does not claim ownership over official game materials. Such materials are used only for community reference, documentation, commentary, archival, and informational purposes.
 
-Only the original code and original repository content created specifically for this project by the repository owner and contributors are covered by [LICENSE.md](./LICENSE.md). Third-party materials are excluded from that license.
+Only the original code and original repository content created specifically for this project by the repository owner and contributors are covered by [LICENSE](./LICENSE). Third-party materials are excluded from that license.
 
 For clarity:
 

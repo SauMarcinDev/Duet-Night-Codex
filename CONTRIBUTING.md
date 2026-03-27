@@ -7,6 +7,7 @@ This project is community-built, data-heavy, and designed to stay approachable f
 ## Before You Start
 
 - Read the main [README](./README.md).
+- Read the [Code of Conduct](./CODE_OF_CONDUCT.md).
 - If you are editing game data, start with [data/README.md](./data/README.md) and then the folder-specific guide.
 - If you are editing localized text, read [data/locales/README.md](./data/locales/README.md).
 - If you are reviewing the repository for the first time, consider starting with `npm ci --ignore-scripts` before a normal install.

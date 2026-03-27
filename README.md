@@ -151,7 +151,7 @@ Contributions are welcome, especially:
 
 For data changes, please follow the folder-specific guides linked above so file names, export names, translation keys, and required fields stay consistent.
 
-For a fuller contributor guide, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+For a fuller contributor guide, see [CONTRIBUTING.md](./CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
 
 Character skins are authored as optional data on each character entry. See [data/characters/README.md](./data/characters/README.md) for the expected shape and asset naming pattern.
 
@@ -195,7 +195,7 @@ This repository is shared under a custom community non-commercial license.
 - Public forks and modified hosted versions must share their source code under the same license and clearly identify themselves as unofficial.
 - Game assets, trademarks, logos, character names, and other third-party materials are not covered by this repository's code license.
 
-See [LICENSE.md](./LICENSE.md) and [DISCLAIMER.md](./DISCLAIMER.md) for details.
+See [LICENSE](./LICENSE) and [DISCLAIMER.md](./DISCLAIMER.md) for details.
 
 Important note: because commercial use is restricted, this repository is not an OSI-style open source project in the strict legal sense. It is source-available for community use.
 
