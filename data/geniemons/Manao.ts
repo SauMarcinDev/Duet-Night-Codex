@@ -1,14 +1,12 @@
 import { ActiveGeniemon } from "@/types";
 
-// TODO: verify in-game location
-
 export const MANAO_GENIEMON: ActiveGeniemon = {
 	id: 423,
 	name: "Manao",
 	rarity: 5,
 	category: "Active",
 	element: "Pyro",
-	location: "Everywhere",
+	location: "BattlePass",
 	flavorText: "description",
 	activeSkillIcon: "T_Skill_Pet_Manao",
 	variants: [

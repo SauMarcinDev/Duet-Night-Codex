@@ -1,14 +1,12 @@
 import { ActiveGeniemon } from "@/types";
 
-// TODO: verify in-game location
-
 export const BIXI_GENIEMON: ActiveGeniemon = {
 	id: 425,
 	name: "Bixi",
 	rarity: 5,
 	category: "Active",
 	element: "Anemo",
-	location: "Everywhere",
+	location: "BattlePass",
 	flavorText: "description",
 	activeSkillIcon: "T_Skill_Pet_Bixi",
 	variants: [

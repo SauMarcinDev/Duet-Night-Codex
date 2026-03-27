@@ -1,14 +1,12 @@
 import { ActiveGeniemon } from "@/types";
 
-// TODO: verify in-game location
-
 export const JINQING_GENIEMON: ActiveGeniemon = {
 	id: 422,
 	name: "Jinqing",
 	rarity: 5,
 	category: "Active",
 	element: "Hydro",
-	location: "Everywhere",
+	location: "BattlePass",
 	flavorText: "description",
 	activeSkillIcon: "T_Skill_Pet_Jinqing",
 	variants: [

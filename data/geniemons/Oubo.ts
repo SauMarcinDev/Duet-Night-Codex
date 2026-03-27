@@ -1,14 +1,12 @@
 import { ActiveGeniemon } from "@/types";
 
-// TODO: verify in-game location
-
 export const OUBO_GENIEMON: ActiveGeniemon = {
 	id: 426,
 	name: "Oubo",
 	rarity: 5,
 	category: "Active",
 	element: "Lumino",
-	location: "Everywhere",
+	location: "BattlePass",
 	flavorText: "description",
 	activeSkillIcon: "T_Skill_Pet_Oubo",
 	variants: [
