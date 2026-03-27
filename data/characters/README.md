@@ -38,6 +38,7 @@ Optional top-level fields:
 - `consonanceWeapon`
 - `released`
 - `releaseDate`
+- `skins`
 
 ## Images
 
@@ -52,6 +53,30 @@ The `images` object is required and should normally include:
 - `miniNormal`
 
 Use the same asset naming pattern already established by existing entries whenever possible.
+
+## Optional Skins
+
+Characters can define optional visual-only skins through `skins`.
+
+- Skins only affect `head` and `splash`
+- Other gameplay data and image fields stay unchanged
+- The archive and detail pages can switch between `base` and available skins
+
+Typical shape:
+
+```ts
+skins: [
+  { id: "01" },
+  { id: "02", name: "skins.02.name", description: "skins.02.description" },
+]
+```
+
+Asset naming uses the base character image names plus the skin suffix:
+
+- `T_Head_<InternalName>01`
+- `T_Bust_<InternalName>01`
+
+If a character has no custom localized skin name or description yet, the skin can still be added with only its `id`.
 
 ## Skill Tree Structure
 
@@ -318,6 +343,8 @@ data/locales/<locale>/characters/<id>.json
 Common character-side translation keys:
 
 - `name`
+- `skins.<skinId>.name`
+- `skins.<skinId>.description`
 - `skills.<skillId>.name`
 - `skills.<skillId>.description`
 - `introns.iLvl1`

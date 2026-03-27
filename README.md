@@ -15,6 +15,7 @@ It is designed as a searchable reference for characters, weapons, wedges, items,
 
 - Archive pages for characters, weapons, wedges, geniemons, and items
 - Detailed pages for characters, weapons, and simple entities
+- Optional character skin switching in archive cards and character detail pages
 - Timeline view for patches, banners, events, and progression windows
 - Multi-language UI and data dictionaries
 - Static-friendly Next.js deployment for Vercel
@@ -151,6 +152,8 @@ Contributions are welcome, especially:
 For data changes, please follow the folder-specific guides linked above so file names, export names, translation keys, and required fields stay consistent.
 
 For a fuller contributor guide, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+Character skins are authored as optional data on each character entry. See [data/characters/README.md](./data/characters/README.md) for the expected shape and asset naming pattern.
 
 ## Security Notes
 
