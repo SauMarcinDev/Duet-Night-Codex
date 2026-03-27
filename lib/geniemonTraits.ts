@@ -1,145 +1,85 @@
-import { INACTIVE_GENIEMON_TRAIT_DETAILS } from "@/data/geniemons/_traits";
+import {
+	INACTIVE_GENIEMON_TRAIT_BY_NAME,
+	type InactiveGeniemonTraitName,
+} from "@/data/geniemons/_traits";
 import { getNestedTranslation } from "@/lib/i18n";
+import type {
+	InactiveGeniemonTraitDefinition,
+	InactiveGeniemonTraitIconKey,
+	InactiveGeniemonTraitRarity,
+} from "@/types";
 
-type InactiveGeniemonTraitVisualMeta = {
-	slug: string;
-	iconPath: string;
+export type { InactiveGeniemonTraitRarity } from "@/types";
+
+type InactiveGeniemonTraitRarityTheme = {
 	accentColor: string;
 	glowColor: string;
+	borderColor: string;
+	backgroundColor: string;
+	labelColor: string;
 };
 
-const INACTIVE_GENIEMON_TRAIT_VISUALS: Record<string, InactiveGeniemonTraitVisualMeta> = {
-	"At peace": {
-		slug: "atPeace",
-		iconPath: "/common/geniemon/Trait_World.svg",
-		accentColor: "#8FD7FF",
-		glowColor: "rgba(143, 215, 255, 0.24)",
+const INACTIVE_GENIEMON_TRAIT_RARITY_THEMES: Record<InactiveGeniemonTraitRarity, InactiveGeniemonTraitRarityTheme> = {
+	5: {
+		accentColor: "#F2D58B",
+		glowColor: "rgba(242, 213, 139, 0.22)",
+		borderColor: "rgba(242, 213, 139, 0.24)",
+		backgroundColor: "rgba(242, 213, 139, 0.06)",
+		labelColor: "rgba(255, 238, 191, 0.78)",
 	},
-	Deft: {
-		slug: "deft",
-		iconPath: "/common/geniemon/Trait_World.svg",
-		accentColor: "#E9C97A",
-		glowColor: "rgba(233, 201, 122, 0.22)",
+	4: {
+		accentColor: "#BA93FF",
+		glowColor: "rgba(186, 147, 255, 0.22)",
+		borderColor: "rgba(186, 147, 255, 0.22)",
+		backgroundColor: "rgba(186, 147, 255, 0.06)",
+		labelColor: "rgba(222, 204, 255, 0.8)",
 	},
-	Erudite: {
-		slug: "erudite",
-		iconPath: "/common/geniemon/Trait_World.svg",
-		accentColor: "#BF9BFF",
-		glowColor: "rgba(191, 155, 255, 0.24)",
-	},
-	Keen: {
-		slug: "keen",
-		iconPath: "/common/geniemon/Trait_Battle.svg",
-		accentColor: "#FF9B72",
-		glowColor: "rgba(255, 155, 114, 0.24)",
-	},
-	Timid: {
-		slug: "timid",
-		iconPath: "/common/geniemon/Trait_Base.svg",
-		accentColor: "#EFD77B",
-		glowColor: "rgba(239, 215, 123, 0.22)",
-	},
-	Beefy: {
-		slug: "beefy",
-		iconPath: "/common/geniemon/Trait_Base.svg",
-		accentColor: "#7EDB99",
-		glowColor: "rgba(126, 219, 153, 0.22)",
-	},
-	Ironclad: {
-		slug: "ironclad",
-		iconPath: "/common/geniemon/Trait_Base.svg",
-		accentColor: "#AFC0D8",
-		glowColor: "rgba(175, 192, 216, 0.22)",
-	},
-	Fierce: {
-		slug: "fierce",
-		iconPath: "/common/geniemon/Trait_Base.svg",
-		accentColor: "#FF8676",
-		glowColor: "rgba(255, 134, 118, 0.24)",
-	},
-	Vigilant: {
-		slug: "vigilant",
-		iconPath: "/common/geniemon/Trait_Speed.svg",
-		accentColor: "#7FD9FF",
-		glowColor: "rgba(127, 217, 255, 0.24)",
-	},
-	Chubby: {
-		slug: "chubby",
-		iconPath: "/common/geniemon/Trait_Speed.svg",
-		accentColor: "#F2AA9A",
-		glowColor: "rgba(242, 170, 154, 0.24)",
-	},
-	Swift: {
-		slug: "swift",
-		iconPath: "/common/geniemon/Trait_Speed.svg",
-		accentColor: "#6AE7D7",
-		glowColor: "rgba(106, 231, 215, 0.24)",
-	},
-	Impatient: {
-		slug: "impatient",
-		iconPath: "/common/geniemon/Trait_Speed.svg",
-		accentColor: "#FFC46E",
-		glowColor: "rgba(255, 196, 110, 0.24)",
-	},
-	Tenacious: {
-		slug: "tenacious",
-		iconPath: "/common/geniemon/Trait_Battle.svg",
-		accentColor: "#D97F68",
-		glowColor: "rgba(217, 127, 104, 0.24)",
-	},
-	Wise: {
-		slug: "wise",
-		iconPath: "/common/geniemon/Trait_Battle.svg",
-		accentColor: "#A98DFF",
-		glowColor: "rgba(169, 141, 255, 0.24)",
-	},
-	Frugal: {
-		slug: "frugal",
-		iconPath: "/common/geniemon/Trait_World.svg",
-		accentColor: "#7FD6B0",
-		glowColor: "rgba(127, 214, 176, 0.24)",
-	},
-	Gluttonous: {
-		slug: "gluttonous",
-		iconPath: "/common/geniemon/Trait_World.svg",
-		accentColor: "#F2B56A",
-		glowColor: "rgba(242, 181, 106, 0.24)",
-	},
-	Agile: {
-		slug: "agile",
-		iconPath: "/common/geniemon/Trait_World.svg",
-		accentColor: "#74E1B1",
-		glowColor: "rgba(116, 225, 177, 0.24)",
+	3: {
+		accentColor: "#79C7FF",
+		glowColor: "rgba(121, 199, 255, 0.22)",
+		borderColor: "rgba(121, 199, 255, 0.22)",
+		backgroundColor: "rgba(121, 199, 255, 0.06)",
+		labelColor: "rgba(205, 236, 255, 0.8)",
 	},
 };
 
-const INACTIVE_GENIEMON_TRAIT_DETAILS_BY_NAME = Object.fromEntries(
-	INACTIVE_GENIEMON_TRAIT_DETAILS.map((detail) => [detail.name, detail])
-) as Record<string, (typeof INACTIVE_GENIEMON_TRAIT_DETAILS)[number]>;
-
-export type InactiveGeniemonTraitMeta = InactiveGeniemonTraitVisualMeta & {
-	id: number | null;
-	name: string;
+export type InactiveGeniemonTraitMeta = InactiveGeniemonTraitDefinition & {
+	iconPath: string;
 	fallbackDescription: string;
 };
 
-export function getInactiveGeniemonTraitMeta(trait: string): InactiveGeniemonTraitMeta | null {
-	const visual = INACTIVE_GENIEMON_TRAIT_VISUALS[trait];
-	if (!visual) return null;
+function getInactiveGeniemonTraitIconPath(iconKey: InactiveGeniemonTraitIconKey): string {
+	return `/common/geniemon/${iconKey}.svg`;
+}
 
-	const detail = INACTIVE_GENIEMON_TRAIT_DETAILS_BY_NAME[trait];
+function formatInactiveGeniemonTraitFallbackDescription(
+	meta: Pick<InactiveGeniemonTraitMeta, "descriptionTemplate" | "values">,
+	rarity: InactiveGeniemonTraitRarity
+): string {
+	const value = meta.values?.[rarity];
+	if (value === undefined || value === null || value === "") {
+		return meta.descriptionTemplate;
+	}
+
+	return meta.descriptionTemplate.split("#1").join(String(value));
+}
+
+export function getInactiveGeniemonTraitMeta(
+	trait: InactiveGeniemonTraitName | string
+): InactiveGeniemonTraitMeta | null {
+	const definition = INACTIVE_GENIEMON_TRAIT_BY_NAME[trait as InactiveGeniemonTraitName];
+	if (!definition) return null;
 
 	return {
-		...visual,
-		id: detail?.id ?? null,
-		name: detail?.name ?? trait,
-		fallbackDescription: detail?.description ?? "",
+		...definition,
+		iconPath: getInactiveGeniemonTraitIconPath(definition.iconKey),
+		fallbackDescription: definition.descriptionTemplate,
 	};
 }
 
 export function getLocalizedInactiveGeniemonTraitName(
 	dictionary: Record<string, unknown> | undefined,
-	trait: string
+	trait: InactiveGeniemonTraitName | string
 ): string {
 	const meta = getInactiveGeniemonTraitMeta(trait);
 	if (meta) {
@@ -151,10 +91,28 @@ export function getLocalizedInactiveGeniemonTraitName(
 
 export function getLocalizedInactiveGeniemonTraitDescription(
 	dictionary: Record<string, unknown> | undefined,
-	trait: string
+	trait: InactiveGeniemonTraitName | string,
+	rarity: InactiveGeniemonTraitRarity
 ): string {
 	const meta = getInactiveGeniemonTraitMeta(trait);
 	if (!meta) return "";
 
-	return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.slug}.description`) || "";
+	return getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.slug}.descriptions.${rarity}`) ||
+		getNestedTranslation(dictionary ?? {}, `inactiveTraits.${meta.slug}.description`) ||
+		formatInactiveGeniemonTraitFallbackDescription(meta, rarity);
+}
+
+export function isInactiveGeniemonTraitAvailableAtRarity(
+	trait: InactiveGeniemonTraitName | string,
+	rarity: InactiveGeniemonTraitRarity
+): boolean {
+	const meta = getInactiveGeniemonTraitMeta(trait);
+	if (!meta) return rarity === 5;
+	return meta.availableRarities.includes(rarity);
+}
+
+export function getInactiveGeniemonTraitRarityTheme(
+	rarity: InactiveGeniemonTraitRarity
+): InactiveGeniemonTraitRarityTheme {
+	return INACTIVE_GENIEMON_TRAIT_RARITY_THEMES[rarity];
 }

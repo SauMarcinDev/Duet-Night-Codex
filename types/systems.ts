@@ -1,5 +1,6 @@
 import { Rarity, AllWeaponType, AttackType, WeaponElement, SmeltValues, AscensionValues, WedgeTrack, TranslationKey, Element, ReleaseMetadata } from "./shared";
 import { WedgeModType } from "./wedgeModTypes";
+import type { InactiveGeniemonTraitName } from "@/data/geniemons/_traits";
 
 /** Weapon skill text with placeholder values for each smelt tier. */
 export interface WeaponSkill {
@@ -150,6 +151,35 @@ export interface GeniemonSkill {
 	params: AscensionValues[];
 }
 
+export type InactiveGeniemonTraitRarity = 5 | 4 | 3;
+
+export type InactiveGeniemonTraitIconKey =
+	| "Trait_Base"
+	| "Trait_Battle"
+	| "Trait_Speed"
+	| "Trait_World";
+
+export type InactiveGeniemonTraitValueKind =
+	| "flat"
+	| "percent"
+	| "meters"
+	| "seconds"
+	| "toggle";
+
+export type InactiveGeniemonTraitValue = string | number;
+
+export interface InactiveGeniemonTraitDefinition {
+	id: number;
+	entryId?: number | null;
+	slug: string;
+	name: string;
+	descriptionTemplate: string;
+	iconKey: InactiveGeniemonTraitIconKey;
+	availableRarities: readonly InactiveGeniemonTraitRarity[];
+	valueKind?: InactiveGeniemonTraitValueKind;
+	values?: Partial<Record<InactiveGeniemonTraitRarity, InactiveGeniemonTraitValue>>;
+}
+
 export type GeniemonVariantId =
 	| "miraculous"
 	| "ardent"
@@ -200,7 +230,7 @@ export interface ActiveGeniemon extends BaseGeniemon {
 export interface InactiveGeniemon extends BaseGeniemon {
 	category: "Inactive";
 	/** Potential traits this Geniemon can possess. */
-	traits: string[];
+	traits: InactiveGeniemonTraitName[];
 }
 
 export type Geniemon = ActiveGeniemon | InactiveGeniemon;

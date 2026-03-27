@@ -20,6 +20,9 @@ import {
 } from "@/lib/geniemons";
 import {
   getInactiveGeniemonTraitMeta,
+  getInactiveGeniemonTraitRarityTheme,
+  type InactiveGeniemonTraitRarity,
+  isInactiveGeniemonTraitAvailableAtRarity,
   getLocalizedInactiveGeniemonTraitDescription,
   getLocalizedInactiveGeniemonTraitName,
 } from "@/lib/geniemonTraits";
@@ -33,6 +36,15 @@ const ASCENSION_OPTIONS = [
   { value: 1, label: "A1" },
   { value: 2, label: "A2" },
   { value: 3, label: "A3" },
+] as const;
+
+const INACTIVE_TRAIT_RARITY_OPTIONS: ReadonlyArray<{
+  value: InactiveGeniemonTraitRarity;
+  label: string;
+}> = [
+  { value: 5, label: "5★" },
+  { value: 4, label: "4★" },
+  { value: 3, label: "3★" },
 ] as const;
 
 type GeniemonDetailProps = {
@@ -53,6 +65,7 @@ export function GeniemonDetail({
   const hasHydrated = useHydratedFlag();
   const [now] = useState<Date | null>(() => new Date());
   const [ascension, setAscension] = useState(0);
+  const [selectedTraitRarity, setSelectedTraitRarity] = useState<InactiveGeniemonTraitRarity>(5);
   const variants = useMemo(() => getGeniemonVariants(entity), [entity]);
   const hasVariantChoices = variants.length > 1;
   const resolvedInitialVariantId = useMemo(
@@ -65,6 +78,7 @@ export function GeniemonDetail({
     const frame = window.requestAnimationFrame(() => {
       setSelectedVariantId(resolvedInitialVariantId);
       setAscension(0);
+      setSelectedTraitRarity(5);
     });
 
     return () => window.cancelAnimationFrame(frame);
@@ -121,6 +135,13 @@ export function GeniemonDetail({
   const categoryIcon = `/common/geniemon/${entity.category}`;
   const rarityFilled = entity.rarity;
   const rarityEmpty = Math.max(0, 5 - rarityFilled);
+  const selectedTraitRarityTheme = getInactiveGeniemonTraitRarityTheme(selectedTraitRarity);
+  const visibleInactiveTraits = useMemo(
+    () => "activeSkill" in entity
+      ? []
+      : entity.traits.filter((trait) => isInactiveGeniemonTraitAvailableAtRarity(trait, selectedTraitRarity)),
+    [entity, selectedTraitRarity]
+  );
   const handleVariantSelect = useCallback((variantId: string) => {
     setSelectedVariantId(variantId);
 
@@ -317,33 +338,48 @@ export function GeniemonDetail({
               </>
             ) : (
               <div className="rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(25,18,45,0.60)] p-4 shadow-lg backdrop-blur-md">
-                <h2 className="mb-3 flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-white">
-                  <div className="h-3.5 w-1 rounded-full bg-[var(--accent-purple)]" />
-                  {getNestedTranslation(dictionary ?? {}, "ui.geniemons.labels.traits", "Traits")}
-                </h2>
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <h2 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-white">
+                    <div className="h-3.5 w-1 rounded-full bg-[var(--accent-purple)]" />
+                    {getNestedTranslation(dictionary ?? {}, "ui.geniemons.labels.traits", "Traits")}
+                  </h2>
+                  <TraitRaritySelector
+                    selectedRarity={selectedTraitRarity}
+                    onSelect={setSelectedTraitRarity}
+                  />
+                </div>
                 <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {entity.traits.map((trait, index) => {
+                  {visibleInactiveTraits.map((trait, index) => {
                     const traitMeta = getInactiveGeniemonTraitMeta(trait);
                     const localizedTrait = getLocalizedInactiveGeniemonTraitName(dictionary, trait);
-                    const localizedDescription = getLocalizedInactiveGeniemonTraitDescription(dictionary, trait);
+                    const localizedDescription = getLocalizedInactiveGeniemonTraitDescription(
+                      dictionary,
+                      trait,
+                      selectedTraitRarity
+                    );
 
                     return (
                       <div
                         key={`${trait}-${index}`}
-                        className="group rounded-xl border border-[rgba(255,255,255,0.09)] bg-[rgba(255,255,255,0.04)] px-3 py-3 shadow-sm transition-all hover:border-[rgba(255,255,255,0.16)] hover:bg-[rgba(255,255,255,0.06)]"
+                        className="group rounded-xl border px-3 py-3 shadow-sm transition-all"
+                        style={{
+                          borderColor: selectedTraitRarityTheme.borderColor,
+                          backgroundColor: selectedTraitRarityTheme.backgroundColor,
+                          boxShadow: `inset 0 1px 0 rgba(255,255,255,0.03), 0 0 20px ${selectedTraitRarityTheme.glowColor}`,
+                        }}
                       >
                         <div className="flex min-w-0 items-start gap-3">
                           <TraitIconBadge
                             iconPath={traitMeta?.iconPath}
-                            accentColor={traitMeta?.accentColor}
-                            glowColor={traitMeta?.glowColor}
+                            accentColor={selectedTraitRarityTheme.accentColor}
+                            glowColor={selectedTraitRarityTheme.glowColor}
                             label={localizedTrait}
                           />
 
                           <div className="min-w-0 flex-1">
                             <p
                               className="line-clamp-1 text-sm font-semibold tracking-[0.01em]"
-                              style={{ color: traitMeta?.accentColor ?? "#ffffff" }}
+                              style={{ color: selectedTraitRarityTheme.accentColor }}
                             >
                               {localizedTrait}
                             </p>
@@ -380,6 +416,44 @@ export function GeniemonDetail({
         </div>
       </section>
     </>
+  );
+}
+
+function TraitRaritySelector({
+  selectedRarity,
+  onSelect,
+}: {
+  selectedRarity: InactiveGeniemonTraitRarity;
+  onSelect: (rarity: InactiveGeniemonTraitRarity) => void;
+}) {
+  return (
+    <div className="flex items-center gap-0.5 rounded-full border border-[rgba(229,180,92,0.18)] bg-[linear-gradient(180deg,rgba(49,35,18,0.8)_0%,rgba(24,17,10,0.86)_100%)] p-0.5 shadow-[0_10px_30px_rgba(0,0,0,0.28)]">
+      {INACTIVE_TRAIT_RARITY_OPTIONS.map((option) => {
+        const isSelected = option.value === selectedRarity;
+        const theme = getInactiveGeniemonTraitRarityTheme(option.value);
+
+        return (
+          <button
+            key={option.value}
+            type="button"
+            title={`${option.value} Star Traits`}
+            aria-pressed={isSelected}
+            onClick={() => onSelect(option.value)}
+            className="min-w-8 rounded-full border px-2.5 py-0.5 text-[9px] font-bold tracking-[0.18em] transition-all"
+            style={{
+              borderColor: isSelected ? theme.borderColor : "rgba(229,180,92,0.08)",
+              background: isSelected
+                ? `linear-gradient(180deg, ${theme.glowColor} 0%, rgba(255,255,255,0.03) 100%)`
+                : "rgba(255,255,255,0.01)",
+              color: isSelected ? theme.accentColor : "rgba(243,214,150,0.68)",
+              boxShadow: isSelected ? `0 0 12px ${theme.glowColor}` : "none",
+            }}
+          >
+            {option.label}
+          </button>
+        );
+      })}
+    </div>
   );
 }
 
