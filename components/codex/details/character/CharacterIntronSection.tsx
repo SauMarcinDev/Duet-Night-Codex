@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import { CHARACTER_INTRON_LEVELS, Character, Intron } from "@/types";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
@@ -8,26 +7,6 @@ type Translator = (key: string, params?: Record<string, string | number>) => str
 type CharacterIntronEntry = {
 	level: (typeof CHARACTER_INTRON_LEVELS)[number];
 	intron: Intron;
-};
-
-const INTRON_SEVEN_CARD_STYLE: CSSProperties = {
-	background: "linear-gradient(160deg, rgba(63,28,32,0.96) 0%, rgba(48,20,26,0.95) 45%, rgba(22,10,16,0.98) 100%)",
-	borderColor: "rgba(255, 140, 104, 0.36)",
-	boxShadow:
-		"inset 0 1px 0 rgba(255, 214, 194, 0.06), inset 0 0 0 1px rgba(255, 126, 92, 0.04)",
-};
-
-const INTRON_SEVEN_ICON_STYLE: CSSProperties = {
-	borderColor: "rgba(255, 165, 132, 0.62)",
-	background: "linear-gradient(180deg, rgba(84,34,30,0.92) 0%, rgba(55,22,20,0.96) 100%)",
-	boxShadow: "inset 0 0 14px rgba(255, 214, 180, 0.06)",
-};
-
-const INTRON_SEVEN_TITLE_STYLE: CSSProperties = {
-	background: "linear-gradient(135deg, #ffe0b9 0%, #ffb37d 42%, #ff8b77 100%)",
-	WebkitBackgroundClip: "text",
-	backgroundClip: "text",
-	WebkitTextFillColor: "transparent",
 };
 
 export function CharacterIntronSection({
@@ -85,7 +64,6 @@ export function CharacterIntronSection({
 												? "intron-seven-card"
 												: "border-[rgba(255,255,255,0.08)] bg-[rgba(0,0,0,0.2)] hover:bg-[rgba(255,255,255,0.04)] hover:border-[rgba(255,255,255,0.15)]"
 										}`}
-										style={isIntronSeven ? INTRON_SEVEN_CARD_STYLE : undefined}
 									>
 										{isIntronSeven ? (
 											<div className="pointer-events-none absolute inset-0 overflow-hidden">
@@ -103,7 +81,6 @@ export function CharacterIntronSection({
 														? "intron-seven-icon"
 														: "border-[var(--accent-gold)] bg-[rgba(184,158,103,0.15)] shadow-[0_0_10px_rgba(184,158,103,0.2)]"
 												}`}
-												style={isIntronSeven ? INTRON_SEVEN_ICON_STYLE : undefined}
 											>
 												{isIntronSeven ? (
 													<>
@@ -121,8 +98,7 @@ export function CharacterIntronSection({
 												/>
 											</div>
 											<h3
-												className={`text-md font-bold uppercase tracking-wider ${isIntronSeven ? "" : "text-white"}`}
-												style={isIntronSeven ? INTRON_SEVEN_TITLE_STYLE : undefined}
+												className={`text-md font-bold uppercase tracking-wider ${isIntronSeven ? "intron-seven-title" : "text-white"}`}
 											>
 												{t(`introns.iLvl${level}.name`) ||
 													t(`ui.characterDetail.introns.levels.${level}`) ||
@@ -141,28 +117,55 @@ export function CharacterIntronSection({
 			</CollapsiblePanel>
 			<style jsx>{`
 				.intron-seven-card {
+					background: linear-gradient(160deg, rgba(63, 28, 32, 0.96) 0%, rgba(48, 20, 26, 0.95) 45%, rgba(22, 10, 16, 0.98) 100%);
+					border-color: rgba(255, 140, 104, 0.36);
+					box-shadow: inset 0 1px 0 rgba(255, 214, 194, 0.06), inset 0 0 0 1px rgba(255, 126, 92, 0.04);
 					transition:
 						box-shadow 220ms var(--ease-smooth),
 						border-color 220ms var(--ease-smooth),
-						background 220ms var(--ease-smooth),
-						filter 220ms var(--ease-smooth);
+						background 220ms var(--ease-smooth);
 				}
 
 				.intron-seven-card:hover {
-					border-color: rgba(255, 184, 142, 0.62);
-					background: linear-gradient(160deg, rgba(86, 40, 44, 0.99) 0%, rgba(64, 30, 36, 0.97) 45%, rgba(34, 18, 24, 1) 100%);
+					border-color: rgba(255, 178, 142, 0.58);
+					background: linear-gradient(160deg, rgba(74, 34, 38, 0.98) 0%, rgba(56, 24, 30, 0.96) 45%, rgba(28, 14, 20, 0.99) 100%);
 					box-shadow:
-						inset 0 1px 0 rgba(255, 226, 206, 0.16),
-						inset 0 0 0 1px rgba(255, 144, 108, 0.12);
+						inset 0 1px 0 rgba(255, 226, 206, 0.10),
+						inset 0 0 0 1px rgba(255, 144, 108, 0.08);
+				}
+
+				.intron-seven-icon {
+					border-color: rgba(255, 165, 132, 0.62);
+					background: linear-gradient(180deg, rgba(84, 34, 30, 0.92) 0%, rgba(55, 22, 20, 0.96) 100%);
+					box-shadow: inset 0 0 14px rgba(255, 214, 180, 0.06);
+					transition:
+						border-color 220ms var(--ease-smooth),
+						background 220ms var(--ease-smooth),
+						box-shadow 220ms var(--ease-smooth);
 				}
 
 				.intron-seven-card:hover .intron-seven-icon {
-					border-color: rgba(255, 200, 166, 0.82);
-					box-shadow: inset 0 0 18px rgba(255, 220, 192, 0.10);
+					border-color: rgba(255, 188, 154, 0.74);
+					background: linear-gradient(180deg, rgba(92, 40, 36, 0.94) 0%, rgba(62, 26, 24, 0.97) 100%);
+					box-shadow:
+						inset 0 0 16px rgba(255, 220, 192, 0.09),
+						0 0 0 1px rgba(255, 176, 136, 0.08);
+				}
+
+				.intron-seven-title {
+					background: linear-gradient(135deg, #ffe0b9 0%, #ffb37d 42%, #ff8b77 100%);
+					-webkit-background-clip: text;
+					background-clip: text;
+					-webkit-text-fill-color: transparent;
+					transition: filter 220ms var(--ease-smooth);
+				}
+
+				.intron-seven-card:hover .intron-seven-title {
+					filter: brightness(1.04);
 				}
 
 				.intron-seven-card:hover .intron-seven-sheen {
-					opacity: 0.24;
+					opacity: 0.26;
 				}
 
 				.intron-seven-sheen {
@@ -178,6 +181,8 @@ export function CharacterIntronSection({
 						transparent 64%
 					);
 					animation: intron-seven-sheen-drift 5.8s linear infinite;
+					opacity: 0.18;
+					transition: opacity 220ms var(--ease-smooth);
 				}
 
 				.intron-seven-spark {
