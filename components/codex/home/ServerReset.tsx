@@ -37,7 +37,7 @@ function calcTimeLeft(now: Date, config: ResetConfig): string {
 export function ServerReset({ compact = false }: { compact?: boolean }) {
 	const [activeRegion, setActiveRegion] = useState<Region>("Asia");
 	const [serverOffset, setServerOffset] = useState(0);
-	const [nowMs, setNowMs] = useState(() => Date.now());
+	const [nowMs, setNowMs] = useState<number | null>(null);
   const uiDictionary = useUiDictionary();
 
 	useEffect(() => {
@@ -58,6 +58,7 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 	}, []);
 
 	useEffect(() => {
+		setNowMs(Date.now());
 		const id = setInterval(() => {
 			setNowMs(Date.now());
 		}, 1000);
@@ -65,6 +66,9 @@ export function ServerReset({ compact = false }: { compact?: boolean }) {
 	}, []);
 
 	const countdownText = useMemo(() => {
+		if (nowMs === null) {
+			return "--h --m --s";
+		}
 		return calcTimeLeft(new Date(nowMs + serverOffset), REGION_CONFIGS[activeRegion]);
 	}, [activeRegion, nowMs, serverOffset]);
   const localizedRegion = getNestedTranslation(uiDictionary, `ui.home.serverReset.regions.${activeRegion}`, activeRegion) || activeRegion;
