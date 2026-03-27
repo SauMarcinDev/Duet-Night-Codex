@@ -6,6 +6,25 @@
         "ethereal": "閃亮",
         "luminous": "燦爛"
     },
+    "inactiveTraits": {
+        "gluttonous": { "name": "貪吃", "description": "拾取範圍+#1米" },
+        "frugal": { "name": "節儉", "description": "物品掉落率提高#1" },
+        "wise": { "name": "聰慧", "description": "擊倒敵人獲得的經驗+#1" },
+        "tenacious": { "name": "頑強", "description": "復蘇次數+#1" },
+        "agile": { "name": "靈活", "description": "移動速度+#1" },
+        "impatient": { "name": "急躁", "description": "跳躍速度+#1" },
+        "swift": { "name": "神行", "description": "螺旋飛躍速度+#1" },
+        "chubby": { "name": "圓潤", "description": "滑行速度+#1" },
+        "vigilant": { "name": "警惕", "description": "閃避冷卻時間減少#1" },
+        "fierce": { "name": "兇猛", "description": "攻擊+#1" },
+        "ironclad": { "name": "甲冑", "description": "防禦+#1" },
+        "beefy": { "name": "壯實", "description": "最大生命+#1" },
+        "timid": { "name": "膽小", "description": "最大護盾+#1" },
+        "keen": { "name": "敏銳", "description": "支援技能冷卻時間減少#1" },
+        "erudite": { "name": "淵博", "description": "作為素材提供的經驗值提高#1" },
+        "deft": { "name": "巧手", "description": "可快速破解機關" },
+        "atPeace": { "name": "悠閑", "description": "可自動進行釣魚收杆" }
+    },
     "401": {
         "name": "紫紗黑雲",
         "description": "常出現在戰場、廢墟或墓地，以生物屍體為食的魔靈。外加頭生雙角的形象，所以在許多地方被視為不祥的象徵。",

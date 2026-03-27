@@ -6,6 +6,25 @@
         "ethereal": "Onirique",
         "luminous": "Éclatant"
     },
+    "inactiveTraits": {
+        "gluttonous": { "name": "Gourmand", "description": "Portée ramassage auto +#1 m" },
+        "frugal": { "name": "Économe", "description": "Taux de butin augmenté de #1" },
+        "wise": { "name": "Sage", "description": "EXP obtenue en vainquant des ennemis +#1" },
+        "tenacious": { "name": "Tenace", "description": "Tentatives de réanimation +#1" },
+        "agile": { "name": "Agile", "description": "Vitesse de déplacement +#1" },
+        "impatient": { "name": "Impulsif", "description": "Vitesse de saut +#1" },
+        "swift": { "name": "Rapide", "description": "Vitesse de bond cyclonique +#1" },
+        "chubby": { "name": "Dodu", "description": "Vitesse de glissade +#1" },
+        "vigilant": { "name": "Vigilant", "description": "Temps de recharge d’esquive -#1" },
+        "fierce": { "name": "Féroce", "description": "ATQ +#1" },
+        "ironclad": { "name": "Cuirassé", "description": "DÉF +#1" },
+        "beefy": { "name": "Robuste", "description": "PV max +#1" },
+        "timid": { "name": "Timide", "description": "Bouclier max +#1" },
+        "keen": { "name": "Perspicace", "description": "Temps de recharge des compétences de soutien -#1" },
+        "erudite": { "name": "Érudit", "description": "EXP octroyée lorsqu’utilisé comme matériau +#1" },
+        "deft": { "name": "Habile", "description": "Permet de décrypter rapidement des mécanismes." },
+        "atPeace": { "name": "Sérénité", "description": "Récupération automatique en pêche" }
+    },
     "401": {
         "name": "Équinoxe",
         "description": "Souvent aperçu près des ruines, des champs de bataille ou des cimetières, ce Géniemon se nourrit des restes des défunts. Ses deux cornes, autant que ses habitudes funèbres, lui ont valu d’être tenu pour un funeste présage.",

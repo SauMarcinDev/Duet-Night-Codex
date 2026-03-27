@@ -171,6 +171,8 @@ export type InactiveGeniemonTraitValue = string | number;
 export interface InactiveGeniemonTraitDefinition {
 	id: number;
 	entryId?: number | null;
+	nameTextMapId?: string;
+	descriptionTextMapId?: string;
 	slug: string;
 	name: string;
 	descriptionTemplate: string;

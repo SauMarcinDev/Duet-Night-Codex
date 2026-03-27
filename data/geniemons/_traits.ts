@@ -2,6 +2,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1001,
     entryId: 10011,
+    nameTextMapId: "UI_PetEntry_Title01",
+    descriptionTextMapId: "AFFIX_1001_DESC",
     slug: "gluttonous",
     name: "Gluttonous",
     descriptionTemplate: "Auto-Pickup Range +#1m",
@@ -13,6 +15,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1002,
     entryId: 10021,
+    nameTextMapId: "UI_PetEntry_Title02",
+    descriptionTextMapId: "AFFIX_1002_DESC",
     slug: "frugal",
     name: "Frugal",
     descriptionTemplate: "Increases loot drop rate by #1",
@@ -24,6 +28,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1003,
     entryId: 10031,
+    nameTextMapId: "UI_PetEntry_Title03",
+    descriptionTextMapId: "AFFIX_1003_DESC",
     slug: "wise",
     name: "Wise",
     descriptionTemplate: "EXP gained by defeating enemies +#1",
@@ -35,6 +41,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1004,
     entryId: 10041,
+    nameTextMapId: "UI_PetEntry_Title04",
+    descriptionTextMapId: "AFFIX_1004_DESC",
     slug: "tenacious",
     name: "Tenacious",
     descriptionTemplate: "Revival Attempt +#1",
@@ -46,6 +54,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1005,
     entryId: null,
+    nameTextMapId: "UI_PetEntry_Title05",
+    descriptionTextMapId: "AFFIX_1005_DESC",
     slug: "agile",
     name: "Agile",
     descriptionTemplate: "Movement Speed +#1",
@@ -57,6 +67,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1006,
     entryId: 10061,
+    nameTextMapId: "UI_PetEntry_Title06",
+    descriptionTextMapId: "AFFIX_1006_DESC",
     slug: "impatient",
     name: "Impatient",
     descriptionTemplate: "Jump Speed +#1",
@@ -68,6 +80,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1007,
     entryId: 10071,
+    nameTextMapId: "UI_PetEntry_Title07",
+    descriptionTextMapId: "AFFIX_1007_DESC",
     slug: "swift",
     name: "Swift",
     descriptionTemplate: "Helix Leap Speed +#1",
@@ -79,6 +93,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1008,
     entryId: 10081,
+    nameTextMapId: "UI_PetEntry_Title08",
+    descriptionTextMapId: "AFFIX_1008_DESC",
     slug: "chubby",
     name: "Chubby",
     descriptionTemplate: "Slide Speed +#1",
@@ -90,6 +106,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1009,
     entryId: 10091,
+    nameTextMapId: "UI_PetEntry_Title09",
+    descriptionTextMapId: "AFFIX_1009_DESC",
     slug: "vigilant",
     name: "Vigilant",
     descriptionTemplate: "Dodge CD -#1",
@@ -101,6 +119,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1010,
     entryId: 10101,
+    nameTextMapId: "UI_PetEntry_Title10",
+    descriptionTextMapId: "AFFIX_1010_DESC",
     slug: "fierce",
     name: "Fierce",
     descriptionTemplate: "ATK +#1",
@@ -112,6 +132,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1011,
     entryId: 10111,
+    nameTextMapId: "UI_PetEntry_Title11",
+    descriptionTextMapId: "AFFIX_1011_DESC",
     slug: "ironclad",
     name: "Ironclad",
     descriptionTemplate: "DEF +#1",
@@ -123,6 +145,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1012,
     entryId: 10121,
+    nameTextMapId: "UI_PetEntry_Title12",
+    descriptionTextMapId: "AFFIX_1012_DESC",
     slug: "beefy",
     name: "Beefy",
     descriptionTemplate: "Max HP +#1",
@@ -134,6 +158,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1013,
     entryId: 10131,
+    nameTextMapId: "UI_PetEntry_Title13",
+    descriptionTextMapId: "AFFIX_1013_DESC",
     slug: "timid",
     name: "Timid",
     descriptionTemplate: "Max Shield +#1",
@@ -145,6 +171,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1014,
     entryId: 10141,
+    nameTextMapId: "UI_PetEntry_Title14",
+    descriptionTextMapId: "AFFIX_1014_DESC",
     slug: "keen",
     name: "Keen",
     descriptionTemplate: "Support Skill CD -#1",
@@ -156,6 +184,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1015,
     entryId: 10151,
+    nameTextMapId: "UI_PetEntry_Title15",
+    descriptionTextMapId: "AFFIX_1015_DESC",
     slug: "erudite",
     name: "Erudite",
     descriptionTemplate: "Grants an additional #1 EXP when used as material",
@@ -167,6 +197,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1016,
     entryId: 10161,
+    nameTextMapId: "UI_PetEntry_Title16",
+    descriptionTextMapId: "AFFIX_1016_DESC",
     slug: "deft",
     name: "Deft",
     descriptionTemplate: "Quick Crack Mechanism",
@@ -178,6 +210,8 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
   {
     id: 1017,
     entryId: 10171,
+    nameTextMapId: "UI_PetEntry_Title17",
+    descriptionTextMapId: "AFFIX_1017_DESC",
     slug: "atPeace",
     name: "At peace",
     descriptionTemplate: "Auto reel-in enabled",
