@@ -226,16 +226,20 @@
       "description": "战斗表现主要受最大理智影响。"
     },
     "DPS": {
-      "name": "输出"
+      "name": "输出",
+      "description": "擅长造成高额伤害。"
     },
     "Support": {
-      "name": "辅助"
+      "name": "辅助",
+      "description": "提供多种支援或增益效果。"
     },
     "SkillDMG": {
-      "name": "技能输出"
+      "name": "技能输出",
+      "description": "伤害主要来源于技能伤害。"
     },
     "WeaponDMG": {
-      "name": "武器输出"
+      "name": "武器输出",
+      "description": "伤害主要来源于武器伤害。"
     }
   },
   "playStyles": {
