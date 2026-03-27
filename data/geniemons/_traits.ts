@@ -56,10 +56,14 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     id: 1005,
     name: "name",
     description: "description",
-    iconKey: "Trait_World",
+    iconKey: "Trait_Speed",
     availableRarities: [5, 4, 3],
     valueKind: "percent",
-    values: {},
+      values: {
+      5: 6,
+      4: 4,
+      3: 2
+    },
   },*/
   // Impatient
   {
@@ -180,8 +184,12 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     description: "description",
     iconKey: "Trait_Battle",
     availableRarities: [5, 4, 3],
-    valueKind: "seconds",
-    values: {},
+    valueKind: "percent",
+    values: {
+      5: 24,
+      4: 16,
+      3: 8
+    },
   },
   // Erudite
   {
@@ -190,8 +198,12 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     description: "description",
     iconKey: "Trait_World",
     availableRarities: [5, 4, 3],
-    valueKind: "flat",
-    values: {},
+    valueKind: "percent",
+    values: {
+      5: 60,
+      4: 40,
+      3: 20
+    },
   },
   // Deft
   {
