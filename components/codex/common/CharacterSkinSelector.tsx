@@ -25,10 +25,10 @@ export function CharacterSkinSelector({
 
   return (
     <div
-      className={`flex items-center rounded-full border shadow-[0_10px_30px_rgba(0,0,0,0.28)] backdrop-blur-md ${
+      className={`flex items-center rounded-full border shadow-[0_10px_30px_rgba(0,0,0,0.28)] ${
         compact
-          ? "gap-0.5 border-[rgba(229,180,92,0.18)] bg-[linear-gradient(180deg,rgba(49,35,18,0.72)_0%,rgba(24,17,10,0.78)_100%)] p-0.5"
-          : "gap-1 border-[rgba(229,180,92,0.24)] bg-[linear-gradient(180deg,rgba(49,35,18,0.92)_0%,rgba(24,17,10,0.96)_100%)] p-1"
+          ? "gap-0.5 border-[rgba(229,180,92,0.18)] bg-[linear-gradient(180deg,rgba(49,35,18,0.8)_0%,rgba(24,17,10,0.86)_100%)] p-0.5"
+          : "gap-1 border-[rgba(229,180,92,0.24)] bg-[linear-gradient(180deg,rgba(49,35,18,0.92)_0%,rgba(24,17,10,0.96)_100%)] p-1 backdrop-blur-md"
       } ${className ?? ""}`.trim()}
     >
       {options.map((option) => {
