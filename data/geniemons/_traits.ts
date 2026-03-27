@@ -1,4 +1,5 @@
 export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
+  // Gluttonous
   {
     id: 1001,
     name: "name",
@@ -8,6 +9,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "meters",
     values: {},
   },
+  // Frugal
   {
     id: 1002,
     name: "name",
@@ -17,6 +19,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Wise
   {
     id: 1003,
     name: "name",
@@ -26,6 +29,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "flat",
     values: {},
   },
+  // Tenacious
   {
     id: 1004,
     name: "name",
@@ -35,6 +39,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "flat",
     values: {},
   },
+  // Agile
   {
     id: 1005,
     name: "name",
@@ -44,6 +49,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Impatient
   {
     id: 1006,
     name: "name",
@@ -53,6 +59,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Swift
   {
     id: 1007,
     name: "name",
@@ -62,6 +69,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Chubby
   {
     id: 1008,
     name: "name",
@@ -71,6 +79,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Vigilant
   {
     id: 1009,
     name: "name",
@@ -80,6 +89,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "seconds",
     values: {},
   },
+  // Fierce
   {
     id: 1010,
     name: "name",
@@ -89,6 +99,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Ironclad
   {
     id: 1011,
     name: "name",
@@ -98,6 +109,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Beefy
   {
     id: 1012,
     name: "name",
@@ -107,6 +119,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Timid
   {
     id: 1013,
     name: "name",
@@ -116,6 +129,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "percent",
     values: {},
   },
+  // Keen
   {
     id: 1014,
     name: "name",
@@ -125,6 +139,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "seconds",
     values: {},
   },
+  // Erudite
   {
     id: 1015,
     name: "name",
@@ -134,6 +149,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "flat",
     values: {},
   },
+  // Deft
   {
     id: 1016,
     name: "name",
@@ -143,6 +159,7 @@ export const INACTIVE_GENIEMON_TRAIT_DEFINITIONS = [
     valueKind: "toggle",
     values: {},
   },
+  // At peace
   {
     id: 1017,
     name: "name",
