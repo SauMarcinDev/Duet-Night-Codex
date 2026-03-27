@@ -316,6 +316,10 @@
         "label": "套用武器技能效果",
         "description": "預設在武器詳情頁中啟用基於技能的屬性修正。"
       },
+      "showCharacterSkinSelectors": {
+        "label": "顯示角色造型切換器",
+        "description": "在角色卡片和詳情頁中顯示造型切換器。"
+      },
       "compactDetailCards": {
         "label": "緊湊詳情卡片",
         "description": "壓縮角色與武器資訊卡片的版面。"

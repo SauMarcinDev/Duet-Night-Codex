@@ -316,6 +316,10 @@
         "label": "Waffenskill-Effekte anwenden",
         "description": "Verwendet skillbasierte Statusmodifikatoren standardmäßig auf Waffen-Detailseiten."
       },
+      "showCharacterSkinSelectors": {
+        "label": "Skin-Auswahl anzeigen",
+        "description": "Zeigt die Skin-Auswahl auf Charakterkarten und Detailseiten an."
+      },
       "compactDetailCards": {
         "label": "Kompakte Detailkarten",
         "description": "Verdichtet die Informationskarten von Charakteren und Waffen."

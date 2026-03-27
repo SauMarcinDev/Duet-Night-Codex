@@ -316,6 +316,10 @@
         "label": "Appliquer les effets des compétences d'arme",
         "description": "Utilise par défaut les modificateurs de statistiques liés aux compétences sur les pages de détail des armes."
       },
+      "showCharacterSkinSelectors": {
+        "label": "Afficher le sélecteur de skins",
+        "description": "Affiche le sélecteur de skin sur les cartes de personnage et dans les pages de détail."
+      },
       "compactDetailCards": {
         "label": "Cartes de détail compactes",
         "description": "Condense les cartes d'information des personnages et des armes."

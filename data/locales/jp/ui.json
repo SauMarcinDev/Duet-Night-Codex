@@ -316,6 +316,10 @@
         "label": "武器スキル効果を適用",
         "description": "武器詳細ページで、スキル由来のステータス補正を初期状態で適用します。"
       },
+      "showCharacterSkinSelectors": {
+        "label": "キャラクタースキン切替を表示",
+        "description": "キャラクターカードと詳細ページにスキン切替を表示します。"
+      },
       "compactDetailCards": {
         "label": "詳細カードをコンパクト表示",
         "description": "キャラクターと武器の情報カードをよりコンパクトに表示します。"

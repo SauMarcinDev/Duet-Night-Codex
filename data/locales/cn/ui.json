@@ -312,6 +312,10 @@
         "label": "应用武器技能效果",
         "description": "默认在武器详情页中启用基于技能的属性修正。"
       },
+      "showCharacterSkinSelectors": {
+        "label": "显示角色皮肤切换器",
+        "description": "在角色卡片和详情页中显示皮肤切换器。"
+      },
       "compactDetailCards": {
         "label": "紧凑详情卡片",
         "description": "压缩角色与武器信息卡片的布局。"

@@ -316,6 +316,10 @@
         "label": "Aplicar efectos de habilidades de arma",
         "description": "Usar por defecto los modificadores de estadísticas basados en habilidades en las páginas de detalle de armas."
       },
+      "showCharacterSkinSelectors": {
+        "label": "Mostrar selector de skins",
+        "description": "Muestra el selector de skin en las tarjetas de personaje y en sus páginas de detalle."
+      },
       "compactDetailCards": {
         "label": "Tarjetas de detalle compactas",
         "description": "Compacta las tarjetas de información de personajes y armas."
