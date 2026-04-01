@@ -46,28 +46,28 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
         overflow-hidden"
       style={{ minWidth: "var(--sidebar-w-collapsed)" }}
     >
-	      {/* Brand */}
-	      <div className="mb-8 flex h-14 items-center px-[13px] overflow-hidden">
-	        <Link href={localizePath(currentLocale, "/")} className="flex items-center gap-3 active:scale-95 transition-transform">
-	          <div className="relative h-10 w-10 min-w-[40px] shrink-0">
-	            <Image
-	              src="/ui/codex_logo_small.webp"
-	              alt="Duet Codex logo"
-	              fill
-	              sizes="40px"
-	              className="object-contain"
-	              priority
-	            />
-	          </div>
-	          <div className="flex flex-col overflow-hidden opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100">
-	            <span className="whitespace-nowrap font-display text-[0.94rem] font-bold tracking-[-0.015em] text-white leading-tight">
-	              <span>DUET NIGHT </span>
-	              <span className="text-[var(--accent-gold)]">CODEX</span>
-	            </span>
-	            <span className="whitespace-nowrap text-[10px] text-[var(--text-faint)] tracking-widest uppercase">
-	              {getNestedTranslation(uiDictionary, "ui.sidebar.communityWiki", "Community Wiki")}
-	            </span>
-	          </div>
+      {/* Brand */}
+      <div className="mb-8 flex h-14 items-center px-[13px] overflow-hidden">
+        <Link href={localizePath(currentLocale, "/")} className="flex items-center gap-3 active:scale-95 transition-transform">
+          <div className="relative h-10 w-10 min-w-[40px] shrink-0">
+            <Image
+              src="/ui/codex_logo_small.webp"
+              alt="Duet Night Codex logo"
+              fill
+              sizes="40px"
+              className="object-contain"
+              priority
+            />
+          </div>
+          <div className="flex flex-col overflow-hidden opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100">
+            <span className="whitespace-nowrap font-display text-[0.94rem] font-bold tracking-[-0.015em] text-white leading-tight">
+              <span>DUET NIGHT </span>
+              <span className="text-[var(--accent-gold)]">CODEX</span>
+            </span>
+            <span className="whitespace-nowrap text-[10px] text-[var(--text-faint)] tracking-widest uppercase">
+              {getNestedTranslation(uiDictionary, "ui.sidebar.communityWiki", "Community Wiki")}
+            </span>
+          </div>
         </Link>
       </div>
 
@@ -179,11 +179,10 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
 
       {hasOverflow && (
         <div
-          className={`absolute bottom-[calc(max(8px,env(safe-area-inset-bottom))+62px)] inset-x-0 z-10 mx-2 overflow-hidden rounded-2xl border border-[rgba(255,255,255,0.09)] bg-[rgba(14,10,26,0.94)] shadow-[0_-10px_35px_rgba(0,0,0,0.28)] backdrop-blur-2xl transition-all duration-250 ${
-            isExpanded
+          className={`absolute bottom-[calc(max(8px,env(safe-area-inset-bottom))+62px)] inset-x-0 z-10 mx-2 overflow-hidden rounded-2xl border border-[rgba(255,255,255,0.09)] bg-[rgba(14,10,26,0.94)] shadow-[0_-10px_35px_rgba(0,0,0,0.28)] backdrop-blur-2xl transition-all duration-250 ${isExpanded
               ? "pointer-events-auto translate-y-0 opacity-100"
               : "pointer-events-none translate-y-3 opacity-0"
-          }`}
+            }`}
         >
           <div className="grid grid-cols-3 gap-2 p-2">
             {MOBILE_OVERFLOW_NAV_LINKS.map((item) => {
@@ -193,11 +192,10 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
                   key={item.href}
                   href={localizePath(currentLocale, item.href)}
                   onClick={() => setIsExpanded(false)}
-                  className={`relative flex min-h-[60px] flex-col items-center justify-center gap-1 rounded-xl px-2 py-2 text-center transition-all duration-200 active:scale-95 ${
-                    active
+                  className={`relative flex min-h-[60px] flex-col items-center justify-center gap-1 rounded-xl px-2 py-2 text-center transition-all duration-200 active:scale-95 ${active
                       ? "border border-[rgba(240,192,96,0.28)] bg-[rgba(240,192,96,0.12)] text-[var(--accent-gold)]"
                       : "border border-[rgba(255,255,255,0.06)] bg-[rgba(255,255,255,0.03)] text-[var(--text-muted)] hover:bg-[rgba(255,255,255,0.06)] hover:text-white"
-                  }`}
+                    }`}
                 >
                   <div className={`transition-transform duration-200 ${active ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.45)]" : ""}`}>
                     <UIIcon src={item.iconSrc} className="h-5 w-5" scale={item.iconScale ?? 1} />
@@ -258,17 +256,15 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
             onClick={() => setIsExpanded((current) => !current)}
             aria-expanded={isExpanded}
             aria-label={isExpanded ? "Close navigation" : "More navigation"}
-            className={`relative flex min-w-[52px] flex-1 flex-col items-center gap-0.5 rounded-xl px-2 py-1.5 transition-all duration-200 active:scale-90 ${
-              isExpanded || hasActiveOverflowLink
+            className={`relative flex min-w-[52px] flex-1 flex-col items-center gap-0.5 rounded-xl px-2 py-1.5 transition-all duration-200 active:scale-90 ${isExpanded || hasActiveOverflowLink
                 ? "text-[var(--accent-gold)]"
                 : "text-[var(--text-faint)] hover:text-[var(--text-muted)]"
-            }`}
+              }`}
           >
-            <div className={`transition-all duration-200 ${
-              isExpanded || hasActiveOverflowLink
+            <div className={`transition-all duration-200 ${isExpanded || hasActiveOverflowLink
                 ? "scale-110 drop-shadow-[0_0_6px_rgba(240,192,96,0.5)]"
                 : ""
-            }`}>
+              }`}>
               <div className="relative flex h-6 w-6 items-start justify-center">
                 <svg viewBox="0 0 24 24" fill="none" className={`h-5 w-5 transition-transform duration-200 ${isExpanded ? "" : "rotate-180"}`}>
                   <path
