@@ -161,7 +161,14 @@ export function Timeline({
   }, [daysToShow, intlLocale, today, windowStart]);
 
   const monthSegments = useMemo(() => {
-    const segments: { key: string; label: string; left: number; width: number }[] = [];
+    const minimumLabelWidth = isMobileViewport ? 72 : 104;
+    const segments: {
+      key: string;
+      label: string;
+      left: number;
+      width: number;
+      showLabel: boolean;
+    }[] = [];
     let segmentStartIndex = 0;
 
     for (let index = 1; index <= daysLabels.length; index += 1) {
@@ -184,19 +191,20 @@ export function Timeline({
         key: `${segmentStartDate.getFullYear()}-${segmentStartDate.getMonth()}-${segmentStartIndex}`,
         label: segmentStartDate
           .toLocaleDateString(intlLocale, {
-            month: "short",
+            month: "long",
             ...(showYear ? { year: "numeric" } : {}),
           })
           .toUpperCase(),
         left: segmentStartIndex * dayWidth,
         width: (index - segmentStartIndex) * dayWidth,
+        showLabel: (index - segmentStartIndex) * dayWidth >= minimumLabelWidth,
       });
 
       segmentStartIndex = index;
     }
 
     return segments;
-  }, [dayWidth, daysLabels, intlLocale, today, windowEnd, windowStart]);
+  }, [dayWidth, daysLabels, intlLocale, isMobileViewport, today, windowEnd, windowStart]);
 
   const timelineData = useMemo(
     () => buildTimelineLanes(events, windowStart, daysToShow),
@@ -281,12 +289,8 @@ export function Timeline({
             style={{ width: laneLabelWidth, height: TIMELINE_HEADER_HEIGHT }}
           >
             <div
-              className="border-b border-[rgba(255,255,255,0.08)] bg-[linear-gradient(90deg,rgba(154,143,208,0.12),rgba(215,182,109,0.04))]"
-              style={{ height: TIMELINE_MONTH_STRIP_HEIGHT }}
-            />
-            <div
               className="flex items-center justify-center"
-              style={{ height: TIMELINE_HEADER_HEIGHT - TIMELINE_MONTH_STRIP_HEIGHT }}
+              style={{ height: TIMELINE_HEADER_HEIGHT }}
             >
               {centerOnToday ? (
                 <div className="flex flex-col items-center leading-none">
@@ -340,11 +344,13 @@ export function Timeline({
                     className="absolute inset-y-0 overflow-hidden border-r border-[rgba(255,255,255,0.06)]"
                     style={{ left: segment.left, width: segment.width }}
                   >
-                    <div className="sticky left-0 flex h-full items-center px-1.5">
-                      <span className="whitespace-nowrap text-[7px] font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold)] opacity-75 sm:text-[8px]">
-                        {segment.label}
-                      </span>
-                    </div>
+                    {segment.showLabel ? (
+                      <div className="sticky left-0 flex h-full items-center px-1.5">
+                        <span className="whitespace-nowrap text-[7px] font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold)] opacity-75 sm:text-[8px]">
+                          {segment.label}
+                        </span>
+                      </div>
+                    ) : null}
                   </div>
                 ))}
               </div>
