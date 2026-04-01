@@ -108,8 +108,9 @@ export function Timeline({
     ? MOBILE_LANE_LABEL_WIDTH
     : DESKTOP_LANE_LABEL_WIDTH;
   const intlLocale = getIntlLocale(currentLocale);
-  const baseToday = useMemo(() => startOfDay(new Date()), []);
-  const today = useMemo(() => startOfDay(now ?? baseToday), [baseToday, now]);
+  const baseNow = useMemo(() => new Date(), []);
+  const currentMoment = useMemo(() => now ?? baseNow, [baseNow, now]);
+  const today = useMemo(() => startOfDay(currentMoment), [currentMoment]);
   const halfWindowDays = Math.floor(daysToShow / 2);
 
   const windowStart = useMemo(() => {
@@ -161,9 +162,9 @@ export function Timeline({
   );
 
   const nowPosition = useMemo(() => {
-    const diff = (today.getTime() - windowStart.getTime()) / DAY_MS;
+    const diff = (currentMoment.getTime() - windowStart.getTime()) / DAY_MS;
     return diff * dayWidth;
-  }, [dayWidth, today, windowStart]);
+  }, [currentMoment, dayWidth, windowStart]);
 
   const isTodayVisible = nowPosition >= 0 && nowPosition <= daysToShow * dayWidth;
 
@@ -178,6 +179,14 @@ export function Timeline({
     getNestedTranslation(uiDictionary, "ui.timeline.active", "Active") || "Active";
   const nowLabel =
     getNestedTranslation(uiDictionary, "ui.timeline.now", "Now") || "Now";
+  const currentDayLabel = today.toLocaleDateString(intlLocale, {
+    day: "numeric",
+    month: "short",
+  });
+  const nowTimeLabel = currentMoment.toLocaleTimeString(intlLocale, {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
   const headerLabel = centerOnToday
     ? focusDate.toLocaleDateString(intlLocale, {
         day: "numeric",
@@ -229,7 +238,16 @@ export function Timeline({
             className="sticky top-0 z-30 flex h-14 items-center justify-center border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] px-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent-gold)] backdrop-blur-xl sm:px-4 sm:text-xs sm:tracking-widest"
             style={{ width: laneLabelWidth }}
           >
-            <span className="text-center">{headerLabel}</span>
+            {centerOnToday ? (
+              <div className="flex flex-col items-center leading-none">
+                <span className="text-center">{currentDayLabel}</span>
+                <span className="mt-1 text-[8px] font-medium tracking-[0.14em] text-white/55 sm:text-[9px]">
+                  {nowTimeLabel}
+                </span>
+              </div>
+            ) : (
+              <span className="text-center">{headerLabel}</span>
+            )}
           </div>
 
           {visibleCategories.map((category) => {
