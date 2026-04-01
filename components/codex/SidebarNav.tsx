@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Suspense, useState } from "react";
@@ -45,17 +46,21 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
         overflow-hidden"
       style={{ minWidth: "var(--sidebar-w-collapsed)" }}
     >
-      {/* Brand */}
-      <div className="mb-8 flex h-14 items-center px-[13px] overflow-hidden">
-        <Link href={localizePath(currentLocale, "/")} className="flex items-center gap-3 active:scale-95 transition-transform">
-          <div className="flex h-10 w-10 min-w-[40px] items-center justify-center rounded-xl
-              bg-gradient-to-br from-[var(--accent-purple)] to-[var(--accent-blue)]
-              shadow-[0_4px_20px_rgba(184,85,224,0.45)]
-              transition-shadow group-hover/sidebar:shadow-[0_4px_28px_rgba(184,85,224,0.65)]">
-            <span className="font-display text-lg font-bold text-white select-none">D</span>
-          </div>
-          <div className="flex flex-col overflow-hidden opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100">
-            <span className="whitespace-nowrap font-display text-base font-bold tracking-tight text-white leading-tight">
+	      {/* Brand */}
+	      <div className="mb-8 flex h-14 items-center px-[13px] overflow-hidden">
+	        <Link href={localizePath(currentLocale, "/")} className="flex items-center gap-3 active:scale-95 transition-transform">
+	          <div className="relative h-10 w-10 min-w-[40px] shrink-0">
+	            <Image
+	              src="/ui/codex_logo_small.webp"
+	              alt="Duet Codex logo"
+	              fill
+	              sizes="40px"
+	              className="object-contain"
+	              priority
+	            />
+	          </div>
+	          <div className="flex flex-col overflow-hidden opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100">
+	            <span className="whitespace-nowrap font-display text-base font-bold tracking-tight text-white leading-tight">
               DUET CODEX
             </span>
             <span className="whitespace-nowrap text-[10px] text-[var(--text-faint)] tracking-widest uppercase">
