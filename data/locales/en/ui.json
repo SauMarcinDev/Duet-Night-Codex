@@ -553,7 +553,8 @@
         "unreleased": "This entry is not live yet. Data may still change before release. Planned date: {date}.",
         "soon": "This entry is not playable yet, but its release is close. Planned date: {date}.",
         "new": "This entry was released within the last 40 days. Release date: {date}."
-      }
+      },
+      "dismiss": "Dismiss release notice"
     }
   },
   "attributes": {

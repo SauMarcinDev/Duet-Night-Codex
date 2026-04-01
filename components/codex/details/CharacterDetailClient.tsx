@@ -265,7 +265,11 @@ export function CharacterDetailClient({
 
   return (
     <>
-      <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
+      <ReleaseNoticeBanner
+        badgeKind={releaseStatus.badgeKind}
+        releaseDate={releaseStatus.releaseDate}
+        noticeKey={`character:${character.internalName.toLowerCase()}`}
+      />
       <section className="relative min-h-[calc(100vh-70px)] overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] px-1.5 pb-1.5 pt-0 sm:p-4">
       {/* Splash art — locked to a fixed viewport-height window so it never moves when panels below expand */}
       <div className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden overflow-hidden xl:flex" style={{ height: "calc(100vh - 70px)" }}>

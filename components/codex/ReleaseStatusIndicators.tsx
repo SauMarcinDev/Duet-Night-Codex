@@ -1,6 +1,7 @@
 "use client";
 
-import { CSSProperties } from "react";
+import { CSSProperties, useState } from "react";
+import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
 import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { getNestedTranslation } from "@/lib/i18n";
 import { ReleaseBadgeKind } from "@/lib/release";
@@ -14,6 +15,34 @@ type ReleaseVisuals = {
   bannerBodyStyle: CSSProperties;
   icon: string;
 };
+
+const RELEASE_NOTICE_STORAGE_KEY = "dnacodex.release-notice-dismissed:v1";
+
+function readDismissedReleaseNotices(): Record<string, true> {
+  if (typeof window === "undefined") return {};
+
+  try {
+    const raw = window.localStorage.getItem(RELEASE_NOTICE_STORAGE_KEY);
+    if (!raw) return {};
+
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? (parsed as Record<string, true>) : {};
+  } catch {
+    return {};
+  }
+}
+
+function persistDismissedReleaseNotice(key: string) {
+  if (typeof window === "undefined") return;
+
+  try {
+    const current = readDismissedReleaseNotices();
+    current[key] = true;
+    window.localStorage.setItem(RELEASE_NOTICE_STORAGE_KEY, JSON.stringify(current));
+  } catch {
+    // Ignore storage errors and keep the banner dismissible for the current session.
+  }
+}
 
 function getReleaseVisuals(badgeKind: ReleaseBadgeKind): ReleaseVisuals | null {
   if (badgeKind === "unreleased") {
@@ -126,13 +155,21 @@ export function ReleaseCornerBadge({ badgeKind }: { badgeKind: ReleaseBadgeKind 
 export function ReleaseNoticeBanner({
   badgeKind,
   releaseDate,
+  noticeKey,
 }: {
   badgeKind: ReleaseBadgeKind;
   releaseDate: string;
+  noticeKey?: string;
 }) {
   const visuals = getReleaseVisuals(badgeKind);
   const uiDictionary = useUiDictionary();
-  if (!visuals) return null;
+  const hasHydrated = useHydratedFlag();
+  const dismissalKey = `${noticeKey ?? "global"}::${badgeKind}::${releaseDate}`;
+  const [isDismissedInSession, setIsDismissedInSession] = useState(false);
+  const isDismissed =
+    isDismissedInSession || (hasHydrated && Boolean(readDismissedReleaseNotices()[dismissalKey]));
+
+  if (!visuals || isDismissed) return null;
 
   const title =
     badgeKind === "unreleased"
@@ -173,6 +210,9 @@ export function ReleaseNoticeBanner({
             "This entry was released within the last 40 days. Release date: {date}."
           ) || "This entry was released within the last 40 days. Release date: {date}."
         ).replace("{date}", releaseDate);
+  const dismissLabel =
+    getNestedTranslation(uiDictionary, "ui.release.banner.dismiss", "Dismiss release notice")
+    || "Dismiss release notice";
 
   return (
     <div className="mb-4 overflow-hidden rounded-[14px] border" style={visuals.bannerStyle}>
@@ -196,6 +236,23 @@ export function ReleaseNoticeBanner({
         <span className="text-[10px] font-bold uppercase tracking-[0.12em]" style={visuals.bannerTitleStyle}>
           {title}
         </span>
+        <button
+          type="button"
+          aria-label={dismissLabel}
+          title={dismissLabel}
+          onClick={() => {
+            persistDismissedReleaseNotice(dismissalKey);
+            setIsDismissedInSession(true);
+          }}
+          className="ml-auto inline-flex h-6 w-6 items-center justify-center rounded-full border text-[12px] font-black leading-none transition-colors hover:bg-[rgba(255,255,255,0.08)]"
+          style={{
+            color: visuals.bannerAccentStyle.color,
+            borderColor: visuals.bannerAccentStyle.borderColor,
+            background: "rgba(0,0,0,0.08)",
+          }}
+        >
+          <span aria-hidden="true">X</span>
+        </button>
       </div>
 
       <div className="px-4 py-3">

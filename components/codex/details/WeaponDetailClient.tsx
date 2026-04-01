@@ -202,7 +202,11 @@ export function WeaponDetailClient({
 
   return (
     <>
-      <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
+      <ReleaseNoticeBanner
+        badgeKind={releaseStatus.badgeKind}
+        releaseDate={releaseStatus.releaseDate}
+        noticeKey={`weapon:${(weapon.internalName ?? String(weapon.id)).toLowerCase()}`}
+      />
       <section className="relative mx-auto mt-2 h-auto overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] shadow-2xl md:mt-4 md:h-[calc(100vh-100px)]">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
           <div className="absolute right-[-5%] top-[-15%] h-[80%] w-[70%] bg-[radial-gradient(circle_at_center,rgba(203,132,46,0.12),transparent_58%)] blur-3xl mix-blend-screen" />

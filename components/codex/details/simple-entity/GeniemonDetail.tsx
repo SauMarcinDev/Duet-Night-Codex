@@ -161,7 +161,11 @@ export function GeniemonDetail({
 
   return (
     <>
-      <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
+      <ReleaseNoticeBanner
+        badgeKind={releaseStatus.badgeKind}
+        releaseDate={releaseStatus.releaseDate}
+        noticeKey={`geniemon:${String(entity.id)}`}
+      />
 
       <section className="relative mx-auto mt-2 h-auto overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[var(--panel-bg)] shadow-2xl md:mt-4">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">

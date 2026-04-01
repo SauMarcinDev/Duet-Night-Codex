@@ -553,7 +553,8 @@
         "unreleased": "Dieser Eintrag ist noch nicht verfügbar. Die Daten können sich vor der Veröffentlichung noch ändern. Geplantes Datum: {date}.",
         "soon": "Dieser Eintrag ist noch nicht spielbar, aber die Veröffentlichung steht kurz bevor. Geplantes Datum: {date}.",
         "new": "Dieser Eintrag wurde innerhalb der letzten 40 Tage veröffentlicht. Veröffentlichungsdatum: {date}."
-      }
+      },
+      "dismiss": "Veröffentlichungshinweis schließen"
     }
   },
   "attributes": {

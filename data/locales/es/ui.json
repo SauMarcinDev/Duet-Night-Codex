@@ -553,7 +553,8 @@
         "unreleased": "Esta entrada aún no está disponible. Los datos pueden cambiar antes del lanzamiento. Fecha prevista: {date}.",
         "soon": "Esta entrada todavía no es jugable, pero su lanzamiento está cerca. Fecha prevista: {date}.",
         "new": "Esta entrada se lanzó en los últimos 40 días. Fecha de lanzamiento: {date}."
-      }
+      },
+      "dismiss": "Cerrar aviso de lanzamiento"
     }
   },
   "attributes": {

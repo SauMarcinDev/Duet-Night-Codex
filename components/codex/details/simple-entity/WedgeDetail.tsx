@@ -92,7 +92,11 @@ export function WedgeDetail({ entity, dictionary }: WedgeDetailProps) {
 
   return (
     <>
-      <ReleaseNoticeBanner badgeKind={releaseStatus.badgeKind} releaseDate={releaseStatus.releaseDate} />
+      <ReleaseNoticeBanner
+        badgeKind={releaseStatus.badgeKind}
+        releaseDate={releaseStatus.releaseDate}
+        noticeKey={`wedge:${String(entity.id)}`}
+      />
 
       <section
         className="relative mx-auto mt-2 h-auto overflow-hidden rounded-xl bg-[var(--panel-bg)] transition-all duration-300 md:mt-4"
