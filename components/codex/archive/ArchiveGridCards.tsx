@@ -278,13 +278,13 @@ function ArchiveEntryCard({
         </Link>
 
       {isChar && hasCharacterSkinChoices && showCharacterSkinSelectors && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-3 z-30 flex justify-center px-2">
+        <div className="pointer-events-none absolute inset-x-0 bottom-2 z-30 flex justify-center px-1.5">
           <CharacterSkinSelector
             options={skinSelectorOptions}
               selectedId={selectedSkinId}
               onSelect={setSelectedSkinId}
               className="pointer-events-auto"
-              compact
+              size="micro"
             />
           </div>
         )}
