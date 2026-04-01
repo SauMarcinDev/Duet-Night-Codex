@@ -161,12 +161,13 @@ export function Timeline({
   }, [daysToShow, intlLocale, today, windowStart]);
 
   const monthSegments = useMemo(() => {
-    const minimumLabelWidth = isMobileViewport ? 72 : 104;
+    const horizontalPadding = isMobileViewport ? 8 : 10;
     const segments: {
       key: string;
       label: string;
       left: number;
       width: number;
+      labelWidth: number;
       showLabel: boolean;
     }[] = [];
     let segmentStartIndex = 0;
@@ -186,18 +187,26 @@ export function Timeline({
       const showYear =
         windowStart.getFullYear() !== windowEnd.getFullYear() ||
         segmentStartDate.getFullYear() !== today.getFullYear();
+      const label = segmentStartDate
+        .toLocaleDateString(intlLocale, {
+          month: "long",
+          ...(showYear ? { year: "numeric" } : {}),
+        })
+        .toUpperCase();
+      const estimatedCharacterWidth = isMobileViewport ? 4.5 : 5.25;
+      const labelWidth = Math.max(
+        52,
+        Math.ceil(label.length * estimatedCharacterWidth + horizontalPadding * 2)
+      );
+      const segmentWidth = (index - segmentStartIndex) * dayWidth;
 
       segments.push({
         key: `${segmentStartDate.getFullYear()}-${segmentStartDate.getMonth()}-${segmentStartIndex}`,
-        label: segmentStartDate
-          .toLocaleDateString(intlLocale, {
-            month: "long",
-            ...(showYear ? { year: "numeric" } : {}),
-          })
-          .toUpperCase(),
+        label,
         left: segmentStartIndex * dayWidth,
-        width: (index - segmentStartIndex) * dayWidth,
-        showLabel: (index - segmentStartIndex) * dayWidth >= minimumLabelWidth,
+        width: segmentWidth,
+        labelWidth,
+        showLabel: segmentWidth >= labelWidth + horizontalPadding,
       });
 
       segmentStartIndex = index;
@@ -335,18 +344,28 @@ export function Timeline({
               style={{ height: TIMELINE_HEADER_HEIGHT }}
             >
               <div
-                className="absolute inset-x-0 top-0 z-10 overflow-hidden border-b border-[rgba(255,255,255,0.08)] bg-[linear-gradient(90deg,rgba(154,143,208,0.14),rgba(215,182,109,0.05))]"
-                style={{ height: TIMELINE_MONTH_STRIP_HEIGHT }}
+                className="absolute left-0 top-0 z-10 flex overflow-hidden border-b border-[rgba(255,255,255,0.08)] bg-[linear-gradient(90deg,rgba(154,143,208,0.14),rgba(215,182,109,0.05))]"
+                style={{ height: TIMELINE_MONTH_STRIP_HEIGHT, width: daysToShow * dayWidth }}
               >
                 {monthSegments.map((segment) => (
                   <div
                     key={segment.key}
-                    className="absolute inset-y-0 overflow-hidden border-r border-[rgba(255,255,255,0.06)]"
-                    style={{ left: segment.left, width: segment.width }}
+                    className="relative h-full shrink-0 overflow-hidden border-r border-[rgba(255,255,255,0.06)]"
+                    style={{ width: segment.width }}
                   >
                     {segment.showLabel ? (
-                      <div className="sticky left-0 flex h-full items-center px-1.5">
-                        <span className="whitespace-nowrap text-[7px] font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold)] opacity-75 sm:text-[8px]">
+                      <div
+                        className="absolute inset-y-0 left-0 flex items-center"
+                        style={{
+                          width: segment.labelWidth,
+                          transform: `translateX(clamp(0px, calc(var(--timeline-scroll-left, 0px) - ${segment.left}px + 2px), ${Math.max(
+                            segment.width - segment.labelWidth - 4,
+                            0
+                          )}px))`,
+                          willChange: "transform",
+                        }}
+                      >
+                        <span className="whitespace-nowrap px-1.5 text-[7px] font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold)] opacity-75 sm:text-[8px]">
                           {segment.label}
                         </span>
                       </div>
