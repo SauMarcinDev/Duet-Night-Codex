@@ -317,8 +317,8 @@
         "description": "Use skill-based stat modifiers by default on weapon detail pages."
       },
       "showCharacterSkinSelectors": {
-        "label": "Show character skin selectors",
-        "description": "Display the skin switcher on character cards and detail pages."
+        "label": "Show archive skin selectors",
+        "description": "Display the skin switcher on character cards in the archive grid."
       },
       "compactDetailCards": {
         "label": "Compact detail cards",

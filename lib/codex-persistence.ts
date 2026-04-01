@@ -34,7 +34,7 @@ export const ARCHIVE_STATE_STORAGE_PREFIX = "archive-grid-state:v1";
 export const DEFAULT_CODEX_SETTINGS: PersistedCodexSettings = {
   skillAttributeDecimals: 2,
   applyWeaponSkillEffectsByDefault: true,
-  showCharacterSkinSelectors: true,
+  showCharacterSkinSelectors: false,
   showUnreleasedContent: false,
   showInternalIds: false,
   showInternalNames: false,
