@@ -317,8 +317,8 @@
         "description": "Usar por defecto los modificadores de estadísticas basados en habilidades en las páginas de detalle de armas."
       },
       "showCharacterSkinSelectors": {
-        "label": "Mostrar selector de skins en archive",
-        "description": "Muestra el selector de skins en las tarjetas de personaje del grid de archive."
+        "label": "Mostrar selector de skins de personaje en archive",
+        "description": "Muestra el selector de skins de personaje en las tarjetas del grid de archive."
       },
       "compactDetailCards": {
         "label": "Tarjetas de detalle compactas",

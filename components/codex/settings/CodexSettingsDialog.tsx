@@ -532,11 +532,11 @@ export function CodexSettingsDialog({ onClose }: CodexSettingsDialogProps) {
             <ToggleRow
               label={tt(
                 "ui.codexSettings.toggles.showCharacterSkinSelectors.label",
-                "Show archive skin selectors"
+                "Show character skin selector on archive"
               )}
               description={tt(
                 "ui.codexSettings.toggles.showCharacterSkinSelectors.description",
-                "Display the skin switcher on character cards in the archive grid."
+                "Display the character skin selector on character cards in the archive grid."
               )}
               value={showCharacterSkinSelectors}
               onChange={setShowCharacterSkinSelectors}

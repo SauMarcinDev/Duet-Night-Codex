@@ -317,8 +317,8 @@
         "description": "Verwendet skillbasierte Statusmodifikatoren standardmäßig auf Waffen-Detailseiten."
       },
       "showCharacterSkinSelectors": {
-        "label": "Skin-Auswahl anzeigen",
-        "description": "Zeigt die Skin-Auswahl auf Charakterkarten und Detailseiten an."
+        "label": "Skin-Auswahl für Charaktere im Archiv anzeigen",
+        "description": "Zeigt die Skin-Auswahl für Charaktere auf den Karten im Archivraster an."
       },
       "compactDetailCards": {
         "label": "Kompakte Detailkarten",

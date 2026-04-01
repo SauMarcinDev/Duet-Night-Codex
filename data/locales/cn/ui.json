@@ -317,8 +317,8 @@
         "description": "默认在武器详情页中启用基于技能的属性修正。"
       },
       "showCharacterSkinSelectors": {
-        "label": "显示角色皮肤切换器",
-        "description": "在角色卡片和详情页中显示皮肤切换器。"
+        "label": "在图鉴中显示角色皮肤切换器",
+        "description": "在图鉴网格的角色卡片上显示角色皮肤切换器。"
       },
       "compactDetailCards": {
         "label": "紧凑详情卡片",

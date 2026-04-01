@@ -317,8 +317,8 @@
         "description": "무기 상세 페이지에서 스킬 기반 능력치 보정을 기본으로 적용합니다."
       },
       "showCharacterSkinSelectors": {
-        "label": "캐릭터 스킨 선택기 표시",
-        "description": "캐릭터 카드와 상세 페이지에 스킨 선택기를 표시합니다."
+        "label": "아카이브에서 캐릭터 스킨 선택기 표시",
+        "description": "아카이브 그리드의 캐릭터 카드에 캐릭터 스킨 선택기를 표시합니다."
       },
       "compactDetailCards": {
         "label": "상세 카드 압축 표시",
