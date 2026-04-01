@@ -28,6 +28,9 @@ interface TimelineProps {
   pageStepDays?: number;
 }
 
+const TIMELINE_MONTH_STRIP_HEIGHT = 10;
+const TIMELINE_HEADER_HEIGHT = 56;
+
 function startOfDay(value: Date) {
   const date = new Date(value);
   date.setHours(0, 0, 0, 0);
@@ -147,6 +150,7 @@ export function Timeline({
       date.setDate(windowStart.getDate() + index);
 
       return {
+        date,
         day: date.getDate(),
         weekday: date.toLocaleDateString(intlLocale, {
           weekday: "short",
@@ -155,6 +159,44 @@ export function Timeline({
       };
     });
   }, [daysToShow, intlLocale, today, windowStart]);
+
+  const monthSegments = useMemo(() => {
+    const segments: { key: string; label: string; left: number; width: number }[] = [];
+    let segmentStartIndex = 0;
+
+    for (let index = 1; index <= daysLabels.length; index += 1) {
+      const currentDay = daysLabels[index - 1];
+      const nextDay = daysLabels[index];
+      const isBoundary =
+        index === daysLabels.length ||
+        !nextDay ||
+        currentDay.date.getMonth() !== nextDay.date.getMonth() ||
+        currentDay.date.getFullYear() !== nextDay.date.getFullYear();
+
+      if (!isBoundary) continue;
+
+      const segmentStartDate = daysLabels[segmentStartIndex].date;
+      const showYear =
+        windowStart.getFullYear() !== windowEnd.getFullYear() ||
+        segmentStartDate.getFullYear() !== today.getFullYear();
+
+      segments.push({
+        key: `${segmentStartDate.getFullYear()}-${segmentStartDate.getMonth()}-${segmentStartIndex}`,
+        label: segmentStartDate
+          .toLocaleDateString(intlLocale, {
+            month: "short",
+            ...(showYear ? { year: "numeric" } : {}),
+          })
+          .toUpperCase(),
+        left: segmentStartIndex * dayWidth,
+        width: (index - segmentStartIndex) * dayWidth,
+      });
+
+      segmentStartIndex = index;
+    }
+
+    return segments;
+  }, [dayWidth, daysLabels, intlLocale, today, windowEnd, windowStart]);
 
   const timelineData = useMemo(
     () => buildTimelineLanes(events, windowStart, daysToShow),
@@ -235,19 +277,28 @@ export function Timeline({
       <div className="flex min-w-0">
         <div className="shrink-0 border-r border-[rgba(255,255,255,0.1)] bg-[rgba(20,18,35,0.82)] backdrop-blur-sm">
           <div
-            className="sticky top-0 z-30 flex h-14 items-center justify-center border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] px-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent-gold)] backdrop-blur-xl sm:px-4 sm:text-xs sm:tracking-widest"
-            style={{ width: laneLabelWidth }}
+            className="sticky top-0 z-30 border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] px-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent-gold)] backdrop-blur-xl sm:px-4 sm:text-xs sm:tracking-widest"
+            style={{ width: laneLabelWidth, height: TIMELINE_HEADER_HEIGHT }}
           >
-            {centerOnToday ? (
-              <div className="flex flex-col items-center leading-none">
-                <span className="text-center">{currentDayLabel}</span>
-                <span className="mt-1 text-[8px] font-medium tracking-[0.14em] text-white/55 sm:text-[9px]">
-                  {nowTimeLabel}
-                </span>
-              </div>
-            ) : (
-              <span className="text-center">{headerLabel}</span>
-            )}
+            <div
+              className="border-b border-[rgba(255,255,255,0.08)] bg-[linear-gradient(90deg,rgba(154,143,208,0.12),rgba(215,182,109,0.04))]"
+              style={{ height: TIMELINE_MONTH_STRIP_HEIGHT }}
+            />
+            <div
+              className="flex items-center justify-center"
+              style={{ height: TIMELINE_HEADER_HEIGHT - TIMELINE_MONTH_STRIP_HEIGHT }}
+            >
+              {centerOnToday ? (
+                <div className="flex flex-col items-center leading-none">
+                  <span className="text-center">{currentDayLabel}</span>
+                  <span className="mt-1 text-[8px] font-medium tracking-[0.14em] text-white/55 sm:text-[9px]">
+                    {nowTimeLabel}
+                  </span>
+                </div>
+              ) : (
+                <span className="text-center">{headerLabel}</span>
+              )}
+            </div>
           </div>
 
           {visibleCategories.map((category) => {
@@ -275,11 +326,34 @@ export function Timeline({
 
         <div ref={scrollViewportRef} className="custom-scrollbar min-w-0 flex-1 overflow-x-auto">
           <div className="relative min-w-max pb-4" style={{ width: daysToShow * dayWidth }}>
-            <div className="sticky top-0 z-30 flex h-14 border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] backdrop-blur-xl">
-              {daysLabels.map((dayLabel, index) => {
-                const showMonth = index === 0 || dayLabel.day === 1;
+            <div
+              className="sticky top-0 z-30 border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] backdrop-blur-xl"
+              style={{ height: TIMELINE_HEADER_HEIGHT }}
+            >
+              <div
+                className="absolute inset-x-0 top-0 z-10 overflow-hidden border-b border-[rgba(255,255,255,0.08)] bg-[linear-gradient(90deg,rgba(154,143,208,0.14),rgba(215,182,109,0.05))]"
+                style={{ height: TIMELINE_MONTH_STRIP_HEIGHT }}
+              >
+                {monthSegments.map((segment) => (
+                  <div
+                    key={segment.key}
+                    className="absolute inset-y-0 overflow-hidden border-r border-[rgba(255,255,255,0.06)]"
+                    style={{ left: segment.left, width: segment.width }}
+                  >
+                    <div className="sticky left-0 flex h-full items-center px-1.5">
+                      <span className="whitespace-nowrap text-[7px] font-semibold uppercase tracking-[0.16em] text-[var(--accent-gold)] opacity-75 sm:text-[8px]">
+                        {segment.label}
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
 
-                return (
+              <div
+                className="absolute inset-x-0 bottom-0 flex"
+                style={{ height: TIMELINE_HEADER_HEIGHT - TIMELINE_MONTH_STRIP_HEIGHT }}
+              >
+                {daysLabels.map((dayLabel, index) => (
                   <div
                     key={index}
                     className={`relative flex shrink-0 flex-col items-center justify-center border-r border-[rgba(255,255,255,0.05)] text-[9px] uppercase sm:text-[10px] ${
@@ -289,14 +363,6 @@ export function Timeline({
                     }`}
                     style={{ width: dayWidth }}
                   >
-                    {showMonth ? (
-                      <span className="absolute -top-3 left-1 whitespace-nowrap uppercase tracking-tighter text-[7px] font-bold text-[var(--accent-gold)] opacity-80 sm:text-[8px]">
-                        {new Date(windowStart.getTime() + index * DAY_MS).toLocaleDateString(
-                          intlLocale,
-                          { month: "short" }
-                        )}
-                      </span>
-                    ) : null}
                     <span className="opacity-60">{dayLabel.weekday}</span>
                     <span
                       className={`font-display text-xs leading-none sm:text-sm ${
@@ -306,8 +372,8 @@ export function Timeline({
                       {dayLabel.day}
                     </span>
                   </div>
-                );
-              })}
+                ))}
+              </div>
             </div>
 
             {isTodayVisible ? (
