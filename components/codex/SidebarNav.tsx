@@ -60,13 +60,14 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
 	            />
 	          </div>
 	          <div className="flex flex-col overflow-hidden opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100">
-	            <span className="whitespace-nowrap font-display text-base font-bold tracking-tight text-white leading-tight">
-              DUET CODEX
-            </span>
-            <span className="whitespace-nowrap text-[10px] text-[var(--text-faint)] tracking-widest uppercase">
-              {getNestedTranslation(uiDictionary, "ui.sidebar.communityWiki", "Community Wiki")}
-            </span>
-          </div>
+	            <span className="whitespace-nowrap font-display text-[0.94rem] font-bold tracking-[-0.015em] text-white leading-tight">
+	              <span>DUET NIGHT </span>
+	              <span className="text-[var(--accent-gold)]">CODEX</span>
+	            </span>
+	            <span className="whitespace-nowrap text-[10px] text-[var(--text-faint)] tracking-widest uppercase">
+	              {getNestedTranslation(uiDictionary, "ui.sidebar.communityWiki", "Community Wiki")}
+	            </span>
+	          </div>
         </Link>
       </div>
 
