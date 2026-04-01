@@ -14,7 +14,7 @@ import { CharacterSkillTrainingSection } from "@/components/codex/details/charac
 import { CharacterIntronSection } from "@/components/codex/details/character/CharacterIntronSection";
 import { CharacterConsonanceSection } from "@/components/codex/details/character/CharacterConsonanceSection";
 import { usePersistedCharacterSkin } from "@/components/codex/hooks/usePersistedCharacterSkin";
-import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
+import { ReleaseNoticeBanner, ReleaseNoticeToggleBadge } from "@/components/codex/ReleaseStatusIndicators";
 import { getNormalizedReleaseStatus } from "@/lib/release";
 import { getCharacterActiveBoostTotals } from "@/components/codex/details/character/skillTrainingBoosts";
 import {
@@ -260,7 +260,13 @@ export function CharacterDetailClient({
     const preferredTab = tabFromQuery ?? tabFromStorage ?? "Skills";
     const nextTab = profileTabs.includes(preferredTab) ? preferredTab : (profileTabs[0] ?? "Skills");
 
-    setActiveTab((current) => (current === nextTab ? current : nextTab));
+    const frameId = window.requestAnimationFrame(() => {
+      setActiveTab((current) => (current === nextTab ? current : nextTab));
+    });
+
+    return () => {
+      window.cancelAnimationFrame(frameId);
+    };
   }, [character.internalName, profileTabs, searchParams]);
 
   return (
@@ -299,6 +305,13 @@ export function CharacterDetailClient({
             onSkinSelect={handleSkinSelect}
             activeSkinName={activeSkinName}
             activeSkinDescription={activeSkinDescription}
+            releaseNoticeBadge={
+              <ReleaseNoticeToggleBadge
+                badgeKind={releaseStatus.badgeKind}
+                releaseDate={releaseStatus.releaseDate}
+                noticeKey={`character:${character.internalName.toLowerCase()}`}
+              />
+            }
         />
 
         <div className="hidden xl:block" />

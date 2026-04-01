@@ -554,7 +554,8 @@
         "soon": "This entry is not playable yet, but its release is close. Planned date: {date}.",
         "new": "This entry was released within the last 40 days. Release date: {date}."
       },
-      "dismiss": "Dismiss release notice"
+      "dismiss": "Dismiss release notice",
+      "restore": "Show release notice again"
     }
   },
   "attributes": {

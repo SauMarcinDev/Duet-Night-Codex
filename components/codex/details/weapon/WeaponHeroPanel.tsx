@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { SmartImage } from "@/components/codex/media/SmartImage";
 
 type WeaponHeroPanelProps = {
@@ -14,6 +15,7 @@ type WeaponHeroPanelProps = {
   localizedWeaponKind: string;
   weaponImageBases: string[];
   weaponImage: string;
+  releaseNoticeBadge?: ReactNode;
 };
 
 export function WeaponHeroPanel({
@@ -28,6 +30,7 @@ export function WeaponHeroPanel({
   localizedWeaponKind,
   weaponImageBases,
   weaponImage,
+  releaseNoticeBadge,
 }: WeaponHeroPanelProps) {
   return (
     <div className="relative flex min-h-[380px] flex-col items-center justify-center overflow-hidden border-b border-[rgba(255,255,255,0.07)] bg-[rgba(0,0,0,0.18)] md:h-full md:min-h-0 md:border-b-0 md:border-r">
@@ -55,6 +58,11 @@ export function WeaponHeroPanel({
           </div>
 
           <div className="min-w-0 flex-1">
+            {releaseNoticeBadge ? (
+              <div className="mb-1.5 flex items-center">
+                {releaseNoticeBadge}
+              </div>
+            ) : null}
             <div className="flex flex-wrap items-center gap-2">
               <h1 className="line-clamp-2 min-w-0 font-display text-xl font-bold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)] md:line-clamp-none md:whitespace-normal">
                 {displayName}

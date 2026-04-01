@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
+import { ReleaseNoticeBanner, ReleaseNoticeToggleBadge } from "@/components/codex/ReleaseStatusIndicators";
 import { DetailSlider } from "@/components/codex/details/common/DetailSlider";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import type { DetailDictionary } from "@/components/codex/details/simple-entity/common";
@@ -181,6 +181,13 @@ export function WedgeDetail({ entity, dictionary }: WedgeDetailProps) {
               )}
 
               <div className="min-w-0 flex-1">
+                <div className="mb-1.5 flex items-center">
+                  <ReleaseNoticeToggleBadge
+                    badgeKind={releaseStatus.badgeKind}
+                    releaseDate={releaseStatus.releaseDate}
+                    noticeKey={`wedge:${String(entity.id)}`}
+                  />
+                </div>
                 <div className="flex flex-wrap items-center gap-2">
                   <h1 className="line-clamp-2 min-w-0 font-display text-xl font-bold text-white drop-shadow-sm md:line-clamp-none">
                     {displayName}

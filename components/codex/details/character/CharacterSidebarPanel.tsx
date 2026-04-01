@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Character } from "@/types";
 import { CharacterSkinSelector, type CharacterSkinSelectorOption } from "@/components/codex/common/CharacterSkinSelector";
 import { SmartImage } from "@/components/codex/media/SmartImage";
@@ -28,6 +29,7 @@ type CharacterSidebarPanelProps = {
   onSkinSelect: (skinId: string | null) => void;
   activeSkinName?: string | null;
   activeSkinDescription?: string | null;
+  releaseNoticeBadge?: ReactNode;
 };
 
 const SOON_TABS = new Set(["Profile", "Ascension"]);
@@ -59,6 +61,7 @@ export function CharacterSidebarPanel({
   onSkinSelect,
   activeSkinName,
   activeSkinDescription,
+  releaseNoticeBadge,
 }: CharacterSidebarPanelProps) {
   const { showInternalIds, showInternalNames } = useCodexSettings();
   const hasHydrated = useHydratedFlag();
@@ -87,6 +90,11 @@ export function CharacterSidebarPanel({
               />
             </div>
             <div className="min-w-0 flex-1">
+              {releaseNoticeBadge ? (
+                <div className="mb-1.5 flex items-center">
+                  {releaseNoticeBadge}
+                </div>
+              ) : null}
               <div className="flex flex-wrap items-center gap-2">
                 <p className="min-w-0 text-[2rem] font-bold leading-none tracking-tight text-white md:text-4xl">
                   {titleName}

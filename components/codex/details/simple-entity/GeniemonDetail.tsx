@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
+import { ReleaseNoticeBanner, ReleaseNoticeToggleBadge } from "@/components/codex/ReleaseStatusIndicators";
 import { GeniemonSkillBlock, type DetailDictionary } from "@/components/codex/details/simple-entity/common";
 import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
 import { SmartImage } from "@/components/codex/media/SmartImage";
@@ -197,6 +197,13 @@ export function GeniemonDetail({
               </div>
 
               <div className="min-w-0 flex-1">
+                <div className="mb-1.5 flex items-center">
+                  <ReleaseNoticeToggleBadge
+                    badgeKind={releaseStatus.badgeKind}
+                    releaseDate={releaseStatus.releaseDate}
+                    noticeKey={`geniemon:${String(entity.id)}`}
+                  />
+                </div>
                 <div className="flex flex-wrap items-center gap-2">
                   <h1
                     className={`line-clamp-2 min-w-0 font-display text-xl font-bold text-white drop-shadow-sm md:line-clamp-none${isShinyActiveGeniemon ? " text-glow-gold" : ""}`}

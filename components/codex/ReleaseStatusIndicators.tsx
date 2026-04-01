@@ -1,7 +1,6 @@
 "use client";
 
-import { CSSProperties, useState } from "react";
-import { useHydratedFlag } from "@/components/codex/hooks/useHydratedFlag";
+import { CSSProperties, useSyncExternalStore } from "react";
 import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { getNestedTranslation } from "@/lib/i18n";
 import { ReleaseBadgeKind } from "@/lib/release";
@@ -17,6 +16,7 @@ type ReleaseVisuals = {
 };
 
 const RELEASE_NOTICE_STORAGE_KEY = "dnacodex.release-notice-dismissed:v1";
+const releaseNoticeListeners = new Set<() => void>();
 
 function readDismissedReleaseNotices(): Record<string, true> {
   if (typeof window === "undefined") return {};
@@ -39,9 +39,53 @@ function persistDismissedReleaseNotice(key: string) {
     const current = readDismissedReleaseNotices();
     current[key] = true;
     window.localStorage.setItem(RELEASE_NOTICE_STORAGE_KEY, JSON.stringify(current));
+    releaseNoticeListeners.forEach((listener) => listener());
   } catch {
     // Ignore storage errors and keep the banner dismissible for the current session.
   }
+}
+
+function clearDismissedReleaseNotice(key: string) {
+  if (typeof window === "undefined") return;
+
+  try {
+    const current = readDismissedReleaseNotices();
+    if (key in current) {
+      delete current[key];
+      window.localStorage.setItem(RELEASE_NOTICE_STORAGE_KEY, JSON.stringify(current));
+    }
+    releaseNoticeListeners.forEach((listener) => listener());
+  } catch {
+    // Ignore storage errors and keep the banner recoverable for the current session.
+  }
+}
+
+function subscribeReleaseNoticeStore(listener: () => void) {
+  releaseNoticeListeners.add(listener);
+  return () => {
+    releaseNoticeListeners.delete(listener);
+  };
+}
+
+function getReleaseNoticeDismissalKey(
+  badgeKind: ReleaseBadgeKind,
+  releaseDate: string,
+  noticeKey?: string
+) {
+  return `${noticeKey ?? "global"}::${badgeKind}::${releaseDate}`;
+}
+
+function getIsReleaseNoticeDismissed(dismissalKey: string) {
+  if (typeof window === "undefined") return false;
+  return Boolean(readDismissedReleaseNotices()[dismissalKey]);
+}
+
+function useReleaseNoticeDismissed(dismissalKey: string) {
+  return useSyncExternalStore(
+    subscribeReleaseNoticeStore,
+    () => getIsReleaseNoticeDismissed(dismissalKey),
+    () => false
+  );
 }
 
 function getReleaseVisuals(badgeKind: ReleaseBadgeKind): ReleaseVisuals | null {
@@ -152,6 +196,41 @@ export function ReleaseCornerBadge({ badgeKind }: { badgeKind: ReleaseBadgeKind 
   );
 }
 
+export function ReleaseNoticeToggleBadge({
+  badgeKind,
+  releaseDate,
+  noticeKey,
+  className = "",
+}: {
+  badgeKind: ReleaseBadgeKind;
+  releaseDate: string;
+  noticeKey?: string;
+  className?: string;
+}) {
+  const visuals = getReleaseVisuals(badgeKind);
+  const uiDictionary = useUiDictionary();
+  const dismissalKey = getReleaseNoticeDismissalKey(badgeKind, releaseDate, noticeKey);
+  const isDismissed = useReleaseNoticeDismissed(dismissalKey);
+  const restoreLabel =
+    getNestedTranslation(uiDictionary, "ui.release.banner.restore", "Show release notice again")
+    || "Show release notice again";
+
+  if (!visuals || !isDismissed) return null;
+
+  return (
+    <button
+      type="button"
+      aria-label={restoreLabel}
+      title={restoreLabel}
+      onClick={() => clearDismissedReleaseNotice(dismissalKey)}
+      className={`inline-flex cursor-pointer items-center whitespace-nowrap rounded-md border px-1.5 py-0.5 text-[8px] font-black uppercase tracking-[0.14em] backdrop-blur-sm transition-transform hover:-translate-y-px ${className}`.trim()}
+      style={visuals.badgeStyle}
+    >
+      {getNestedTranslation(uiDictionary, `ui.release.badges.${badgeKind}`, visuals.label)}
+    </button>
+  );
+}
+
 export function ReleaseNoticeBanner({
   badgeKind,
   releaseDate,
@@ -163,11 +242,8 @@ export function ReleaseNoticeBanner({
 }) {
   const visuals = getReleaseVisuals(badgeKind);
   const uiDictionary = useUiDictionary();
-  const hasHydrated = useHydratedFlag();
-  const dismissalKey = `${noticeKey ?? "global"}::${badgeKind}::${releaseDate}`;
-  const [isDismissedInSession, setIsDismissedInSession] = useState(false);
-  const isDismissed =
-    isDismissedInSession || (hasHydrated && Boolean(readDismissedReleaseNotices()[dismissalKey]));
+  const dismissalKey = getReleaseNoticeDismissalKey(badgeKind, releaseDate, noticeKey);
+  const isDismissed = useReleaseNoticeDismissed(dismissalKey);
 
   if (!visuals || isDismissed) return null;
 
@@ -240,11 +316,8 @@ export function ReleaseNoticeBanner({
           type="button"
           aria-label={dismissLabel}
           title={dismissLabel}
-          onClick={() => {
-            persistDismissedReleaseNotice(dismissalKey);
-            setIsDismissedInSession(true);
-          }}
-          className="ml-auto inline-flex h-6 w-6 items-center justify-center rounded-full border text-[12px] font-black leading-none transition-colors hover:bg-[rgba(255,255,255,0.08)]"
+          onClick={() => persistDismissedReleaseNotice(dismissalKey)}
+          className="ml-auto inline-flex h-6 w-6 cursor-pointer items-center justify-center rounded-full border text-[12px] font-black leading-none transition-colors hover:bg-[rgba(255,255,255,0.08)]"
           style={{
             color: visuals.bannerAccentStyle.color,
             borderColor: visuals.bannerAccentStyle.borderColor,

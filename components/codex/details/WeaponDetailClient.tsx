@@ -25,7 +25,7 @@ import { getLocalizedWeaponAttackStatLabel, getLocalizedWeaponType, matchesWeapo
 import { WEAPON_ICON_MAP } from "@/components/codex/archive/archiveGridIcons";
 import { getWeaponMultipliers } from "@/data/weapons/_multipliers";
 import { useCodexSettings } from "@/components/codex/settings/CodexSettingsContext";
-import { ReleaseNoticeBanner } from "@/components/codex/ReleaseStatusIndicators";
+import { ReleaseNoticeBanner, ReleaseNoticeToggleBadge } from "@/components/codex/ReleaseStatusIndicators";
 import { getNormalizedReleaseStatus } from "@/lib/release";
 import { getLocalizedArchiveWeaponCategory, getLocalizedArchiveWeaponKind } from "@/lib/archiveLocalization";
 
@@ -227,6 +227,13 @@ export function WeaponDetailClient({
             localizedWeaponKind={localizedWeaponKind}
             weaponImageBases={weaponImageBases}
             weaponImage={weapon.image}
+            releaseNoticeBadge={
+              <ReleaseNoticeToggleBadge
+                badgeKind={releaseStatus.badgeKind}
+                releaseDate={releaseStatus.releaseDate}
+                noticeKey={`weapon:${(weapon.internalName ?? String(weapon.id)).toLowerCase()}`}
+              />
+            }
           />
 
           <div className="flex h-full flex-col gap-3 overflow-y-auto p-4 pb-12 md:max-h-full md:pb-5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[rgba(255,255,255,0.2)] [&::-webkit-scrollbar]:w-1.5">

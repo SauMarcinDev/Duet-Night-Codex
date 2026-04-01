@@ -554,7 +554,8 @@
         "soon": "Esta entrada todavía no es jugable, pero su lanzamiento está cerca. Fecha prevista: {date}.",
         "new": "Esta entrada se lanzó en los últimos 40 días. Fecha de lanzamiento: {date}."
       },
-      "dismiss": "Cerrar aviso de lanzamiento"
+      "dismiss": "Cerrar aviso de lanzamiento",
+      "restore": "Volver a mostrar el aviso de lanzamiento"
     }
   },
   "attributes": {

@@ -554,7 +554,8 @@
         "soon": "Cette entrée n'est pas encore jouable, mais sa sortie est proche. Date prévue : {date}.",
         "new": "Cette entrée a été publiée au cours des 40 derniers jours. Date de sortie : {date}."
       },
-      "dismiss": "Masquer l'avis de sortie"
+      "dismiss": "Masquer l'avis de sortie",
+      "restore": "Réafficher l'avis de sortie"
     }
   },
   "attributes": {

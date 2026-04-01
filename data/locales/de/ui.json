@@ -554,7 +554,8 @@
         "soon": "Dieser Eintrag ist noch nicht spielbar, aber die Veröffentlichung steht kurz bevor. Geplantes Datum: {date}.",
         "new": "Dieser Eintrag wurde innerhalb der letzten 40 Tage veröffentlicht. Veröffentlichungsdatum: {date}."
       },
-      "dismiss": "Veröffentlichungshinweis schließen"
+      "dismiss": "Veröffentlichungshinweis schließen",
+      "restore": "Veröffentlichungshinweis erneut anzeigen"
     }
   },
   "attributes": {
