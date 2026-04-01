@@ -40,13 +40,14 @@ export default async function TimelinePage({
   const { locale } = await params;
   if (!isLocale(locale)) {
     notFound();
-  }
+	}
 
-  const timelineEvents = await getLocalizedTimelineEvents(locale);
-  const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
+	const timelineEvents = await getLocalizedTimelineEvents(locale);
+	const uiDictionary = { ui: await getDictionary(locale, "ui") as Record<string, unknown> };
+  const initialNowIso = new Date().toISOString();
 
-	return (
-		<section className="space-y-6">
+		return (
+			<section className="space-y-6">
 			<div className="flex flex-col gap-2">
 				<h1 className="font-display text-6xl tracking-tight text-white">
           {getNestedTranslation(uiDictionary, "ui.timeline.page.title", "Timeline")}
@@ -67,6 +68,7 @@ export default async function TimelinePage({
               daysToShow={41}
               centerOnToday
               pageStepDays={20}
+              initialNowIso={initialNowIso}
             />
 					</div>
 				</div>

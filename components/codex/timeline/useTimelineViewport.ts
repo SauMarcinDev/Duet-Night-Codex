@@ -49,6 +49,10 @@ export function useTimelineViewport() {
 
     const updateScrollVariable = () => {
       element.style.setProperty("--timeline-scroll-left", `${element.scrollLeft}px`);
+      const timelineRoot = element.closest("[data-timeline-root]");
+      if (timelineRoot instanceof HTMLElement) {
+        timelineRoot.style.setProperty("--timeline-scroll-left", `${element.scrollLeft}px`);
+      }
     };
 
     const stopMobileScrollTracking = () => {
