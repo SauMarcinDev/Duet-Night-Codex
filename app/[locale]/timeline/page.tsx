@@ -62,9 +62,14 @@ export default async function TimelinePage({
 
 			<div className="p-0 shadow-none sm:rounded-2xl sm:bg-gradient-to-b sm:from-[rgba(154,143,208,0.05)] sm:to-transparent sm:p-[1px] sm:shadow-2xl">
 				<div className="border-0 bg-transparent p-0 sm:rounded-2xl sm:border sm:border-[rgba(255,255,255,0.05)] sm:bg-[var(--panel-bg)] sm:p-4">
-					<Timeline events={timelineEvents} daysToShow={31} />
+						<Timeline
+              events={timelineEvents}
+              daysToShow={41}
+              centerOnToday
+              pageStepDays={20}
+            />
+					</div>
 				</div>
-			</div>
-		</section>
-	);
+			</section>
+		);
 }

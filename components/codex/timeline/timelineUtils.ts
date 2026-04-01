@@ -75,7 +75,7 @@ export function getLaneBlockHeight(rowCount: number): number {
 
 export function buildTimelineLanes(
   events: TimelineEvent[],
-  currentMonthStart: Date,
+  windowStart: Date,
   daysToShow: number
 ): Record<TimelineCategory, { rows: TimelineLaneEvent[][] }> {
   const lanes: Record<TimelineCategory, { rows: TimelineLaneEvent[][] }> = {
@@ -97,8 +97,8 @@ export function buildTimelineLanes(
     const start = parseTimelineInput(event.startDate, "startOfDay").date;
     const end = parseTimelineInput(event.endDate, "endOfDay").date;
 
-    const diffStart = (start.getTime() - currentMonthStart.getTime()) / DAY_MS;
-    const diffEnd = (end.getTime() - currentMonthStart.getTime()) / DAY_MS;
+    const diffStart = (start.getTime() - windowStart.getTime()) / DAY_MS;
+    const diffEnd = (end.getTime() - windowStart.getTime()) / DAY_MS;
     const visibleStartDays = Math.max(0, diffStart);
     const visibleEndDays = Math.min(daysToShow, diffEnd + 1 / DAY_MS);
 

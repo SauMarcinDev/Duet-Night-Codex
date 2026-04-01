@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useCurrentLocale } from "@/components/codex/locale/LocaleContext";
 import { useUiDictionary } from "@/components/codex/locale/UiDictionaryContext";
 import { TimelineEvent, TimelineCategory } from "@/types/timeline";
@@ -24,6 +24,14 @@ interface TimelineProps {
   events: TimelineEvent[];
   daysToShow?: number;
   compact?: boolean;
+  centerOnToday?: boolean;
+  pageStepDays?: number;
+}
+
+function startOfDay(value: Date) {
+  const date = new Date(value);
+  date.setHours(0, 0, 0, 0);
+  return date;
 }
 
 function TimelineLaneLabel({
@@ -81,50 +89,83 @@ function TimelineEmptyLane({
   );
 }
 
-export function Timeline({ events, daysToShow = 31, compact = false }: TimelineProps) {
+export function Timeline({
+  events,
+  daysToShow = 31,
+  compact = false,
+  centerOnToday = false,
+  pageStepDays = 20,
+}: TimelineProps) {
   const currentLocale = useCurrentLocale();
   const uiDictionary = useUiDictionary();
   const { now, isMobileViewport, scrollViewportRef, scrollViewportWidth } =
     useTimelineViewport();
+  const [pageOffset, setPageOffset] = useState(0);
+  const hasAutoCenteredRef = useRef(false);
 
   const dayWidth = isMobileViewport ? MOBILE_DAY_WIDTH : DESKTOP_DAY_WIDTH;
   const laneLabelWidth = isMobileViewport
     ? MOBILE_LANE_LABEL_WIDTH
     : DESKTOP_LANE_LABEL_WIDTH;
   const intlLocale = getIntlLocale(currentLocale);
+  const baseToday = useMemo(() => startOfDay(new Date()), []);
+  const today = useMemo(() => startOfDay(now ?? baseToday), [baseToday, now]);
+  const halfWindowDays = Math.floor(daysToShow / 2);
 
-  const currentMonthStart = useMemo(() => {
-    const date = new Date();
+  const windowStart = useMemo(() => {
+    if (centerOnToday) {
+      const date = new Date(today);
+      date.setDate(date.getDate() - halfWindowDays + pageOffset * pageStepDays);
+      return startOfDay(date);
+    }
+
+    const date = new Date(today);
     date.setDate(1);
-    date.setHours(0, 0, 0, 0);
-    return date;
-  }, []);
+    return startOfDay(date);
+  }, [centerOnToday, halfWindowDays, pageOffset, pageStepDays, today]);
+
+  const windowEnd = useMemo(() => {
+    const date = new Date(windowStart);
+    date.setDate(date.getDate() + daysToShow - 1);
+    return startOfDay(date);
+  }, [daysToShow, windowStart]);
+
+  const focusDate = useMemo(() => {
+    if (!centerOnToday) {
+      return today;
+    }
+
+    const date = new Date(today);
+    date.setDate(date.getDate() + pageOffset * pageStepDays);
+    return startOfDay(date);
+  }, [centerOnToday, pageOffset, pageStepDays, today]);
 
   const daysLabels = useMemo(() => {
     return Array.from({ length: daysToShow }).map((_, index) => {
-      const date = new Date(currentMonthStart);
-      date.setDate(index + 1);
+      const date = new Date(windowStart);
+      date.setDate(windowStart.getDate() + index);
 
       return {
         day: date.getDate(),
         weekday: date.toLocaleDateString(intlLocale, {
           weekday: "short",
         }).toLowerCase(),
-        isToday: now ? date.toDateString() === now.toDateString() : false,
+        isToday: date.toDateString() === today.toDateString(),
       };
     });
-  }, [currentMonthStart, daysToShow, intlLocale, now]);
+  }, [daysToShow, intlLocale, today, windowStart]);
 
   const timelineData = useMemo(
-    () => buildTimelineLanes(events, currentMonthStart, daysToShow),
-    [currentMonthStart, daysToShow, events]
+    () => buildTimelineLanes(events, windowStart, daysToShow),
+    [daysToShow, events, windowStart]
   );
 
   const nowPosition = useMemo(() => {
-    if (!now) return -1000;
-    const diff = (now.getTime() - currentMonthStart.getTime()) / DAY_MS;
+    const diff = (today.getTime() - windowStart.getTime()) / DAY_MS;
     return diff * dayWidth;
-  }, [currentMonthStart, dayWidth, now]);
+  }, [dayWidth, today, windowStart]);
+
+  const isTodayVisible = nowPosition >= 0 && nowPosition <= daysToShow * dayWidth;
 
   const visibleCategories = useMemo(
     () => LANES.filter((category) => !(compact && timelineData[category].rows.length === 0)),
@@ -137,6 +178,48 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
     getNestedTranslation(uiDictionary, "ui.timeline.active", "Active") || "Active";
   const nowLabel =
     getNestedTranslation(uiDictionary, "ui.timeline.now", "Now") || "Now";
+  const headerLabel = centerOnToday
+    ? focusDate.toLocaleDateString(intlLocale, {
+        day: "numeric",
+        month: "short",
+      })
+    : windowStart.toLocaleDateString(intlLocale, { month: "long" });
+  const rangeOptions: Intl.DateTimeFormatOptions = {
+    day: "numeric",
+    month: "short",
+    ...(windowStart.getFullYear() !== windowEnd.getFullYear() ? { year: "numeric" } : {}),
+  };
+  const windowRangeLabel = `${windowStart.toLocaleDateString(
+    intlLocale,
+    rangeOptions
+  )} - ${windowEnd.toLocaleDateString(intlLocale, rangeOptions)}`;
+  const pageIndicator = pageOffset > 0 ? `+${pageOffset}` : `${pageOffset}`;
+
+  useEffect(() => {
+    const element = scrollViewportRef.current;
+    if (!element || !centerOnToday || scrollViewportWidth <= 0) return;
+
+    const targetScrollLeft = Math.max(
+      0,
+      (daysToShow * dayWidth - scrollViewportWidth) / 2
+    );
+    const frameId = window.requestAnimationFrame(() => {
+      element.scrollTo({
+        left: targetScrollLeft,
+        behavior: hasAutoCenteredRef.current ? "smooth" : "auto",
+      });
+      hasAutoCenteredRef.current = true;
+    });
+
+    return () => window.cancelAnimationFrame(frameId);
+  }, [
+    centerOnToday,
+    dayWidth,
+    daysToShow,
+    pageOffset,
+    scrollViewportRef,
+    scrollViewportWidth,
+  ]);
 
   return (
     <div className="overflow-hidden rounded-xl border border-[rgba(255,255,255,0.1)] bg-[rgba(20,18,35,0.6)] backdrop-blur-md">
@@ -146,7 +229,7 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
             className="sticky top-0 z-30 flex h-14 items-center justify-center border-b border-[rgba(255,255,255,0.1)] bg-[rgba(25,22,45,0.9)] px-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--accent-gold)] backdrop-blur-xl sm:px-4 sm:text-xs sm:tracking-widest"
             style={{ width: laneLabelWidth }}
           >
-            {currentMonthStart.toLocaleDateString(intlLocale, { month: "long" })}
+            <span className="text-center">{headerLabel}</span>
           </div>
 
           {visibleCategories.map((category) => {
@@ -190,7 +273,7 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
                   >
                     {showMonth ? (
                       <span className="absolute -top-3 left-1 whitespace-nowrap uppercase tracking-tighter text-[7px] font-bold text-[var(--accent-gold)] opacity-80 sm:text-[8px]">
-                        {new Date(currentMonthStart.getTime() + index * DAY_MS).toLocaleDateString(
+                        {new Date(windowStart.getTime() + index * DAY_MS).toLocaleDateString(
                           intlLocale,
                           { month: "short" }
                         )}
@@ -209,14 +292,16 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
               })}
             </div>
 
-            <div
-              className="pointer-events-none absolute bottom-0 top-0 z-40 w-[2px] bg-[rgba(255,255,255,0.8)] shadow-[0_0_15px_rgba(255,255,255,0.5)]"
-              style={{ left: nowPosition }}
-            >
-              <div className="absolute left-1/2 top-[0px] -translate-x-1/2 rounded-full bg-white px-1.5 py-0.5 text-[8px] font-bold text-[#1a162d] shadow-lg">
-                {nowLabel}
+            {isTodayVisible ? (
+              <div
+                className="pointer-events-none absolute bottom-0 top-0 z-40 w-[2px] bg-[rgba(255,255,255,0.8)] shadow-[0_0_15px_rgba(255,255,255,0.5)]"
+                style={{ left: nowPosition }}
+              >
+                <div className="absolute left-1/2 top-[0px] -translate-x-1/2 rounded-full bg-white px-1.5 py-0.5 text-[8px] font-bold text-[#1a162d] shadow-lg">
+                  {nowLabel}
+                </div>
               </div>
-            </div>
+            ) : null}
 
             {visibleCategories.map((category) => {
               const lane = timelineData[category];
@@ -263,6 +348,50 @@ export function Timeline({ events, daysToShow = 31, compact = false }: TimelineP
           </div>
         </div>
       </div>
+
+      {centerOnToday ? (
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[rgba(255,255,255,0.08)] bg-[rgba(18,16,30,0.88)] px-3 py-3 sm:px-4">
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setPageOffset((value) => value - 1)}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] text-sm text-white transition hover:border-[rgba(255,255,255,0.22)] hover:bg-[rgba(255,255,255,0.08)]"
+              aria-label={`View the previous ${pageStepDays}-day window`}
+            >
+              ←
+            </button>
+            <div className="inline-flex min-w-12 items-center justify-center rounded-full border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.04)] px-3 py-1 text-[11px] font-semibold text-[var(--accent-gold)]">
+              {pageIndicator}
+            </div>
+            <button
+              type="button"
+              onClick={() => setPageOffset(0)}
+              className={`inline-flex h-9 items-center justify-center rounded-full border px-3 text-[11px] font-semibold uppercase tracking-[0.18em] transition ${
+                pageOffset === 0
+                  ? "border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] text-white"
+                  : "border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.04)] text-[var(--text-muted)] hover:border-[rgba(255,255,255,0.18)] hover:bg-[rgba(255,255,255,0.08)] hover:text-white"
+              }`}
+              aria-label="Re-center the timeline around today"
+            >
+              {nowLabel}
+            </button>
+            <button
+              type="button"
+              onClick={() => setPageOffset((value) => value + 1)}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(255,255,255,0.12)] bg-[rgba(255,255,255,0.04)] text-sm text-white transition hover:border-[rgba(255,255,255,0.22)] hover:bg-[rgba(255,255,255,0.08)]"
+              aria-label={`View the next ${pageStepDays}-day window`}
+            >
+              →
+            </button>
+          </div>
+
+          <div className="text-right">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[var(--text-muted)]">
+              {windowRangeLabel}
+            </p>
+          </div>
+        </div>
+      ) : null}
 
       <style jsx global>{`
         .custom-scrollbar::-webkit-scrollbar {
