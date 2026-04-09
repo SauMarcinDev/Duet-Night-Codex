@@ -287,7 +287,9 @@
   },
   "sidebar": {
     "communityWiki": "社区图鉴",
-    "version": "版本"
+    "version": "版本",
+    "github": "GitHub",
+    "githubSubtitle": "打开仓库"
   },
   "languageSelector": {
     "title": "选择语言"

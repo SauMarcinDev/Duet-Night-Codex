@@ -287,7 +287,9 @@
   },
   "sidebar": {
     "communityWiki": "Community Codex",
-    "version": "Version"
+    "version": "Version",
+    "github": "GitHub",
+    "githubSubtitle": "Open repository"
   },
   "languageSelector": {
     "title": "Select Language"

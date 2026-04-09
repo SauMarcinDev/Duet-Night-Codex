@@ -287,7 +287,9 @@
   },
   "sidebar": {
     "communityWiki": "커뮤니티 코덱스",
-    "version": "버전"
+    "version": "버전",
+    "github": "GitHub",
+    "githubSubtitle": "리포지토리 열기"
   },
   "languageSelector": {
     "title": "언어 선택"

@@ -287,7 +287,9 @@
   },
   "sidebar": {
     "communityWiki": "コミュニティコーデックス",
-    "version": "バージョン"
+    "version": "バージョン",
+    "github": "GitHub",
+    "githubSubtitle": "リポジトリを開く"
   },
   "languageSelector": {
     "title": "言語を選択"

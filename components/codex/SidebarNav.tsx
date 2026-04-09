@@ -30,6 +30,89 @@ function LanguageSelectorFallback() {
   );
 }
 
+const GITHUB_REPO_URL = "https://github.com/SauMarcinDev/Duet-Night-Codex";
+
+type GitHubLinkButtonProps = {
+  variant?: "sidebar" | "compact";
+};
+
+function GitHubLinkButton({ variant = "sidebar" }: GitHubLinkButtonProps) {
+  const uiDictionary = useUiDictionary();
+  const githubLabel = getNestedTranslation(uiDictionary, "ui.sidebar.github", "GitHub") ?? "GitHub";
+  const githubSubtitle =
+    getNestedTranslation(uiDictionary, "ui.sidebar.githubSubtitle", "Open repository") ??
+    "Open repository";
+
+  return (
+    <a
+      href={GITHUB_REPO_URL}
+      target="_blank"
+      rel="noreferrer noopener"
+      aria-label={githubLabel}
+      className={
+        variant === "compact"
+          ? `group/github relative flex h-11 w-full items-center rounded-xl border px-3 transition-all duration-300
+             border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)]
+             hover:border-[rgba(255,255,255,0.2)] hover:bg-[rgba(255,255,255,0.08)]`
+          : `group/github relative flex h-12 w-full items-center rounded-xl border transition-all duration-300
+             border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)]
+             hover:border-[rgba(255,255,255,0.2)] hover:bg-[rgba(255,255,255,0.08)]`
+      }
+    >
+      <div
+        className={`${variant === "compact" ? "" : "ml-2 "}flex h-8 w-8 min-w-[32px] items-center justify-center rounded-md border border-[rgba(255,255,255,0.15)] bg-[rgba(255,255,255,0.06)] text-white`}
+        aria-hidden="true"
+      >
+        <UIIcon src="/ui/github.svg" className="h-[18px] w-[18px]" />
+      </div>
+
+      <div
+        className={`ml-3 flex min-w-0 flex-1 flex-col overflow-hidden text-left ${
+          variant === "compact"
+            ? ""
+            : "opacity-0 transition-opacity duration-300 group-hover/sidebar:opacity-100"
+        }`}
+      >
+        <span
+          className={`truncate text-xs font-bold ${
+            variant === "compact" ? "" : "uppercase tracking-wider"
+          } text-white`}
+        >
+          {githubLabel}
+        </span>
+        <span className="truncate text-[10px] text-[var(--text-faint)]">
+          {githubSubtitle}
+        </span>
+      </div>
+
+      <div
+        className={`mr-3 text-[var(--text-muted)] ${
+          variant === "compact"
+            ? ""
+            : "opacity-0 transition-all duration-300 group-hover/sidebar:opacity-100"
+        }`}
+        aria-hidden="true"
+      >
+        <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4">
+          <path
+            d="M7 17L17 7M9 7H17V15"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </div>
+
+      {variant !== "compact" ? (
+        <div className="pointer-events-none absolute left-[65px] z-[100] whitespace-nowrap rounded-md bg-[rgba(0,0,0,0.85)] px-3 py-1.5 text-xs font-bold text-white opacity-0 shadow-2xl backdrop-blur-md outline outline-1 outline-[rgba(255,255,255,0.1)] transition-all group-hover/github:translate-x-1 group-hover/github:opacity-100 group-hover/sidebar:hidden">
+          {githubLabel}
+        </div>
+      ) : null}
+    </a>
+  );
+}
+
 // ─── Desktop Sidebar ───────────────────────────────────────────────────────────
 function DesktopSidebar({ pathname }: { pathname: string }) {
   const currentLocale = useCurrentLocale();
@@ -127,6 +210,9 @@ function DesktopSidebar({ pathname }: { pathname: string }) {
       {/* Footer */}
       <div className="mt-auto shrink-0">
         <div className="px-2.5 mb-2">
+          <GitHubLinkButton />
+        </div>
+        <div className="px-2.5 mb-2">
           <Suspense fallback={<LanguageSelectorFallback />}>
             <LanguageSelector />
           </Suspense>
@@ -210,6 +296,9 @@ function MobileBottomNav({ pathname }: { pathname: string }) {
           <div className="border-t border-[rgba(255,255,255,0.06)] p-2 pt-2">
             <div className="mb-2 px-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[var(--text-faint)]">
               {getNestedTranslation(uiDictionary, "ui.labels.tools", "Tools")}
+            </div>
+            <div className="mb-2">
+              <GitHubLinkButton variant="compact" />
             </div>
             <div className="grid grid-cols-2 gap-2">
               <Suspense fallback={<LanguageSelectorFallback />}>
