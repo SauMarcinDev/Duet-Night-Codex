@@ -14,7 +14,9 @@
             "term_Skill02": "Dagas Rotatorias",
             "term_exp_Passive01": "Todo el daño de armas y habilidades (excepto [Dagas Rotatorias] y [Laceración]) detona 1 acumulación de [Laceración], lo que inflige daño adicional de atributo. Máximo de 20 detonaciones por segundo.",
             "term_exp_Skill01": "Aumenta la Velocidad de Habilidad. Las [Dagas Rotatorias] se desplazan más rápido y su duración se pausa. Obtiene inmunidad al Aturdimiento por golpe. Todas las acumulaciones de [Ebriedad] se eliminan al terminar [Ráfaga Carmesí].",
-            "term_exp_Skill02": "Cada [Daga Rotatoria] completa una órbita alrededor del personaje cada 2 s. Al lanzarse, recorre hasta 30 metros antes de regresar. Si es impactada por [Ráfaga Carmesí] al regresar, se relanza hacia un enemigo aleatorio en un radio de 20 metros. Cada lanzamiento actualiza su velocidad según las acumulaciones de [Ebriedad]. Un máximo de 8 [Dagas Rotatorias] pueden existir a la vez."
+            "term_exp_Skill02": "Cada [Daga Rotatoria] completa una órbita alrededor del personaje cada 2 s. Al lanzarse, recorre hasta 30 metros antes de regresar. Si es impactada por [Ráfaga Carmesí] al regresar, se relanza hacia un enemigo aleatorio en un radio de 20 metros. Cada lanzamiento actualiza su velocidad según las acumulaciones de [Ebriedad]. Un máximo de 8 [Dagas Rotatorias] pueden existir a la vez.",
+            "Skill01Damage01": "Daño de [Ráfaga Carmesí]",
+            "Skill01DamageRadius01": "Rango de [Ráfaga Carmesí]"
         },
         "320201": {
             "name": "Ráfaga Carmesí",
@@ -35,10 +37,11 @@
     },
     "introns": {
         "iLvl1": "El daño de [Dagas Rotatorias] tiene {0} probabilidad de activación de infligir 1 acumulación adicional de [Laceración].",
-        "iLvl2": "Los ataques de [Ráfaga Carmesí] pueden bloquear proyectiles. Cada acumulación de [Ebriedad] reduce el daño recibido en {0}.",
+        "iLvl2": "Los ataques de [Ráfaga Carmesí] pueden bloquear proyectiles. Cada acumulación de [Ebriedad] reduce el daño recibido en {1}.",
         "iLvl3": "[Ráfaga Carmesí] nivel +2, [Vals Escarlata] nivel +1.",
-        "iLvl4": "El daño de la detonación de [Laceración] aumenta en {0}.",
+        "iLvl4": "El daño de la detonación de [Laceración] aumenta en {2}.",
         "iLvl5": "[Vals Escarlata] nivel +2, [Ráfaga Carmesí] nivel +1.",
         "iLvl6": "Todo el daño de armas y habilidades (excepto [Dagas Rotatorias] y [Laceración]) detona 2 acumulaciones de [Laceración]."
-    }
+    },
+    "subtitle": "Néctar Escarlata"
 }

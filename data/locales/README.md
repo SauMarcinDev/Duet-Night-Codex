@@ -53,6 +53,11 @@ This file has two jobs:
 - shared skill entries by id, such as `100009`
 - generic skill attribute labels under `attributes`
 
+Partner or team-buff skills that are reused across characters should also live here, for example:
+
+- `150003`
+- `320291`
+
 That `attributes` block is where labels coming from raw `Skill_DESC_*` / `SKILL_DESC_*` keys belong, for example:
 
 - `AtkUp`
@@ -122,6 +127,7 @@ This keeps the source files separated by raw origin without forcing different lo
 ## Contribution Advice
 
 - Prefer shared files when a label is reused across multiple entries.
+- Prefer `shared/skills.json` for partner or team-buff skills detected from raw `PhantomPassive` / `OnlyPhantom` entries.
 - Prefer per-entity files when the text is tied to a specific character, weapon, or item.
 - Do not move `Skill_DESC_*` labels into `attributes.json` just because they look similar to attributes.
 - If a label comes from raw `Skill_DESC_*` and is generic, add it to `shared/skills.json -> attributes`.

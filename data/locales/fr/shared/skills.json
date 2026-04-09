@@ -33,7 +33,7 @@
     },
     "150003": {
         "name": "Quand le ciel se teinta d’or",
-        "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ de soi-même et des alliés Lumino."
+        "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ du personnage et des alliés Lumino."
     },
     "210001": {
         "name": "Jaillissement abyssal",
@@ -50,6 +50,10 @@
     "310003": {
         "name": "Forge infernale",
         "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ de soi-même et des alliés Pyro."
+    },
+    "320291": {
+        "name": "Ourlet écarlate",
+        "description": "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente la Vigueur du personnage et des alliés Pyro."
     },
     "410001": {
         "name": "Foudre déchirant la nuit",

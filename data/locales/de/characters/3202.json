@@ -14,7 +14,9 @@
             "term_Skill02": "Drehklinge",
             "term_exp_Passive01": "Jeder Waffen- und Fähigkeits-SCH, außer [Drehklingen] und [Risswunde], detoniert 2 Stapelungen [Risswunde], was zusätzlichen Elementar-SCH verursacht. Max. 20 Detonationen pro Sekunde.",
             "term_exp_Skill01": "Erhöt Fähigkeits-GES. [Drehklingen] erhöhen ihre Geschwindigkeit und ihre Dauer wird pausiert. Erhält Immunität gegen Trefferstarre. Alle [Rausch]-Stapelungen werden entfernt, wenn [Burgunder-Gestöber] endet.",
-            "term_exp_Skill02": "Jede [Drehklinge] rotiert alle 2 Sekunden einmal um die Figur. Nach dem Abheben fliegt sie 30 m weit, bevor sie zurückkehrt. Wird sie auf dem Rückweg von Angriffen von [Burgunder-Gestöber] getroffen, wird sie auf einen zufälligen Gegner innerhalb von 20 m erneut abgefeuert. Bei jedem Abfeuern wird ihre Geschwindigkeit basierend auf den [Rausch]-Stapelungen aktualisiert. Es können maximal 8 [Drehklingen] gleichzeitig existieren."
+            "term_exp_Skill02": "Jede [Drehklinge] rotiert alle 2 Sekunden einmal um die Figur. Nach dem Abheben fliegt sie 30 m weit, bevor sie zurückkehrt. Wird sie auf dem Rückweg von Angriffen von [Burgunder-Gestöber] getroffen, wird sie auf einen zufälligen Gegner innerhalb von 20 m erneut abgefeuert. Bei jedem Abfeuern wird ihre Geschwindigkeit basierend auf den [Rausch]-Stapelungen aktualisiert. Es können maximal 8 [Drehklingen] gleichzeitig existieren.",
+            "Skill01Damage01": "SCH des [Burgunder-Gestöbers]",
+            "Skill01DamageRadius01": "Reichweite des [Burgunder-Gestöbers]"
         },
         "320201": {
             "name": "Burgunder-Gestöber",
@@ -35,10 +37,11 @@
     },
     "introns": {
         "iLvl1": "Der Schaden durch [Drehklingen] hat eine Chance von {0}, 1 zusätzliche Stapelung [Risswunde] zuzufügen.",
-        "iLvl2": "Angriffe durch [Burgunder-Gestöber] können eingehende Geschosse blocken. Jede Stapelung [Rausch] reduziert den erlittenen SCH um {0}.",
+        "iLvl2": "Angriffe durch [Burgunder-Gestöber] können eingehende Geschosse blocken. Jede Stapelung [Rausch] reduziert den erlittenen SCH um {1}.",
         "iLvl3": "Stufe von [Burgunder-Gestöber] +2, Stufe von [Weinroter Walzer] +1.",
-        "iLvl4": "Der Schaden durch Detonation der [Risswunde] wird um {0} erhöht.",
+        "iLvl4": "Der Schaden durch Detonation der [Risswunde] wird um {2} erhöht.",
         "iLvl5": "Stufe von [Weinroter Walzer] +2, Stufe von [Burgunder-Gestöber] +1.",
         "iLvl6": "Jeder Waffen- und Fähigkeits-SCH, außer [Drehklingen] und [Risswunde], detoniert 2 Stapelungen [Risswunde]."
-    }
+    },
+    "subtitle": "Karmesinnektar"
 }

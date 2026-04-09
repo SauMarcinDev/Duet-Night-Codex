@@ -11,21 +11,21 @@ const cruise: LevelableNode = {
 	description: "skills.150401.description",
 	attributes: [
 		{
-			label: "skills.1504._Skill01_SecondSpChangeScd01",
+			label: "skills.1504.Skill01_SecondSpChangeScd01",
 			values: 1,
 			extraValues: 0.2,
 			suffix: "Second",
 			scalingWith: ["skillDuration"],
 		},
 		{
-			label: "skills.1504._Skill01_SecondSpChangeScd02",
+			label: "skills.1504.Skill01_SecondSpChangeScd02",
 			values: 1,
 			extraValues: 0.2,
 			suffix: "Second",
 			scalingWith: ["skillDuration"],
 		},
 		{
-			label: "skills.1504._Skill01_SecondSpRecover",
+			label: "skills.1504.Skill01_SecondSpRecover",
 			values: 2,
 			extraValues: 0.2,
 			suffix: "Second",

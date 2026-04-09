@@ -1,44 +1,45 @@
 {
     "name": "Su Yi",
-    "subtitle": "Fledgling Kite",
+    "subtitle": "Plumes of Gilded Dawn",
     "skills": {
         "1504": {
-            "_Skill01_SecondSpChangeScd01": "[Artificer Energy] consumed per second during Cruise",
-            "_Skill01_SecondSpChangeScd02": "[Artificer Energy] consumed per second while ascending",
             "term_ExtraPassive_01": "Artificer Shield",
-            "term_Passive_01": "Overheat",
-            "term_Skill02_01": "Artificer Supply",
-            "term_Skill02_02": "Artificer Greatsword",
-            "term_Skill02_03": "Artificer Cannon",
+            "term_Passive_01": "Momentum",
+            "term_Skill02_01": "Soar",
+            "term_Skill02_02": "Sword Aflash",
+            "term_Skill02_03": "Stars Ashower",
             "term_exp_ExtraPassive_01": "Automatically deploys during melee or ranged attacks. When Su Yi takes HP damage, the Shield absorbs that instance of damage. The Shield breaks after absorbing damage equal to a percentage of Su Yi's Max HP.",
-            "term_exp_Passive_01": "Each Overheat stack consumed restores Sanity and increases the damage of the Arsenal's resulting explosion.",
-            "term_exp_Skill02_01": "Provides bullets to the [Artificer Arsenal] and grants increased ATK Speed. Cleared when the Arsenal is retracted.",
-            "term_exp_Skill02_02": "Normal Attacks with the [Artificer Greatsword] consume 5 bullets from the [Artificer Arsenal] and deal Lumino DMG to enemies along the path.",
-            "term_exp_Skill02_03": "Fires an Artificer Shell forward with [Artificer Cannon] that explodes on impact, dealing AoE Lumino DMG.\nWhen equipped with Demon Wedge [Artificer Reconfiguration], instead fires a fuse-type shell that travels towards random enemies, dealing AoE Lumino DMG every 0.5 seconds along its path."
+            "term_exp_Passive_01": "Each stack removed restores Sanity and increases [Fengshi Model]'s DMG Boost.",
+            "term_exp_Skill02_01": "Gains Morale Boost.",
+            "term_exp_Skill02_02": "Each attack consumes 5 [Artificer Powder] to unleash a massive blade of light, dealing Lumino DMG to enemies in its path.",
+            "term_exp_Skill02_03": "Each attack consumes 1 [Artificer Powder] to fire a projectile that deals AoE Lumino DMG on hit.\nWhen equipped with Demon Wedge [Fengshi Type Ⅲ: Tracking Mode], this attack instead fires homing projectiles that seek out random enemies, dealing AoE Lumino DMG every 0.1s along their path.",
+            "Skill01_SecondSpChangeScd01": "[Artificer Energy] consumed per second during [Sunward]",
+            "Skill01_SecondSpChangeScd02": "[Artificer Energy] consumed per second during [Heavenbound]",
+            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery"
         },
         "150401": {
-            "name": "Cruise",
-            "description": "Enters [Cruise], gaining high-speed flight and dealing Lumino DMG to enemies along the path. This state continuously drains [Artificer Energy] and ends when Energy reaches 0 or when the skill is recast."
+            "name": "Sunward",
+            "description": "Enters [Sunward], gaining high-speed flight and dealing Lumino DMG to enemies along the path. This state continuously drains [Artificer Energy] and ends when [Artificer Energy] reaches 0 or when the skill is recast.\nHold the jump button to enter [Heavenbound], enabling vertical flight. This state continuously drains [Artificer Energy] and ends when [Artificer Energy] reaches 0 or when the jump button is released.\n[Artificer Energy] regenerates continuously while neither [Sunward] nor [Heavenbound] is active."
         },
         "150402": {
-            "name": "Artificer Armament",
-            "description": "Consumes all Sanity to summon the [Artificer Arsenal]. For a certain amount of Sanity consumed, grants 1 stack of [Artificer Supply], up to 10 stacks. Su Yi's melee weapon becomes the [Artificer Greatsword], and the ranged weapon becomes the [Artificer Cannon].\n While the Arsenal is active, Su Yi becomes immune to Hitstun. Recasting the skill retracts the Arsenal."
+            "name": "Starfall Mode",
+            "description": "Activates [Starfall Mode] by consuming all Sanity with Fengshi Type Ⅲ. Gain 1 stack of [Soar] for every 40 Sanity consumed, up to 10 stacks. Gain [Artificer Powder] based on the maximum ammo capacity of the equipped ranged weapon, up to 300 rounds.\nWhile in [Starfall Mode], weapons become unavailable, and Su Yi becomes immune to Hitstun. Recasting the skill deactivates [Starfall Mode].\nWhile in this mode, melee attacks are replaced with [Sword Aflash], and ranged attacks are replaced with [Stars Ashower]."
         },
         "150403": {
-            "name": "Artificer Kinetics",
-            "description": "Each bullet fired by the [Artificer Arsenal] grants 1 stack of [Overheat], stacking up to 400 times. Retracting the Arsenal consumes all Overheat stacks. If 200 or more stacks are consumed, the Arsenal launches forward and explodes on impact, dealing AoE Lumino DMG."
+            "name": "Poised to Strike",
+            "description": "Each [Artificer Powder] consumed grants 1 stack of [Momentum], lasting for the rest of the battle, up to 100 stacks.\nAll [Momentum] stacks are removed when [Starfall Mode] ends. If 50 or more stacks are removed, a [Fengshi Model] is launched forward, dealing AoE Lumino DMG on hit."
         },
         "150404": {
-            "name": "Offense–Defense Integration",
-            "description": "Generates an [Artificer Shield] when the [Artificer Arsenal] is summoned."
+            "name": "Guarded Assault",
+            "description": "Upon entering [Starfall Mode], gains an Ultra Shield based on the amount of Sanity consumed."
         }
     },
     "introns": {
-        "iLvl1": "When the [Artificer Greatsword] or [Artificer Cannon] deals damage, triggers an additional instance of AoE Lumino DMG at the target's location. This effect can trigger once every 0.5s.",
-        "iLvl2": "[Artificer Supply] additionally increases Skill DMG.",
-        "iLvl3": "[Cruise] Level ＋2, [Artificer Kinetics] Level ＋1.",
-        "iLvl4": "Each bullet fired by the [Artificer Arsenal] restores HP to the [Artificer Shield]. While the Shield is active, damage taken is reduced.",
-        "iLvl5": "[Artificer Armament] Level ＋2, [Artificer Kinetics] Level ＋1.",
-        "iLvl6": "For 10s after casting the Ultimate, each bullet fired by the [Artificer Arsenal] restores 1 bullet, and the Overheat cap increases to 600."
+        "iLvl1": "The maximum number of [Momentum] stacks is increased to {0}. Each [Artificer Powder] consumed grants 2 stacks of [Momentum].",
+        "iLvl2": "While [Starfall Mode] is active, [Stars Ashower] automatically triggers 4 ranged attacks every 5s and grants 8 stacks of [Momentum]. These attacks do not consume [Artificer Powder].",
+        "iLvl3": "[Sunward] Level +2, [Poised to Strike] Level +1.",
+        "iLvl4": "When dealing Skill DMG, there is a chance to trigger Bonus Effect: Lumino based on the Trigger Probability of the equipped ranged weapon.\nWhen triggered, this effect pulls targets within a radius of {1} towards the centre of the affected area. This effect can trigger at most once per second.",
+        "iLvl5": "[Starfall Mode] Level +2, [Poised to Strike] Level +1.",
+        "iLvl6": "Each stack of [Soar] additionally increases Su Yi's PEN stats by {2}. When a [Fengshi Model] is launched, 2 additional [Fengshi Models] are also launched, each dealing {3} of the original damage."
     }
 }

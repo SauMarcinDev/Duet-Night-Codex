@@ -51,6 +51,10 @@
         "name": "Forja Infernal ",
         "description": "<H>[Disponible solo al desplegarse como Compañero de combate]</>\nAumenta el ATQ propio y de los aliados Pyro."
     },
+    "320291": {
+        "name": "Rose-Tinted Dress",
+        "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Morale for self and Pyro allies."
+    },
     "410001": {
         "name": "Rayo Desgarrando la Noche",
         "description": "<H>[Disponible solo al desplegarse como Compañero de combate]</>\nAumenta el ATQ propio y de sus aliados Electro."

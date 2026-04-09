@@ -33,7 +33,7 @@
     },
     "150003": {
         "name": "Als der Himmel golden wurde",
-        "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht den ANG für sich selbst und Lumino-Verbündete."
+        "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\nErhöht den ANG für sich selbst und Lumino-Verbündete."
     },
     "210001": {
         "name": "Abgrundflut",
@@ -50,6 +50,10 @@
     "310003": {
         "name": "Höllenschmiede ",
         "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht den ANG für sich selbst und Pyro-Verbündete."
+    },
+    "320291": {
+        "name": "Rose-Tinted Dress",
+        "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Morale for self and Pyro allies."
     },
     "410001": {
         "name": "Donnernder Nachtbrecher",

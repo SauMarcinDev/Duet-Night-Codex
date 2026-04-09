@@ -51,6 +51,10 @@
         "name": "Hellforge",
         "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases ATK for self and Pyro allies."
     },
+    "320291": {
+        "name": "Rose-Tinted Dress",
+        "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases Morale for self and Pyro allies."
+    },
     "410001": {
         "name": "Thundering Nightbreaker",
         "description": "<H>[Available only when deployed as a Combat Partner]</>\nIncreases ATK for self and Electro allies."

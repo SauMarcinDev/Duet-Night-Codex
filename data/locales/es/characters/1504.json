@@ -3,10 +3,8 @@
     "subtitle": "Joven Milano",
     "skills": {
         "1504": {
-            "_Skill01_SecondSpChangeScd01": "Consumo de [Energía del artífice] por segundo durante [Crucero]",
-            "_Skill01_SecondSpChangeScd02": "Consumo de [Energía del artífice] por segundo durante el ascenso",
             "term_ExtraPassive_01": "Escudo del artífice",
-            "term_Passive_01": "Sobrecalentamiento",
+            "term_Passive_01": "Momentum",
             "term_Skill02_01": "Suministro del artífice",
             "term_Skill02_02": "Gran espada del artífice",
             "term_Skill02_03": "Cañón del artífice",
@@ -14,7 +12,10 @@
             "term_exp_Passive_01": "Cada acumulación de Sobrecalentamiento consumida restaura Cordura y aumenta el daño de explosión generado por la [Plataforma del artífice].",
             "term_exp_Skill02_01": "Proporciona proyectiles a la [Plataforma del artífice] y aumenta la Velocidad de Ataque. El efecto termina al retirar la Plataforma.",
             "term_exp_Skill02_02": "Los Ataques Normales con la [Gran espada del artífice] consumen 5 proyectiles de la [Plataforma del artífice] e infligen Daño Lumino a los enemigos en su trayectoria.",
-            "term_exp_Skill02_03": "Dispara un proyectil hacia adelante que explota al impactar, infligiendo Daño Lumino de área. Si se equipa la Cuña Demoníaca [Reconfiguración del artífice], dispara un proyectil con mecha que busca enemigos aleatorios, infligiendo Daño Lumino de área cada 0,5 s en su trayectoria."
+            "term_exp_Skill02_03": "Dispara un proyectil hacia adelante que explota al impactar, infligiendo Daño Lumino de área. Si se equipa la Cuña Demoníaca [Reconfiguración del artífice], dispara un proyectil con mecha que busca enemigos aleatorios, infligiendo Daño Lumino de área cada 0,5 s en su trayectoria.",
+            "Skill01_SecondSpChangeScd01": "Consumo de [Energía del artífice] por segundo durante [Crucero]",
+            "Skill01_SecondSpChangeScd02": "Consumo de [Energía del artífice] por segundo durante el ascenso",
+            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery"
         },
         "150401": {
             "name": "Crucero",
