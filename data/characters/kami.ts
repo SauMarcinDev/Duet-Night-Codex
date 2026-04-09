@@ -6,7 +6,7 @@ import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 const skill_320201: LevelableNode = {
 	id: 320201,
 	category: "DMG",
-	icon: "T_Skill_Haier01",
+	icon: "T_Skill_Kami01",
 	name: "skills.320201.name",
 	description: "skills.320201.description",
 	attributes: [
@@ -51,7 +51,7 @@ const skill_320201: LevelableNode = {
 const skill_320202: LevelableNode = {
 	id: 320202,
 	category: "DMG",
-	icon: "T_Skill_Haier02",
+	icon: "T_Skill_Kami02",
 	name: "skills.320202.name",
 	description: "skills.320202.description",
 	attributes: [
@@ -100,7 +100,7 @@ const skill_320202: LevelableNode = {
 const skill_320203: LevelableNode = {
 	id: 320203,
 	category: "Passive",
-	icon: "T_Skill_Passive",
+	icon: "T_Skill_Kami03",
 	name: "skills.320203.name",
 	description: "skills.320203.description",
 	attributes: [
