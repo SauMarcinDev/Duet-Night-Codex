@@ -157,7 +157,7 @@ export const KAMI: Character = {
 		walnut: "T_Walnut_Char_Kami",
 		miniNormal: "T_Normal_Mini_Kami",
 	},
-	roles: ["DPS", "SkillDMG", "Support"],
+	roles: ["DPS", "Support", "SkillDMG"],
 	bestPlayStyle: "Any",
 	preferredMelee: "Swordwhip",
 	preferredRanged: "Machinegun",
