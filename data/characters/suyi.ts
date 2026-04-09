@@ -15,21 +15,18 @@ const cruise: LevelableNode = {
 			values: 1,
 			extraValues: 0.2,
 			suffix: "Second",
-			scalingWith: ["skillDuration"],
 		},
 		{
 			label: "skills.1504.Skill01_SecondSpChangeScd02",
 			values: 1,
 			extraValues: 0.2,
 			suffix: "Second",
-			scalingWith: ["skillDuration"],
 		},
 		{
 			label: "skills.1504.Skill01_SecondSpRecover",
 			values: 2,
 			extraValues: 0.2,
 			suffix: "Second",
-			scalingWith: ["skillDuration"],
 		},
 		{
 			label: SKILL_ATTR.DMG,
