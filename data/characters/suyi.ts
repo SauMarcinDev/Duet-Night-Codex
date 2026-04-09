@@ -6,6 +6,7 @@ const cruise: LevelableNode = {
 	category: "DMG",
 	skillFlags: ["HighDamage", "Utility"],
 	icon: "T_Skill_Suyi01_On",
+	video: "Video_Suyi_Skill01.mp4",
 	name: "skills.150401.name",
 	description: "skills.150401.description",
 	attributes: [
@@ -44,6 +45,7 @@ const artificerArmament: LevelableNode = {
 	category: "Summon",
 	skillFlags: ["Summon", "Transform", "Buff"],
 	icon: "T_Skill_Suyi02_On",
+	video: "Video_Suyi_Skill02.mp4",
 	name: "skills.150402.name",
 	description: "skills.150402.description",
 	descriptionSections: [
