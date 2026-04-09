@@ -18,6 +18,7 @@ import { NIFU } from "@/data/characters/nifu";
 import { SAIQI } from "@/data/characters/saiqi";
 import { SHUIMU } from "@/data/characters/shuimu";
 import { SONGLU } from "@/data/characters/songlu";
+import { SUYI } from "@/data/characters/suyi";
 import { TUOSI } from "@/data/characters/tuosi";
 import { XIBI } from "@/data/characters/xibi";
 import { XIER } from "@/data/characters/xier";
@@ -173,6 +174,7 @@ export const CHARACTERS: Character[] = [
   SAIQI,
   SHUIMU,
   SONGLU,
+  SUYI,
   TUOSI,
   XIBI,
   XIER,

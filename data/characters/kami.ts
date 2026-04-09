@@ -1,147 +1,142 @@
 import { SHARED_NODES } from "../shared/statBoosts";
 import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
-// TODO: review labels/order/scaling and fill metadata.
-
-const skill_320201: LevelableNode = {
+const burgundyFlurry: LevelableNode = {
 	id: 320201,
 	category: "DMG",
+	skillFlags: ["AOE", "Buff"],
 	icon: "T_Skill_Kami01",
+	video: "Video_Kami_Skill01.mp4",
 	name: "skills.320201.name",
 	description: "skills.320201.description",
+	descriptionSections: [
+		{
+			title: "skills.3202.term_Skill01",
+			description: "skills.3202.term_exp_Skill01",
+		},
+	],
 	attributes: [
 		{
 			label: "skills.3202.Skill01CostSp01",
-			values: 1,
-			isPercentage: false,
-			// source: SKILL_DESC_3202Skill01CostSp01 | $#SkillNode[320212].CostSp$
+			values: 10,
+			scalingWith: ["skillEfficiency"],
 		},
 		{
-			label: "SKILL_DESC_3103Skill01Damage01",
-			values: 100,
+			label: SKILL_ATTR.DMG,
+			values: { base: 167, incremental: 37 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
-			// source: SKILL_DESC_3103Skill01Damage01 | $#SkillEffects[320215].TaskEffects[1].Rate*100$%
 		},
 		{
-			label: "SKILL_DESC_3103Skill01DamageRadius01",
+			label: SKILL_ATTR.DamageRadius,
 			values: 3,
-			isPercentage: false,
 			suffix: "Meter",
 			scalingWith: ["skillRange"],
-			// source: SKILL_DESC_3103Skill01DamageRadius01 | $#TargetFilter[#SkillEffects[320215].TargetFilter].LuaFilterParaments.Radius/100$$GText("SKILL_DESC_Meter")$
 		},
 		{
 			label: "skills.3202.Skill01Buff01",
-			values: 6,
+			values: { base: 4.2, incremental: 0.2 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
-			// source: SKILL_DESC_3202Skill01Buff01 | $#Buff[320203].AddAttrs[1].Rate*100$%
 		},
 		{
 			label: "skills.3202.Skill01Buff02",
-			values: 40,
+			values: { base: 26.5, incremental: 1.5 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
-			// source: SKILL_DESC_3202Skill01Buff02 | $#PassiveEffect[320201].Vars.AddSpeedRate*100$%
 		},
 	]
 };
 
-const skill_320202: LevelableNode = {
+const claretWaltz: LevelableNode = {
 	id: 320202,
-	category: "DMG",
+	category: "Summon",
+	skillFlags: ["Summon", "Buff"],
 	icon: "T_Skill_Kami02",
+	video: "Video_Kami_Skill02.mp4",
 	name: "skills.320202.name",
 	description: "skills.320202.description",
+	descriptionSections: [
+		{
+			title: "skills.3202.term_Skill02",
+			description: "skills.3202.term_exp_Skill02",
+		},
+	],
 	attributes: [
 		{
 			label: SKILL_ATTR.SpCost,
-			values: 40,
-			isPercentage: false,
+			values: 100,
 			scalingWith: ["skillEfficiency"],
-			// source: SKILL_DESC_SpCost | $#SkillNode[320221].CostSp$
 		},
 		{
 			label: "skills.3202.Skill02Damage01",
-			values: 15,
+			values: { base: 27, incremental: 5 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
-			// source: SKILL_DESC_3202Skill02Damage01 | $#SkillEffects[320236].TaskEffects[1].Rate*100$%
 		},
 		{
 			label: "skills.3202.Skill02LastTime",
 			values: 20,
-			isPercentage: false,
 			suffix: "Second",
 			scalingWith: ["skillDuration"],
-			// source: SKILL_DESC_3202Skill02LastTime | $#SkillCreature[320202].TimeLife$$GText("SKILL_DESC_Second")$
 		},
 		{
 			label: "skills.3202.Skill02Speed",
 			values: 20,
-			isPercentage: false,
-			suffix: "Meter",
+			suffix: [SKILL_ATTR.Meter, "/", SKILL_ATTR.Second],
 			scalingWith: ["skillRange"],
-			// source: SKILL_DESC_3202Skill02Speed | $#SkillCreature[320202].Vars.OffsetSpeed/100$$GText("SKILL_DESC_Meter")$/$GText("SKILL_DESC_Second")$
-		},
-		{
-			label: "skills.3202.Skill02Distance",
-			values: 37,
-			extraValues: 43,
-			isPercentage: false,
-			suffix: "Meter",
-			scalingWith: ["skillRange"],
-			// source: SKILL_DESC_3202Skill02Distance | $#SkillCreature[320202].Vars.FlyDistanceMin/100$-$#SkillCreature[320202].Vars.FlyDistanceMax/100$$GText("SKILL_DESC_Meter")$
 		},
 	]
 };
 
-const skill_320203: LevelableNode = {
+const bloodUponWine: LevelableNode = {
 	id: 320203,
 	category: "Passive",
+	skillFlags: ["Debuff", "Utility"],
 	icon: "T_Skill_Kami03",
 	name: "skills.320203.name",
 	description: "skills.320203.description",
+	descriptionSections: [
+		{
+			title: "skills.3202.term_Passive01",
+			description: "skills.3202.term_exp_Passive01",
+		},
+	],
 	attributes: [
 		{
 			label: "skills.3202.Passive01Damage01",
-			values: 10,
+			values: { base: 24, incremental: 6 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
-			// source: SKILL_DESC_3202Passive01Damage01 | $#PassiveEffect[320201].Vars.Passive01DamageRate*100$%
 		},
 	]
 };
 
-const skill_320204: StaticNode = {
+const bloodBeneathWine: StaticNode = {
 	id: 320204,
 	category: "ExtraPassive",
-	icon: "Skill_ExtraPassive",
+	icon: "ExtraPassiveIcon",
 	name: "skills.320204.name",
 	description: "skills.320204.description",
 	attributes: [
 		{
 			label: SKILL_ATTR.SpRecovery,
-			value: 4,
-			isPercentage: false,
-			// source: SKILL_DESC_SpIncrease | $#SkillEffects[320241].TaskEffects[1].SpChange$
+			value: 5,
 		},
 	]
 };
 
-const skill_310001: StaticNode = {
-	id: 310001,
+const tipsyRefrain: StaticNode = {
+	id: 320291,
 	category: "TeamBuff",
-	icon: "Skill_PhantomPassive",
-	name: "skills.310001.name",
-	description: "skills.310001.description",
+	icon: "TeamBuffIcon",
+	name: "skills.320291.name",
+	description: "skills.320291.description",
 	attributes: [
 		{
-			label: SKILL_ATTR.AtkUp,
-			value: 40,
+			label: SKILL_ATTR.MoraleUp,
+			value: 15,
 			isPercentage: true,
-			// source: Skill_DESC_AtkUp | $#Buff[310002].AddAttrs[1].Rate*100$%
 		},
 	]
 };
@@ -152,6 +147,7 @@ export const KAMI: Character = {
 	name: "name",
 	element: "Pyro",
 	released: false,
+	releaseDate: "05/05/2026",
 	images: {
 		icon: "T_Icon_Kami",
 		head: "T_Head_Kami",
@@ -161,16 +157,16 @@ export const KAMI: Character = {
 		walnut: "T_Walnut_Char_Kami",
 		miniNormal: "T_Normal_Mini_Kami",
 	},
-	roles: ["DPS"],
-	bestPlayStyle: "MainChar", // TODO
-	preferredMelee: "Sword", // TODO
-	preferredRanged: "Pistol", // TODO
+	roles: ["DPS", "SkillDMG", "Support"],
+	bestPlayStyle: "Any",
+	preferredMelee: "Swordwhip",
+	preferredRanged: "Machinegun",
 	baseStats: {
-		atk: 0,
-		hp: 0,
-		shield: 0,
-		def: 0,
-		sanity: 0,
+		atk: 25,
+		hp: 120,
+		shield: 120,
+		def: 330,
+		sanity: 160,
 	},
 	advancedStats: {
 		skillIntensity: 100,
@@ -182,35 +178,53 @@ export const KAMI: Character = {
 	},
 	characterSkillTree: {
 		combatLine: {
-			combatSkill: skill_320201,
+			combatSkill: burgundyFlurry,
 			statBoost1: SHARED_NODES.ATK_20,
 			statBoost2: SHARED_NODES.ATK_30,
 		},
 		ultimateLine: {
-			ultimateSkill: skill_320202,
-			statBoost1: SHARED_NODES.SKILL_DURATION_6,
-			statBoost2: SHARED_NODES.SKILL_DURATION_9,
+			ultimateSkill: claretWaltz,
+			statBoost1: SHARED_NODES.SKILL_EFFICIENCY_5,
+			statBoost2: SHARED_NODES.SKILL_EFFICIENCY_7_5,
 		},
 		passiveLine: {
-			corePassive: skill_320203,
-			extraEffect: skill_320204,
-			teamBuff: skill_310001,
+			corePassive: bloodUponWine,
+			extraEffect: bloodBeneathWine,
+			teamBuff: tipsyRefrain,
 		},
 	},
 	introns: {
-		1: { description: "introns.iLvl1" },
-		2: { description: "introns.iLvl2" },
-		3: { description: "introns.iLvl3" },
-		4: { description: "introns.iLvl4" },
-		5: { description: "introns.iLvl5" },
-		6: { description: "introns.iLvl6" },
+		1: {
+			description: "introns.iLvl1",
+			values: 30,
+			isPercentage: true,
+		},
+		2: {
+			description: "introns.iLvl2",
+			values: [15, 55],
+			isPercentage: [true, true],
+		},
+		3: {
+			description: "introns.iLvl3",
+		},
+		4: {
+			description: "introns.iLvl4",
+			values: [30, 25],
+			isPercentage: [true, false],
+		},
+		5: {
+			description: "introns.iLvl5",
+		},
+		6: {
+			description: "introns.iLvl6",
+		},
 	},
 	profileStats: {
 		gender: "Female",
 		birthplace: "profile.birthplace",
-		birthday: "01-01",
+		birthday: "21-11",
 		allegiance: "profile.allegiance",
 		traits: ["Impression: Benefit", "Impression: Benefit", "Astute Mind"],
 	},
-	recommendedAttr: ["ATK", "SkillIntensity"],
+	recommendedAttr: ["ATK", "SkillIntensity", "SkillEfficiency"],
 };
