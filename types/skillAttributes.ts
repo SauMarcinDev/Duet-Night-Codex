@@ -404,6 +404,9 @@ export const SKILL_ATTR = {
 	/** Sanity Cost */
 	SpCost: "attributes.SpCost",
 
+	/** Minimum Sanity Cost */
+	SpCostMin: "attributes.SpCost_Min",
+
 	/** Sanity Recovery */
 	SpRecovery: "attributes.SpIncrease",
 

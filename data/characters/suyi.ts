@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const cruise: LevelableNode = {
 	id: 150401,
@@ -12,21 +12,27 @@ const cruise: LevelableNode = {
 	attributes: [
 		{
 			label: "skills.1504.Skill01_SecondSpChangeScd01",
-			values: 1,
-			extraValues: 0.2,
-			suffix: "Second",
+			formula: [
+				F.value(1),
+				F.text("/"),
+				F.value(0.2, { suffix: "Second" }),
+			],
 		},
 		{
 			label: "skills.1504.Skill01_SecondSpChangeScd02",
-			values: 1,
-			extraValues: 0.2,
-			suffix: "Second",
+			formula: [
+				F.value(1),
+				F.text("/"),
+				F.value(0.2, { suffix: "Second" }),
+			],
 		},
 		{
 			label: "skills.1504.Skill01_SecondSpRecover",
-			values: 2,
-			extraValues: 0.2,
-			suffix: "Second",
+			formula: [
+				F.value(2),
+				F.text("/"),
+				F.value(0.2, { suffix: "Second" }),
+			],
 		},
 		{
 			label: SKILL_ATTR.DMG,
@@ -61,9 +67,11 @@ const artificerArmament: LevelableNode = {
 	],
 	attributes: [
 		{
-			label: "Artificer Supply Gain Ratio",
-			values: 50,
-			isPercentage: true,
+			label: "skills.1504.Skill02_BulletNumPer",
+			formula: [
+				F.text("attributes.RangedBulletMax"),
+				F.multiply(F.value(50, { isPercentage: true, basedOn: FORMULA_STAT.MaxAmmo })),
+			],
 		},
 		{
 			label: "skills.1504.Skill02_Damage01",
@@ -96,13 +104,13 @@ const artificerArmament: LevelableNode = {
 			scalingWith: ["skillIntensity"],
 		},
 		{
-			label: SKILL_ATTR.DamageRadius,
+			label: "skills.1504.Skill02_Range03",
 			values: 3,
 			suffix: "Meter",
 			scalingWith: ["skillRange"],
 		},
 		{
-			label: SKILL_ATTR.Duration,
+			label: "skills.1504.Skill02_BuffLastTime",
 			values: 24,
 			scalingWith: ["skillDuration"],
 		},
@@ -112,8 +120,9 @@ const artificerArmament: LevelableNode = {
 			isPercentage: true,
 		},
 		{
-			label: SKILL_ATTR.SpCost,
+			label: SKILL_ATTR.SpCostMin,
 			values: 30,
+			scalingWith: ["skillEfficiency"],
 		},
 	]
 };
