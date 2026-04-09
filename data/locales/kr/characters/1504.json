@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "공격 시마다 [천공 화약] 1발을 소모하며, 탄환을 발사하고 적중 시 빛 속성 범위 대미지를 입힌다.\n악마의 쐐기 [바람의 주인 3호·추적 모드]를 장착하면, 발사 방식이 추적 포탄으로 변경되며, 랜덤으로 선택된 대상에게 날아가고, 이동 경로 상에서 0.1초마다 빛 속성 범위 대미지를 1회 입힌다.",
             "Skill01_SecondSpChangeScd01": "[태양을 향해] 상태에서 [천공 에너지] 소모",
             "Skill01_SecondSpChangeScd02": "[순천] 상태에서 [천공 에너지] 소모",
-            "Skill01_SecondSpRecover": "[천공 에너지] 회복"
+            "Skill01_SecondSpRecover": "[천공 에너지] 회복",
+            "Skill02_BulletNumPer": "[천공 화약] 획득량",
+            "Skill02_Damage01": "[찬란한 검빛] 대미지",
+            "Skill02_Range01": "[찬란한 검빛] 길이",
+            "Skill02_Damage02": "[빗발치는 별] 대미지",
+            "Skill02_Range02": "[빗발치는 별] 대미지 범위",
+            "Skill02_Damage03": "[빗발치는 별] 추적 포탄 대미지",
+            "Skill02_Range03": "[빗발치는 별] 추적 포탄 대미지 범위",
+            "Skill02_BuffLastTime": "[유람] 지속 시간",
+            "Passive_AddSp": "단계당 [축기] 정신력 회복",
+            "Passive_AddRate": "단계당 [축기] 대미지 배율 증가",
+            "Passive2_ConversionRate": "전환 비율"
         },
         "150401": {
             "name": "태양을 향해",

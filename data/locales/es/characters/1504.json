@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "Dispara un proyectil hacia adelante que explota al impactar, infligiendo Daño Lumino de área. Si se equipa la Cuña Demoníaca [Reconfiguración del artífice], dispara un proyectil con mecha que busca enemigos aleatorios, infligiendo Daño Lumino de área cada 0,5 s en su trayectoria.",
             "Skill01_SecondSpChangeScd01": "Consumo de [Energía del artífice] por segundo durante [Crucero]",
             "Skill01_SecondSpChangeScd02": "Consumo de [Energía del artífice] por segundo durante el ascenso",
-            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery"
+            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery",
+            "Skill02_BulletNumPer": "[Artificer Powder] Amount",
+            "Skill02_Damage01": "Daño de [Gran espada del artífice]",
+            "Skill02_Range01": "Área de efecto de [Gran espada del artífice]",
+            "Skill02_Damage02": "Daño de proyectil del [Cañón del artífice]",
+            "Skill02_Range02": "Área de efecto del proyectil de [Gran espada del artífice]",
+            "Skill02_Damage03": "Daño del proyectil fusible del [Cañón del artífice]",
+            "Skill02_Range03": "[Stars Ashower] Homing Projectile AoE",
+            "Skill02_BuffLastTime": "[Soar] Duration",
+            "Passive_AddSp": "Sanity Restored per stack of [Momentum]",
+            "Passive_AddRate": "DMG Boost per stack of [Momentum]",
+            "Passive2_ConversionRate": "Conversion Rate"
         },
         "150401": {
             "name": "Crucero",

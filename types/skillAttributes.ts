@@ -347,24 +347,6 @@ export const SKILL_ATTR = {
 	/** Firing Interval - Phase 4 */
 	ShootingRate4: "attributes.ShootingRate4",
 
-	/** [Artificer Greatsword] Damage */
-	Skill02_Damage01: "attributes.Skill02_Damage01",
-
-	/** [Artificer Cannon] Projectile Damage */
-	Skill02_Damage02: "attributes.Skill02_Damage02",
-
-	/** [Artificer Cannon] Fused Shell Damage */
-	Skill02_Damage03: "attributes.Skill02_Damage03",
-
-	/** Sanity Cost per [Artificer Supply] stack */
-	Skill02_PerSp: "attributes.Skill02_PerSp",
-
-	/** [Artificer Greatsword] Area of Effect */
-	Skill02_Range01: "attributes.Skill02_Range01",
-
-	/** [Artificer Greatsword] Projectile Area of Effect */
-	Skill02_Range02: "attributes.Skill02_Range02",
-
 	/** Skill DMG Boost */
 	SkillDmgUp: "attributes.SkillDmgUp",
 

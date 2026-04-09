@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "Each attack consumes 1 [Artificer Powder] to fire a projectile that deals AoE Lumino DMG on hit.\nWhen equipped with Demon Wedge [Fengshi Type Ⅲ: Tracking Mode], this attack instead fires homing projectiles that seek out random enemies, dealing AoE Lumino DMG every 0.1s along their path.",
             "Skill01_SecondSpChangeScd01": "[Artificer Energy] consumed per second during [Sunward]",
             "Skill01_SecondSpChangeScd02": "[Artificer Energy] consumed per second during [Heavenbound]",
-            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery"
+            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery",
+            "Skill02_BulletNumPer": "[Artificer Powder] Amount",
+            "Skill02_Damage01": "[Sword Aflash] DMG",
+            "Skill02_Range01": "[Sword Aflash] Length",
+            "Skill02_Damage02": "[Stars Ashower] DMG",
+            "Skill02_Range02": "[Stars Ashower] AoE",
+            "Skill02_Damage03": "[Stars Ashower] Homing Projectile DMG",
+            "Skill02_Range03": "[Stars Ashower] Homing Projectile AoE",
+            "Skill02_BuffLastTime": "[Soar] Duration",
+            "Passive_AddSp": "Sanity Restored per stack of [Momentum]",
+            "Passive_AddRate": "DMG Boost per stack of [Momentum]",
+            "Passive2_ConversionRate": "Conversion Rate"
         },
         "150401": {
             "name": "Sunward",

@@ -72,6 +72,7 @@
         "description": "<H>[Nur verfügbar, wenn als Kampfbegleiter eingesetzt]</>\n Erhöht den ANG für sich selbst und Anemo-Verbündete."
     },
     "attributes": {
+        "SkillDmgUp": "Erhöhung des Fähigkeits-SCH",
         "ATK": "ANG",
         "AtkRangeUp": "Erhöhung der Waffen-Angriffsreichweite",
         "AtkRangeUpLayer": "Erhöhung der Waffen-Angriffsreichweite pro Stapelung",
@@ -171,13 +172,6 @@
         "ShootingRate2": "Feuerintervall – Phase 2",
         "ShootingRate3": "Feuerintervall – Phase 3",
         "ShootingRate4": "Feuerintervall – Phase 4",
-        "Skill02_Damage01": "SCH des [Kunstwerker-Großschwerts]",
-        "Skill02_Damage02": "Projektil-SCH von [Kunstwerker-Geschütz]",
-        "Skill02_Damage03": "SCH der Zündgranate von [Kunstwerker-Geschütz]",
-        "Skill02_PerSp": "Geistkosten pro Stapelung von [Kunstwerker-Vorrat]",
-        "Skill02_Range01": "Wirkbereich des [Kunstwerker-Großschwerts]",
-        "Skill02_Range02": "Projektil-Wirkbereich von [Kunstwerker-Großschwert]",
-        "SkillDmgUp": "Erhöhung des Fähigkeits-SCH",
         "SkillDmgUpTime": "Dauer der Erhöhung des Fähigkeits-SCH",
         "SkillExecuteDamage": "Fähigkeits-SCH",
         "SkillExecuteDamageRadius": "Fähigkeits-Schadenradius",

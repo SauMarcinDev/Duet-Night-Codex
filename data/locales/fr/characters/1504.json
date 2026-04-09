@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "Chaque attaque consomme 1 [Poudre d’artifice] et tire un projectile qui inflige des Dégâts Lumino de zone à l’impact.\nSi le Sceau démoniaque [Mode de poursuite du Fengshi n° 3] est équipé, tire à la place un projectile traqueur qui se dirige vers une cible aléatoire et inflige des Dégâts Lumino de zone toutes les 0,1 s sur sa trajectoire.",
             "Skill01_SecondSpChangeScd01": "Coût d’[Énergie d’artifice] en [Poursuite du soleil]",
             "Skill01_SecondSpChangeScd02": "Coût d’[Énergie d’artifice] en [Patrouille céleste]",
-            "Skill01_SecondSpRecover": "Récupération d’[Énergie d’artifice]"
+            "Skill01_SecondSpRecover": "Récupération d’[Énergie d’artifice]",
+            "Skill02_BulletNumPer": "Quantité obtenue de [Poudre d’artifice]",
+            "Skill02_Damage01": "Dégâts de [Lame irisée]",
+            "Skill02_Range01": "Longueur de [Lame irisée]",
+            "Skill02_Damage02": "Dégâts de [Pluie d’étoiles]",
+            "Skill02_Range02": "Zone d’effet de [Pluie d’étoiles]",
+            "Skill02_Damage03": "Dégâts du projectile traqueur de [Pluie d’étoiles]",
+            "Skill02_Range03": "Zone d’effet des projectiles traqueurs de [Pluie d’étoiles]",
+            "Skill02_BuffLastTime": "Durée d’[Errance céleste]",
+            "Passive_AddSp": "Lucidité restaurée par cumul d’[Accumulation]",
+            "Passive_AddRate": "Bonus de dégâts par cumul d’[Accumulation]",
+            "Passive2_ConversionRate": "Taux de conversion"
         },
         "150401": {
             "name": "Poursuite du soleil",

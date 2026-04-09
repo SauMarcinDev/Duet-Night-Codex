@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "Feuert mit dem [Kunstwerker-Geschütz] eine Kunstwerker-Granate nach vorn, die beim Aufprall explodiert und Lumino-Flächenschaden verursacht.\nIst der Dämonenkeil [Kunstwerker-Umkonfiguration] ausgerüstet, wird stattdessen eine Zündgranate abgefeuert, die sich auf zufällige Gegner zubewegt und entlang ihres Wegs alle 0,5 Sek. Lumino-Flächenschaden verursacht.",
             "Skill01_SecondSpChangeScd01": "Pro Sekunde während Gleitflug verbrauchte [Kunstwerker-Energie]",
             "Skill01_SecondSpChangeScd02": "Pro Sekunde beim Aufsteigen verbrauchte [Kunstwerker-Energie]",
-            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery"
+            "Skill01_SecondSpRecover": "[Artificer Energy] Recovery",
+            "Skill02_BulletNumPer": "[Artificer Powder] Amount",
+            "Skill02_Damage01": "SCH des [Kunstwerker-Großschwerts]",
+            "Skill02_Range01": "Wirkbereich des [Kunstwerker-Großschwerts]",
+            "Skill02_Damage02": "Projektil-SCH von [Kunstwerker-Geschütz]",
+            "Skill02_Range02": "Projektil-Wirkbereich von [Kunstwerker-Großschwert]",
+            "Skill02_Damage03": "SCH der Zündgranate von [Kunstwerker-Geschütz]",
+            "Skill02_Range03": "[Stars Ashower] Homing Projectile AoE",
+            "Skill02_BuffLastTime": "[Soar] Duration",
+            "Passive_AddSp": "Sanity Restored per stack of [Momentum]",
+            "Passive_AddRate": "DMG Boost per stack of [Momentum]",
+            "Passive2_ConversionRate": "Conversion Rate"
         },
         "150401": {
             "name": "Gleitflug",

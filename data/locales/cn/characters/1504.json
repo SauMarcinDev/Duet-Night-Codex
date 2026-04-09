@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "每次攻击消耗1枚[天工火药],发射炮弹，命中后造成光属性范围伤害。\n装备魔之楔[风师叁号追踪模式]时，改为发射追踪炮弹，向随机选取的目标飞行，沿途每0.1秒1次造成光属性范围伤害。",
             "Skill01_SecondSpChangeScd01": "[逐日]状态[天工源能]消耗",
             "Skill01_SecondSpChangeScd02": "[巡天]状态[天工源能]消耗",
-            "Skill01_SecondSpRecover": "[天工源能]回复"
+            "Skill01_SecondSpRecover": "[天工源能]回复",
+            "Skill02_BulletNumPer": "[天工火药]获取量",
+            "Skill02_Damage01": "[剑如虹]伤害",
+            "Skill02_Range01": "[剑如虹]长度",
+            "Skill02_Damage02": "[星如雨]伤害",
+            "Skill02_Range02": "[星如雨]伤害范围",
+            "Skill02_Damage03": "[星如雨]追踪炮弹伤害",
+            "Skill02_Range03": "[星如雨]追踪炮弹伤害范围",
+            "Skill02_BuffLastTime": "[遨游]持续时间",
+            "Passive_AddSp": "每层[蓄势]回复神智",
+            "Passive_AddRate": "每层[蓄势]增加伤害倍率",
+            "Passive2_ConversionRate": "转化比例"
         },
         "150401": {
             "name": "逐日",

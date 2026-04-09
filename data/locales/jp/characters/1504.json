@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "攻撃するたびに［天工火薬］を1発消費し、砲弾を発射する。命中後、光属性の範囲ダメージを与える。\n魔の楔［風神3号機追跡モード］を装備している場合は、特殊な重誘導弾を発射するように変化し、ランダムに選ばれた対象へ飛行する。飛行中は0.1秒ごとに1回、進路上の敵に光属性の範囲ダメージを与える。",
             "Skill01_SecondSpChangeScd01": "［巡航］状態中の［天工エネルギー］消費",
             "Skill01_SecondSpChangeScd02": "［天巡］状態中の［天工エネルギー］消費",
-            "Skill01_SecondSpRecover": "［天工エネルギー］回復"
+            "Skill01_SecondSpRecover": "［天工エネルギー］回復",
+            "Skill02_BulletNumPer": "［天工火薬］獲得量",
+            "Skill02_Damage01": "［虹色の剣］ダメージ",
+            "Skill02_Range01": "［虹色の剣］の長さ",
+            "Skill02_Damage02": "［流星の雨］ダメージ",
+            "Skill02_Range02": "［流星の雨］ダメージ範囲",
+            "Skill02_Damage03": "［流星の雨］重誘導弾ダメージ",
+            "Skill02_Range03": "［流星の雨］重誘導弾ダメージ範囲",
+            "Skill02_BuffLastTime": "［漫遊］持続時間",
+            "Passive_AddSp": "［蓄力］1スタックごとのSP回復量",
+            "Passive_AddRate": "［蓄力］1スタックごとにダメージ倍率がアップ",
+            "Passive2_ConversionRate": "変換率"
         },
         "150401": {
             "name": "巡航",

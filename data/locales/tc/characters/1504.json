@@ -15,7 +15,18 @@
             "term_exp_Skill02_03": "每次攻擊消耗1枚[天工火藥]，發射炮彈，命中後造成光屬性範圍傷害。\n裝備魔之楔[風師叄號追蹤模式]時，改為發射追蹤炮彈，向隨機選取的目標飛行，沿途每0.1秒1次造成光屬性範圍傷害。",
             "Skill01_SecondSpChangeScd01": "[逐日]狀態[天工源能]消耗",
             "Skill01_SecondSpChangeScd02": "[巡天]狀態[天工源能]消耗",
-            "Skill01_SecondSpRecover": "[天工源能]回復"
+            "Skill01_SecondSpRecover": "[天工源能]回復",
+            "Skill02_BulletNumPer": "[天工火藥]獲取量",
+            "Skill02_Damage01": "[劍如虹]傷害",
+            "Skill02_Range01": "[劍如虹]長度",
+            "Skill02_Damage02": "[星如雨]傷害",
+            "Skill02_Range02": "[星如雨]傷害範圍",
+            "Skill02_Damage03": "[星如雨]追蹤炮彈傷害",
+            "Skill02_Range03": "[星如雨]追蹤炮彈傷害範圍",
+            "Skill02_BuffLastTime": "[遨遊]持續時間",
+            "Passive_AddSp": "每層[蓄勢]回復神智",
+            "Passive_AddRate": "每層[蓄勢]增加傷害倍率",
+            "Passive2_ConversionRate": "轉化比例"
         },
         "150401": {
             "name": "逐日",
