@@ -232,13 +232,13 @@ export const SUYI: Character = {
 	characterSkillTree: {
 		combatLine: {
 			combatSkill: cruise,
-			statBoost1: SHARED_NODES.ATK_20,
-			statBoost2: SHARED_NODES.ATK_30,
+			statBoost1: SHARED_NODES.SKILL_RANGE_12,
+			statBoost2: SHARED_NODES.SKILL_RANGE_18,
 		},
 		ultimateLine: {
 			ultimateSkill: artificerArmament,
-			statBoost1: SHARED_NODES.SKILL_RANGE_12,
-			statBoost2: SHARED_NODES.SKILL_RANGE_18,
+			statBoost1: SHARED_NODES.MORALE_6,
+			statBoost2: SHARED_NODES.MORALE_9,
 		},
 		passiveLine: {
 			corePassive: artificerKinetics,

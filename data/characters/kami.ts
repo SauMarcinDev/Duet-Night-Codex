@@ -184,8 +184,8 @@ export const KAMI: Character = {
 		},
 		ultimateLine: {
 			ultimateSkill: claretWaltz,
-			statBoost1: SHARED_NODES.SKILL_EFFICIENCY_5,
-			statBoost2: SHARED_NODES.SKILL_EFFICIENCY_7_5,
+			statBoost1: SHARED_NODES.SKILL_INTENSITY_8,
+			statBoost2: SHARED_NODES.SKILL_INTENSITY_12,
 		},
 		passiveLine: {
 			corePassive: bloodUponWine,
