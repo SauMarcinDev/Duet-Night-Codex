@@ -22,13 +22,13 @@ const burgundyFlurry: LevelableNode = {
 			scalingWith: ["skillEfficiency"],
 		},
 		{
-			label: SKILL_ATTR.DMG,
+			label: "skills.3202.Skill01Damage01",
 			values: { base: 167, incremental: 37 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
 		},
 		{
-			label: SKILL_ATTR.DamageRadius,
+			label: "skills.3202.Skill01DamageRadius01",
 			values: 3,
 			suffix: "Meter",
 			scalingWith: ["skillRange"],
@@ -37,13 +37,11 @@ const burgundyFlurry: LevelableNode = {
 			label: "skills.3202.Skill01Buff01",
 			values: { base: 4.2, incremental: 0.2 },
 			isPercentage: true,
-			scalingWith: ["skillIntensity"],
 		},
 		{
 			label: "skills.3202.Skill01Buff02",
 			values: { base: 26.5, incremental: 1.5 },
 			isPercentage: true,
-			scalingWith: ["skillIntensity"],
 		},
 	]
 };
@@ -84,7 +82,6 @@ const claretWaltz: LevelableNode = {
 			label: "skills.3202.Skill02Speed",
 			values: 20,
 			suffix: [SKILL_ATTR.Meter, "/", SKILL_ATTR.Second],
-			scalingWith: ["skillRange"],
 		},
 	]
 };
