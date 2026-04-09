@@ -142,7 +142,7 @@ const artificerKinetics: LevelableNode = {
 	],
 	attributes: [
 		{
-			label: SKILL_ATTR.SpRecovery,
+			label: "skills.1504.Passive_AddSp",
 			values: 1,
 		},
 		{
@@ -158,7 +158,7 @@ const artificerKinetics: LevelableNode = {
 			scalingWith: ["skillRange"],
 		},
 		{
-			label: SKILL_ATTR.BonusDmg,
+			label: "skills.1504.Passive_AddRate",
 			values: { base: 81, incremental: 19 },
 			isPercentage: true,
 			scalingWith: ["skillIntensity"],
@@ -172,15 +172,9 @@ const offenseDefenseIntegration: StaticNode = {
 	icon: "ExtraPassiveIcon",
 	name: "skills.150404.name",
 	description: "skills.150404.description",
-	descriptionSections: [
-		{
-			title: "skills.1504.term_ExtraPassive_01",
-			description: "skills.1504.term_exp_ExtraPassive_01",
-		},
-	],
 	attributes: [
 		{
-			label: SKILL_ATTR.Shield,
+			label: "skills.1504.Passive2_ConversionRate",
 			value: 500,
 			isPercentage: true,
 		},
