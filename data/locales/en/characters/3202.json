@@ -39,11 +39,11 @@
     },
     "introns": {
         "iLvl1": "DMG dealt by [Sommelier's Blades] has a {0} chance to inflict 1 additional stack of [Crimson Wound].",
-        "iLvl2": "While orbited by [Sommelier's Blades], Damage Taken is reduced by {1} and Damage Dealt is increased by {2}.",
+        "iLvl2": "While orbited by [Sommelier's Blades], Damage Taken is reduced by {0} and Damage Dealt is increased by {1}.",
         "iLvl3": "[Scarlet Banquet] Level +2. [Claret Waltz] Level +1.",
-        "iLvl4": "Damage from [Crimson Wound] +{3}. [Sommelier's Blades] Launch Speed is increased to {4}.",
+        "iLvl4": "Damage from [Crimson Wound] +{0}. [Sommelier's Blades] Launch Speed is increased to {1}.",
         "iLvl5": "[Claret Waltz] Level +2. [Scarlet Banquet] Level +1.",
-        "iLvl6": "While orbited by [Sommelier's Blades], Camilla's PEN stats increases by {5}. When [Crimson Wound] is removed, 1 additional stack is removed, dealing 1 additional instance of damage."
+        "iLvl6": "While orbited by [Sommelier's Blades], Camilla's PEN stats increases by {0}. When [Crimson Wound] is removed, 1 additional stack is removed, dealing 1 additional instance of damage."
     },
     "subtitle": "Scarlet Nectar"
 }

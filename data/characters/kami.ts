@@ -1,5 +1,5 @@
 import { SHARED_NODES } from "../shared/statBoosts";
-import { Character, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
+import { Character, FORMULA as F, FORMULA_STAT, LevelableNode, StaticNode, SKILL_ATTR } from "@/types";
 
 const burgundyFlurry: LevelableNode = {
 	id: 320201,
@@ -102,8 +102,10 @@ const bloodUponWine: LevelableNode = {
 	attributes: [
 		{
 			label: "skills.3202.Passive01Damage01",
-			values: { base: 24, incremental: 6 },
-			isPercentage: true,
+			formula: [
+				F.scaled({ base: 24, incremental: 6 }, { isPercentage: true }),
+				F.multiply(F.text("attributes.RangedMultiShoot")),
+			],
 			scalingWith: ["skillIntensity"],
 		},
 	]
@@ -208,12 +210,15 @@ export const KAMI: Character = {
 			description: "introns.iLvl4",
 			values: [30, 25],
 			isPercentage: [true, false],
+			suffix: ["", "Meter"],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
+			values: [45],
+			isPercentage: true,
 		},
 	},
 	profileStats: {

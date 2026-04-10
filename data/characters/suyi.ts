@@ -251,6 +251,8 @@ export const SUYI: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
+			values: [200],
+
 		},
 		2: {
 			description: "introns.iLvl2",
@@ -260,6 +262,9 @@ export const SUYI: Character = {
 		},
 		4: {
 			description: "introns.iLvl4",
+			values: [10],
+			suffix: "Meter",
+
 		},
 		5: {
 			description: "introns.iLvl5",
