@@ -427,8 +427,21 @@ export interface SkillTree {
 		teamBuff: StaticNode;
 	};
 }
+export type IntronValueObject = {
+	value: number;
+	isPercentage?: boolean;
+	suffix?: LocalizableValue;
+};
+
 export interface Intron {
 	description: string | TranslationKey;
-	values?: number | number[];
+	/** 
+	 * Unified values array. Prefer this approach for new characters.
+	 * Elements can be raw numbers or objects for custom percentage/suffix formatting.
+	 */
+	values?: (number | IntronValueObject) | (number | IntronValueObject)[];
+	/** @deprecated Use the `values` object array to keep values and flags in sync. */
 	isPercentage?: boolean | boolean[];
+	/** @deprecated Use the `values` object array to keep values and suffixes in sync. */
+	suffix?: LocalizableValue | LocalizableValue[] | Record<number, LocalizableValue>;
 }

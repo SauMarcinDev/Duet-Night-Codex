@@ -195,30 +195,31 @@ export const KAMI: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 30,
-			isPercentage: true,
+			values: [{ value: 30, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [15, 55],
-			isPercentage: [true, true],
+			values: [
+				{ value: 15, isPercentage: true },
+				{ value: 55, isPercentage: true },
+			],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [30, 25],
-			isPercentage: [true, false],
-			suffix: ["", "Meter"],
+			values: [
+				{ value: 30, isPercentage: true },
+				{ value: 25, suffix: [SKILL_ATTR.Meter, "/", SKILL_ATTR.Second] },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [45],
-			isPercentage: true,
+			values: [{ value: 45, isPercentage: true }],
 		},
 	},
 	profileStats: {
