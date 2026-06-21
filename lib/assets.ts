@@ -1,8 +1,8 @@
 const LOCAL_MODE = "local";
 const CDN_MODE = "cdn";
 const DEFAULT_CDN_OWNER = "SauMarcinDev";
-const DEFAULT_CDN_REPO = "Duet-Night-Codex";
-const DEFAULT_CDN_REF = "main";
+const DEFAULT_CDN_REPO = "duet-night-codex";
+const DEFAULT_CDN_REF = "beta";
 const ABSOLUTE_ASSET_URL_REGEX = /^(?:[a-z][a-z\d+\-.]*:)?\/\//i;
 
 function normalizePath(path: string): string {

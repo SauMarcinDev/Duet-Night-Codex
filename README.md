@@ -72,7 +72,7 @@ By default:
 The default CDN target is:
 
 ```text
-https://cdn.jsdelivr.net/gh/SauMarcinDev/Duet-Night-Codex@main/public/
+https://cdn.jsdelivr.net/gh/SauMarcinDev/duet-night-codex@beta/public/
 ```
 
 If needed, you can override it with:
