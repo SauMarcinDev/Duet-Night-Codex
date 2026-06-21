@@ -262,29 +262,36 @@ export const KEZHOU: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 0.7,
-			isPercentage: true,
+			values: [{ value: 0.7, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [90, 5, 2, 1],
-			isPercentage: [true, false],
+			values: [
+				{ value: 90, isPercentage: true },
+				{ value: 5 },
+				{ value: 2 },
+				{ value: 1 },
+			],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [25, 25],
-			isPercentage: [true, false],
+			values: [
+				{ value: 25, isPercentage: true },
+				{ value: 25 },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [3, 12],
-			isPercentage: [true, false],
+			values: [
+				{ value: 3, isPercentage: true },
+				{ value: 12 },
+			],
 		},
 	},
 	profileStats: {
@@ -296,6 +303,3 @@ export const KEZHOU: Character = {
 	},
 	recommendedAttr: ["ATK", "SkillDuration", "SkillEfficiency"],
 };
-
-
-

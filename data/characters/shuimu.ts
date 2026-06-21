@@ -209,21 +209,20 @@ export const SHUIMU: Character = {
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 30,
-			isPercentage: true,
+			values: [{ value: 30, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
-			6: {
-				description: "introns.iLvl6",
-				values: [3, 15, 50],
-				isPercentage: [true, false]
-			},
-			7: {
-				description: "",
-			},
+		6: {
+			description: "introns.iLvl6",
+			values: [
+				{ value: 3, isPercentage: true },
+				{ value: 15 },
+				{ value: 50 },
+			],
 		},
+	},
 	profileStats: {
 		gender: "Female",
 		birthplace: "profile.birthplace",

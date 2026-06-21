@@ -292,8 +292,10 @@ export const BAONU: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: [35, 15],
-			isPercentage: [true, false]
+			values: [
+				{ value: 35, isPercentage: true },
+				{ value: 15 },
+			],
 		},
 		2: {
 			description: "introns.iLvl2",
@@ -303,15 +305,17 @@ export const BAONU: Character = {
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 5
+			values: [5],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [30, 15],
-			isPercentage: [true, false]
+			values: [
+				{ value: 30, isPercentage: true },
+				{ value: 15 },
+			],
 		},
 	},
 	profileStats: {

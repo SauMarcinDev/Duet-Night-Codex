@@ -228,20 +228,18 @@ export const YEER: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: [1, 2]
+			values: [1, 2],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 60,
-			isPercentage: true,
+			values: [{ value: 60, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 45,
-			isPercentage: true,
+			values: [{ value: 45, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",

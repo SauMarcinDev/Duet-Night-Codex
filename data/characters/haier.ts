@@ -212,13 +212,11 @@ export const HAIER: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 30,
-			isPercentage: true
+			values: [{ value: 30, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 0.4,
-			isPercentage: true
+			values: [{ value: 0.4, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
@@ -229,14 +227,14 @@ export const HAIER: Character = {
 		5: {
 			description: "introns.iLvl5",
 		},
-			6: {
-				description: "introns.iLvl6",
-				values: [5]
-			},
-			7: {
-				description: "",
-			},
+		6: {
+			description: "introns.iLvl6",
+			values: [5],
 		},
+		7: {
+			description: "",
+		},
+	},
 	profileStats: {
 		gender: "Female",
 		birthplace: "profile.birthplace",

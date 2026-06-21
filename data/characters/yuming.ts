@@ -228,29 +228,37 @@ export const YUMING: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: [0.6, 30, 8],
-			isPercentage: [false, true, false],
+			values: [
+				{ value: 0.6 },
+				{ value: 30, isPercentage: true },
+				{ value: 8 },
+			],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 160,
-			isPercentage: true,
+			values: [{ value: 160, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [12, 36],
-			isPercentage: true,
+			values: [
+				{ value: 12, isPercentage: true },
+				{ value: 36, isPercentage: true },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [25, 6, 130, 6],
-			isPercentage: [true, false, true, false],
+			values: [
+				{ value: 25, isPercentage: true },
+				{ value: 6 },
+				{ value: 130, isPercentage: true },
+				{ value: 6 },
+			],
 		},
 	},
 	profileStats: {

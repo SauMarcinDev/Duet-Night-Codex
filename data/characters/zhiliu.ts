@@ -328,24 +328,24 @@ export const ZHILIU: Character = {
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 6
+			values: [6],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [16, 16],
-			isPercentage: [true, false]
-
+			values: [
+				{ value: 16, isPercentage: true },
+				{ value: 16 },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 40,
-			isPercentage: true,
+			values: [{ value: 40, isPercentage: true }],
 		},
 	},
 	profileStats: {

@@ -256,29 +256,32 @@ export const SAIQI: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: [10, 35, 12],
-			isPercentage: [true, true, false],
+			values: [
+				{ value: 10, isPercentage: true },
+				{ value: 35, isPercentage: true },
+				{ value: 12 },
+			],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [5, 35],
-			isPercentage: [false, true],
+			values: [
+				{ value: 5 },
+				{ value: 35, isPercentage: true },
+			],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 25,
-			isPercentage: true,
+			values: [{ value: 25, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 50,
-			isPercentage: true,
+			values: [{ value: 50, isPercentage: true }],
 		},
 	},
 	profileStats: {

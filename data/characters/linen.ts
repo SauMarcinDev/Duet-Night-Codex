@@ -192,28 +192,31 @@ export const LINEN: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: [35, 60],
-			isPercentage: [true, false]
+			values: [
+				{ value: 35, isPercentage: true },
+				{ value: 60 },
+			],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 30,
-			isPercentage: true,
+			values: [{ value: 30, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [70, 50],
-			isPercentage: true
+			values: [
+				{ value: 70, isPercentage: true },
+				{ value: 50, isPercentage: true },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 8
+			values: [8],
 		},
 	},
 	profileStats: {

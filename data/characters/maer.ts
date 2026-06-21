@@ -211,28 +211,28 @@ export const MAER: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 30,
-			isPercentage: true,
+			values: [{ value: 30, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 12,
-			isPercentage: true,
+			values: [{ value: 12, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 20
+			values: [20],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [60, 5],
-			isPercentage: [true, false],
+			values: [
+				{ value: 60, isPercentage: true },
+				{ value: 5 },
+			],
 		},
 	},
 	profileStats: {

@@ -124,7 +124,7 @@ const cavalierComposure: LevelableNode = {
 	name: "skills.420203.name",
 	description: "skills.420203.description",
 	attributes: [
-				{
+		{
 					label: SKILL_ATTR.DefUpPerStack,
 						formula: [
 							F.scaled({ base: 0.37, incremental: 0.07 }, { isPercentage: true, basedOn: FORMULA_STAT.DEF, showBasedOn: true }),
@@ -230,7 +230,7 @@ export const LANDI: Character = {
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [50]
+			values: [50],
 		},
 		3: {
 			description: "introns.iLvl3",
@@ -243,8 +243,7 @@ export const LANDI: Character = {
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [1200],
-			isPercentage: true,
+			values: [{ value: 1200, isPercentage: true }],
 		},
 	},
 	profileStats: {

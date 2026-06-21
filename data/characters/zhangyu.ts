@@ -195,24 +195,21 @@ export const ZHANGYU: Character = {
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 10,
-			isPercentage: true,
+			values: [{ value: 10, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 2,
-			isPercentage: true,
+			values: [{ value: 2, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 280,
-			isPercentage: true,
+			values: [{ value: 280, isPercentage: true }],
 		},
 	},
 	profileStats: {

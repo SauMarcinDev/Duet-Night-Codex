@@ -212,24 +212,27 @@ export const XIER: Character = {
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [90, 2],
-			isPercentage: [true, false]
+			values: [
+				{ value: 90, isPercentage: true },
+				{ value: 2 },
+			],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [25, 12],
-			isPercentage: [true, false]
+			values: [
+				{ value: 25, isPercentage: true },
+				{ value: 12 },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 50,
-			isPercentage: true,
+			values: [{ value: 50, isPercentage: true }],
 		},
 	},
 	profileStats: {

@@ -161,7 +161,7 @@ const teamBuffNode: StaticNode = {
 	description: "skills.180191.description",
 	attributes: [
 		{
-			label: SKILL_ATTR.DmgUpWeapon,
+			label: SKILL_ATTR.AtkUp,
 			value: 10,
 			isPercentage: true,
 		},
@@ -221,8 +221,7 @@ export const FEINA: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 6,
-			isPercentage: true
+			values: [{ value: 6, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
@@ -232,16 +231,17 @@ export const FEINA: Character = {
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: [2, 1],
-			isPercentage: true
+			values: [
+				{ value: 2, isPercentage: true },
+				{ value: 1, isPercentage: true },
+			],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 24,
-			isPercentage: true
+			values: [{ value: 24, isPercentage: true }],
 		},
 	},
 	profileStats: {

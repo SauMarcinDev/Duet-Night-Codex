@@ -268,8 +268,11 @@ export const SONGLU: Character = {
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [3, 10, 300],
-			isPercentage: [true, false],
+			values: [
+				{ value: 3, isPercentage: true },
+				{ value: 10 },
+				{ value: 300 },
+			],
 		},
 		3: {
 			description: "introns.iLvl3",
@@ -282,8 +285,11 @@ export const SONGLU: Character = {
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: [45, 15, 3],
-			isPercentage: [true, false],
+			values: [
+				{ value: 45, isPercentage: true },
+				{ value: 15 },
+				{ value: 3 },
+			],
 		},
 	},
 	profileStats: {

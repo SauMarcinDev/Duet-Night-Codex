@@ -227,8 +227,7 @@ export const LISE: Character = {
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 50,
-			isPercentage: true,
+			values: [{ value: 50, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",

@@ -245,21 +245,21 @@ export const XIBI: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 2,
-			isPercentage: true,
+			values: [{ value: 2, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: [0.1, 0.01],
-			isPercentage: true,
+			values: [
+				{ value: 0.1, isPercentage: true },
+				{ value: 0.01, isPercentage: true },
+			],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 20,
-			isPercentage: true,
+			values: [{ value: 20, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",

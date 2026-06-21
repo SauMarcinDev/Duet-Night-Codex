@@ -338,29 +338,25 @@ export const TUOSI: Character = {
 	introns: {
 		1: {
 			description: "introns.iLvl1",
-			values: 1.5,
-			isPercentage: true,
+			values: [{ value: 1.5, isPercentage: true }],
 		},
 		2: {
 			description: "introns.iLvl2",
-			values: 25,
-			isPercentage: true,
+			values: [{ value: 25, isPercentage: true }],
 		},
 		3: {
 			description: "introns.iLvl3",
 		},
 		4: {
 			description: "introns.iLvl4",
-			values: 110,
-			isPercentage: true,
+			values: [{ value: 110, isPercentage: true }],
 		},
 		5: {
 			description: "introns.iLvl5",
 		},
 		6: {
 			description: "introns.iLvl6",
-			values: 90,
-			isPercentage: true,
+			values: [{ value: 90, isPercentage: true }],
 		},
 	},
 	profileStats: {

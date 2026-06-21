@@ -1,4 +1,4 @@
-import { CHARACTER_INTRON_LEVELS, Character, Intron } from "@/types";
+import { CHARACTER_INTRON_LEVELS, Character, Intron, IntronValueObject, LocalizableValue } from "@/types";
 import { CollapsiblePanel } from "@/components/codex/details/common/CollapsiblePanel";
 import { FormattedText } from "@/components/codex/details/common/FormattedText";
 import { SmartImage } from "@/components/codex/media/SmartImage";
@@ -8,6 +8,7 @@ type CharacterIntronEntry = {
 	level: (typeof CHARACTER_INTRON_LEVELS)[number];
 	intron: Intron;
 };
+type IntronValueEntry = number | IntronValueObject;
 
 export function CharacterIntronSection({
 	character,
@@ -36,13 +37,13 @@ export function CharacterIntronSection({
 							{introns.map(({ level, intron }) => {
 								const isIntronSeven = level === 7;
 								const params: Record<string, string | number> = {};
-								const resolveLocalizable = (val: any): string => {
+								const resolveLocalizable = (val: LocalizableValue): string => {
 									if (!val) return "";
 									if (Array.isArray(val)) return val.map(v => t(v) || v).join("");
 									return t(val) || val || "";
 								};
 
-								const normalizeValues = (input: any): any[] => {
+								const normalizeValues = (input: Intron["values"]): IntronValueEntry[] => {
 									if (input === undefined || input === null) return [];
 									return Array.isArray(input) ? input : [input];
 								};
@@ -50,33 +51,9 @@ export function CharacterIntronSection({
 								const valueEntries = normalizeValues(intron.values);
 								valueEntries.forEach((entry, idx) => {
 									const isObject = typeof entry === "object" && entry !== null;
-									const val = isObject ? entry.value : (entry as number);
-									
-									// Resolve isPercentage
-									let isPct = false;
-									if (isObject && entry.isPercentage !== undefined) {
-										isPct = entry.isPercentage;
-									} else if (Array.isArray(intron.isPercentage)) {
-										isPct = !!intron.isPercentage[idx];
-									} else {
-										isPct = !!intron.isPercentage;
-									}
-
-									// Resolve suffix
-									let suffixStr = "";
-									if (isObject && entry.suffix) {
-										suffixStr = resolveLocalizable(entry.suffix);
-									} else if (intron.suffix) {
-										if (typeof intron.suffix === "object" && !Array.isArray(intron.suffix)) {
-											const mapped = (intron.suffix as Record<number, any>)[idx];
-											if (mapped) suffixStr = resolveLocalizable(mapped);
-										} else if (Array.isArray(intron.suffix) && Array.isArray(intron.values) && intron.suffix.length === intron.values.length) {
-											suffixStr = resolveLocalizable(intron.suffix[idx]);
-										} else {
-											suffixStr = resolveLocalizable(intron.suffix);
-										}
-									}
-
+									const val = isObject ? entry.value : entry;
+									const isPct = isObject ? Boolean(entry.isPercentage) : false;
+									const suffixStr = isObject && entry.suffix ? resolveLocalizable(entry.suffix) : "";
 									let formatted = isPct ? `${val}%` : val.toString();
 									if (suffixStr) {
 										formatted = `${formatted}${suffixStr}`;
